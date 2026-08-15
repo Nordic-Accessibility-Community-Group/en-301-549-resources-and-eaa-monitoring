@@ -4,8 +4,7 @@ PRODID:-//Nordic Accessibility Community Group//Conference Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Nordic accessibility conferences and events
-X-WR-CALDESC:Conferences and events relevant to digital accessibility in Eu
- rope.
+X-WR-CALDESC:Conferences and events relevant to digital accessibility.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
@@ -18,7 +17,8 @@ DTEND;VALUE=DATE:20261002
 SUMMARY:WAD: Iceland onboard – from requirements to reality
 DESCRIPTION:A full-day event about implementing the Web Accessibility Direc
  tive in Iceland\, with presentations\, user demonstrations and practical t
- raining.\nOrganizer: IAAP Nordic and ÖBÍ\nLanguage: English
+ raining.\nAttendance: Hybrid\nOrganizer: IAAP Nordic and ÖBÍ\nLanguage:
+  English
 LOCATION:Harpa\, Reykjavik\, Iceland
 URL:https://iaap-nordic.org/en/whats-up/
 STATUS:CONFIRMED
