@@ -1762,6 +1762,52 @@
       ]
     },
     {
+      "id": "finland-decisions-metamatrix-20261201",
+      "country": "Finland",
+      "recorded_on": "2026-12-01",
+      "status": "proposed",
+      "reason": "User-authorised Finland decisions and blog cross-reference.",
+      "next_action": "Maintainer review of the draft; no automatic merge.",
+      "destinations": [
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "proposed",
+          "reason": "Two dated EAA complaint decisions supported by public authority summaries; WAD/other-law examples retained in research only.",
+          "next_action": "Review the scoped draft; retain unresolved comparisons as research questions.",
+          "pr": 102
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Provider responsibility, feedback deadline and marketplace scope handed off; no reporting-route change or unsupported national comparison.",
+          "next_action": "Review the scoped draft; retain unresolved comparisons as research questions.",
+          "pr": 102
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "not_applicable",
+          "reason": "No statutory maxima change or imposed financial penalty established; complaint guidance is not a fine.",
+          "next_action": "Review the scoped draft; retain unresolved comparisons as research questions.",
+          "pr": 102
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Decision-specific v3.2.1/WCAG 2.1 reference retained without an EAA OJ or edition-adoption conclusion.",
+          "next_action": "Review the scoped draft; retain unresolved comparisons as research questions.",
+          "pr": 102
+        }
+      ]
+    },
+    {
       "id": "france-dgccrf-20260925",
       "country": "France",
       "recorded_on": "2026-09-25",
@@ -3397,6 +3443,52 @@
       ]
     },
     {
+      "id": "lithuania-vvtat-reply-20261201",
+      "country": "Lithuania",
+      "recorded_on": "2026-12-01",
+      "status": "proposed",
+      "reason": "User-flagged new authority reply.",
+      "next_action": "Maintainer review of testing-repo draft.",
+      "destinations": [
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "proposed",
+          "reason": "Attributed monitoring preparations/checklists and marketplace complaints.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": 104
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "research_only",
+          "reason": "Reply resolves part of follow-up; remit and reporting routes unchanged; not-yet ambiguity retained.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": 104
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "not_applicable",
+          "reason": "No formal warning count, imposed fine or changed statutory maximum established.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": 104
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "research_only",
+          "reason": "New research-only citation-context question; no public EAA harmonisation claim.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": 104
+        }
+      ]
+    },
+    {
       "id": "luxembourg-osaps-20251117",
       "country": "Luxembourg",
       "recorded_on": "2026-09-25",
@@ -3770,6 +3862,53 @@
           "reason": "Existing enforcement evidence cross-checked; secondary follow-ups retained.",
           "next_action": "Seek dated follow-up outcomes in authority publications.",
           "pr": 75
+        }
+      ]
+    },
+    {
+      "id": "netherlands-emerce-acm-20261119",
+      "country": "Netherlands",
+      "recorded_on": "2026-11-19",
+      "source_refs": [
+        "source-c9a977e143e8265142b4a9a1",
+        "source-7935dd5c1a20fb13403b4252",
+        "source-e6c9278038cfc68dafca7751"
+      ],
+      "reason": "User-supplied secondary follow-up retained; no newly verified public outcome.",
+      "destinations": [
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "needs_evidence",
+          "reason": "New secondary follow-up leads; existing March evidence remains unchanged.",
+          "next_action": "Obtain primary confirmation, then propose a scoped Netherlands follow-up update with required reviews.",
+          "pr": 100
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "research_only",
+          "reason": "Current routes and statement guidance already recorded; reported supervisory preference retained as a question.",
+          "next_action": "Keep public routes; verify the original passage before adding any self-reporting treatment claim.",
+          "pr": 100
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "not_applicable",
+          "reason": "No new statutory maximum or sanction instrument established.",
+          "next_action": "No public edit from this intake."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/netherlands.json",
+          "disposition": "not_applicable",
+          "reason": "Generic standards discussion establishes no new edition, adoption or OJ citation.",
+          "next_action": "Retain existing standards evidence and unresolved questions."
         }
       ]
     },
@@ -5233,6 +5372,92 @@
           "reason": "Reporting-route evidence does not establish an enforcement action, penalty or standards-adoption change.",
           "next_action": "No public change for this destination.",
           "pr": null
+        }
+      ]
+    },
+    {
+      "id": "sweden-ku7-final-adoption-20261111",
+      "country": "Sweden",
+      "recorded_on": "2026-11-13",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Final constitutional vote recorded in canonical monitoring research; #96 verified merged on 18 November. No public operational-duty change.",
+          "next_action": "Maintainer review of this research-only draft. Verify promulgated text and ordinary-law implementation before any public-duty edit.",
+          "pr": 101
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "Constitutional legislative milestone, not an action against an operator.",
+          "next_action": "None for this evidence."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "No new fine or statutory maximum established.",
+          "next_action": "None for this evidence."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "No national EN standard adoption or edition change established.",
+          "next_action": "None for this evidence."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-decisions-statistics-20261201",
+      "country": "Sweden",
+      "recorded_on": "2026-12-01",
+      "status": "proposed",
+      "reason": "User-authorised PTS decision compilation and statistics update.",
+      "next_action": "Maintainer review of testing-repo draft; no automatic merge.",
+      "destinations": [
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "15 decisions, dated statistics and administrative-closure explanation.",
+          "next_action": "Review draft and preserve case/aggregate distinctions.",
+          "pr": 103
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Case-specific information-placement and follow-up process handoff; reporting routes unchanged.",
+          "next_action": "Review draft and preserve case/aggregate distinctions.",
+          "pr": 103
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "Requests to remedy do not establish an imposed penalty or changed statutory maxima.",
+          "next_action": "Review draft and preserve case/aggregate distinctions.",
+          "pr": 103
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Case-specific WCAG interpretation references; no EAA OJ status conclusion.",
+          "next_action": "Review draft and preserve case/aggregate distinctions.",
+          "pr": 103
         }
       ]
     },

@@ -1,0 +1,117 @@
+{
+  "reviewed_on": "2026-12-01",
+  "row_sha256": "8fd39ab802569bb2501a80d74d1ef8f34c56ff82b206ee0c02645a777be0d88f",
+  "source_fidelity": {
+    "review_type": "Independent source-to-wording fidelity check; English source and English publication",
+    "overall_verdict": "Supported",
+    "source_sha256": "0ae1cd7bc52272b45096d0a682d04448bb5b3fddb2ccbb3f37c17da08c520f66",
+    "proposed_public_sha256": "a991825e1514f9b3c06508b21b5baf17350c6240c1cd3733bb8a784f672c340f",
+    "proposed_public": {
+      "activity": "Products (consumer computers and e-readers), E-commerce, Banking and E-books: In a reply dated 1 December 2026, Lithuania's VVTAT reported work on inspection methods and checklists, guidance for businesses and raising awareness. It said that it had approved accessibility inspection checklists for these sectors between July and November 2025.",
+      "complaints": "E-commerce: VVTAT also reported several complaints about online marketplaces. The reply did not identify companies or give a count of formal warnings.",
+      "source": "Source: VVTAT reply, 1 December 2026."
+    },
+    "source_date_metadata": "Original message header supplied in the follow-up assignment: Subject: EAA monitorint/Lithuania; Date: Tue, 1 Dec 2026 10:58:37 +0000; From domain: vvtat.lt.",
+    "comparisons": [
+      {
+        "verdict": "Supported",
+        "section": "Source question 2; proposed activity",
+        "original_excerpt": "Our activities include preparatory work, developing inspection methodologies and checklists, providing guidance to businesses, and raising awareness of the new accessibility requirements.",
+        "literal_rendering": "The source is already English; the excerpt is its literal wording.",
+        "reviewed_wording": "reported work on inspection methods and checklists, guidance for businesses and raising awareness.",
+        "reason": "Accurate concise summary of the listed activities. It does not convert preparation, guidance, or checklist development into completed inspections or enforcement actions.",
+        "corrected_wording": null
+      },
+      {
+        "verdict": "Supported",
+        "section": "Source questions 1 and 2; proposed activity sector prefix and checklist sentence",
+        "original_excerpt": "In July-november 2025, VVTAT approved specific accessibility inspection checklists covering e-commerce services, consumer banking services, e-readers, e-books and dedicated software, as well as general-purpose computer hardware systems and operating systems.",
+        "literal_rendering": "VVTAT approved the named inspection checklists during July-November 2025.",
+        "reviewed_wording": "Products (consumer computers and e-readers), E-commerce, Banking and E-books: ... It said that it had approved accessibility inspection checklists for these sectors between July and November 2025.",
+        "reason": "The four grouped sector labels accurately summarize the checklist scope and the dates are preserved. Consumer computers is a concise rendering supported by question 1, which specifies general-purpose consumer computer hardware systems and their operating systems. The grouping does not claim coverage of all products or all EAA sectors.",
+        "limits": "The source expressly specifies consumer banking, computer operating systems, and dedicated e-book software. Banking is retained as the canonical sector label; the source supports consumer banking only. The proposed wording does not assert supervision of the two product categories marked not yet in question 1.",
+        "corrected_wording": null
+      },
+      {
+        "verdict": "Supported",
+        "section": "Source question 3; proposed complaints first sentence",
+        "original_excerpt": "We also currently have several complaints regarding online marketplaces.",
+        "literal_rendering": "VVTAT currently has several complaints about online marketplaces.",
+        "reviewed_wording": "E-commerce: VVTAT also reported several complaints about online marketplaces.",
+        "reason": "Preserves the distinction between complaints and formal enforcement. Does not invent an exact complaint count, company identities, adjudicated violations, or penalties.",
+        "corrected_wording": null
+      },
+      {
+        "verdict": "Supported",
+        "section": "Source questions 3 and 4 and complete supplied reply; proposed complaints second sentence",
+        "original_excerpt": "At this stage, we would distinguish between preliminary communication with economic operators and formal enforcement measures. ... Any formal warning or other enforcement measure must be based on the findings of an individual assessment and the applicable legal provisions.",
+        "literal_rendering": "The authority distinguishes preliminary communication from formal measures and explains conditions for formal measures, without reporting the number issued.",
+        "reviewed_wording": "The reply did not identify companies or give a count of formal warnings.",
+        "reason": "Accurate description of omissions in the supplied reply. No companies are named, and no numerical total or affirmative zero for formal warnings is stated. The sentence correctly avoids treating the absence of a count as proof that no warnings exist.",
+        "limits": "The source also discusses restrictions on disclosure of company-specific information; the publication does not purport to summarize that disclosure policy.",
+        "corrected_wording": null
+      }
+    ],
+    "metadata_checks": [
+      {
+        "verdict": "Supported",
+        "reviewed_wording": "In a reply dated 1 December 2026 / Source: VVTAT reply, 1 December 2026.",
+        "original_excerpt": "Date: Tue, 1 Dec 2026 10:58:37 +0000",
+        "literal_rendering": "The message header is dated 1 December 2026.",
+        "basis": "Original message header supplied in the review follow-up.",
+        "limits": "The header was supplied as evidence; no new retrieval or independent authentication was performed."
+      },
+      {
+        "verdict": "Supported",
+        "reviewed_wording": "Lithuania's VVTAT",
+        "original_excerpt": "In Lithuania ... VVTAT is responsible for monitoring ...",
+        "literal_rendering": "VVTAT is a designated authority with specified areas of competence in Lithuania.",
+        "reason": "The exact revised wording uses the abbreviation and country context stated in the source; it no longer adds an unverified full English name.",
+        "corrected_wording": null
+      }
+    ],
+    "unknowns_preserved": [
+      "No exact complaint count",
+      "No number of formal warnings",
+      "No affirmative finding of zero formal warnings",
+      "No named companies",
+      "No claim that VVTAT covers every EAA sector",
+      "No claim of a fine, sanction, completed inspection, or formal enforcement case"
+    ],
+    "conclusion": "The exact final publication wording is supported. Sector-prefix reordering changes no meaning. No correction is required. The reply date matches the supplied original message header. All individual comparison and metadata verdicts are Supported.",
+    "review_limits": "No additional sources, repository conclusions, browsers, or publications were consulted. This report does not certify legal interpretation, current applicability, authority coverage, or source authenticity.",
+    "reviewer": "/root/lithuania_reply_fidelity",
+    "isolation": {
+      "fork_turns": "none",
+      "configuration_basis": "Parent-specified review isolation",
+      "review_scope": "Neutral language-verification brief, original English reply excerpt, exact proposed publication text, supplied original message header, and this reviewer’s version-bound report only.",
+      "excluded_context": "No repository conclusions, PR discussions, new source retrieval, or browsing."
+    },
+    "final_revision_check": "Confirmed that the only publication change from the previously reviewed version is reordering the same sector labels to Products (consumer computers and e-readers), E-commerce, Banking and E-books. No sectors were added or removed; all other text is unchanged."
+  },
+  "readability": {
+    "review_type": "independent_b2_readability",
+    "reviewer": "/root/lithuania_reply_readability",
+    "isolation": {
+      "fork_turns": "none"
+    },
+    "source_path": "/private/tmp/lithuania-20261201/proposed-public.json",
+    "source_sha256": "a991825e1514f9b3c06508b21b5baf17350c6240c1cd3733bb8a784f672c340f",
+    "reviewed_content": {
+      "activity": "Products (consumer computers and e-readers), E-commerce, Banking and E-books: In a reply dated 1 December 2026, Lithuania's VVTAT reported work on inspection methods and checklists, guidance for businesses and raising awareness. It said that it had approved accessibility inspection checklists for these sectors between July and November 2025.",
+      "complaints": "E-commerce: VVTAT also reported several complaints about online marketplaces. The reply did not identify companies or give a count of formal warnings.",
+      "source": "Source: VVTAT reply, 1 December 2026."
+    },
+    "scope": "English clarity only. No research or other context used. Date and source attribution supply provenance. Source language is English.",
+    "verdict": "pass",
+    "necessary_corrections": [],
+    "assessment": "The final text is understandable at B2 level. The sector prefix is Products (consumer computers and e-readers), E-commerce, Banking and E-books. Only the sector order changed from the preceding reviewed version; no sectors were added or removed, and the remaining wording is unchanged. No readability correction is necessary."
+  },
+  "scope": "New Lithuania row only; public monitoring and standards tables unchanged.",
+  "limits": [
+    "English authority correspondence; no independent sender authentication.",
+    "Formal actions, count of inspections and named companies remain unknown.",
+    "Rendered GitHub preview not performed; maintainer check remains.",
+    "Actual PR review follows draft creation."
+  ]
+}

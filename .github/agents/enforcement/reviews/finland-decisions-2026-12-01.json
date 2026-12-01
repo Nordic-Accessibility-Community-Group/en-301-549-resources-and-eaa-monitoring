@@ -1,0 +1,75 @@
+{
+  "reviewed_on": "2026-12-01",
+  "scope": "Only the two new Finland public paragraphs and dated Finnish source links.",
+  "isolation": "Two distinct reviewers, both fork_turns=none. Fidelity received original Finnish passages, dates and exact text only; readability received only public wording.",
+  "exact_public_text": [
+    "E-commerce: In a decision on a complaint dated 11 September 2026, Traficom found accessibility problems in an online shop, its accessibility statement and its handling of feedback. The site's accessibility add-on could not fix the problems. Traficom said the service provider was still responsible even when someone else supplied the service. Traficom pointed out the legal requirements, including handling accessibility feedback within two weeks.",
+    "E-commerce: In a decision on a complaint dated 28 May 2026, Traficom treated an online marketplace's additional services as e-commerce because they created consumer contracts between the provider and users. It distinguished these services from sales between users, where the provider was not a party to the contract. Traficom found no grounds to give the provider guidance about customer support in this case."
+  ],
+  "row_sha256": "91adf159c9c523d905aec9a5145af1676c60e2154e414d031b09f6d08c298502",
+  "source_fidelity": {
+    "reviewer": "/root/finland_decisions_fidelity",
+    "verdict": "Supported after correction and recheck",
+    "corrections": [
+      "Replaced hypothetical marketplace wording with case-specific finding.",
+      "Sales between users and provider not party to their contract now explicit.",
+      "Original PDF date heading resolves decision-date ambiguity.",
+      "Simplified wording and customer-support outcome rechecked."
+    ],
+    "source_refs": [
+      "source-427ef5fa8e820c561eeacf44",
+      "source-1cf699da3be6343d2503de72",
+      "source-13f6ea2d38ba7c0eca18f1e3"
+    ],
+    "literal_renderings": [
+      "The accessibility shortcomings could not be corrected using the tools offered by the application.",
+      "Even if another operator supplies the service, the provider must ultimately ensure accessibility.",
+      "No later than two weeks after the contact.",
+      "Additional services create a consumer contract between the provider acting as trader and users as consumers.",
+      "The customer-service matter gave no cause to give administrative guidance."
+    ],
+    "original_excerpts": [
+      {
+        "source_ref": "source-13f6ea2d38ba7c0eca18f1e3",
+        "section": "Original decision first page",
+        "text": "Päätös 11.9.2026; Päätös kanteluun"
+      },
+      {
+        "source_ref": "source-427ef5fa8e820c561eeacf44",
+        "section": "Opening",
+        "text": "Verkkosivulla havaittujen saavutettavuuspuutteiden lisäksi myös saavutettavuusselosteessa ja saavutettavuuspalautteiden käsittelyssä oli puutteita, eivätkä ne vastanneet digipalvelulain vaatimuksia."
+      },
+      {
+        "source_ref": "source-427ef5fa8e820c561eeacf44",
+        "section": "Saavutettavuusvaatimukset",
+        "text": "Saavutettavuuspuutteita ei voinut korjata sivustolla käytössä olevan sovelluksen tarjoamien työkalujen avulla. Traficom totesi, että vaikka palvelun tai sen osan tosiasiallisesti toimittaisi toinen toimija, palveluntarjoajan on viime kädessä varmistuttava siitä, että palvelu vastaa digipalvelulaissa säädettyjä saavutettavuusvaatimuksia."
+      },
+      {
+        "source_ref": "source-427ef5fa8e820c561eeacf44",
+        "section": "Asian ratkaisu; Saavutettavuuspalautekanava",
+        "text": "Asian ratkaisussa Traficom kiinnitti kantelun kohteena olleen palveluntarjoajan huomiota digipalvelulain 10 c §:ssä, 10 f §:ssä ja 10 §:ssä säädettyihin vaatimuksiin. ... velvollisuus käsitellä yhteydenotot viimeistään kahden viikon kuluessa yhteydenotosta."
+      },
+      {
+        "source_ref": "source-1cf699da3be6343d2503de72",
+        "section": "Decision date; Asian ratkaisu",
+        "text": "Päätös annettu 28.5.2026. ... Siltä osin kuin asia koski asiakaspalvelun toimintaa, asia ei kuitenkaan antanut Traficomille aihetta antaa toimijalle hallinnollista ohjausta."
+      },
+      {
+        "source_ref": "source-1cf699da3be6343d2503de72",
+        "section": "Ratkaisun perusteet",
+        "text": "palvelussa käyttäjien keskenään tekemät myynti- ja ostotoimet perustuvat käyttäjien keskinäisiin sopimuksiin, eikä palveluntarjoaja ole sopimusosapuolena käyttäjien välisissä osto- tai myyntitapahtumissa. ... käyttäjille tarjottavat muut palvelut ovat palveluja, joita palveluntarjoaja tarjoaa elinkeinonharjoittajana palvelun käyttäjille, jotka ovat kuluttajia. Tällöin palveluntarjoajan ja palvelun käyttäjän välille muodostuu kulutushyödykesopimukseksi katsottava sopimus, minkä vuoksi palvelua voitiin tältä osin pitää digipalvelulaissa tarkoitettuna verkkokaupan palveluna."
+      }
+    ],
+    "excerpts_note": "Previously reviewed excerpts supplied by the isolated source reviewer on 1 December; ellipses explicitly mark omitted context. Full original context was available in that review; no new retrieval."
+  },
+  "readability": {
+    "reviewer": "/root/finland_decisions_readability",
+    "verdict": "Both exact revised paragraphs pass B2; no further changes required."
+  },
+  "inherited_unreviewed": "All pre-existing Finland statistics, their dates and the June newsletter text are unchanged; those statistics were not reverified and must not be added to individual cases.",
+  "limits": [
+    "Linguistic/readability review is not human approval or independent legal advice.",
+    "No later outcome or national statistic established.",
+    "Independent actual-PR review recorded in finland-pr102-2026-12-01.json."
+  ]
+}

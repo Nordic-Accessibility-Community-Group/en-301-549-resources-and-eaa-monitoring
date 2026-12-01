@@ -1,0 +1,763 @@
+{
+  "reviewed_on": "2026-12-01",
+  "scope": "Only new PTS decision paragraphs/list and replacement statistics/closure block.",
+  "row_sha256": "0c5584cceb96420d97bdf23c9a6c56103f4b1adc300a458d66540ee565fc921d",
+  "source_fidelity": {
+    "review_type": "Independent Swedish-to-English source-fidelity review",
+    "reviewed_wording": {
+      "products_samsung": "Products: In three decisions dated 13 November 2026, PTS asked Samsung Electronics Nordic to fix accessibility problems in web and PDF product information for the Galaxy A17 5G, Galaxy Z Fold 7 and Galaxy Tab S10 Lite 5G. The deadline to fix the problems and report the measures taken is 13 February 2027. PTS had not checked the other fixes reported by Samsung.",
+      "products_google": "Products: In its decision of 22 October 2026 concerning the Google Pixel 10, PTS asked Google Commerce to fix four remaining problems with the font, contrast and adjustable text spacing in product information. The deadline to fix the problems and report the measures taken is 22 January 2027. PTS had rechecked the earlier findings on 30 September and found that the other problems had been fixed.",
+      "ecommerce_intro": "E-commerce: In the following decisions, PTS asked each company to fix the accessibility problems found in its online shop and its information about accessibility. Each deadline covers both fixing the problems and sending PTS a written report. The findings included missing accessibility information in the general terms or an equivalent document.",
+      "ecommerce_cases": [
+        "Ellos: decision 24 November 2026; deadline 24 May 2027.",
+        "H&M: decision 18 November 2026; deadline 30 May 2027.",
+        "Kappahl: decision 11 November 2026; deadline 11 May 2027.",
+        "NetOnNet: decision 6 November 2026; deadline 6 May 2027.",
+        "Coop: decision 5 November 2026; deadline 5 May 2027.",
+        "XXL: decision 5 November 2026; deadline 5 May 2027.",
+        "Kronans Apotek: decision 4 November 2026; deadline 4 May 2027.",
+        "Biltema: decision 11 September 2026; deadline 31 March 2027.",
+        "Åhléns: decision 11 September 2026; deadline 1 February 2027.",
+        "MQ: decision 8 September 2026; deadline 31 January 2027.",
+        "Apotea: decision 26 June 2026; deadline 18 December 2026."
+      ],
+      "ecommerce_ellos": "In the Ellos decision, PTS explained that a separate information document was insufficient: the information had to be included in the general terms or equivalent contractual documentation. PTS found that a reference and summary in the terms did not meet this requirement in that case.",
+      "provenance": "Sources: PTS decisions supplied on request, dated 26 June to 24 November 2026. These decisions ask the companies to remedy the problems; they do not impose financial penalties.",
+      "statistics_intro": "Statistics under Sweden's accessibility law (LPTT), reported by PTS on 24 November 2026:",
+      "statistics_items": [
+        "609 reports of accessibility problems submitted by companies. This is a count of reports, not different companies.",
+        "24 reports claiming that exemptions apply and providing supporting documents. This is a count of claims, not accepted exemptions.",
+        "41 active service supervision cases and 24 active product market-surveillance cases.",
+        "4 closed service supervision cases, concerning Apotea, MQ, Åhléns and Biltema, and 10 closed product market-surveillance cases.",
+        "209 complaints covered by the law, received since it entered into force."
+      ],
+      "closure": "In its reply of 27 November 2026, PTS explained that service supervision cases are closed for administrative reasons when a decision is sent. A new case is opened when the company reports its measures, allowing PTS to check whether the company followed the request. Closing the first case does not mean that supervision has ended."
+    },
+    "basis": "Only the neutral language-verification brief, proposed-public.json, original-passages.json, and email-passages.json were read. No external retrieval, browser use, repository research, publication or contact. Page references use supplied PAGE markers because some printed page totals are inconsistent.",
+    "overall_verdict": "Supported within the source-fidelity review scope",
+    "summary": "The exact final proposed wording, including the revised statistics heading identifying Sweden’s accessibility law (LPTT), is supported. All company/model/date/deadline pairs and substantive summaries are faithful. The heading resolves the antecedent of “the law” in the complaint statistic. The historical phrase “supplied on request” is a provenance claim outside this language-only review; its separate verification is not certified here.",
+    "comparisons": [
+      {
+        "key": "products_samsung",
+        "exact_reviewed_wording": "Products: In three decisions dated 13 November 2026, PTS asked Samsung Electronics Nordic to fix accessibility problems in web and PDF product information for the Galaxy A17 5G, Galaxy Z Fold 7 and Galaxy Tab S10 Lite 5G. The deadline to fix the problems and report the measures taken is 13 February 2027. PTS had not checked the other fixes reported by Samsung.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/sweden-20261201/1fqIUQek9Q4tLfUSSjAlNd9ncNo4rwMoF.txt",
+            "section": "Header; Post- och telestyrelsens uppmaning; Bakgrund; Upplysning",
+            "pages": [
+              1,
+              2,
+              6
+            ],
+            "original_swedish": "2026-11-13 Beslut. PTS uppmanar Samsung Electronics Nordic Ab, 556445 –4345 (”Samsung”), i egenskap av importör att senast den 13 februari 2027 åtgärda brister med brist-id 01 (webb), 11 (webb), 14 (webb), 04 (PDF) och 06 (PDF) som framgår av granskningsprotokollet (se bilaga 1). Samsung ska senast samma datum redovisa vilka åtgärder som har vidtagits och på vilket sätt bristerna har åtgärdats. PTS har vid marknadskontroll av smarttelefonen Samsung Galaxy A17 5G (”Produkten”) granskat om Produkten uppfyller vissa krav på produktinformation som följer av lagen (2023:254) om vissa produkters och tjänsters tillgänglighet (LPTT) och förordningen (2023:676) om vissa produkters och tjänsters tillgänglighet (FPTT). PTS har inte kontrollerat dessa uppgifter utan utgår från att bristerna har avhjälpts. Vid en eventuell förnyad granskning kan PTS komma att kontrollera att bristerna har åtgärdats. Om det då konstateras att bristerna kvarstår kan PTS komma att lägga även dessa brister till grund för den fortsatta handläggningen av ärendet.",
+            "literal_english": "Decision 13 November 2026, reference 25–18817. PTS calls on Samsung Electronics Nordic Ab, in its capacity as importer, to remedy the listed web and PDF deficiencies by 13 February 2027. By the same date Samsung must report what measures have been taken and how the deficiencies have been remedied. PTS has reviewed certain product-information requirements for Samsung Galaxy A17 5G. PTS has not checked the statements about other remedied deficiencies, but assumes that they have been remedied; it may check them in a renewed review and use any continuing deficiencies in further handling."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/1PgLxMr25qRm11F7A6P6kuRTGEO-CCKqv.txt",
+            "section": "Header; Post- och telestyrelsens uppmaning; Bakgrund; Upplysning",
+            "pages": [
+              1,
+              2,
+              6
+            ],
+            "original_swedish": "2026-11-13 Beslut. PTS uppmanar Samsung Electronics Nordic Ab, 556445 –4345 (”Samsung”), i egenskap av importör att senast den 13 februari 2027 åtgärda brister med brist-id 01 (webb), 11 (webb), 14 (webb), 04 (PDF), 06 (PDF) och 07 (PDF) som framgår av granskningsprotokollet (se bilaga 1). Samsung ska senast samma datum redovisa vilka åtgärder som har vidtagits och på vilket sätt bristerna har åtgärdats. PTS har vid marknadskontroll av smarttelefonen Samsung Galaxy Z Fold 7 (”Produkten”) granskat om Produkten uppfyller vissa krav på produktinformation som följer av lagen (2023:254) om vissa produkters och tjänsters tillgänglighet (LPTT) och förordningen (2023:676) om vissa produkters och tjänsters tillgänglighet (FPTT). PTS har inte kontrollerat dessa uppgifter utan utgår från att bristerna har avhjälpts. Vid en eventuell förnyad granskning kan PTS komma att kontrollera att bristerna har åtgärdats. Om det då konstateras att bristerna kvarstår kan PTS komma att lägga även dessa brister till grund för den fortsatta handläggningen av ärendet.",
+            "literal_english": "Decision 13 November 2026, reference 25–18818. PTS calls on Samsung Electronics Nordic Ab, in its capacity as importer, to remedy the listed web and PDF deficiencies by 13 February 2027. By the same date Samsung must report what measures have been taken and how the deficiencies have been remedied. PTS has reviewed certain product-information requirements for Samsung Galaxy Z Fold 7. PTS has not checked the statements about other remedied deficiencies, but assumes that they have been remedied; it may check them in a renewed review and use any continuing deficiencies in further handling."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/1MLyMPcvsZUzhdeTi99jsFB0o_4ucF0tJ.txt",
+            "section": "Header; Post- och telestyrelsens uppmaning; Bakgrund; Upplysning",
+            "pages": [
+              1,
+              2,
+              6
+            ],
+            "original_swedish": "2026-11-13 Beslut. PTS uppmanar Samsung Electronics Nordic Ab, 556445 –4345 (”Samsung”), i egenskap av importör att senast den 13 februari 2027 åtgärda brister med brist-id 01 (webb), 11 (webb), 14 (webb), 04 (PDF) och 06 (PDF) som framgår av granskningsprotokollet (se bilaga 1). Samsung ska senast samma datum redovisa vilka åtgärder som har vidtagits och på vilket sätt bristerna har åtgärdats. PTS har vid marknadskontroll av surfplattan Samsung Galaxy Tab S10 Lite 5G (”Produkten”) granskat om Produkten uppfyller vissa krav på produktinformation som följer av lagen (2023:254) om vissa produkters och tjänsters tillgänglighet (LPTT) och förordningen (2023:676) om vissa produkters och tjänsters tillgänglighet (FPTT). PTS har inte kontrollerat dessa uppgifter utan utgår från att bristerna har avhjälpts. Vid en eventuell förnyad granskning kan PTS komma att kontrollera att bristerna har åtgärdats. Om det då konstateras att bristerna kvarstår kan PTS komma att lägga även dessa brister till grund för den fortsatta handläggningen av ärendet.",
+            "literal_english": "Decision 13 November 2026, reference 25–18819. PTS calls on Samsung Electronics Nordic Ab, in its capacity as importer, to remedy the listed web and PDF deficiencies by 13 February 2027. By the same date Samsung must report what measures have been taken and how the deficiencies have been remedied. PTS has reviewed certain product-information requirements for Samsung Galaxy Tab S10 Lite 5G. PTS has not checked the statements about other remedied deficiencies, but assumes that they have been remedied; it may check them in a renewed review and use any continuing deficiencies in further handling."
+          }
+        ],
+        "reason": "All three decisions have the stated date, company, exact models and common remedy/report deadline. Web/PDF product information is the correct scope. The unverified-fixes sentence preserves the distinction between Samsung’s report and PTS verification. Source background says 15 reported fixes, while Upplysning specifies 14; the proposed wording prudently makes no claim about that count."
+      },
+      {
+        "key": "products_google",
+        "exact_reviewed_wording": "Products: In its decision of 22 October 2026 concerning the Google Pixel 10, PTS asked Google Commerce to fix four remaining problems with the font, contrast and adjustable text spacing in product information. The deadline to fix the problems and report the measures taken is 22 January 2027. PTS had rechecked the earlier findings on 30 September and found that the other problems had been fixed.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/lptt-20261201/monitoring-2.txt",
+            "section": "Header; Post- och telestyrelsens uppmaning; Bakgrund; PTS bedömning",
+            "pages": [
+              1,
+              2,
+              4
+            ],
+            "original_swedish": "2026-10-22 Beslut. Post- och telestyrelsen (PTS) uppmanar Google Commerce Limited med organisationsnummer 512080 (”Google”) att åtgärda följande brister senast den 22 januari 2027: 1. Åtgärda att produktinformationen i dagsläget inte presenteras i ett typsnitt med lämplig storlek och form med beaktande av förutsebara användningsförhållanden, och med tillräcklig kontrast samt justerbart avstånd mellan bokstäver, rader och PAGE 2 2026-10-22 Beslut 2(3) Post- och telestyrelsen stycken i enlighet med Bilaga 1 punkt 3 d förordning (2023:676) om vissa produkters och tjänsters tillgänglighet (FPTT). Bristen förekommer i följande fall. Brist-ID 04 – se skärmbild 004_1_WEBB_1_2026-09-30_25-18807 Brist-ID 09 – se skärmbild 009_1_WEBB_1_2026-09-30_25-18807 Brist-ID 12 – se skärmbild 012_1_WEBB_1_2026-09-30_25-18807 Brist-ID 16 –se skärmbild 016_1_WEBB_1_2026-09-30_25-18807 Mer detaljerad beskrivning av bristerna finns i tidigare kommunicerat granskningsprotokoll, handling 26-18807-35 (se bilaga 1). Skärmbilderna för varje brist finns sammanställda i bilaga för skärmbilder (bilaga 3). Google ska även inkomma med redovisning till PTS om vidtagna åtgärder senast den 22 januari 2027. Bakgrund PTS har granskat Google Pixel 10 (”Produkten”) som tillhandahålls av Google. PTS har vid denna granskning funnit brister i efterlevnad av kraven enligt LPTT. Se Granskningsprotokoll, handling 25-18807-35 (bilaga 1) samt Tillfälle till yttrande, handling 25-18807-34 (bilaga 2). Google har fått möjlighet att yttra sig över bristerna och har anfört att samtliga brister har åtgärdats. PTS har med anledning av Googles yttrande granskat om alla brister den 30 september 2026 och bedömer att fyra brister fortfarande återstår. Resten av bristerna har åtgärdats.",
+            "literal_english": "Decision 22 October 2026. PTS calls on Google Commerce Limited to remedy the following deficiencies by 22 January 2027: product information is not presented in a font of appropriate size and shape, with sufficient contrast and adjustable spacing between letters, lines and paragraphs. Deficiency IDs 04, 09, 12 and 16 are listed. Google must also submit an account of measures taken by 22 January 2027. PTS reviewed Google Pixel 10. After Google stated that all deficiencies had been remedied, PTS reviewed all deficiencies again on 30 September 2026 and assesses that four deficiencies remain. The rest have been remedied."
+          }
+        ],
+        "reason": "Company, model, date, four remaining instances, product-information scope, recheck date and remedy/report deadline all match. Font, contrast and adjustable text spacing is an acceptable concise rendering of the specified requirement; it does not claim four distinct categories."
+      },
+      {
+        "key": "ecommerce_cases[0]",
+        "exact_reviewed_wording": "Ellos: decision 24 November 2026; deadline 24 May 2027.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/sweden-20261201/ellos.txt",
+            "section": "Header; actor/party; Post- och telestyrelsens uppmaning",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "2026-11-24 Beslut. Ellos AB. Bristerna ska vara åtgärdade senast den 24 maj 2027. Ellos ska även senast detta datum inkomma till PTS med skriftlig redovisning om vidtagna åtgärder.",
+            "literal_english": "Decision 2026-11-24; Ellos AB. The deficiencies must be remedied no later than 24 May 2027. Ellos must also submit a written account of the measures taken by that same date."
+          }
+        ],
+        "reason": "The company/brand label identifies the named party; decision date and both remedy/report deadline match. The date is a required deadline, not the company’s earlier proposed completion date."
+      },
+      {
+        "key": "ecommerce_cases[1]",
+        "exact_reviewed_wording": "H&M: decision 18 November 2026; deadline 30 May 2027.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/sweden-20261201/Dnr 25-20431 H&M Beslut - Uppmaning att åtgärda brist .txt",
+            "section": "Header; actor/party; Post- och telestyrelsens uppmaning",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "2026-11-18 Beslut. H&M Hennes och Mauritz AB. Bristerna ska vara åtgärdade senast den 30 maj 2027. H&M ska även senast detta datum inkomma med en skriftlig redovisning över vidtagna åtgärder.",
+            "literal_english": "Decision 2026-11-18; H&M Hennes och Mauritz AB. The deficiencies must be remedied no later than 30 May 2027. H&M must also submit a written account of the measures taken by that same date."
+          }
+        ],
+        "reason": "The company/brand label identifies the named party; decision date and both remedy/report deadline match. The date is a required deadline, not the company’s earlier proposed completion date."
+      },
+      {
+        "key": "ecommerce_cases[2]",
+        "exact_reviewed_wording": "Kappahl: decision 11 November 2026; deadline 11 May 2027.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/sweden-20261201/1VIVQYCk6IAkEgqUsXCL86MamNC4bH8rP.txt",
+            "section": "Header; actor/party; Post- och telestyrelsens uppmaning",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "2026-11-11 Beslut. Kappahl Sverige AB. Bristerna ska vara åtgärdade senast den 11 maj 2027. Kappahl ska även senast detta datum inkomma till PTS med skriftlig redovisning om vidtagna åtgärder.",
+            "literal_english": "Decision 2026-11-11; Kappahl Sverige AB. The deficiencies must be remedied no later than 11 May 2027. Kappahl must also submit a written account of the measures taken by that same date."
+          }
+        ],
+        "reason": "The company/brand label identifies the named party; decision date and both remedy/report deadline match. The date is a required deadline, not the company’s earlier proposed completion date."
+      },
+      {
+        "key": "ecommerce_cases[3]",
+        "exact_reviewed_wording": "NetOnNet: decision 6 November 2026; deadline 6 May 2027.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/sweden-20261201/netonnet.txt",
+            "section": "Header; actor/party; Post- och telestyrelsens uppmaning",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "2026-11-06 Beslut. NetOnNet AB. Bristerna ska vara åtgärdade senast den 6 maj 2027. NetOnNet AB ska även senast detta datum inkomma till PTS med skriftlig redovisning om vidtagna åtgärder.",
+            "literal_english": "Decision 2026-11-06; NetOnNet AB. The deficiencies must be remedied no later than 6 May 2027. NetOnNet must also submit a written account of the measures taken by that same date."
+          }
+        ],
+        "reason": "The company/brand label identifies the named party; decision date and both remedy/report deadline match. The date is a required deadline, not the company’s earlier proposed completion date."
+      },
+      {
+        "key": "ecommerce_cases[4]",
+        "exact_reviewed_wording": "Coop: decision 5 November 2026; deadline 5 May 2027.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/sweden-20261201/coop.txt",
+            "section": "Header; actor/party; Post- och telestyrelsens uppmaning",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "2026-11-05 Beslut. Coop Sverige AB. Bristerna ska vara åtgärdade senast den 5 maj 2027. Coop Sverige AB ska även senast detta datum inkomma till PTS med skriftlig redovisning om vidtagna åtgärder.",
+            "literal_english": "Decision 2026-11-05; Coop Sverige AB. The deficiencies must be remedied no later than 5 May 2027. Coop must also submit a written account of the measures taken by that same date."
+          }
+        ],
+        "reason": "The company/brand label identifies the named party; decision date and both remedy/report deadline match. The date is a required deadline, not the company’s earlier proposed completion date."
+      },
+      {
+        "key": "ecommerce_cases[5]",
+        "exact_reviewed_wording": "XXL: decision 5 November 2026; deadline 5 May 2027.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/sweden-20261201/1Xu1luqU_lBNLYq50GIchqtuL4dHW0q78.txt",
+            "section": "Header; actor/party; Post- och telestyrelsens uppmaning",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "2026-11-05 Beslut. XXL Sport och Vildmark AB. Bristerna ska vara åtgärdade senast den 5 maj 2027. XXL Sport och Vildmark AB ska även senast detta datum inkomma till PTS med skriftlig redovisning om vidtagna åtgärder.",
+            "literal_english": "Decision 2026-11-05; XXL Sport och Vildmark AB. The deficiencies must be remedied no later than 5 May 2027. XXL must also submit a written account of the measures taken by that same date."
+          }
+        ],
+        "reason": "The company/brand label identifies the named party; decision date and both remedy/report deadline match. The date is a required deadline, not the company’s earlier proposed completion date."
+      },
+      {
+        "key": "ecommerce_cases[6]",
+        "exact_reviewed_wording": "Kronans Apotek: decision 4 November 2026; deadline 4 May 2027.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/sweden-20261201/19qgbUUdJNJ-fqRfRHvYudoobO8jkDr6S.txt",
+            "section": "Header; actor/party; Post- och telestyrelsens uppmaning",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "2026-11-04 Beslut. Kronans Apotek AB. Bristerna ska vara åtgärdade senast den 4 maj 2027. Kronans Apotek ska även senast detta datum inkomma till PTS med en skriftlig redovisning om vidtagna åtgärder.",
+            "literal_english": "Decision 2026-11-04; Kronans Apotek AB. The deficiencies must be remedied no later than 4 May 2027. Kronans Apotek must also submit a written account of the measures taken by that same date."
+          }
+        ],
+        "reason": "The company/brand label identifies the named party; decision date and both remedy/report deadline match. The date is a required deadline, not the company’s earlier proposed completion date."
+      },
+      {
+        "key": "ecommerce_cases[7]",
+        "exact_reviewed_wording": "Biltema: decision 11 September 2026; deadline 31 March 2027.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/sweden-20261201/biltema.txt",
+            "section": "Header; actor/party; Post- och telestyrelsens uppmaning",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "2026-09-11 Beslut. Biltema Sweden AB. Bristerna ska vara åtgärdade senast den 31 mars 2027. Biltema ska även senast detta datum inkomma med en skriftlig redovisning över vidtagna åtgärder.",
+            "literal_english": "Decision 2026-09-11; Biltema Sweden AB. The deficiencies must be remedied no later than 31 March 2027. Biltema must also submit a written account of the measures taken by that same date."
+          }
+        ],
+        "reason": "The company/brand label identifies the named party; decision date and both remedy/report deadline match. The date is a required deadline, not the company’s earlier proposed completion date."
+      },
+      {
+        "key": "ecommerce_cases[8]",
+        "exact_reviewed_wording": "Åhléns: decision 11 September 2026; deadline 1 February 2027.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/sweden-20261201/ahlens.txt",
+            "section": "Header; actor/party; Post- och telestyrelsens uppmaning",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "2026-09-11 Beslut. Åhléns AB. Bristerna ska vara åtgärdade senast den 1 februari 2027. Åhléns ska även senast detta datum inkomma med en skriftlig redovisning över vidtagna åtgärder.",
+            "literal_english": "Decision 2026-09-11; Åhléns AB. The deficiencies must be remedied no later than 1 February 2027. Åhléns must also submit a written account of the measures taken by that same date."
+          }
+        ],
+        "reason": "The company/brand label identifies the named party; decision date and both remedy/report deadline match. The date is a required deadline, not the company’s earlier proposed completion date."
+      },
+      {
+        "key": "ecommerce_cases[9]",
+        "exact_reviewed_wording": "MQ: decision 8 September 2026; deadline 31 January 2027.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/sweden-20261201/mq.txt",
+            "section": "Header; actor/party; Post- och telestyrelsens uppmaning",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "2026-09-08 Beslut. MQ Marqet AB. Bristerna ska vara åtgärdade senast den 31 januari 2027. MQ ska även senast detta datum inkomma med skriftlig redovisning över vidtagna åtgärder.",
+            "literal_english": "Decision 2026-09-08; MQ Marqet AB. The deficiencies must be remedied no later than 31 January 2027. MQ must also submit a written account of the measures taken by that same date."
+          }
+        ],
+        "reason": "The company/brand label identifies the named party; decision date and both remedy/report deadline match. The date is a required deadline, not the company’s earlier proposed completion date."
+      },
+      {
+        "key": "ecommerce_cases[10]",
+        "exact_reviewed_wording": "Apotea: decision 26 June 2026; deadline 18 December 2026.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/sweden-20261201/apotea.txt",
+            "section": "Header; actor/party; Post- och telestyrelsens uppmaning",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "2026-06-26 Beslut. Apotea Sverige AB. Bristerna ska vara åtgärdade senast den 18 december 2026. Apotea ska även senast detta datum inkomma med skriftlig redovisning om vidtagna åtgärder.",
+            "literal_english": "Decision 2026-06-26; Apotea Sverige AB. The deficiencies must be remedied no later than 18 December 2026. Apotea must also submit a written account of the measures taken by that same date."
+          }
+        ],
+        "reason": "The company/brand label identifies the named party; decision date and both remedy/report deadline match. The date is a required deadline, not the company’s earlier proposed completion date."
+      },
+      {
+        "key": "ecommerce_intro",
+        "exact_reviewed_wording": "E-commerce: In the following decisions, PTS asked each company to fix the accessibility problems found in its online shop and its information about accessibility. Each deadline covers both fixing the problems and sending PTS a written report. The findings included missing accessibility information in the general terms or an equivalent document.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/sweden-20261201/ellos.txt",
+            "section": "Post- och telestyrelsens uppmaning, points 1–2 and deadline",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "Post- och telestyrelsens uppmaning 1. Post- och telestyrelsen (PTS) uppmanar Ellos AB, 556044-0264 (Ellos eller bolaget) att åtgärda bristerna i e-handelstjänsten ellos.se (tjänsten) som framkom vid tiden för PTS granskning i enlighet med de krav som ställs i 6 § lagen (2023:254) om vissa produkters och tjänsters tillgänglighet (LPTT) och bilaga 2 punkten 3 förordningen (2023:676) om vissa produkters och tjänsters tillgänglighet (FPTT). Tjänsten var inte uppfattningsbar, hanterbar, begriplig och robust. Samtliga brister som framkommit under granskningen har sammanställts i ett granskningsprotokoll (se bilaga). 2. PTS uppmanar Ellos att åtgärda tjänstens information om tillgänglighet i enlighet med de krav som ställs i bilaga 2 punkten 2 FPTT och 5 §§ Post- och telestyrelsens föreskrifter (PTSFS 2024:6) om vissa tjänsters tillgänglighet (föreskriften). Sida 1 av 6 PAGE 2 2026-11-24 Beslut 2 Post- och telestyrelsen Informationen var inte uppfattningsbar, hanterbar och begriplig, se bilaga. Informationen om tjänstens tillgänglighet var inte heller inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument. Bristerna ska vara åtgärdade senast den 24 maj 2027. Ellos ska även senast detta datum inkomma till PTS med skriftlig redovisning om vidtagna åtgärder.",
+            "literal_english": "PTS calls on Ellos AB to remedy deficiencies found at the time of its examination of the e-commerce service, and to remedy the service’s information about accessibility. That information was not included in the general terms or corresponding document. The deficiencies must be remedied and a written report of measures submitted by 24 May 2027."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/Dnr 25-20431 H&M Beslut - Uppmaning att åtgärda brist .txt",
+            "section": "Post- och telestyrelsens uppmaning, points 1–2 and deadline",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "Post- och telestyrelsens uppmaning 1. Post- och telestyrelsen (PTS) uppmanar H&M Hennes och Mauritz AB, 556042-7220 (H&M) att åtgärda bristerna som framkom vid tiden för PTS granskning av e-handelstjänsten hm.com/.se (tjänsten) i enlighet med de krav som ställs i 6 § lagen (2023:254) om vissa produkters och tjänsters PAGE 2 2026-11-18 Beslut 2(4) Post- och telestyrelsen tillgänglighet (LPTT) och bilaga 2 punkten 3 förordningen (2023:676) om vissa produkters och tjänsters tillgänglighet (FPTT). Tjänsten var inte uppfattningsbar, hanterbar, begriplig och robust. Samtliga brister som framkommit under granskningen har sammanställts i ett granskningsprotokoll (bilaga 2). 2. PTS uppmanar H&M att åtgärda tjänstens information om tillgänglighet i enlighet med de krav som ställs i 25 § LPTT, 24 § FPTT, bilaga 2 punkten 2 FPTT och 3-5 §§ Post- och telestyrelsens föreskrifter (PTSFS 2024:6) om vissa tjänsters tillgänglighet (föreskriften). Informationen om tjänstens tillgänglighet var inte inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument. Informationen redogjorde heller inte för de krav på tillgänglighet som är tillämpliga på tjänsten. Informationen saknade också en beskrivning av tjänsten och hur den fungerar samt en förklaring av de delar som är nödvändiga för att förstå hur tjänsten fungerar. Bristerna ska vara åtgärdade senast den 30 maj 2027. H&M ska även senast detta datum inkomma med en skriftlig redovisning över vidtagna åtgärder.",
+            "literal_english": "PTS calls on H&M Hennes och Mauritz AB to remedy deficiencies found at the time of its examination of the e-commerce service, and to remedy the service’s information about accessibility. That information was not included in the general terms or corresponding document. The deficiencies must be remedied and a written report of measures submitted by 30 May 2027."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/1VIVQYCk6IAkEgqUsXCL86MamNC4bH8rP.txt",
+            "section": "Post- och telestyrelsens uppmaning, points 1–2 and deadline",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "Post- och telestyrelsens uppmaning 1. Post- och telestyrelsen (PTS) uppmanar Kappahl Sverige AB, org nr. 556060-4158 (Kappahl) att åtgärda bristerna i e-handelstjänsten kappahl.com/sv-se (tjänsten) som framkom vid tiden för PTS granskning i enlighet med de krav som ställs i 6 § lagen (2023:254) om vissa produkters och tjänsters tillgänglighet (LPTT) och bilaga 2 punkten 3 förordningen (2023:676) om vissa produkters och tjänsters tillgänglighet (FPTT). Tjänsten var inte uppfattningsbar, hanterbar, begriplig och robust. Samtliga brister som framkommit under granskningen har sammanställts i ett granskningsprotokoll (bilaga 2). PAGE 2 2026-11-11 Beslut 2(4) Post- och telestyrelsen 2. PTS uppmanar Kappahl att åtgärda tjänstens information om tillgänglighet i enlighet med de krav som ställs i 25 § LPTT, 24 § FPTT, bilaga 2 punkten 2 FPTT och 3- 5 §§ Post- och telestyrelsens föreskrifter (PTSFS 2024:6) om vissa tjänsters tillgänglighet (föreskriften). Informationen är inte inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument. Bristerna ska vara åtgärdade senast den 11 maj 2027. Kappahl ska även senast detta datum inkomma till PTS med skriftlig redovisning om vidtagna åtgärder.",
+            "literal_english": "PTS calls on Kappahl Sverige AB to remedy deficiencies found at the time of its examination of the e-commerce service, and to remedy the service’s information about accessibility. That information was not included in the general terms or corresponding document. The deficiencies must be remedied and a written report of measures submitted by 11 May 2027."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/netonnet.txt",
+            "section": "Post- och telestyrelsens uppmaning, points 1–2 and deadline",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "Post- och telestyrelsens uppmaning 1. Post- och telestyrelsen (PTS) uppmanar NetOnNet AB, 556520-4137, att åtgärda bristerna i e-handelstjänsten netonnet.se (tjänsten) som framkom vid tiden för PTS granskning i enlighet med de krav som ställs i 6 § lagen (2023:254) om vissa produkters och tjänsters tillgänglighet (LPTT) och bilaga 2 punkten 3 förordningen (2023:676) om vissa produkters och tjänsters tillgänglighet (FPTT). Tjänsten var inte uppfattningsbar, hanterbar, begriplig och robust. Samtliga brister som framkommit under granskningen har sammanställts i ett granskningsprotokoll (bilaga 2). Sida 1 av 6 PAGE 2 2026-11-06 Beslut 2(4) Post- och telestyrelsen 2. PTS uppmanar NetOnNet AB att åtgärda tjänstens information om tillgänglighet i enlighet med de krav som ställs i 25 § LPTT, 24 § FPTT, bilaga 2 punkten 2 FPTT och 3-5 §§ Post- och telestyrelsens föreskrifter (PTSFS 2024:6) om vissa tjänsters tillgänglighet (föreskriften). Informationen om tjänstens tillgänglighet var inte inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument. Informationen redogjorde heller inte för de krav på tillgänglighet som är tillämpliga på tjänsten. Informationen saknade också en beskrivning av tjänsten och hur den fungerar samt en förklaring av de delar som är nödvändiga för att förstå hur tjänsten fungerar. Bristerna ska vara åtgärdade senast den 6 maj 2027. NetOnNet AB ska även senast detta datum inkomma till PTS med skriftlig redovisning om vidtagna åtgärder.",
+            "literal_english": "PTS calls on NetOnNet AB to remedy deficiencies found at the time of its examination of the e-commerce service, and to remedy the service’s information about accessibility. That information was not included in the general terms or corresponding document. The deficiencies must be remedied and a written report of measures submitted by 6 May 2027."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/coop.txt",
+            "section": "Post- och telestyrelsens uppmaning, points 1–2 and deadline",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "Post- och telestyrelsens uppmaning 1. Post- och telestyrelsen (PTS) uppmanar Coop Sverige AB, 556710-5480, att åtgärda bristerna i e-handelstjänsten coop.se (tjänsten) som framkom vid tiden för PTS granskning i enlighet med de krav som ställs i 6 § lagen (2023:254) om vissa produkters och tjänsters tillgänglighet (LPTT) och bilaga 2 punkten 3 förordningen (2023:676) om vissa produkters och tjänsters tillgänglighet (FPTT). Tjänsten var inte uppfattningsbar, hanterbar, begriplig och robust. Samtliga brister som framkommit under granskningen har sammanställts i ett granskningsprotokoll (bilaga 2). 2. PTS uppmanar Coop Sverige AB att åtgärda tjänstens information om tillgänglighet i enlighet med de krav som ställs i 25 § LPTT, 24 § FPTT, bilaga 2 punkten 2 FPTT och 3-5 §§ Post- och telestyrelsens föreskrifter (PTSFS 2024:6) om vissa tjänsters tillgänglighet (föreskriften). Sida 1 av 6 PAGE 2 2026-11-05 Beslut 2(4) Post- och telestyrelsen Informationen om tjänstens tillgänglighet var inte inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument. Informationen redogjorde heller inte för de krav på tillgänglighet som är tillämpliga på tjänsten. Informationen saknade också en beskrivning av tjänsten och hur den fungerar samt en förklaring av de delar som är nödvändiga för att förstå hur tjänsten fungerar. Bristerna ska vara åtgärdade senast den 5 maj 2027. Coop Sverige AB ska även senast detta datum inkomma till PTS med skriftlig redovisning om vidtagna åtgärder.",
+            "literal_english": "PTS calls on Coop Sverige AB to remedy deficiencies found at the time of its examination of the e-commerce service, and to remedy the service’s information about accessibility. That information was not included in the general terms or corresponding document. The deficiencies must be remedied and a written report of measures submitted by 5 May 2027."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/1Xu1luqU_lBNLYq50GIchqtuL4dHW0q78.txt",
+            "section": "Post- och telestyrelsens uppmaning, points 1–2 and deadline",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "Post- och telestyrelsens uppmaning 1. Post- och telestyrelsen (PTS) uppmanar XXL Sport och Vildmark AB, 556685-0623, att åtgärda bristerna i e-handelstjänsten xxl.se (tjänsten) som framkom vid tiden för PTS granskning i enlighet med de krav som ställs i 6 § lagen (2023:254) om vissa produkters och tjänsters tillgänglighet (LPTT) och bilaga 2 punkten 3 förordningen (2023:676) om vissa produkters och tjänsters tillgänglighet (FPTT). Tjänsten var inte uppfattningsbar, hanterbar, begriplig och robust. Samtliga brister som framkommit under granskningen har sammanställts i ett granskningsprotokoll (bilaga 2). Sida 1 av 6 PAGE 2 2026-11-05 Beslut 2(4) Post- och telestyrelsen 2. PTS uppmanar XXL Sport och Vildmark AB att åtgärda tjänstens information om tillgänglighet i enlighet med de krav som ställs i 25 § LPTT, 24 § FPTT, bilaga 2 punkten 2 FPTT och 3–5 §§ Post- och telestyrelsens föreskrifter (PTSFS 2024:6) om vissa tjänsters tillgänglighet (föreskriften). Informationen om tjänstens tillgänglighet var inte inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument. Informationen redogjorde heller inte för de krav på tillgänglighet som är tillämpliga på tjänsten. Informationen saknade också en beskrivning av tjänsten och hur den fungerar samt en förklaring av de delar som är nödvändiga för att förstå hur tjänsten fungerar. Bristerna ska vara åtgärdade senast den 5 maj 2027. XXL Sport och Vildmark AB ska även senast detta datum inkomma till PTS med skriftlig redovisning om vidtagna åtgärder.",
+            "literal_english": "PTS calls on XXL Sport och Vildmark AB to remedy deficiencies found at the time of its examination of the e-commerce service, and to remedy the service’s information about accessibility. That information was not included in the general terms or corresponding document. The deficiencies must be remedied and a written report of measures submitted by 5 May 2027."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/19qgbUUdJNJ-fqRfRHvYudoobO8jkDr6S.txt",
+            "section": "Post- och telestyrelsens uppmaning, points 1–2 and deadline",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "Post- och telestyrelsens uppmaning 1. Post- och telestyrelsen (PTS) uppmanar Kronans Apotek AB, 556787-2048 (bolaget) att åtgärda bristerna i e-handelstjänsten kronansapotek.se (tjänsten) som framkom vid tiden för PTS granskning i enlighet med de krav som ställs i 6 § lagen (2023:254) om vissa produkters och tjänsters tillgänglighet (LPTT) och bilaga 2 punkten 3 förordningen (2023:676) om vissa produkters och tjänsters tillgänglighet (FPTT). Tjänsten var inte uppfattningsbar, hanterbar, begriplig och robust. Samtliga brister som framkommit under granskningen har sammanställts i ett granskningsprotokoll (bilaga 2). 2. PTS uppmanar också Kronans Apotek att åtgärda tjänstens information om tillgänglighet i enlighet med de krav som ställs i 25 § LPTT, 24 § FPTT, bilaga 2 punkten 2 FPTT och 3-5 §§ Post- och telestyrelsens föreskrifter (PTSFS 2024:6) om vissa tjänsters tillgänglighet (föreskriften). Sida 1 av 6 PAGE 2 2026-11-04 Beslut 2 Post- och telestyrelsen Informationen om tjänstens tillgänglighet var inte inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument. Bristerna ska vara åtgärdade senast den 4 maj 2027. Kronans Apotek ska även senast detta datum inkomma till PTS med en skriftlig redovisning om vidtagna åtgärder.",
+            "literal_english": "PTS calls on Kronans Apotek AB to remedy deficiencies found at the time of its examination of the e-commerce service, and to remedy the service’s information about accessibility. That information was not included in the general terms or corresponding document. The deficiencies must be remedied and a written report of measures submitted by 4 May 2027."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/biltema.txt",
+            "section": "Post- och telestyrelsens uppmaning, points 1–2 and deadline",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "Post- och telestyrelsens uppmaning 1. Post- och telestyrelsen (PTS) uppmanar Biltema Sweden AB, 556297-3320, (Biltema) att åtgärda bristerna som framkom vid tiden för PTS granskning av e-handelstjänsten biltema.se (tjänsten) i enlighet med de krav som ställs i 6 § lagen (2023:254) om vissa produkters och tjänsters tillgänglighet (LPTT) och bilaga 2 punkten 3 förordningen (2023:676) om vissa produkters och tjänsters tillgänglighet (FPTT). PAGE 2 2026-09-11 Beslut 2(4) Post- och telestyrelsen Tjänsten var inte uppfattningsbar, hanterbar, begriplig och robust. Samtliga brister som framkommit under granskningen har sammanställts i ett granskningsprotokoll (bilaga 2). 2. PTS uppmanar Biltema att åtgärda tjänstens information om tillgänglighet i enlighet med de krav som ställs i 25 § LPTT, 24 § FPTT, bilaga 2 punkten 2 FPTT och 3-5 §§ Post- och telestyrelsens föreskrifter (PTSFS 2024:6) om vissa tjänsters tillgänglighet (föreskriften). Vid tiden för granskningen var informationen om tjänstens tillgänglighet inte tillgänglig för konsumenter, den var därmed inte inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument. Informationen saknade en beskrivning av tjänsten och hur den fungerar samt en förklaring av de delar som är nödvändiga för att förstå hur tjänsten fungerar. Informationen saknade en redogörelse för de krav på tillgänglighet som är tillämpliga på tjänsten. Informationen saknade en beskrivning av hur tjänsten uppfyller kraven i lagen. Informationen innehöll ingen redogörelse för hur webbplatsen har granskats för att säkerställa att tjänsten uppfyller lagens krav. Informationen saknade en beskrivning av de tillgänglighetskrav som omfattas av åberopat undantag enligt 7 § LPTT. Bristerna ska vara åtgärdade senast den 31 mars 2027. Biltema ska även senast detta datum inkomma med en skriftlig redovisning över vidtagna åtgärder.",
+            "literal_english": "PTS calls on Biltema Sweden AB to remedy deficiencies found at the time of its examination of the e-commerce service, and to remedy the service’s information about accessibility. That information was not included in the general terms or corresponding document. The deficiencies must be remedied and a written report of measures submitted by 31 March 2027."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/ahlens.txt",
+            "section": "Post- och telestyrelsens uppmaning, points 1–2 and deadline",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "Post- och telestyrelsens uppmaning 1. Post- och telestyrelsen (PTS) uppmanar Åhléns AB, 556797-8126 (Åhléns) att åtgärda bristerna som framkom vid tiden för PTS granskning av e- handelstjänsten ahlens.se (tjänsten) i enlighet med de krav som ställs i 6 § lagen (2023:254) om vissa produkters och tjänsters tillgänglighet (LPTT) och bilaga 2 punkten 3 förordningen (2023:676) om vissa produkters och tjänsters tillgänglighet (FPTT). PAGE 2 2026-09-11 Beslut 2(4) Post- och telestyrelsen Tjänsten var inte uppfattningsbar, hanterbar, begriplig och robust. Samtliga brister som framkommit under granskningen har sammanställts i ett granskningsprotokoll (bilaga 2). 2. PTS uppmanar Åhléns att åtgärda tjänstens information om tillgänglighet i enlighet med de krav som ställs i 25 § LPTT, 24 § FPTT, bilaga 2 punkten 2 FPTT och 3-5 §§ Post- och telestyrelsens föreskrifter (PTSFS 2024:6) om vissa tjänsters tillgänglighet (föreskriften). Informationen om tjänstens tillgänglighet var inte inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument. Informationen redogjorde heller inte för de krav på tillgänglighet som är tillämpliga på tjänsten. Informationen saknade också en beskrivning av tjänsten och hur den fungerar samt en förklaring av de delar som är nödvändiga för att förstå hur tjänsten fungerar. Bristerna ska vara åtgärdade senast den 1 februari 2027. Åhléns ska även senast detta datum inkomma med en skriftlig redovisning över vidtagna åtgärder.",
+            "literal_english": "PTS calls on Åhléns AB to remedy deficiencies found at the time of its examination of the e-commerce service, and to remedy the service’s information about accessibility. That information was not included in the general terms or corresponding document. The deficiencies must be remedied and a written report of measures submitted by 1 February 2027."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/mq.txt",
+            "section": "Post- och telestyrelsens uppmaning, points 1–2 and deadline",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "Post- och telestyrelsens uppmaning 1. Post- och telestyrelsen (PTS) uppmanar MQ Marqet AB, 556693–4104 (MQ) att åtgärda bristerna som framkom vid tiden för PTS granskning i e- handelstjänsten mq.se (tjänsten) i enlighet med de krav som ställs i 6 § lagen (2023:254) om vissa produkters och tjänsters tillgänglighet (LPTT) och bilaga 2 punkten 3 förordningen (2023:676) om vissa produkters och tjänsters tillgänglighet (FPTT). PAGE 2 2026-09-08 Beslut 2(4) Post- och telestyrelsen Tjänsten var inte uppfattningsbar, hanterbar, begriplig och robust. Samtliga brister som framkommit under granskningen har sammanställts i ett granskningsprotokoll (bilaga 2). 2. PTS uppmanar MQ att åtgärda tjänstens information om tillgänglighet i enlighet med de krav som ställs i 25 § LPTT, 24 § FPTT, bilaga 2 punkten 2 FPTT och 3–5 §§ Post- och telestyrelsens föreskrifter (PTSFS 2024:6) om vissa tjänsters tillgänglighet (föreskriften). Informationen om tjänstens tillgänglighet var inte inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument. Bristerna ska vara åtgärdade senast den 31 januari 2027. MQ ska även senast detta datum inkomma med skriftlig redovisning över vidtagna åtgärder.",
+            "literal_english": "PTS calls on MQ Marqet AB to remedy deficiencies found at the time of its examination of the e-commerce service, and to remedy the service’s information about accessibility. That information was not included in the general terms or corresponding document. The deficiencies must be remedied and a written report of measures submitted by 31 January 2027."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/apotea.txt",
+            "section": "Post- och telestyrelsens uppmaning, points 1–2 and deadline",
+            "pages": [
+              1,
+              2
+            ],
+            "original_swedish": "Post- och telestyrelsens uppmaning 1. Post- och telestyrelsen (PTS) uppmanar Apotea Sverige AB, 556651-6489 (Apotea) att åtgärda bristerna som framkom vid tiden för PTS granskning i e-handelstjänsten apotea.se (tjänsten) i enlighet med de krav som ställs i 6 § lagen (2023:254) om vissa produkters och tjänsters tillgänglighet (LPTT) och bilaga 2 punkten 3 förordningen (2023:676) om vissa produkters och tjänsters tillgänglighet (FPTT). Tjänsten var inte uppfattningsbar, hanterbar, begriplig och robust. Samtliga brister som framkommit under granskningen har sammanställts i ett granskningsprotokoll (bilaga 2). Sida 1 av 6 PAGE 2 2026-06-26 Beslut 2(6) Post- och telestyrelsen 2. PTS uppmanar Apotea att åtgärda tjänstens information om tillgänglighet i enlighet med de krav som ställs i 25 § LPTT, 24 § FPTT, bilaga 2 punkten 2 FPTT och 3-5 §§ Post- och telestyrelsens föreskrifter (PTSFS 2024:6) om vissa tjänsters tillgänglighet (föreskriften). Informationen om tjänstens tillgänglighet var inte inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument. Informationen redogjorde heller inte för de krav på tillgänglighet som är tillämpliga på tjänsten. Informationen saknade också en beskrivning av tjänsten och hur den fungerar samt en förklaring av de delar som är nödvändiga för att förstå hur tjänsten fungerar. Bristerna ska vara åtgärdade senast den 18 december 2026. Apotea ska även senast detta datum inkomma med skriftlig redovisning om vidtagna åtgärder.",
+            "literal_english": "PTS calls on Apotea Sverige AB to remedy deficiencies found at the time of its examination of the e-commerce service, and to remedy the service’s information about accessibility. That information was not included in the general terms or corresponding document. The deficiencies must be remedied and a written report of measures submitted by 18 December 2026."
+          }
+        ],
+        "reason": "All eleven operative sections cover the e-commerce service and accessibility information, and require a written report by the same remedy deadline. “Found” preserves the historical examination context. “Included missing accessibility information in the general terms or an equivalent document” does not overclaim that every company lacked all accessibility information or had the same additional content defects."
+      },
+      {
+        "key": "ecommerce_ellos",
+        "exact_reviewed_wording": "In the Ellos decision, PTS explained that a separate information document was insufficient: the information had to be included in the general terms or equivalent contractual documentation. PTS found that a reference and summary in the terms did not meet this requirement in that case.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/sweden-20261201/ellos.txt",
+            "section": "PTS bedömning: Informationen om tjänstens tillgänglighet",
+            "pages": [
+              5
+            ],
+            "original_swedish": "Enligt 5 § föreskriften ska tjänsteleverantören inkludera information om hur tjänsten uppfyller tillgänglighetskraven i de allmänna villkoren för tjänsten eller i motsvarande dokument. Dessa krav innebär enligt PTS att informationen ska inkluderas i de allmänna villkoren för tjänsten eller i annan avtalsdokumentation med motsvarande funktion. Det är därför inte tillräckligt att informationen finns i ett separat informationsblad. Ellos har visserligen hänvisat till tillgänglighetsredogörelsen i de allmänna villkoren, sammanfattat dess innehåll och uppgett att redogörelsen utgör en del av villkoren. PTS bedömer dock att varken hänvisningen eller sammanfattningen kan anses uppfylla kravet på att informationen ska lämnas i de allmänna villkoren eller motsvarande dokument enligt 5 § föreskriften. Kraven på informationens innehåll enligt bestämmelsen är därför inte uppfyllda.",
+            "literal_english": "Under section 5, the service provider must include information on how the service meets the accessibility requirements in the general terms for the service or a corresponding document. According to PTS this means the general terms or other contractual documentation with a corresponding function. It is therefore insufficient for the information to appear in a separate information sheet. Ellos has indeed referred to the accessibility statement in the general terms, summarized its contents, and stated that the statement forms part of the terms. PTS nevertheless assesses that neither the reference nor the summary can be regarded as fulfilling the requirement."
+          }
+        ],
+        "reason": "Revised exact wording is faithful: “hänvisning” is now “reference”, and “separat informationsblad” is concisely rendered “separate information document”. The case-specific contractual-documentation requirement and PTS rejection of the reference/summary are preserved. The source also records Ellos’s statement that the accessibility statement forms part of its terms; omitting that detail does not reverse this concise case-specific summary."
+      },
+      {
+        "key": "provenance",
+        "exact_reviewed_wording": "Sources: PTS decisions supplied on request, dated 26 June to 24 November 2026. These decisions ask the companies to remedy the problems; they do not impose financial penalties.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "source_file": "/private/tmp/sweden-20261201/1Xu1luqU_lBNLYq50GIchqtuL4dHW0q78.txt",
+            "section": "Vad kommer hända nu / further measures",
+            "pages": [
+              5
+            ],
+            "original_swedish": "Om bristerna inte åtgärdas, eller om vidtagna åtgärder bedöms otillräckliga, kan PTS vidta ytterligare åtgärder för att säkerställa regelefterlevnad. Dessa åtgärder kan inkludera förelägganden med eller utan vite, samt beslut om sanktionsavgifter.",
+            "literal_english": "If the deficiencies are not remedied, or the measures taken are considered insufficient, PTS may take further measures. These can include injunctions with or without a conditional fine and decisions on administrative sanction fees."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/ahlens.txt",
+            "section": "Vad kommer hända nu / further measures",
+            "pages": [
+              5
+            ],
+            "original_swedish": "Om bristerna inte åtgärdas, eller om vidtagna åtgärder bedöms otillräckliga, kan PTS vidta ytterligare åtgärder för att säkerställa regelefterlevnad. Dessa åtgärder kan inkludera förelägganden med eller utan vite, samt beslut om sanktionsavgifter.",
+            "literal_english": "If the deficiencies are not remedied, or the measures taken are considered insufficient, PTS may take further measures. These can include injunctions with or without a conditional fine and decisions on administrative sanction fees."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/netonnet.txt",
+            "section": "Vad kommer hända nu / further measures",
+            "pages": [
+              6
+            ],
+            "original_swedish": "Om bristerna inte åtgärdas, eller om vidtagna åtgärder bedöms otillräckliga, kan PTS vidta ytterligare åtgärder för att säkerställa regelefterlevnad. Dessa åtgärder kan inkludera förelägganden med eller utan vite, samt beslut om sanktionsavgifter.",
+            "literal_english": "If the deficiencies are not remedied, or the measures taken are considered insufficient, PTS may take further measures. These can include injunctions with or without a conditional fine and decisions on administrative sanction fees."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/coop.txt",
+            "section": "Vad kommer hända nu / further measures",
+            "pages": [
+              5
+            ],
+            "original_swedish": "Om bristerna inte åtgärdas, eller om vidtagna åtgärder bedöms otillräckliga, kan PTS vidta ytterligare åtgärder för att säkerställa regelefterlevnad. Dessa åtgärder kan inkludera förelägganden med eller utan vite, samt beslut om sanktionsavgifter.",
+            "literal_english": "If the deficiencies are not remedied, or the measures taken are considered insufficient, PTS may take further measures. These can include injunctions with or without a conditional fine and decisions on administrative sanction fees."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/1fqIUQek9Q4tLfUSSjAlNd9ncNo4rwMoF.txt",
+            "section": "Vad kommer hända nu / further measures",
+            "pages": [
+              5
+            ],
+            "original_swedish": "Om bristerna inte åtgärdas, eller om genomförda åtgärder bedöms otillräckliga, kan PTS vidta ytterligare åtgärder för att säkerställa regelefterlevnad. Dessa åtgärder kan inkludera förelägganden med eller utan vite, och beslut om sanktionsavgifter.",
+            "literal_english": "If the deficiencies are not remedied, or the measures taken are considered insufficient, PTS may take further measures. These can include injunctions with or without a conditional fine and decisions on administrative sanction fees."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/mq.txt",
+            "section": "Vad kommer hända nu / further measures",
+            "pages": [
+              5
+            ],
+            "original_swedish": "Om bristerna inte åtgärdas, eller om vidtagna åtgärder bedöms otillräckliga, kan PTS vidta ytterligare åtgärder för att säkerställa regelefterlevnad. Dessa åtgärder kan inkludera förelägganden med eller utan vite, samt beslut om sanktionsavgifter.",
+            "literal_english": "If the deficiencies are not remedied, or the measures taken are considered insufficient, PTS may take further measures. These can include injunctions with or without a conditional fine and decisions on administrative sanction fees."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/1PgLxMr25qRm11F7A6P6kuRTGEO-CCKqv.txt",
+            "section": "Vad kommer hända nu / further measures",
+            "pages": [
+              5
+            ],
+            "original_swedish": "Om bristerna inte åtgärdas, eller om genomförda åtgärder bedöms otillräckliga, kan PTS vidta ytterligare åtgärder för att säkerställa regelefterlevnad. Dessa åtgärder kan inkludera förelägganden med eller utan vite, och beslut om sanktionsavgifter.",
+            "literal_english": "If the deficiencies are not remedied, or the measures taken are considered insufficient, PTS may take further measures. These can include injunctions with or without a conditional fine and decisions on administrative sanction fees."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/1MLyMPcvsZUzhdeTi99jsFB0o_4ucF0tJ.txt",
+            "section": "Vad kommer hända nu / further measures",
+            "pages": [
+              5
+            ],
+            "original_swedish": "Om bristerna inte åtgärdas, eller om genomförda åtgärder bedöms otillräckliga, kan PTS vidta ytterligare åtgärder för att säkerställa regelefterlevnad. Dessa åtgärder kan inkludera förelägganden med eller utan vite, och beslut om sanktionsavgifter.",
+            "literal_english": "If the deficiencies are not remedied, or the measures taken are considered insufficient, PTS may take further measures. These can include injunctions with or without a conditional fine and decisions on administrative sanction fees."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/biltema.txt",
+            "section": "Vad kommer hända nu / further measures",
+            "pages": [
+              5
+            ],
+            "original_swedish": "Om bristerna inte åtgärdas, eller om vidtagna åtgärder bedöms otillräckliga, kan PTS vidta ytterligare åtgärder för att säkerställa regelefterlevnad. Dessa åtgärder kan inkludera förelägganden med eller utan vite, samt beslut om sanktionsavgifter.",
+            "literal_english": "If the deficiencies are not remedied, or the measures taken are considered insufficient, PTS may take further measures. These can include injunctions with or without a conditional fine and decisions on administrative sanction fees."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/1VIVQYCk6IAkEgqUsXCL86MamNC4bH8rP.txt",
+            "section": "Vad kommer hända nu / further measures",
+            "pages": [
+              5
+            ],
+            "original_swedish": "Om bristerna inte åtgärdas, eller om vidtagna åtgärder bedöms otillräckliga, kan PTS vidta ytterligare åtgärder för att säkerställa regelefterlevnad. Dessa åtgärder kan inkludera förelägganden med eller utan vite, samt beslut om sanktionsavgifter.",
+            "literal_english": "If the deficiencies are not remedied, or the measures taken are considered insufficient, PTS may take further measures. These can include injunctions with or without a conditional fine and decisions on administrative sanction fees."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/19qgbUUdJNJ-fqRfRHvYudoobO8jkDr6S.txt",
+            "section": "Vad kommer hända nu / further measures",
+            "pages": [
+              5
+            ],
+            "original_swedish": "Om bristerna inte åtgärdas, eller om vidtagna åtgärder bedöms otillräckliga, kan PTS vidta ytterligare åtgärder för att säkerställa regelefterlevnad. Dessa åtgärder kan inkludera förelägganden med eller utan vite, samt beslut om sanktionsavgifter.",
+            "literal_english": "If the deficiencies are not remedied, or the measures taken are considered insufficient, PTS may take further measures. These can include injunctions with or without a conditional fine and decisions on administrative sanction fees."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/Dnr 25-20431 H&M Beslut - Uppmaning att åtgärda brist .txt",
+            "section": "Vad kommer hända nu / further measures",
+            "pages": [
+              5
+            ],
+            "original_swedish": "Om bristerna inte åtgärdas, eller om vidtagna åtgärder bedöms otillräckliga, kan PTS vidta ytterligare åtgärder för att säkerställa regelefterlevnad. Dessa åtgärder kan inkludera förelägganden med eller utan vite, samt beslut om sanktionsavgifter.",
+            "literal_english": "If the deficiencies are not remedied, or the measures taken are considered insufficient, PTS may take further measures. These can include injunctions with or without a conditional fine and decisions on administrative sanction fees."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/ellos.txt",
+            "section": "Vad kommer hända nu / further measures",
+            "pages": [
+              5
+            ],
+            "original_swedish": "Om bristerna inte åtgärdas, eller om vidtagna åtgärder bedöms otillräckliga, kan PTS vidta ytterligare åtgärder för att säkerställa regelefterlevnad. Dessa åtgärder kan inkludera förelägganden med eller utan vite, samt beslut om sanktionsavgifter.",
+            "literal_english": "If the deficiencies are not remedied, or the measures taken are considered insufficient, PTS may take further measures. These can include injunctions with or without a conditional fine and decisions on administrative sanction fees."
+          },
+          {
+            "source_file": "/private/tmp/sweden-20261201/apotea.txt",
+            "section": "Vad kommer hända nu / further measures",
+            "pages": [
+              5
+            ],
+            "original_swedish": "Om bristerna inte åtgärdas, eller om vidtagna åtgärder bedöms otillräckliga, kan PTS vidta ytterligare åtgärder för att säkerställa regelefterlevnad. Dessa åtgärder kan inkludera förelägganden med eller utan vite, samt beslut om sanktionsavgifter.",
+            "literal_english": "If the deficiencies are not remedied, or the measures taken are considered insufficient, PTS may take further measures. These can include injunctions with or without a conditional fine and decisions on administrative sanction fees."
+          },
+          {
+            "source_file": "/private/tmp/lptt-20261201/monitoring-2.txt",
+            "section": "Vad kommer hända nu / further measures",
+            "pages": [
+              5
+            ],
+            "original_swedish": "Om bristerna inte åtgärdas, eller om genomförda åtgärder bedöms otillräckliga, kan PTS vidta ytterligare åtgärder för att säkerställa regelefterlevnad. Dessa åtgärder kan inkludera förelägganden med eller utan vite, och beslut om sanktionsavgifter.",
+            "literal_english": "If the deficiencies are not remedied, or the measures taken are considered insufficient, PTS may take further measures. These can include injunctions with or without a conditional fine and decisions on administrative sanction fees."
+          }
+        ],
+        "reason": "The range 26 June–24 November 2026 is supported by decision headers (Apotea earliest, Ellos latest). These operative decisions request remedies; financial penalties appear as conditional possible future measures, not penalties imposed by these decisions. The supplied-on-request provenance is separately handled by the parent reviewer and is not certified by this language review.",
+        "verdict_scope": "Decision date range and remedy-versus-financial-penalty characterization only; “supplied on request” is a separate provenance claim outside this linguistic verdict."
+      },
+      {
+        "key": "statistics_intro",
+        "exact_reviewed_wording": "Statistics under Sweden's accessibility law (LPTT), reported by PTS on 24 November 2026:",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "email_id": "1a20d6afc7ea2899",
+            "section": "Date and subject",
+            "original_swedish": "Uppdaterad statistik 2026-11-24",
+            "source_date": "Tue, 24 Nov 2026 11:57:07 +0000",
+            "literal_english": "Updated statistics 2026-11-24; email dated 24 November 2026."
+          },
+          {
+            "email_id": "1a20d6afc7ea2899",
+            "section": "Numbered point 7",
+            "original_swedish": "Vi har fått in totalt 209 klagomål som omfattas av LPTT sedan lagen trädde i kraft",
+            "literal_english": "We have received a total of 209 complaints that fall within LPTT since the law entered into force."
+          }
+        ],
+        "reason": "The PTS email is dated 24 November 2026 and expressly refers to LPTT in numbered points 3 and 7. The supplied decision texts expand LPTT as lagen (2023:254) om vissa produkters och tjänsters tillgänglighet. “Sweden’s accessibility law (LPTT)” is a concise contextual label, and now supplies the clear antecedent for “the law” in the complaint statistic."
+      },
+      {
+        "key": "statistics_items[0]",
+        "exact_reviewed_wording": "609 reports of accessibility problems submitted by companies. This is a count of reports, not different companies.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "email_id": "1a20d6afc7ea2899",
+            "date": "Tue, 24 Nov 2026 11:57:07 +0000",
+            "section": "Numbered point 1",
+            "original_swedish": "Totalt har PTS mottagit 609 bristrapporteringar. 609 bristrapporteringar betyder inte att det är 609 olika företag, det kan vara så att ett företag rapporterat flera gånger, både för sin webbsida samt applikation. En lista över inkomna bristrapporteringar bifogas.",
+            "literal_english": "In total PTS has received 609 deficiency reports. 609 reports does not mean 609 different companies; one company may have reported several times, for both its website and application."
+          }
+        ],
+        "reason": "Count and explicit non-distinct-company caveat match."
+      },
+      {
+        "key": "statistics_items[1]",
+        "exact_reviewed_wording": "24 reports claiming that exemptions apply and providing supporting documents. This is a count of claims, not accepted exemptions.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "email_id": "1a20d6afc7ea2899",
+            "date": "Tue, 24 Nov 2026 11:57:07 +0000",
+            "section": "Numbered point 2",
+            "original_swedish": "PTS har mottagit totalt 24 rapporter där företag åberopar undantag samt lämnat in underlag. Bifogar två rapporter, en avseende produkter och en avseende tjänster.",
+            "literal_english": "PTS has received a total of 24 reports in which companies invoke exemptions and have submitted supporting material. Two reports are attached, one for products and one for services."
+          }
+        ],
+        "reason": "“Åberopar undantag” is faithfully rendered as “claiming that exemptions apply”; “lämnat in underlag” supports providing supporting documents. The number is of reports making exemption claims, not a count of approved exemptions. No acceptance or rejection outcome is established."
+      },
+      {
+        "key": "statistics_items[2]",
+        "exact_reviewed_wording": "41 active service supervision cases and 24 active product market-surveillance cases.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "email_id": "1a20d6afc7ea2899",
+            "date": "Tue, 24 Nov 2026 11:57:07 +0000",
+            "section": "Numbered point 4",
+            "original_swedish": "För tillfället är 41 tillsynsärenden aktiva samt 24 marknadskontrollärenden.",
+            "literal_english": "At present 41 supervision cases and 24 market-surveillance cases are active."
+          }
+        ],
+        "reason": "Counts and active status match. Service supervision/product market surveillance is consistent with the distinction used throughout the supplied decisions."
+      },
+      {
+        "key": "statistics_items[3]",
+        "exact_reviewed_wording": "4 closed service supervision cases, concerning Apotea, MQ, Åhléns and Biltema, and 10 closed product market-surveillance cases.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "email_id": "1a20d6afc7ea2899",
+            "date": "Tue, 24 Nov 2026 11:57:07 +0000",
+            "section": "Numbered point 5",
+            "original_swedish": "Det är fyra tillsynsärenden som avslutats, ärendena avser Apotea, MQ Åhlens, Biltema. Det är 10 marknadskontrollärenden som avslutats. Bifogar lista.",
+            "literal_english": "Four supervision cases have been closed; the cases concern Apotea, MQ, Åhlens and Biltema. Ten market-surveillance cases have been closed."
+          }
+        ],
+        "reason": "Counts, named four companies and closed status match. The supplied 27 November clarification prevents administrative closure being mistaken for completion of supervision."
+      },
+      {
+        "key": "statistics_items[4]",
+        "exact_reviewed_wording": "209 complaints covered by the law, received since it entered into force.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "email_id": "1a20d6afc7ea2899",
+            "date": "Tue, 24 Nov 2026 11:57:07 +0000",
+            "section": "Numbered point 7",
+            "original_swedish": "Vi har fått in totalt 209 klagomål som omfattas av LPTT sedan lagen trädde i kraft, rapport bifogas.",
+            "literal_english": "We have received a total of 209 complaints that fall within LPTT since the law entered into force."
+          }
+        ],
+        "reason": "“Som omfattas av LPTT” is faithfully rendered as “covered by the law”; the number and since-entry-into-force timeframe match. The revised statistics heading now explicitly identifies LPTT as the antecedent of “the law”."
+      },
+      {
+        "key": "closure",
+        "exact_reviewed_wording": "In its reply of 27 November 2026, PTS explained that service supervision cases are closed for administrative reasons when a decision is sent. A new case is opened when the company reports its measures, allowing PTS to check whether the company followed the request. Closing the first case does not mean that supervision has ended.",
+        "verdict": "Supported",
+        "evidence": [
+          {
+            "email_id": "1a21cb52717ad9d3",
+            "date": "Fri, 27 Nov 2026 11:12:36 +0000",
+            "section": "Body (entire substantive reply)",
+            "original_swedish": "Hej, Tillsynsärenden stängs när ett beslut skickas av handläggningsskäl. När aktörerna skickar in sin redovisning av vidtagna åtgärder så öppnas ett nytt ärende, PTS kan då kontrollera att uppmaningen har följts. Att det första tillsynsärendet är stängt innebär inte att tillsynen är avslutad.",
+            "literal_english": "Supervision cases are closed when a decision is sent, for case-handling reasons. When the operators submit their account of measures taken, a new case is opened; PTS can then check that the request has been followed. The first supervision case being closed does not mean that supervision has ended."
+          }
+        ],
+        "reason": "The revised “whether the company followed the request” faithfully renders “att uppmaningen har följts”. The date, administrative reason, closure trigger, new-case trigger, checking purpose and explicit non-finality are preserved. Service scope fits the supervision/market-surveillance distinction in the source packet; the email does not explicitly extend this mechanism to product market-surveillance cases."
+      }
+    ],
+    "limits": [
+      "A language verdict does not certify legal interpretation, current applicability, authority coverage, source authenticity, or the absence of other/later decisions.",
+      "No source URLs were supplied in the review packet. Source files, decision references, page markers, section names and email IDs are used instead.",
+      "The review concerns the exact proposed wording, not any subsequently changed text.",
+      "The numerical exemption count describes reports invoking exemptions; it does not establish how many exemptions were accepted or rejected.",
+      "The phrase “asked” is acceptable here as a concise rendering of “uppmanar” because the surrounding publication wording states mandatory deadlines. It should not be expanded into an assertion that compliance is optional.",
+      "“Supplied on request” is excluded from the linguistic verdict. The parent reviewer states that request replies separately establish provenance; those replies were not retrieved or read in this review."
+    ],
+    "final_wording_rechecked_at_utc": "2026-12-01T11:07:12.847749+00:00",
+    "reviewed_wording_sha256": "7cdc5771664c0036bbe19b094707760f2a4d4fe31818ec968feb118e7efabc66",
+    "reviewed_wording_fingerprint_basis": "SHA-256 of exact proposed-public.json bytes"
+  },
+  "readability": {
+    "review_type": "Independent B2 readability review",
+    "verdict": "PASS: The final text is clear at B2 level in the stated table context. No further wording changes are necessary.",
+    "scope": "Only proposed-public.json was reviewed. The surrounding table is assumed to supply Sweden and authority context. The decision/deadline list is intentional. No source verification was performed.",
+    "reviewed_file": "/private/tmp/sweden-20261201/proposed-public.json",
+    "reviewed_file_sha256": "7cdc5771664c0036bbe19b094707760f2a4d4fe31818ec968feb118e7efabc66",
+    "exact_wording_reviewed": {
+      "products_samsung": "Products: In three decisions dated 13 November 2026, PTS asked Samsung Electronics Nordic to fix accessibility problems in web and PDF product information for the Galaxy A17 5G, Galaxy Z Fold 7 and Galaxy Tab S10 Lite 5G. The deadline to fix the problems and report the measures taken is 13 February 2027. PTS had not checked the other fixes reported by Samsung.",
+      "products_google": "Products: In its decision of 22 October 2026 concerning the Google Pixel 10, PTS asked Google Commerce to fix four remaining problems with the font, contrast and adjustable text spacing in product information. The deadline to fix the problems and report the measures taken is 22 January 2027. PTS had rechecked the earlier findings on 30 September and found that the other problems had been fixed.",
+      "ecommerce_intro": "E-commerce: In the following decisions, PTS asked each company to fix the accessibility problems found in its online shop and its information about accessibility. Each deadline covers both fixing the problems and sending PTS a written report. The findings included missing accessibility information in the general terms or an equivalent document.",
+      "ecommerce_cases": [
+        "Ellos: decision 24 November 2026; deadline 24 May 2027.",
+        "H&M: decision 18 November 2026; deadline 30 May 2027.",
+        "Kappahl: decision 11 November 2026; deadline 11 May 2027.",
+        "NetOnNet: decision 6 November 2026; deadline 6 May 2027.",
+        "Coop: decision 5 November 2026; deadline 5 May 2027.",
+        "XXL: decision 5 November 2026; deadline 5 May 2027.",
+        "Kronans Apotek: decision 4 November 2026; deadline 4 May 2027.",
+        "Biltema: decision 11 September 2026; deadline 31 March 2027.",
+        "Åhléns: decision 11 September 2026; deadline 1 February 2027.",
+        "MQ: decision 8 September 2026; deadline 31 January 2027.",
+        "Apotea: decision 26 June 2026; deadline 18 December 2026."
+      ],
+      "ecommerce_ellos": "In the Ellos decision, PTS explained that a separate information document was insufficient: the information had to be included in the general terms or equivalent contractual documentation. PTS found that a reference and summary in the terms did not meet this requirement in that case.",
+      "provenance": "Sources: PTS decisions supplied on request, dated 26 June to 24 November 2026. These decisions ask the companies to remedy the problems; they do not impose financial penalties.",
+      "statistics_intro": "Statistics under Sweden's accessibility law (LPTT), reported by PTS on 24 November 2026:",
+      "statistics_items": [
+        "609 reports of accessibility problems submitted by companies. This is a count of reports, not different companies.",
+        "24 reports claiming that exemptions apply and providing supporting documents. This is a count of claims, not accepted exemptions.",
+        "41 active service supervision cases and 24 active product market-surveillance cases.",
+        "4 closed service supervision cases, concerning Apotea, MQ, Åhléns and Biltema, and 10 closed product market-surveillance cases.",
+        "209 complaints covered by the law, received since it entered into force."
+      ],
+      "closure": "In its reply of 27 November 2026, PTS explained that service supervision cases are closed for administrative reasons when a decision is sent. A new case is opened when the company reports its measures, allowing PTS to check whether the company followed the request. Closing the first case does not mean that supervision has ended."
+    },
+    "necessary_changes": [],
+    "verification_notes": [
+      "The three earlier readability corrections are present.",
+      "The final Ellos wording, including “a separate information document” and “a reference and summary”, is understandable in context.",
+      "The revised statistics heading clearly identifies Sweden’s accessibility law (LPTT), providing an antecedent for “the law”. All other wording is unchanged from the previous reviewed version."
+    ]
+  },
+  "provenance": "Original PTS decisions retained in user archive; 11 November release reply names Coop, NetOnNet, Kronans and XXL; 27 November request reply attaches Ellos. Public attribution omits raw correspondence/Drive links.",
+  "inherited_unreviewed": "All pre-existing public text except September statistics block remains byte-for-byte unchanged; historical claims and evidence preserved.",
+  "limits": [
+    "No nationwide census, no subsequent compliance result, no imposed fine inferred.",
+    "GitHub rendered preview not performed; maintainer check remains.",
+    "Actual PR review is recorded in sweden-pr103-2026-12-01.json."
+  ],
+  "reviewer_isolation": {
+    "source_fidelity": {
+      "reviewer": "/root/sweden_pts_fidelity",
+      "fork_turns": "none",
+      "inputs": "Original Swedish passages and exact proposed wording only; final revised heading and wording rechecked."
+    },
+    "readability": {
+      "reviewer": "/root/sweden_pts_readability",
+      "fork_turns": "none",
+      "inputs": "Exact proposed English text only; final corrections rechecked."
+    },
+    "distinct_reviewers": true
+  }
+}
