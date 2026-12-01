@@ -1,0 +1,58 @@
+{
+  "country": "Lithuania",
+  "received_on": "2026-12-01",
+  "subject": "EAA monitorint/Lithuania",
+  "source_ref": "source-0fa78ea744ddf67ed9110ebc",
+  "reply_topics": [
+    "1 December reply confirms assigned remit is divided among VVTAT, LTSA, RRT and LRTK. VVTAT lists terminal and audiovisual-access equipment with “not yet”; do not infer a statutory-remit change or which precise stage has not begun.",
+    "Question 3 distinguishes preliminary communication and voluntary compliance from formal measures; it does not answer with a zero or positive formal-warning count. Marketplace complaints have no named companies or numerical total.",
+    "Question 4 offers general monitoring information and describes restrictions on company-specific/ongoing proceedings; do not infer an independently verified blanket legal prohibition on disclosure.",
+    "Question 5 regards WCAG 2.2 as an additional practical assessment reference, not automatic standalone legal obligations for each added criterion. Its EN 301 549 V3.2.1 “harmonised” reference lacks directive-specific citation context; no EAA OJ status is established here.",
+    "Question 6: VVTAT does not currently regard dark mode as a standalone EAA requirement; it focuses on contrast, readability, distinguishability and usability and regards dark mode as potentially useful. This is the authority’s stated approach, not a general exemption from accessibility requirements. The invitation to share Swedish experience is source content, not authority to send a message."
+  ],
+  "public_scope": [
+    "Products (consumer computers and e-readers), E-commerce, Banking and E-books: In a reply dated 1 December 2026, Lithuania's VVTAT reported work on inspection methods and checklists, guidance for businesses and raising awareness. It said that it had approved accessibility inspection checklists for these sectors between July and November 2025.",
+    "E-commerce: VVTAT also reported several complaints about online marketplaces. The reply did not identify companies or give a count of formal warnings."
+  ],
+  "linked_page_check": "The supplied VVTAT landing page was retrieved; it provides navigation and did not independently verify the activity claims.",
+  "scope_correction": "User said Latvia; actual sender, subject and content identify Lithuania. No Latvia record changed.",
+  "cross_page_dispositions": [
+    {
+      "page": "EAA enforcement tracking.md",
+      "domain": "enforcement",
+      "record": ".github/agents/research/countries/lithuania.json",
+      "disposition": "proposed",
+      "reason": "Attributed monitoring preparations/checklists and marketplace complaints.",
+      "next_action": "Review draft and retain stated uncertainties.",
+      "pr": 104
+    },
+    {
+      "page": "EAA authorities and reporting by country.md",
+      "domain": "monitoring",
+      "record": ".github/agents/research/countries/lithuania.json",
+      "disposition": "research_only",
+      "reason": "Reply resolves part of follow-up; remit and reporting routes unchanged; not-yet ambiguity retained.",
+      "next_action": "Review draft and retain stated uncertainties.",
+      "pr": 104
+    },
+    {
+      "page": "EAA sanctions.md",
+      "domain": "sanctions",
+      "record": ".github/agents/research/countries/lithuania.json",
+      "disposition": "not_applicable",
+      "reason": "No formal warning count, imposed fine or changed statutory maximum established.",
+      "next_action": "Review draft and retain stated uncertainties.",
+      "pr": 104
+    },
+    {
+      "page": "EN 301 549 adoption.md",
+      "domain": "adoption",
+      "record": ".github/agents/research/countries/lithuania.json",
+      "disposition": "research_only",
+      "reason": "New research-only citation-context question; no public EAA harmonisation claim.",
+      "next_action": "Review draft and retain stated uncertainties.",
+      "pr": 104
+    }
+  ],
+  "source_digest_normalization": "The correspondence document_sha256 hashes the retained substantive source excerpt after universal-newline normalization to LF. The isolated fidelity report hashes the retained file bytes with CRLF line endings; the substantive text is identical."
+}

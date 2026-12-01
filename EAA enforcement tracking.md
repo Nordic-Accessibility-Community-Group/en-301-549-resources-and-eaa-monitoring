@@ -97,6 +97,10 @@ Type can be:
     <td align="left" valign="top">Monitoring agency</td>
     <td align="left" valign="top">Active monitoring</td>
     <td align="left" valign="top">
+      <p><strong>E-commerce:</strong> In a decision on a complaint dated 11 September 2026, Traficom found accessibility problems in an online shop, its accessibility statement and its handling of feedback. The site's accessibility add-on could not fix the problems. Traficom said the service provider was still responsible even when someone else supplied the service. Traficom pointed out the legal requirements, including handling accessibility feedback within two weeks.</p>
+      <p><strong>Official authority publication:</strong> <a href="https://www.saavutettavuusvaatimukset.fi/fi/kanteluiden-paatoslyhennelmat/verkkokaupan-saavutettavuudessa-puutteita-1192026" hreflang="fi">Traficom decision summary, 11 September 2026</a>.</p>
+      <p><strong>E-commerce:</strong> In a decision on a complaint dated 28 May 2026, Traficom treated an online marketplace's additional services as e-commerce because they created consumer contracts between the provider and users. It distinguished these services from sales between users, where the provider was not a party to the contract. Traficom found no grounds to give the provider guidance about customer support in this case.</p>
+      <p><strong>Official authority publication:</strong> <a href="https://www.saavutettavuusvaatimukset.fi/fi/kanteluiden-paatoslyhennelmat/milloin-markkinapaikka-alusta-verkkokauppa" hreflang="fi">Traficom decision summary, 28 May 2026</a>.</p>
       <ul>
         <li>
           Services:
@@ -117,7 +121,7 @@ Type can be:
       <p><strong>Official authority publication:</strong> <a href="https://uutiskirje.traficom.fi/viestinta/saavutettavuus-sujuvoittaa-arjen-asiointia.html" hreflang="fi">Traficom newsletter, 30 June 2026</a>.</p>
     </td>
     <td align="left" valign="top">2025-10-03</td>
-    <td align="left" valign="top">2026-09-25</td>
+    <td align="left" valign="top">2026-12-01</td>
   </tr>
   <tr>
     <th scope="row" align="left" valign="top">France</th>
@@ -180,6 +184,18 @@ Type can be:
     <td align="left" valign="top">2026-09-25</td>
   </tr>
   <tr>
+    <th scope="row" align="left" valign="top">Lithuania</th>
+    <td align="left" valign="top">Monitoring agency</td>
+    <td align="left" valign="top">Monitoring preparations and complaints</td>
+    <td align="left" valign="top">
+      <p>Products (consumer computers and e-readers), E-commerce, Banking and E-books: In a reply dated 1 December 2026, Lithuania&#x27;s VVTAT reported work on inspection methods and checklists, guidance for businesses and raising awareness. It said that it had approved accessibility inspection checklists for these sectors between July and November 2025.</p>
+      <p>E-commerce: VVTAT also reported several complaints about online marketplaces. The reply did not identify companies or give a count of formal warnings.</p>
+      <p>Source: VVTAT reply, 1 December 2026.</p>
+    </td>
+    <td align="left" valign="top">2026-12-01</td>
+    <td align="left" valign="top">2026-12-01</td>
+  </tr>
+  <tr>
     <th scope="row" align="left" valign="top">Netherlands</th>
     <td align="left" valign="top">Monitoring agency</td>
     <td align="left" valign="top">Active monitoring</td>
@@ -229,6 +245,24 @@ Type can be:
     <td align="left" valign="top">Monitoring agency</td>
     <td align="left" valign="top">Active monitoring</td>
     <td align="left" valign="top">
+      <p>Products: In three decisions dated 13 November 2026, PTS asked Samsung Electronics Nordic to fix accessibility problems in web and PDF product information for the Galaxy A17 5G, Galaxy Z Fold 7 and Galaxy Tab S10 Lite 5G. The deadline to fix the problems and report the measures taken is 13 February 2027. PTS had not checked the other fixes reported by Samsung.</p>
+      <p>Products: In its decision of 22 October 2026 concerning the Google Pixel 10, PTS asked Google Commerce to fix four remaining problems with the font, contrast and adjustable text spacing in product information. The deadline to fix the problems and report the measures taken is 22 January 2027. PTS had rechecked the earlier findings on 30 September and found that the other problems had been fixed.</p>
+      <p>E-commerce: In the following decisions, PTS asked each company to fix the accessibility problems found in its online shop and its information about accessibility. Each deadline covers both fixing the problems and sending PTS a written report. The findings included missing accessibility information in the general terms or an equivalent document.</p>
+      <ul>
+        <li>Ellos: decision 24 November 2026; deadline 24 May 2027.</li>
+        <li>H&amp;M: decision 18 November 2026; deadline 30 May 2027.</li>
+        <li>Kappahl: decision 11 November 2026; deadline 11 May 2027.</li>
+        <li>NetOnNet: decision 6 November 2026; deadline 6 May 2027.</li>
+        <li>Coop: decision 5 November 2026; deadline 5 May 2027.</li>
+        <li>XXL: decision 5 November 2026; deadline 5 May 2027.</li>
+        <li>Kronans Apotek: decision 4 November 2026; deadline 4 May 2027.</li>
+        <li>Biltema: decision 11 September 2026; deadline 31 March 2027.</li>
+        <li>Åhléns: decision 11 September 2026; deadline 1 February 2027.</li>
+        <li>MQ: decision 8 September 2026; deadline 31 January 2027.</li>
+        <li>Apotea: decision 26 June 2026; deadline 18 December 2026.</li>
+      </ul>
+      <p>In the Ellos decision, PTS explained that a separate information document was insufficient: the information had to be included in the general terms or equivalent contractual documentation. PTS found that a reference and summary in the terms did not meet this requirement in that case.</p>
+      <p>Sources: PTS decisions supplied on request, dated 26 June to 24 November 2026. These decisions ask the companies to remedy the problems; they do not impose financial penalties.</p>
       <ul>
         <li><strong>Products:</strong> On 23 October 2025, Sweden’s Post and Telecom Authority (PTS) announced checks of laptops, smartphones and tablets, focusing on EU declarations of conformity and certain digital product information. <strong>Official authority publication:</strong> <a href="https://pts.se/nyheter-och-pressmeddelanden/pts-inleder-marknadskontroll/">PTS product checks</a>.</li>
         <li><strong>E-commerce:</strong> On 15 October 2025, PTS announced that its first checks of e-commerce services had begun. This round covered the websites of larger operators established in Sweden that sell products online. The checks focused on the homepage, a product page and search; apps were excluded. <strong>Official authority publication:</strong> <a href="https://pts.se/nyheter-och-pressmeddelanden/pts-inleder-en-tillsyn-av-e-handelstjanster/">PTS e-commerce supervision</a>.</li>
@@ -237,21 +271,20 @@ Type can be:
         <li><strong>Complaints received:</strong> PTS reported 124 complaints on 17 February 2026: 110 concerning services and 14 concerning products. <strong>Official authority publication:</strong> <a href="https://pts.se/nyheter-och-pressmeddelanden/klaga-pa-produkters-och-tjansters-tillganglighet/">PTS complaint statistics</a>.</li>
         <li>Monitoring is based on complaints from the public, important and representative services and market share values.</li>
         <li>Encourages that companies contact the monitoring agency about their conformance and plan for conformity.</li>
-        <li>
-          <strong>Statistics from 2026-09-09:</strong>
+        <li><strong>Statistics under Sweden&#x27;s accessibility law (LPTT), reported by PTS on 24 November 2026:</strong>
           <ul>
-            <li>535 reports of deficiencies from companies.</li>
-            <li>33 active cases for E-commerce.</li>
-            <li>29 active cases for products.</li>
-            <li>22 exemptions (with the required supporting documentation).</li>
-            <li>190 complaints from the public.</li>
-            <li>1 case closed, Apotea</li>
+            <li>609 reports of accessibility problems submitted by companies. This is a count of reports, not different companies.</li>
+            <li>24 reports claiming that exemptions apply and providing supporting documents. This is a count of claims, not accepted exemptions.</li>
+            <li>41 active service supervision cases and 24 active product market-surveillance cases.</li>
+            <li>4 closed service supervision cases, concerning Apotea, MQ, Åhléns and Biltema, and 10 closed product market-surveillance cases.</li>
+            <li>209 complaints covered by the law, received since it entered into force.</li>
           </ul>
         </li>
+        <li>In its reply of 27 November 2026, PTS explained that service supervision cases are closed for administrative reasons when a decision is sent. A new case is opened when the company reports its measures, allowing PTS to check whether the company followed the request. Closing the first case does not mean that supervision has ended.</li>
     </ul>
     </td>
     <td align="left" valign="top">2025-10-15</td>
-    <td align="left" valign="top">2026-09-25</td>
+    <td align="left" valign="top">2026-12-01</td>
   </tr>
 </table>
 

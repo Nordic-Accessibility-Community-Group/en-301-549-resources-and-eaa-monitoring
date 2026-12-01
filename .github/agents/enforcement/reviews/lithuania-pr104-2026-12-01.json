@@ -1,0 +1,140 @@
+{
+  "review_type": "independent_actual_pr_review",
+  "reviewed_on": "2026-12-01",
+  "reviewer": "/root/lithuania_pr104_review",
+  "isolation": {
+    "fork_turns": "none",
+    "scope": "Independent actual-PR review using the assignment, actual GitHub PR/head/diff, repository specifications, evidence records, original authority reply, completed isolated wording reports and validation logs.",
+    "separate_from_language_reviewers": true
+  },
+  "repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+  "pr": 104,
+  "pr_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/104",
+  "base_sha": "74c4c3df730558ac462259929d13b1382b17f9f7",
+  "reviewed_head_sha": "1b8f1b1570b642449d715cc38f8bde4e75b07a3d",
+  "public_row_sha256": "8fd39ab802569bb2501a80d74d1ef8f34c56ff82b206ee0c02645a777be0d88f",
+  "verdict": "changes_needed",
+  "scope": "Six changed files: Lithuania public row, enforcement current map, isolated wording report, canonical Lithuania research, reply intake, and generated routing index. No new legal research, browser work, repository edits, comments, approvals or merges were performed by this reviewer.",
+  "actual_pr_checks": {
+    "retrieval": "Read GitHub fetch_pr, get_pr_diff, fetch_commit, and each changed file at the pinned head. Re-read actual PR metadata before completing this report.",
+    "local_equivalence": "All six actual GitHub file blob SHAs match local HEAD 821750c63919e3cba84569430418a7c85a230a22; local tree 58818883a8de1a5875159c586b68138123de536c. Local reads were therefore of the same changed contents as the actual PR.",
+    "changed_file_blobs": {
+      ".github/agents/enforcement/public-map.json": "025ab4d2cd4261a2b466e9c92b0e9d3e044a5263",
+      ".github/agents/enforcement/reviews/lithuania-reply-2026-12-01.json": "7f380599d84f3c2cc5318a383b815b37677c1fc3",
+      ".github/agents/evidence-routing/events.json": "f098202f65f6580952ee69a9058d615dae97dca0",
+      ".github/agents/research/countries/lithuania.json": "004f38157faf2e500c94e3b68f90b3016d8d4f48",
+      ".github/agents/research/intakes/lithuania-vvtat-2026-12-01.json": "2445f8a624bf8993096a27a6591b744eda68a137",
+      "EAA enforcement tracking.md": "2aac126c1752fb16d4aa32155bb4d6cc495b671b"
+    }
+  },
+  "findings": [
+    {
+      "id": "LT-PR104-01",
+      "priority": "P2",
+      "disposition": "Correction required; accuracy issue",
+      "file": ".github/agents/research/countries/lithuania.json",
+      "lines": [
+        578,
+        603
+      ],
+      "title": "Keep the reply date separate from activity dates",
+      "finding": "Both new claims set event_on to 2026-12-01, which is the correspondence date. The source dates checklist approvals to July–November 2025 and supplies no precise date for preparatory work or when the marketplace complaints were lodged. In particular, complaint_lodged plus event_on currently implies an unsupported filing date. The shared evidence and enforcement contracts explicitly separate event dates from source dates.",
+      "requested_change": "Set event_on to null for both claims unless an exact activity date is supported. Preserve July–November 2025 checklist approvals and complaints reported as of 1 December 2026 in claim-specific stage_detail. Keep the reply date in correspondence source_date and the already accurate public attribution.",
+      "resolution_criterion": "Both event_on fields no longer assert the reply date as the activity date; claim-specific details retain the supported range and reporting date. Public wording need not change."
+    },
+    {
+      "id": "LT-PR104-02",
+      "priority": "P2",
+      "disposition": "Correction required; provenance mapping",
+      "file": ".github/agents/enforcement/public-map.json",
+      "lines": [
+        109
+      ],
+      "title": "Point the new row snapshot to a version containing Lithuania",
+      "finding": "The new lithuania-1 snapshot_url points to base 74c4c3df730558ac462259929d13b1382b17f9f7. That page has no Lithuania row, so the pinned provenance link cannot retrieve the content identified by the new row hash.",
+      "requested_change": "Pin this new current-map entry to the reviewed content head 1b8f1b1570b642449d715cc38f8bde4e75b07a3d, optionally with its Lithuania row line anchor. Leave frozen baseline and inherited snapshot links unchanged.",
+      "resolution_criterion": "The URL resolves to a pinned page containing the exact Lithuania row identified by 8fd39ab802569bb2501a80d74d1ef8f34c56ff82b206ee0c02645a777be0d88f."
+    }
+  ],
+  "supported_content": [
+    "The two public paragraphs and dated source label match both isolated final-wording reports and the exact row fingerprint after HTML entity decoding.",
+    "Original mailbox reply was read independently: subject EAA monitorint/Lithuania; date 1 December 2026 10:58:37 UTC; sender domain vvtat.lt. Its substantive six answers match the supplied excerpt. This confirms documentary attribution, not sender authentication.",
+    "Preparatory work, inspection methods/checklists, business guidance, awareness, July–November 2025 checklist approvals and several marketplace complaints are supported by the reply. The canonical sector order is preserved and the product label is limited to consumer computers and e-readers.",
+    "No exact complaint count, zero-warning inference, company identification, imposed sanction, completed inspection or formal enforcement case is added. The reply does not give a formal-warning count or name companies.",
+    "The research-only adoption claim is appropriately unknown, has no verification date or public mapping, and retains the directive-specific citation question. No public EAA harmonisation or nationwide WCAG 2.2 obligation is inferred.",
+    "The not-yet product-remit ambiguity, company-information limits, WCAG 2.2 and dark-mode positions are attributed and retained in research. Public monitoring routes and sanctions data remain unchanged.",
+    "All prior Lithuania evidence objects, sanctions data, monitoring claims, historic questions, enforcement attempt and knowledge history are preserved. Removing only the new Lithuania row reproduces the base public page exactly.",
+    "The Sweden PR101 routing restoration is a generated-index provenance correction, not new Sweden research. Other countries and all frozen baseline files remain unchanged."
+  ],
+  "validation": {
+    "reviewer_executed_passes": [
+      "Lithuania country envelope JSON Schema",
+      "Expanded Lithuania monitoring schema",
+      "All Lithuania evidence fingerprints",
+      "Exact generated routing projection",
+      "Lithuania research-only adoption check_domain contract",
+      "Exact Lithuania row SHA-256, both mapped claim IDs and reciprocal country reference",
+      "Exact public paragraphs equal both completed isolated review texts",
+      "No blank line before Lithuania table paragraph tags",
+      "Prior Lithuania evidence/domain/history preservation and unchanged inherited public-page bytes",
+      "git diff --check"
+    ],
+    "reviewed_existing_test_evidence": "Changed logs in /private/tmp/lithuania-20261201 were compared with main-baseline logs in /private/tmp/finland-20261201; all six outputs match after normalizing unittest timing.",
+    "enforcement_unit_tests": "28 tests pass in the supplied changed log; identical outcome on baseline.",
+    "repository_wide_limits": [
+      "Country-record validation stops at an inherited evidence fingerprint mismatch.",
+      "Full enforcement validation fails on inherited public-row/current-map mismatch.",
+      "Country regression suite has the same two failures out of 12 as baseline, related to the inherited fingerprint mismatch.",
+      "Link-language check reports the same inherited unresolved monitoring/README links as baseline.",
+      "Verification-date check reads 14 markers successfully."
+    ],
+    "ci": "No actual CI success was established or claimed."
+  },
+  "provenance_note": "The wording review hashes the retained excerpt bytes with CRLF line endings (0ae1cd7bc52272b45096d0a682d04448bb5b3fddb2ccbb3f37c17da08c520f66); the correspondence record hashes the same substantive text after universal-newline normalization to LF (ff62d85bc8a654c06f3888d60314dbf84a4ab646a41fea606ee9b04b52226620). Both hashes were reproduced. No content discrepancy was found; explicitly identifying LF normalization in provenance would improve reproducibility.",
+  "administrative_follow_up": [
+    "Bind the pending Lithuania delivery/intake PR references to 104 and store this version-bound report without rewriting the isolated reviewers' historical conclusions.",
+    "Update the PR description from review in progress to the actual findings/resolution outcome. Briefly identify the six file groups, distinct no-history wording reviewers, exact row hash or report link, preservation of inherited unreviewed content, and validation limits.",
+    "After metadata corrections, re-read the actual updated head and record resolution of these findings. Unchanged public wording does not need new source-fidelity or B2 review."
+  ],
+  "manual_checks_before_merge": [
+    {
+      "owner": "Human maintainer",
+      "country": "Lithuania",
+      "action": "Inspect the new row in GitHub's rendered page.",
+      "reason": "Browser preview was not performed under the user's browser restriction and locked-computer constraint.",
+      "resolution_criterion": "Both activity paragraphs and source attribution render as paragraphs inside the Lithuania table cell, with no literal HTML/code."
+    }
+  ],
+  "unreviewed_material": [
+    "Inherited factual assertions for other countries and pre-existing Lithuanian legal claims were preserved, not re-verified.",
+    "No new legal research, public-source corroboration, live links or authentication audit was performed.",
+    "No browser or Polypane rendering was performed.",
+    "This is an AI review of the named head; it does not constitute human approval, merge authorization or a CI verdict."
+  ],
+  "author_followup": {
+    "recorded_on": "2026-12-01",
+    "scope": "Structured dates, provenance and delivery metadata only; public wording and isolated review findings unchanged.",
+    "resolutions": [
+      {
+        "finding": "LT-PR104-01",
+        "status": "corrected",
+        "change": "Both event_on fields are null. Claim-specific stage_detail retains the July–November 2025 approvals and the 1 December 2026 reporting date; no filing date is inferred."
+      },
+      {
+        "finding": "LT-PR104-02",
+        "status": "corrected",
+        "change": "The Lithuania current-map snapshot is pinned to reviewed content head 1b8f1b1570b642449d715cc38f8bde4e75b07a3d, which contains the exact reviewed row."
+      }
+    ],
+    "administrative_changes": [
+      "All new canonical delivery and intake destinations bind to PR104; routing projection regenerated.",
+      "Source digest newline normalization recorded in intake without changing original evidence objects.",
+      "Actual PR review retained with its original reviewed-head findings; final-head recheck follows publication."
+    ],
+    "public_row_sha256": "8fd39ab802569bb2501a80d74d1ef8f34c56ff82b206ee0c02645a777be0d88f",
+    "limits": [
+      "Rendered GitHub row remains a maintainer check.",
+      "No CI result available; repository-wide validation failures already reproduced on main."
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "recorded_on": "2026-12-01",
+  "purpose": "User-authorised promotion of merged testing PRs100–104 to a draft against live main.",
+  "source_repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+  "source_main": "0097a307cdfef1ad09c4c9dbc45771a726a02499",
+  "previous_transferred_testing_main": "2bf35c634e990a5d1245e4c2879eab8356c7581a",
+  "live_repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+  "live_base": "4cbba3489c553aa18b7ea80850ae17d62ffb61d9",
+  "live_pr": 93,
+  "testing_prs": [
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "public_changes": [
+    "Finland: two Traficom complaint decisions dated 11 September and 28 May 2026.",
+    "Sweden: 15 PTS decisions and remedy/report deadlines; 24 November statistics; 27 November administrative-closure explanation.",
+    "Lithuania: VVTAT preparations/checklists and unspecified marketplace complaints reported 1 December."
+  ],
+  "research_only": [
+    "Netherlands Emerce follow-up leads remain unverified_source.",
+    "Sweden KU7 final-vote research preserves operational-law verification limits.",
+    "Metamatrix comparisons and Lithuanian remit/standards questions retain their recorded limits."
+  ],
+  "transfer_method": "Apply only the changes since testing PR99 onto the latest live main. Resolve two appended-question conflicts by retaining both old live history and new testing notes. Preserve every live-only evidence object, contact, public wording and review artifact.",
+  "preservation": {
+    "base": "4cbba3489c553aa18b7ea80850ae17d62ffb61d9",
+    "testing_source": "0097a307cdfef1ad09c4c9dbc45771a726a02499",
+    "previous_testing_transfer": "2bf35c634e990a5d1245e4c2879eab8356c7581a",
+    "checks": [
+      "Four country schemas and all evidence fingerprints pass.",
+      "Every pre-existing live evidence object, claim, question, delivery and sanctions domain preserved; Sweden KU7 historical review notes retain original text and append exactly the merged testing clarification.",
+      "All new testing claims and evidence match exactly.",
+      "Public page exactly matches merged testing; only Finland, Sweden and new Lithuania rows differ from live.",
+      "Exact source-reviewed public row hashes preserved; no blank-line paragraph break.",
+      "Routing matches canonical country deliveries.",
+      "Historical source/wording/PR reports transferred unchanged.",
+      "No workflow, frozen baseline, other public page or live-only contact/overlay changes."
+    ],
+    "countries": {
+      "finland": {
+        "new_evidence": 11,
+        "new_claims": {
+          "monitoring": 2,
+          "sanctions": 0,
+          "enforcement": 2,
+          "adoption": 0
+        },
+        "preserved_live_evidence": 25
+      },
+      "lithuania": {
+        "new_evidence": 2,
+        "new_claims": {
+          "monitoring": 0,
+          "sanctions": 0,
+          "enforcement": 2,
+          "adoption": 1
+        },
+        "preserved_live_evidence": 23
+      },
+      "netherlands": {
+        "new_evidence": 3,
+        "new_claims": {
+          "monitoring": 0,
+          "sanctions": 0,
+          "enforcement": 2,
+          "adoption": 0
+        },
+        "preserved_live_evidence": 36
+      },
+      "sweden": {
+        "new_evidence": 18,
+        "new_claims": {
+          "monitoring": 1,
+          "sanctions": 0,
+          "enforcement": 17,
+          "adoption": 0
+        },
+        "preserved_live_evidence": 73
+      }
+    },
+    "public_rows": {
+      "Finland": "91adf159c9c523d905aec9a5145af1676c60e2154e414d031b09f6d08c298502",
+      "Sweden": "0c5584cceb96420d97bdf23c9a6c56103f4b1adc300a458d66540ee565fc921d",
+      "Lithuania": "8fd39ab802569bb2501a80d74d1ef8f34c56ff82b206ee0c02645a777be0d88f"
+    }
+  },
+  "validation": {
+    "country-records": {
+      "baseline_exit": 1,
+      "changed_exit": 1,
+      "same_diagnostics": true
+    },
+    "enforcement": {
+      "baseline_exit": 1,
+      "changed_exit": 1,
+      "same_diagnostics": true
+    },
+    "enforcement-tests": {
+      "baseline_exit": 0,
+      "changed_exit": 0,
+      "same_diagnostics": true
+    },
+    "country-tests": {
+      "baseline_exit": 1,
+      "changed_exit": 1,
+      "same_diagnostics": true
+    },
+    "link-languages": {
+      "baseline_exit": 1,
+      "changed_exit": 1,
+      "same_diagnostics": true
+    },
+    "verification-dates": {
+      "baseline_exit": 0,
+      "changed_exit": 0,
+      "same_diagnostics": true
+    },
+    "watcher-tests": {
+      "baseline_exit": 0,
+      "changed_exit": 0,
+      "same_diagnostics": true
+    }
+  },
+  "review_scope": "Independent actual-live-PR review completed without inherited conversation history at b53d9447de44742edb621e97353d40f6a3629941. No substantive transfer, preservation or public-factual defect found. Historical isolated Finnish, Swedish and English source-fidelity/B2 reviews and their exact public wording are unchanged. No fresh source research.",
+  "manual_check_before_merge": "Maintainer: inspect Finland, Sweden and Lithuania in GitHub rendered EAA enforcement tracking.md; paragraphs, lists and links must display without literal HTML/code. No browser preview performed.",
+  "limits": [
+    "Existing live full-country/enforcement/public-map and link-language failures reproduced unchanged. Shared-storage tests retain one inherited error. Enforcement 28/28 and watcher 9/9 tests pass.",
+    "No live-main write, approval or merge. No correspondence sent or forms submitted. No browser or Polypane used."
+  ],
+  "live_pr_url": "https://github.com/Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring/pull/93",
+  "content_head": "b53d9447de44742edb621e97353d40f6a3629941",
+  "ci_observed": {
+    "head_sha": "b53d9447de44742edb621e97353d40f6a3629941",
+    "workflow": "Content checks",
+    "conclusion": "success",
+    "run_id": 46643129418,
+    "url": "https://github.com/Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring/actions/runs/46643129418"
+  },
+  "review_report": ".github/agents/enforcement/reviews/live-pr93-2026-12-01.json",
+  "source_languages": [
+    "fi",
+    "sv",
+    "en"
+  ],
+  "publication_language": "en"
+}
