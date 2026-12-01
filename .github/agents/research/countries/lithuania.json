@@ -161,6 +161,36 @@
       "label": "VVTAT: accessibility guidance",
       "source_type": "🏛️ Official government / regulator",
       "review_note": "🏛️ Official government / regulator: VVTAT: accessibility guidance — source for follow-up; penalty schedule not established."
+    },
+    "source-0fa78ea744ddf67ed9110ebc": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "VVTAT reply, 1 December 2026, subject EAA monitorint/Lithuania; questions 2–3. SHA-256 of retained substantive source excerpt: ff62d85bc8a654c06f3888d60314dbf84a4ab646a41fea606ee9b04b52226620",
+      "passage": "Our activities include preparatory work, developing inspection methodologies and checklists, providing guidance to businesses, and raising awareness of the new accessibility requirements. In July-november 2025, VVTAT approved specific accessibility inspection checklists covering e-commerce services, consumer banking services, e-readers, e-books and dedicated software, as well as general-purpose computer hardware systems and operating systems. We also currently have several complaints regarding online marketplaces.",
+      "attempted_on": "2026-12-01",
+      "retrieved_on": "2026-12-01",
+      "access_result": "reachable",
+      "provenance_note": "Reply read in connected mailbox; header date 1 December 2026 10:58:37 UTC, sender domain vvtat.lt. Digest binds the retained substantive text, not the MIME message. Raw message, personal details and signature not committed; documentary attribution is not independent email authentication.",
+      "correspondence_review": {
+        "authority": "Lithuania State Consumer Rights Protection Authority (VVTAT)",
+        "source_date": "2026-12-01",
+        "document_sha256": "ff62d85bc8a654c06f3888d60314dbf84a4ab646a41fea606ee9b04b52226620",
+        "reviewed_by": "Codex source read and separate no-history meaning reviewer",
+        "reviewed_on": "2026-12-01",
+        "scope_limit": "Reported preparatory activities, checklist dates and unspecified marketplace complaints. No exact inspection, warning, penalty or company count."
+      }
+    },
+    "source-97d12c2d7f65321953557d3d": {
+      "issuer": "VVTAT",
+      "url": "https://mail.google.com/mail/u/0/#all/1a23141ca86182a9",
+      "source_type": "official_authority_correspondence",
+      "language": "en",
+      "passage": "Question 5 calls EN 301 549 V3.2.1 the currently referenced harmonised standard, based on WCAG 2.1, and treats WCAG 2.2 as an additional assessment reference. The reply does not supply a directive-specific OJ citation.",
+      "publication_date": "2026-12-01",
+      "accessed_on": "2026-12-01",
+      "access": "reachable",
+      "method": "Read authority reply in connected mailbox; private provenance link, not a public source.",
+      "provenance_note": "No public standards claim. See enforcement correspondence evidence source-0fa78ea744ddf67ed9110ebc for reply provenance and excerpt digest."
     }
   },
   "domains": {
@@ -447,7 +477,10 @@
         "Research task: Identify current 112 oversight and reporting from enacted law/designation, not the emergency operator or amendment proposals.",
         "Follow-up: Retrieve the current consolidated Act XIV-1633 (official index lists 2026-06-30–2027-06-27); check amendments, transitions, exemption conditions and authority-on-request duties outside RRT. Direct text access failed on retry.",
         "Follow-up: Run full rendered HTML validation when tidy is available; package download attempt could not locate tidy/libtidy5deb1. Full JSON Schema validation passed on this rerun.",
-        "Rerun 24 September 2026: targeted checks completed within the new ten-minute research budget; remaining unknowns are scoped above. No authority contacted and no form submitted."
+        "Rerun 24 September 2026: targeted checks completed within the new ten-minute research budget; remaining unknowns are scoped above. No authority contacted and no form submitted.",
+        "2026-12-01 reply received (source-0fa78ea744ddf67ed9110ebc): previous unanswered follow-up is now partly answered. Reported activities, complaints and sector boundaries are retained in enforcement research; existing legal remit/contacts unchanged. “Not yet” for terminals/audiovisual-access equipment needs clarification before an operational-sector edit.",
+        "2026-12-01: no company-identifying information or exact formal-warning count supplied; treat those as unknown. Request/disclosure limits are attributed correspondence, not a verified blanket legal rule.",
+        "2026-12-01: VVTAT’s stated dark-mode and WCAG 2.2 testing approach is retained in enforcement knowledge notes; it does not change public reporting routes."
       ]
     },
     "sanctions": {
@@ -489,14 +522,21 @@
       "jurisdiction_group": "EU",
       "created_on": "2026-09-25",
       "research_state": "bounded_pass_completed",
-      "search_result": "no_reportable_activity_found_in_checked_sources",
-      "attempted_on": "2026-09-25",
-      "verified_on": null,
+      "search_result": "reportable_activity_found",
+      "attempted_on": "2026-12-01",
+      "verified_on": "2026-12-01",
       "knowledge_notes": [
         "No public country row is required for research coverage. The bounded search below does not establish absence of enforcement.",
-        "All Monitoring agencies research, 25 September 2026: Read accessibility FAQ. Search initially returned healthcare-accessibility inspections, excluded as unrelated. FAQ explains product/service duties and authorities, not actual measures. All sector registers not searched."
+        "All Monitoring agencies research, 25 September 2026: Read accessibility FAQ. Search initially returned healthcare-accessibility inspections, excluded as unrelated. FAQ explains product/service duties and authorities, not actual measures. All sector registers not searched.",
+        "1 December reply confirms assigned remit is divided among VVTAT, LTSA, RRT and LRTK. VVTAT lists terminal and audiovisual-access equipment with “not yet”; do not infer a statutory-remit change or which precise stage has not begun.",
+        "Question 3 distinguishes preliminary communication and voluntary compliance from formal measures; it does not answer with a zero or positive formal-warning count. Marketplace complaints have no named companies or numerical total.",
+        "Question 4 offers general monitoring information and describes restrictions on company-specific/ongoing proceedings; do not infer an independently verified blanket legal prohibition on disclosure.",
+        "Question 5 regards WCAG 2.2 as an additional practical assessment reference, not automatic standalone legal obligations for each added criterion. Its EN 301 549 V3.2.1 “harmonised” reference lacks directive-specific citation context; no EAA OJ status is established here.",
+        "Question 6: VVTAT does not currently regard dark mode as a standalone EAA requirement; it focuses on contrast, readability, distinguishability and usability and regards dark mode as potentially useful. This is the authority’s stated approach, not a general exemption from accessibility requirements. The invitation to share Swedish experience is source content, not authority to send a message."
       ],
-      "public_entry_ids": [],
+      "public_entry_ids": [
+        "lithuania-1"
+      ],
       "attempts": [
         {
           "attempted_on": "2026-09-25",
@@ -506,9 +546,72 @@
           ],
           "limitations": "Read accessibility FAQ. Search initially returned healthcare-accessibility inspections, excluded as unrelated. FAQ explains product/service duties and authorities, not actual measures. All sector registers not searched. Sources_checked includes attempted URLs; failed retrievals above are not verification. Limited public-source pass; no correspondence sent.",
           "next_check": "Follow the country-specific source gaps above in a new authorised pass; preserve existing contributor claims pending provenance."
+        },
+        {
+          "attempted_on": "2026-12-01",
+          "scope": "User-flagged new reply, initially named Latvia; mailbox subject, sender and content identify Lithuania/VVTAT.",
+          "sources_checked": [
+            "https://vvtat.lrv.lt/lt/prieinamumo-reikalavimai/"
+          ],
+          "limitations": "Authority reply read; linked public landing page retrieved but contains navigation, not corroborating activity details. No further legal or company search. Bounded reply review began about 11:04 UTC and ended by 11:14 UTC; exact first-search timing was not captured. Independent meaning/B2 reviews use supplied text, not new discovery.",
+          "next_check": "Resolve only recorded ambiguity in a newly authorised pass; retain sector-specific and legal-standard limits."
         }
       ],
-      "claims": [],
+      "claims": [
+        {
+          "id": "lt-vvtat-preparations-20261201",
+          "kind": "monitoring_activity",
+          "text": "Products (consumer computers and e-readers), E-commerce, Banking and E-books: In a reply dated 1 December 2026, Lithuania's VVTAT reported work on inspection methods and checklists, guidance for businesses and raising awareness. It said that it had approved accessibility inspection checklists for these sectors between July and November 2025.",
+          "authority_or_court": "VVTAT",
+          "case_identifier": null,
+          "sectors": [
+            "Products",
+            "E-commerce",
+            "Banking",
+            "E-books"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Lithuanian Law on Accessibility Requirements for Products and Services, as described in VVTAT reply.",
+          "action_type": "Authority-reported monitoring preparations and complaints",
+          "procedural_stage": "announced_monitoring",
+          "stage_detail": "Preparatory work reported in the 1 December 2026 reply; inspection checklists approved between July and November 2025. No exact activity date or completed inspection established.",
+          "event_on": null,
+          "published_on": null,
+          "verified_on": "2026-12-01",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "Reply does not identify individual companies, precise complaint totals, formal-warning counts, penalties or a later outcome. Several is retained without numeric conversion.",
+          "next_check": "Use dated primary evidence before adding concrete inspections, company names, formal warnings or case outcomes.",
+          "source_refs": [
+            "source-0fa78ea744ddf67ed9110ebc"
+          ]
+        },
+        {
+          "id": "lt-vvtat-marketplace-complaints-20261201",
+          "kind": "monitoring_activity",
+          "text": "E-commerce: VVTAT also reported several complaints about online marketplaces. The reply did not identify companies or give a count of formal warnings.",
+          "authority_or_court": "VVTAT",
+          "case_identifier": null,
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Lithuanian Law on Accessibility Requirements for Products and Services, as described in VVTAT reply.",
+          "action_type": "Authority-reported monitoring preparations and complaints",
+          "procedural_stage": "complaint_lodged",
+          "stage_detail": "Several online-marketplace complaints reported as of the 1 December 2026 reply; filing dates, company identities and formal-warning count not supplied. No formal enforcement measure established.",
+          "event_on": null,
+          "published_on": null,
+          "verified_on": "2026-12-01",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "Reply does not identify individual companies, precise complaint totals, formal-warning counts, penalties or a later outcome. Several is retained without numeric conversion.",
+          "next_check": "Use dated primary evidence before adding concrete inspections, company names, formal warnings or case outcomes.",
+          "source_refs": [
+            "source-0fa78ea744ddf67ed9110ebc"
+          ]
+        }
+      ],
       "questions": [
         {
           "priority": "Follow-up",
@@ -517,7 +620,94 @@
           "resolved_when": "Dated primary material resolves the listed source/access/scope gaps; record outcomes without inferring national absence."
         }
       ]
+    },
+    "adoption": {
+      "claims": [
+        {
+          "id": "adoption-lithuania-vvtat-citation-context",
+          "aspect": "citation",
+          "statement": "The directive-specific legal meaning of VVTAT’s EN 301 549 V3.2.1 reference is not established by this reply.",
+          "scope": "Question 5 in authority correspondence; not an EAA Official Journal citation finding.",
+          "stage": "unknown",
+          "status": "unknown",
+          "source_refs": [
+            "source-97d12c2d7f65321953557d3d"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-01",
+          "verified_on": null,
+          "next_review_due": "2027-01-01",
+          "existing_text": null,
+          "review_note": "Retain correspondence attribution and check the existing EU WAD/EAA citation distinction before any public standards edit. WCAG 2.2 assessment use does not by itself establish harmonisation."
+        }
+      ],
+      "questions": [
+        "Resolve the directive-specific citation context before presenting V3.2.1 as harmonised under EAA.",
+        "Preserve WCAG 2.2 as VVTAT’s additional assessment reference rather than a blanket statement that every added criterion is independently binding."
+      ],
+      "attempts": [
+        {
+          "on": "2026-12-01",
+          "method": "connected mailbox reply review",
+          "outcome": "reachable",
+          "url": "https://mail.google.com/mail/u/0/#all/1a23141ca86182a9",
+          "note": "Source attribution reviewed; normative citation context unresolved."
+        }
+      ],
+      "last_monthly_review": null,
+      "last_full_review": null,
+      "public_row_sha256": null,
+      "public_claim_ids": [],
+      "public_cells": {},
+      "review_report": null
     }
   },
-  "deliveries": []
+  "deliveries": [
+    {
+      "id": "lithuania-vvtat-reply-20261201",
+      "country": "Lithuania",
+      "recorded_on": "2026-12-01",
+      "status": "proposed",
+      "reason": "User-flagged new authority reply.",
+      "next_action": "Maintainer review of testing-repo draft.",
+      "destinations": [
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "proposed",
+          "reason": "Attributed monitoring preparations/checklists and marketplace complaints.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": 104
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "research_only",
+          "reason": "Reply resolves part of follow-up; remit and reporting routes unchanged; not-yet ambiguity retained.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": 104
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "not_applicable",
+          "reason": "No formal warning count, imposed fine or changed statutory maximum established.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": 104
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/lithuania.json",
+          "disposition": "research_only",
+          "reason": "New research-only citation-context question; no public EAA harmonisation claim.",
+          "next_action": "Review draft and retain stated uncertainties.",
+          "pr": 104
+        }
+      ]
+    }
+  ]
 }

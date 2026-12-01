@@ -1,0 +1,325 @@
+{
+  "review_type": "Independent actual-PR review",
+  "reviewer": "/root/sweden_pr103_review",
+  "reviewed_on": "2026-12-01",
+  "completed_at_utc": "2026-12-01T11:18:44.115812+00:00",
+  "isolation": {
+    "fork_turns": "none",
+    "authoring_conversation_history_received": false,
+    "distinct_from_source_fidelity_and_readability_reviewers": true,
+    "inputs": "Actual GitHub PR metadata, diff and six changed files at the exact head; repository review/domain rules; completed review reports; pinned research records; supplied original PDFs and extracted texts; existing baseline/changed validation logs; neutral parent task handoff. No new legal research."
+  },
+  "repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+  "pr_number": 103,
+  "pr_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/103",
+  "reviewed_head_sha": "67371dacdcfb75f6f6e51d44c75f1dd843ec878c",
+  "reviewed_base_sha": "74c4c3df730558ac462259929d13b1382b17f9f7",
+  "actual_head_rechecked_before_report": true,
+  "github_access": "Read actual metadata and all-file patch, then fetched all six files at reviewed_head_sha using GitHub connector. Every local reviewed file Git blob SHA matched the connector file SHA.",
+  "scope": "New Sweden public decision paragraphs/list, November statistics and administrative-closure explanation; 17 new enforcement claims/evidence sources; cross-page research routing; public map; independent wording reports; preservation of history; checks and actual PR description.",
+  "file_sha256": {
+    ".github/agents/enforcement/public-map.json": "c2715c570167ea047b8beeb4c6a607e72f3bf9c5b905333ab569d17d3dc3678b",
+    ".github/agents/enforcement/reviews/sweden-pts-2026-12-01.json": "ba0d03c5a53d7ad535dac08783e38b47aa11f7f990d33d38173dfd725209c6cc",
+    ".github/agents/evidence-routing/events.json": "de61daf17490775bf5d11a8ec2b4202d3b766887dd046b905a8a0be4537841e0",
+    ".github/agents/research/countries/sweden.json": "ed4b3851e3e5e66493e7cf166a8d02a4260379a6ed45d1b079363a231121e460",
+    ".github/agents/research/intakes/sweden-pts-decisions-2026-12-01.json": "f5b17a9c7c6d5c8b39a5bb18a7491909f7e500f98c4d2d85c9a58dc5ea2ba63c",
+    "EAA enforcement tracking.md": "48c9ab98a886a30ec8c2807036d5654f59b2faec637b69f0a7dbfe07a53d2566"
+  },
+  "row_sha256": "0c5584cceb96420d97bdf23c9a6c56103f4b1adc300a458d66540ee565fc921d",
+  "reviewed_wording_sha256": "7cdc5771664c0036bbe19b094707760f2a4d4fe31818ec968feb118e7efabc66",
+  "verdict": "No substantive factual correction found. Two administrative/record-format corrections are needed before final handoff; the existing maintainer rendered-view check remains before merge. This is not human approval or a merge recommendation.",
+  "before_pr_accuracy_blockers": [],
+  "findings": [
+    {
+      "id": "SE-PR103-01",
+      "priority": "P2",
+      "classification": "Before merge: review-record documentation",
+      "file": ".github/agents/enforcement/reviews/sweden-pts-2026-12-01.json",
+      "lines": [
+        5,
+        6,
+        701,
+        702
+      ],
+      "finding": "The source-fidelity and B2 sections call themselves independent but do not record distinct reviewer identifiers or explicit no-history isolation. The source-fidelity basis documents input limits, but the B2 record has no equivalent isolation declaration. This leaves the required independent reviewer separation unauditable in the committed report.",
+      "evidence": ".github/agents/review.md requires separate no-history source-fidelity and readability reviewers and version-bound reports with reviewer isolation.",
+      "required_action": "Add the actual reviewer identifiers, fork_turns/no-history status, input limits and completion/recheck dates to each existing report from the actual execution records. Keep the two reviewers distinct; do not infer isolation merely from the word Independent.",
+      "owner": "PR author",
+      "resolved_when": "Both report sections explicitly identify their separate reviewer and no-history execution, bound to the existing exact wording fingerprint. No new translation is required if the wording remains identical.",
+      "disposition": "Open at reviewed head; parent notified."
+    },
+    {
+      "id": "SE-PR103-02",
+      "priority": "P3",
+      "classification": "Before merge: structured-record correction",
+      "file": ".github/agents/research/countries/sweden.json",
+      "lines": [
+        3300,
+        3303
+      ],
+      "affected_claim_ids": [
+        "se-pts-25-18377-20261124",
+        "se-pts-25-20431-20261118",
+        "se-pts-25-18360-20261111",
+        "se-pts-25-20478-20261106",
+        "se-pts-25-20352-20261105",
+        "se-pts-26-1559-20261105",
+        "se-pts-25-20463-20261104",
+        "se-pts-25-18358-20260911",
+        "se-pts-25-18398-20260911",
+        "se-pts-25-18422-20260908",
+        "se-pts-25-18359-20260626",
+        "se-pts-25-18817-20261113",
+        "se-pts-25-18818-20261113",
+        "se-pts-25-18819-20261113",
+        "se-pts-25-18807-20261022"
+      ],
+      "finding": "All 15 new case stage_detail fields contain the same generic procedural explanation and omit the remedy/report deadline. The dates are correct in the claim text and supporting passages, and event_on correctly holds the decision date, but the explicit record-format location for future deadlines is not populated.",
+      "evidence": ".github/agents/enforcement/record-format.md: future deadlines belong in stage_detail with their source, not event_on.",
+      "required_action": "Add each already-verified deadline to stage_detail, stating that both remedy and reporting are due then and preserving the uppmaning/no-imposed-penalty qualification and existing source reference.",
+      "owner": "PR author",
+      "resolved_when": "Each of the 15 case stage_detail values includes its matching remedy/report deadline without changing the public wording or decision date.",
+      "disposition": "Open at reviewed head; parent notified."
+    }
+  ],
+  "administrative_follow_up": [
+    {
+      "item": "Bind the new intake, canonical delivery event and routing projection to PR #103 and add this version-bound review report.",
+      "reason": "Their PR fields are null in the reviewed draft, explicitly scheduled by the parent for a report-only follow-up. This is not a factual defect."
+    },
+    {
+      "item": "Update the actual PR description after resolving this review.",
+      "details": "Name the six changed file groups, identify retained pre-existing Sweden wording as outside this new evidence review, link the exact reports/fingerprint, state no-history reviewer isolation, summarise corrections/rechecks, name the inherited repository-wide failures and give concrete follow-up references. Keep the maintainer rendered-view action near the top and replace the in-progress actual-PR-review sentence with the final bounded outcome."
+    },
+    {
+      "item": "Disclose the ancillary existing-event pr:101 provenance correction in the description or omit it.",
+      "file": ".github/agents/evidence-routing/events.json",
+      "line": 5250,
+      "reason": "The actual diff also adds PR #101 to an older Sweden constitutional-event destination. It changes no legal assertion, but it is outside the advertised PTS factual additions."
+    }
+  ],
+  "manual_checks_before_merge": [
+    {
+      "country": "Sweden",
+      "claim_or_view": "Final Sweden row in EAA enforcement tracking.md",
+      "action": "Inspect the rendered final GitHub row, including all new paragraphs and nested lists.",
+      "reason": "No browser preview was performed; raw HTML-in-Markdown paragraphs can render as literal code if block boundaries are wrong.",
+      "evidence": "Raw-source inspection found no blank line immediately before a p tag, but this does not establish final rendering. The actual draft description already assigns this check.",
+      "owner": "Maintainer",
+      "resolved_when": "The final published head visibly renders the paragraphs and lists as content, without literal HTML/code or broken table structure.",
+      "status": "Outstanding; user prohibited browser/Polypane for this review."
+    }
+  ],
+  "evidence_review": {
+    "decision_count": 15,
+    "decision_original_pdf_sha256_matches": 15,
+    "ecommerce_date_deadline_pairs": [
+      {
+        "name": "Ellos",
+        "case": "25-18377",
+        "date": "2026-11-24",
+        "date_label": "24 November 2026",
+        "due": "2027-05-24",
+        "due_label": "24 May 2027"
+      },
+      {
+        "name": "H&M",
+        "case": "25-20431",
+        "date": "2026-11-18",
+        "date_label": "18 November 2026",
+        "due": "2027-05-30",
+        "due_label": "30 May 2027"
+      },
+      {
+        "name": "Kappahl",
+        "case": "25-18360",
+        "date": "2026-11-11",
+        "date_label": "11 November 2026",
+        "due": "2027-05-11",
+        "due_label": "11 May 2027"
+      },
+      {
+        "name": "NetOnNet",
+        "case": "25-20478",
+        "date": "2026-11-06",
+        "date_label": "6 November 2026",
+        "due": "2027-05-06",
+        "due_label": "6 May 2027"
+      },
+      {
+        "name": "Coop",
+        "case": "25-20352",
+        "date": "2026-11-05",
+        "date_label": "5 November 2026",
+        "due": "2027-05-05",
+        "due_label": "5 May 2027"
+      },
+      {
+        "name": "XXL",
+        "case": "26-1559",
+        "date": "2026-11-05",
+        "date_label": "5 November 2026",
+        "due": "2027-05-05",
+        "due_label": "5 May 2027"
+      },
+      {
+        "name": "Kronans Apotek",
+        "case": "25-20463",
+        "date": "2026-11-04",
+        "date_label": "4 November 2026",
+        "due": "2027-05-04",
+        "due_label": "4 May 2027"
+      },
+      {
+        "name": "Biltema",
+        "case": "25-18358",
+        "date": "2026-09-11",
+        "date_label": "11 September 2026",
+        "due": "2027-03-31",
+        "due_label": "31 March 2027"
+      },
+      {
+        "name": "Åhléns",
+        "case": "25-18398",
+        "date": "2026-09-11",
+        "date_label": "11 September 2026",
+        "due": "2027-02-01",
+        "due_label": "1 February 2027"
+      },
+      {
+        "name": "MQ",
+        "case": "25-18422",
+        "date": "2026-09-08",
+        "date_label": "8 September 2026",
+        "due": "2027-01-31",
+        "due_label": "31 January 2027"
+      },
+      {
+        "name": "Apotea",
+        "case": "25-18359",
+        "date": "2026-06-26",
+        "date_label": "26 June 2026",
+        "due": "2026-12-18",
+        "due_label": "18 December 2026"
+      }
+    ],
+    "product_decisions": [
+      {
+        "case": "25-18817",
+        "date": "2026-11-13",
+        "summary": "PTS asked Samsung Electronics Nordic to remedy web/PDF product-information shortcomings for Galaxy A17 5G and report by 13 February 2027. PTS had not checked the other fixes Samsung reported."
+      },
+      {
+        "case": "25-18818",
+        "date": "2026-11-13",
+        "summary": "PTS asked Samsung Electronics Nordic to remedy web/PDF product-information shortcomings for Galaxy Z Fold 7 and report by 13 February 2027. PTS had not checked the other fixes Samsung reported."
+      },
+      {
+        "case": "25-18819",
+        "date": "2026-11-13",
+        "summary": "PTS asked Samsung Electronics Nordic to remedy web/PDF product-information shortcomings for Galaxy Tab S10 Lite 5G and report by 13 February 2027. PTS had not checked the other fixes Samsung reported."
+      },
+      {
+        "case": "25-18807",
+        "date": "2026-10-22",
+        "summary": "Products: In its decision of 22 October 2026 concerning the Google Pixel 10, PTS asked Google Commerce to fix four remaining problems with the font, contrast and adjustable text spacing in product information. The deadline to fix the problems and report the measures taken is 22 January 2027. PTS had rechecked the earlier findings on 30 September and found that the other problems had been fixed."
+      }
+    ],
+    "new_claim_ids": [
+      "se-pts-25-18377-20261124",
+      "se-pts-25-20431-20261118",
+      "se-pts-25-18360-20261111",
+      "se-pts-25-20478-20261106",
+      "se-pts-25-20352-20261105",
+      "se-pts-26-1559-20261105",
+      "se-pts-25-20463-20261104",
+      "se-pts-25-18358-20260911",
+      "se-pts-25-18398-20260911",
+      "se-pts-25-18422-20260908",
+      "se-pts-25-18359-20260626",
+      "se-pts-25-18817-20261113",
+      "se-pts-25-18818-20261113",
+      "se-pts-25-18819-20261113",
+      "se-pts-25-18807-20261022",
+      "se-pts-administrative-closure-20261127",
+      "se-pts-statistics-20261124"
+    ],
+    "all_new_sources_fingerprint_match": true,
+    "all_new_claims_verified_and_reciprocally_mapped": true,
+    "all_correspondence_metadata_present": true,
+    "both_retained_email_excerpt_hashes_match": true,
+    "statistics": "24 November authority text supports 609 deficiency reports (not unique companies), 24 exemption reports with documents (not approvals), 41 active service and 24 active product cases, 4 closed service and 10 closed product cases, and 209 LPTT complaints since entry into force. No category totals or unique-company counts are inferred.",
+    "closure": "27 November authority text supports administrative closure when a service decision is sent and a new follow-up case on the company report; closure is explicitly not the end of supervision.",
+    "important_qualifications": "Samsung reported other fixes that PTS had not checked; Google other findings were rechecked on 30 September. Ellos documentation interpretation is confined to that decision. Requests to remedy are not labelled as imposed penalties or completed compliance.",
+    "public_wording_matches_both_reports": true,
+    "public_source_links": "No public URLs were added or changed. Brief PTS/date attribution avoids publishing private correspondence links or personal details.",
+    "provenance_limit": "Original decision files and supplied extracted text were checked; supplied-on-request attribution relies on the documented authority archive/reply provenance. This review did not independently authenticate emails or re-read the connected mailbox."
+  },
+  "history_and_scope": {
+    "public_rows_changed": [
+      "Sweden"
+    ],
+    "public_row_count_preserved": true,
+    "old_evidence_objects_unchanged": true,
+    "old_enforcement_claims_unchanged": true,
+    "frozen_baseline_unchanged": true,
+    "validator_code_unchanged": true,
+    "cross_page_research": "Monitoring handoff preserves case-specific documentation/closure limits; adoption handoff does not assert EAA Official Journal status; sanctions has no new imposed-penalty or statutory-maximum claim.",
+    "inherited_unreviewed": "The 2025 product/e-commerce/banking announcements, 2025 annual-report statement, February complaint count, selection/contact-practice wording, existing Monitoring agency / Active monitoring cells and date-added field were not reverified here. They are retained unchanged. Only the September public statistics block is replaced; the historical September evidence/claims remain in research. Date updated changes to 2026-12-01."
+  },
+  "validation": {
+    "independently_run": [
+      {
+        "command": "/private/tmp/finland-review-venv/bin/python -m unittest discover -s .github/agents/enforcement -p test_*.py",
+        "tree": "Pinned archive of reviewed_head_sha under /private/tmp/sweden-20261201/pr103-pinned",
+        "result": "28 tests passed",
+        "log": "/private/tmp/sweden-20261201/pr103-enforcement-tests.log"
+      }
+    ],
+    "independent_scoped_checks": [
+      "All six changed file Git blob SHAs match actual GitHub files.",
+      "17 new source IDs match canonical evidence fingerprints.",
+      "15 original PDF SHA-256 values match retained decision metadata.",
+      "Both retained authority-email excerpt SHA-256 values match.",
+      "Sweden raw row SHA-256 matches public-map and both reports.",
+      "17 new verified claims have present sources, public-map references and reciprocal country public_entry_ids.",
+      "Both wording-review objects contain the exact same final text, all present verbatim after HTML entity decoding in the public page; packet hash matches.",
+      "Only the Sweden public row changes; old evidence, old enforcement claims, frozen baseline and checker are unchanged."
+    ],
+    "baseline_comparison": "Compared all six supplied baseline and changed check logs; outcomes/output are identical after normalising only unittest duration.",
+    "inherited_failures": [
+      "Global enforcement checker: public rows changed or missing from public-map.json.",
+      "Global country-record checker: Evidence fingerprint mismatch.",
+      "Country-record tests: 12 tests, 2 failures caused by existing evidence fingerprint mismatch.",
+      "Link-language checker: existing unaudited links in monitoring page and README."
+    ],
+    "other_supplied_result": "Verification-date check inspected 14 last_verified markers.",
+    "ci_status": "Not asserted; no CI run result retrieved.",
+    "limits": "Structural checks do not certify legal meaning, live reachability or rendered GitHub presentation."
+  },
+  "unreviewed": [
+    "No fresh legal research or nationwide completeness audit.",
+    "No later remediation, imposed financial penalty, appeal or final outcome established.",
+    "No independent mailbox/MIME authentication.",
+    "No live public-source reachability or browser/Polypane preview.",
+    "No revalidation of inherited public claims beyond preservation and mapping inspection."
+  ],
+  "version_follow_up": "Report/PR-link/reviewer-metadata-only corrections do not require retranslation if the public row and exact reviewed text fingerprints remain unchanged. The deadline stage_detail correction must be compared with the already-reviewed decision/source pairs. Re-read the actual final published head and verify the resulting administrative diff. Any evidence or public-wording change invalidates affected portions of this review.",
+  "actions_not_taken": [
+    "No repository edits.",
+    "No GitHub publication, comments, approvals, merge or auto-merge.",
+    "No contact with others.",
+    "No main-checkout changes."
+  ],
+  "author_followup": {
+    "date": "2026-12-01",
+    "public_row_unchanged": "0c5584cceb96420d97bdf23c9a6c56103f4b1adc300a458d66540ee565fc921d",
+    "resolutions": [
+      "Recorded separate reviewer identities and no-history isolation for final source/B2 text.",
+      "Copied 15 already-verified remedy/report dates into case stage_detail with dated decision reference.",
+      "Bound canonical delivery, intake and generated routing to PR103.",
+      "Updated PR description with file scope, review report, unchanged inherited material, baseline validation limits and inherited PR101 routing restoration."
+    ],
+    "remaining": "Maintainer rendered GitHub view check before merge."
+  }
+}

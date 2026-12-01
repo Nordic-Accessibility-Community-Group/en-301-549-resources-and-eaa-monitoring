@@ -1,0 +1,66 @@
+{
+  "recorded_on": "2026-12-01",
+  "event_id": "finland-decisions-metamatrix-20261201",
+  "scope": "Finland decisions plus Metamatrix comparison; no unrelated country public changes.",
+  "base_commit": "74c4c3df730558ac462259929d13b1382b17f9f7",
+  "primary_claim_ids": [
+    "fi-online-shop-decision-20260911",
+    "fi-marketplace-decision-20260528"
+  ],
+  "source_refs": [
+    "source-427ef5fa8e820c561eeacf44",
+    "source-1cf699da3be6343d2503de72",
+    "source-13f6ea2d38ba7c0eca18f1e3",
+    "source-c3ea6f5800e22d8d791b4f24",
+    "source-26bef06cdc4b0900690fb78b",
+    "source-6aedc317cf378d9bcd061e94",
+    "source-9a2d892c80af13e350c4c7e7",
+    "source-2486c4bc9e00da8c51433246",
+    "source-64ab9a2195897a7a516221fd"
+  ],
+  "blog_publication_date": "2026-11-24",
+  "comparison": [
+    {
+      "topic": "Supplier responsibility",
+      "result": "Included in public September decision from primary evidence; separate city example remains research-only."
+    },
+    {
+      "topic": "LinkedIn and emojis",
+      "result": "WAD/public-sector context established by original Ministry of Finance decision. Emoji violation was not established with certainty. No public EAA entry added."
+    },
+    {
+      "topic": "Marketing versus concluding contracts",
+      "result": "Unresolved comparative legal lead. Marketplace decision supports only the specific provider/consumer contract distinction."
+    },
+    {
+      "topic": "Statements and feedback",
+      "result": "Existing research already requires current statements; September decision adds rights and feedback detail. Five-year example not fully retrieved."
+    },
+    {
+      "topic": "Disproportionate burden",
+      "result": "Read 23 May 2025 decision: assessment, reasons, temporary scope and reassessment; not an EAA exemption approval."
+    },
+    {
+      "topic": "Administrative guidance versus fines",
+      "result": "Actual complaint outcomes stated without inferring monetary sanctions. Statutory maxima unchanged."
+    },
+    {
+      "topic": "Authority coverage",
+      "result": "Existing repository distinguishes Ministry of Interior for 112; blog’s broad single-authority wording does not replace it."
+    },
+    {
+      "topic": "Language codes and AI translation",
+      "result": "Blog observations/speculation do not establish national enforcement priority or how each particular translation was produced; no adoption/public enforcement change."
+    }
+  ],
+  "access_limits": [
+    "Blog web reader failed; full rendered article read in local Chrome.",
+    "Several Swedish detail pages returned cache misses; Finnish originals used for the two published cases.",
+    "Finlex returned only page shell. Comparative legal meaning not established.",
+    "September legacy URL readable; newly discovered replacement path failed once. May legacy URL redirects to the retained current URL."
+  ],
+  "coordination": "Current main and open PRs inspected; no open testing PR found. Existing unmerged Finland pilot branches do not appear in origin branches not merged into main. Main checkout dirty and untouched; clean attached worktree reused.",
+  "review_report": ".github/agents/enforcement/reviews/finland-decisions-2026-12-01.json",
+  "publication": "Draft PR in testing only. No raw correspondence/PDF or private identities committed; public cases remain unnamed.",
+  "pending": "Actual PR review and final-head verification after creation."
+}

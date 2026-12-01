@@ -44,10 +44,12 @@
         "Finland"
       ],
       "section": "Table of legal enforcement status in the EU",
-      "row_sha256": "d74913ad00b3f0637320b5aa88457f763223b85f1f6ca60d80f43d11626aa5b1",
+      "row_sha256": "91adf159c9c523d905aec9a5145af1676c60e2154e414d031b09f6d08c298502",
       "state": "reviewed",
       "claim_ids": [
-        "fi-consumer-service-complaints-june-2026"
+        "fi-consumer-service-complaints-june-2026",
+        "fi-online-shop-decision-20260911",
+        "fi-marketplace-decision-20260528"
       ],
       "snapshot_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/blob/a82f3d72a8e2aaf9b138e3714e65367d0388654e/EAA%20enforcement%20tracking.md#L71"
     },
@@ -95,6 +97,20 @@
       "snapshot_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/blob/a82f3d72a8e2aaf9b138e3714e65367d0388654e/EAA%20enforcement%20tracking.md#L140"
     },
     {
+      "id": "lithuania-1",
+      "countries": [
+        "Lithuania"
+      ],
+      "section": "Table of legal enforcement status in the EU",
+      "row_sha256": "8fd39ab802569bb2501a80d74d1ef8f34c56ff82b206ee0c02645a777be0d88f",
+      "state": "reviewed",
+      "claim_ids": [
+        "lt-vvtat-preparations-20261201",
+        "lt-vvtat-marketplace-complaints-20261201"
+      ],
+      "snapshot_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/blob/1b8f1b1570b642449d715cc38f8bde4e75b07a3d/EAA%20enforcement%20tracking.md"
+    },
+    {
       "id": "netherlands-1",
       "countries": [
         "Netherlands"
@@ -125,7 +141,7 @@
         "Sweden"
       ],
       "section": "Table of legal enforcement status in the EU",
-      "row_sha256": "5e73f401edacd90ddc1aab21cc9fa4fd76a36e9a95b263484f72cf69a3a9ffbf",
+      "row_sha256": "0c5584cceb96420d97bdf23c9a6c56103f4b1adc300a458d66540ee565fc921d",
       "state": "reviewed",
       "claim_ids": [
         "se-pts-products-launch",
@@ -133,7 +149,24 @@
         "se-pts-banking-launch",
         "se-complaints-20260217",
         "se-complaint-selection",
-        "se-pts-2025-report-totals"
+        "se-pts-2025-report-totals",
+        "se-pts-25-18377-20261124",
+        "se-pts-25-20431-20261118",
+        "se-pts-25-18360-20261111",
+        "se-pts-25-20478-20261106",
+        "se-pts-25-20352-20261105",
+        "se-pts-26-1559-20261105",
+        "se-pts-25-20463-20261104",
+        "se-pts-25-18358-20260911",
+        "se-pts-25-18398-20260911",
+        "se-pts-25-18422-20260908",
+        "se-pts-25-18359-20260626",
+        "se-pts-25-18817-20261113",
+        "se-pts-25-18818-20261113",
+        "se-pts-25-18819-20261113",
+        "se-pts-25-18807-20261022",
+        "se-pts-administrative-closure-20261127",
+        "se-pts-statistics-20261124"
       ],
       "snapshot_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/blob/a82f3d72a8e2aaf9b138e3714e65367d0388654e/EAA%20enforcement%20tracking.md#L175"
     },
