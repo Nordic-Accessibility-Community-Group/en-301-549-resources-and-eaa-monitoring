@@ -1,0 +1,165 @@
+{
+  "review_type": "independent_actual_live_pr_transfer_review",
+  "reviewed_on": "2026-12-01",
+  "reviewer": "/root/live_pr93_transfer_review",
+  "isolation": {
+    "fork_turns": "none",
+    "authoring_conversation_history_received": false,
+    "distinct_from_source_fidelity_and_readability_reviewers": true,
+    "inputs": "Neutral transfer assignment; actual GitHub PR metadata, complete changed-file patch set and all 20 changed-file blob identities at the named head; local equivalent content; repository specifications; merged testing history; existing source, review and validation records. No new source research."
+  },
+  "repository": "Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring",
+  "pr": 93,
+  "pr_url": "https://github.com/Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring/pull/93",
+  "reviewed_head_sha": "b53d9447de44742edb621e97353d40f6a3629941",
+  "reviewed_base_sha": "4cbba3489c553aa18b7ea80850ae17d62ffb61d9",
+  "local_equivalent_commit": "c03853c7990052af9dceed666da46e23531fda90",
+  "local_tree_sha": "8714b5780c9a9041535d07b37f12b9f568cbb706",
+  "testing_delta": {
+    "from": "2bf35c634e990a5d1245e4c2879eab8356c7581a",
+    "to": "0097a307cdfef1ad09c4c9dbc45771a726a02499",
+    "prs": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ]
+  },
+  "actual_head_rechecked_before_report": true,
+  "verdict": "No substantive transfer, preservation or public-factual defect found within the stated scope. Administrative publication references remain to be completed; the declared maintainer rendered-view check remains before merge. This is not human approval or merge authorization.",
+  "scope": {
+    "files": "All 20 changed paths: the 19 merged testing-delta paths plus one live-transfer intake.",
+    "public": "Only Finland and Sweden enforcement rows change and a Lithuania row is added. No other public page changes.",
+    "research": "Finland, Lithuania, Netherlands and Sweden canonical records; current mapping and generated routing; two Finnish link-language audit entries; intakes; seven historical enforcement review reports.",
+    "exclusions": "No fresh legal conclusions, source retrieval, correspondence authentication, browser/Polypane rendering or broad inherited-content review."
+  },
+  "actual_github_evidence": {
+    "retrieval": "Read get_pr_info, fetch_pr_patch, fetch_commit, and fetch_file at the exact published head for every changed path. All 20 returned Git blob SHAs match local HEAD files. Actual PR remains open, draft and unmerged, with the same base/head at final metadata reread.",
+    "changed_file_blobs": {
+      ".github/agents/enforcement/public-map.json": "94893a2bd018e285ae57b1e9a7f934f13b664e15",
+      ".github/agents/enforcement/reviews/finland-decisions-2026-12-01.json": "9d5c7056042b5d5bb2e8bd0f5ac7b9b9e025209b",
+      ".github/agents/enforcement/reviews/finland-pr102-2026-12-01.json": "8767d6481d74c078b99cd1a0ff6837a663795e59",
+      ".github/agents/enforcement/reviews/lithuania-pr104-2026-12-01.json": "582544ef05ad841a0ce86956f58801f38a845f53",
+      ".github/agents/enforcement/reviews/lithuania-reply-2026-12-01.json": "7f380599d84f3c2cc5318a383b815b37677c1fc3",
+      ".github/agents/enforcement/reviews/netherlands-emerce-pr100-2026-11-19.json": "314e436a30317c330d1f717a5cc25c855d891690",
+      ".github/agents/enforcement/reviews/sweden-pr103-2026-12-01.json": "1d1a5e94a521c09ba833ebe40789afb66d6f6ba3",
+      ".github/agents/enforcement/reviews/sweden-pts-2026-12-01.json": "18f55cc2ba8a515adf6cba32d2795cc1ab5232d2",
+      ".github/agents/evidence-routing/events.json": "e20fa43ceac3425ca2665f0bb6598a2fe27ea75d",
+      ".github/agents/link-language-audit.json": "d8462ff3356a79f45923bbf0666cb24baddfbed8",
+      ".github/agents/research/countries/finland.json": "870e8789bd20af35213138d44fd09b0652bfd5ff",
+      ".github/agents/research/countries/lithuania.json": "94f2367abad328a31bc35648891a180022c96954",
+      ".github/agents/research/countries/netherlands.json": "b6e110ea07046bbdd34a801053c3865839c1068d",
+      ".github/agents/research/countries/sweden.json": "8ae6820778c57570225434f06b346a748724b547",
+      ".github/agents/research/intakes/finland-decisions-metamatrix-2026-12-01.json": "7856e858b35bca3209347c5a270d4b3dd17a865e",
+      ".github/agents/research/intakes/lithuania-vvtat-2026-12-01.json": "f4d4c790a3abdf8b7c4d223a30b7e58a56106347",
+      ".github/agents/research/intakes/live-transfer-100-104-2026-12-01.json": "c6d2856ada7fbe4d2b5fadc7d809b64a0a83dd4a",
+      ".github/agents/research/intakes/netherlands-emerce-2026-11-19.json": "3885de696799a77a627863f384f496c0bbc81df7",
+      ".github/agents/research/intakes/sweden-pts-decisions-2026-12-01.json": "0ba2da11c7527fd32b202c704e4e623e3f21e488",
+      "EAA enforcement tracking.md": "95489f0c477be5796f564cd289c1b8a4cc18f361"
+    },
+    "description_reviewed": "## Manual check before merge\nCheck the Finland, Sweden and Lithuania rows in GitHub’s rendered table: paragraphs, lists and links must display without literal HTML/code. Browser preview was not performed.\n\nPublish merged [testing changes #100–104](https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/compare/2bf35c634e990a5d1245e4c2879eab8356c7581a...0097a307cdfef1ad09c4c9dbc45771a726a02499): two Finnish decisions, 15 Swedish PTS decisions/deadlines and updated statistics, and Lithuania’s VVTAT reply. Include research, mappings and review records; Netherlands and KU7 follow-ups remain research-only. Preserve live-only content, including Ireland’s email.\n\nPublic wording matches the reviewed testing version. Scoped checks, 28 enforcement tests and 9 watcher tests pass; existing global validation failures reproduce on live main. [Content checks passed](https://github.com/Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring/actions/runs/46643129418). Independent transfer review is in progress."
+  },
+  "findings": [
+    {
+      "id": "LIVE93-01",
+      "priority": "P3",
+      "classification": "Administrative finalization before delivery",
+      "disposition": "Open at reviewed head; author has identified the report-only follow-up.",
+      "file": ".github/agents/research/intakes/live-transfer-100-104-2026-12-01.json",
+      "finding": "live_pr is null and the intake still describes the actual-PR review and CI as pending/unavailable. The PR description correctly reports current CI but still calls this review in progress.",
+      "required_action": "Bind live_pr to 93; add this version-bound report and actual CI pointers; update the description to the completed review status. Keep historical testing reports and their original verdicts/head bindings unchanged. In the description or a directly linked review summary, identify Finnish/Swedish/English sources, unchanged isolated wording reviews, inherited material and the specific baseline validation limits.",
+      "owner": "PR author",
+      "resolved_when": "The transfer intake and PR description point to PR93 and this report, and describe only checks actually completed for the applicable head. A report-only follow-up does not require retranslating unchanged public wording."
+    },
+    {
+      "id": "LIVE93-02",
+      "classification": "Before merge: concrete manual rendering check",
+      "disposition": "Still required; already disclosed in the PR.",
+      "file": "EAA enforcement tracking.md",
+      "finding": "Raw HTML structure and CI HTML validation pass, but the final GitHub-rendered Finland, Sweden and Lithuania rows have not been visually inspected.",
+      "required_action": "Maintainer inspects the final GitHub rendered file at the candidate merge head, checking Finland paragraphs/source links, Sweden paragraphs/nested lists/deadlines, and Lithuania row/paragraphs.",
+      "reason": "Markdown-embedded HTML may display literal markup or split table content despite valid-looking source.",
+      "owner": "Maintainer",
+      "evidence": "Final GitHub rendered EAA enforcement tracking.md at the candidate merge head.",
+      "resolved_when": "All three rows display within the table; paragraphs, lists and links appear correctly with no literal HTML/code. Record the observed result."
+    }
+  ],
+  "public_row_sha256": {
+    "Finland": "91adf159c9c523d905aec9a5145af1676c60e2154e414d031b09f6d08c298502",
+    "Sweden": "0c5584cceb96420d97bdf23c9a6c56103f4b1adc300a458d66540ee565fc921d",
+    "Lithuania": "8fd39ab802569bb2501a80d74d1ef8f34c56ff82b206ee0c02645a777be0d88f"
+  },
+  "transfer_checks": [
+    "The full public enforcement page is byte-for-byte identical to merged testing. Restoring the two live Finland/Sweden rows and removing the added Lithuania row reproduces live base exactly.",
+    "All seven historical review files and the public map equal merged testing exactly; historical findings remain attached to their original versions with the recorded author follow-ups.",
+    "All new testing evidence, claims, questions and attempts are present without content changes. Every pre-existing live evidence object, delivery, claim, question, attempt and sanctions domain is retained.",
+    "The only changed pre-existing claims are Sweden monitoring review_note additions already present in merged testing; they preserve the full old text as a prefix and leave all other claim fields unchanged.",
+    "The two append-only conflicts preserve Finland's 8 live monitoring questions plus 3 testing additions (11 total), and Sweden's 16 live questions plus 4 testing additions (20 total).",
+    "Generated routing equals the canonical country-delivery projection. All previous live link-language audit entries remain unchanged and the two Finnish entries are appended.",
+    "Only the intended 19 testing-delta paths and transfer intake are changed. Live-only Ireland contact, other public pages, overlay content/history, frozen baseline, workflows and watcher runtime state are unaffected."
+  ],
+  "source_mapping_and_review_transfer": [
+    "Reviewed the proposed public passages against the stored claims/source summaries and historical review scope. All three public-row hashes match their completed testing wording reports; all mapped claim IDs exist, are verified and have existing source references with reciprocal public_entry_ids.",
+    "Finland: two complaint decisions retain the case-specific provider/marketplace limits, complaint-disposition versus compliance distinction, dated Finnish source links and original Finnish fidelity/B2 review records. Existing statistics and June newsletter text are preserved, not reverified.",
+    "Sweden: 15 decision claims retain correct decision dates and already-reviewed remedy/report deadlines in stage_detail; no financial penalty or later compliance result is inferred. Samsung's unverified other fixes remain distinct from Google's checked fixes. Company-report and exemption-claim counts are not company counts or accepted exemptions. Administrative closure does not mean supervision ended.",
+    "Sweden historical review corrections are present: distinct no-history fidelity/readability reviewers are identified, and all 15 deadlines are included in structured stage_detail. September statistics are superseded in the public row while source/claim history is preserved.",
+    "Lithuania historical corrections are present: both activity event_on fields are null, stage_detail retains the July–November 2025 range and 1 December reporting date, and the new map snapshot points to the pinned reviewed version containing Lithuania. Public wording stays attributed to the English authority reply and does not infer a formal-warning count, named company, fine or completed inspection.",
+    "Netherlands Emerce leads retain unverified_source and no public mapping. Sweden KU7 final-vote additions remain research-only with operational-law verification limits. Metamatrix comparisons and Lithuanian remit/standards questions remain qualified research material.",
+    "Existing Finnish and Swedish isolated source-fidelity reviews and English B2 reviews, plus Lithuania English source-fidelity/B2 reviews, are transferred unchanged. This reviewer does not replace those checks or reinterpret their original verdicts."
+  ],
+  "validation": {
+    "reviewer_executed": [
+      "All four changed canonical country records pass their JSON Schema; all evidence fingerprints match.",
+      "Independent preservation assertions pass for live evidence/claims/questions/attempts/deliveries and exact testing additions.",
+      "Public-page exact transfer, three row hashes, reciprocal mapped-claim references, no blank-line paragraph break, generated routing and historical review equality pass.",
+      "python3 -B -m unittest discover -s .github/agents/enforcement -p 'test_*.py': 28 passed.",
+      "python3 -B -m unittest discover -s .github/agents/watcher -p 'test_*.py': 9 passed.",
+      "git diff --check 4cbba3489c553aa18b7ea80850ae17d62ffb61d9 HEAD: passed.",
+      "All seven supplied baseline/changed diagnostic pairs independently compared; identical after path/timing normalization."
+    ],
+    "inherited_diagnostics": [
+      "Country-records and enforcement validators retain the same public-row/current-map mismatch seen on live baseline.",
+      "Country/storage tests retain one inherited error in test_lossless_all_domains caused by the same public-map mismatch; 12 tests run.",
+      "Link-language validator retains four live-baseline overlay diagnostics: hamburg.de, lenovo.com/de, lotto-bayern.de and motorola.com/de.",
+      "Verification-date check passes with 14 markers."
+    ],
+    "github_ci": {
+      "head_sha": "b53d9447de44742edb621e97353d40f6a3629941",
+      "run_id": 46643129418,
+      "url": "https://github.com/Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring/actions/runs/46643129418",
+      "status": "completed",
+      "conclusion": "success",
+      "independently_read": true,
+      "passed_steps": [
+        "Lint Markdown",
+        "Check local links and anchors",
+        "Validate rendered HTML tables",
+        "Check verification dates"
+      ],
+      "limits": "This Content checks run does not establish legal accuracy, live-source reachability, successful human review or successful global country/enforcement/link-language validators."
+    }
+  },
+  "limits": [
+    "No fresh sources, legal research, attachment reread, independent sender authentication or live-link checks performed.",
+    "Inherited public assertions outside the specified additions, including unchanged Finland statistics and Sweden legacy text, were preserved rather than reverified.",
+    "Research-only assertions were checked for faithful transfer and explicit limits, not independently established.",
+    "No browser or Polypane rendering performed. The declared maintainer GitHub rendered-view check remains outstanding.",
+    "No repository mutations, GitHub comments, approvals, merge, auto-merge, messages to authorities or form submissions performed by this reviewer; only this temporary report was written.",
+    "This report binds only the named live head/base and exact content. Evidence or wording changes require affected re-review; a report/intake-pointer-only follow-up requires version confirmation but not new language review."
+  ],
+  "author_followup": {
+    "recorded_on": "2026-12-01",
+    "scope": "Report and transfer-intake metadata only; public page, evidence, historical reports and routing unchanged.",
+    "resolution": {
+      "finding": "LIVE93-01",
+      "status": "completed in this follow-up",
+      "actions": [
+        "Transfer intake binds live PR93, this review report and reviewed content head.",
+        "Actual successful Content checks run is recorded against b53d9447de44742edb621e97353d40f6a3629941.",
+        "PR description updated to completed review with linked report covering source languages, isolation and inherited validation limits."
+      ]
+    },
+    "remaining_before_merge": "LIVE93-02: maintainer checks the final GitHub-rendered Finland, Sweden and Lithuania rows."
+  }
+}
