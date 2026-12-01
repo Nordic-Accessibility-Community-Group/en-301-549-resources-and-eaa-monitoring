@@ -1,0 +1,49 @@
+{
+  "reviewed_on": "2026-12-01",
+  "reviewer": "/root/finland_pr102_review",
+  "isolation": "Separate no-history PR reviewer; distinct from source-fidelity and B2 reviewers.",
+  "repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+  "pr": 102,
+  "base_sha": "74c4c3df730558ac462259929d13b1382b17f9f7",
+  "head_sha": "81fa4bc8d939fc8890aeea131504290d3a78a435",
+  "tree_sha": "0080a17618db5d10d49bbf0925a21edc6feb9aeb",
+  "row_sha256": "91adf159c9c523d905aec9a5145af1676c60e2154e414d031b09f6d08c298502",
+  "scope": "Actual GitHub PR metadata, all seven changed-file patches, source/claim mapping, public wording, domain handoffs, prior-history preservation, language/readability report, validation evidence and PR description.",
+  "verdict": "No public factual blocker found. Administrative findings addressed in follow-up; rendered GitHub preview remains before merge.",
+  "findings": [
+    {
+      "id": "FI102-R1",
+      "disposition": "Resolved: already-reviewed original Finnish excerpts added to fidelity report."
+    },
+    {
+      "id": "FI102-R2",
+      "disposition": "Resolved: canonical delivery and generated routing reference PR102."
+    },
+    {
+      "id": "FI102-R3",
+      "disposition": "Before merge",
+      "owner": "Maintainer",
+      "action": "Inspect final Finland row in GitHub rendered view.",
+      "resolved_when": "Paragraphs and source links render correctly without literal HTML/code; record result."
+    }
+  ],
+  "validation": [
+    "Reviewer independently confirmed Finland country/monitoring schemas, fingerprints, exact public text, row hash, preservation and routing projection.",
+    "28 enforcement tests pass; date checks pass; git diff --check passes.",
+    "Six baseline/changed logs identical modulo timing; country tests retain two baseline failures; repository-wide record, row-map and link-language failures unchanged.",
+    "Workflow-runs and combined-status lists empty; no CI success claimed."
+  ],
+  "preservation": [
+    "Previous evidence objects, enforcement claims and sanctions domain preserved.",
+    "Inherited Finland row preserved except four new paragraphs and editorial update date.",
+    "Frozen baseline and schema exceptions unchanged.",
+    "Sweden PR101 reference restoration comes from existing canonical record."
+  ],
+  "limits": [
+    "No new legal research, browser inspection or independent correspondence authentication.",
+    "Inherited Finland statistics and June newsletter claims not reverified.",
+    "Research-only comparisons reviewed for scope, not independently established.",
+    "No human approval, merge or auto-merge."
+  ],
+  "followup_note": "Only review records and PR references change after reviewed head. Public row SHA remains unchanged."
+}

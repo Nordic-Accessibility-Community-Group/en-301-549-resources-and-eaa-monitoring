@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-01",
+  "country": "Sweden",
+  "cases": [
+    {
+      "name": "Ellos",
+      "case": "25-18377",
+      "date": "2026-11-24",
+      "date_label": "24 November 2026",
+      "due": "2027-05-24",
+      "due_label": "24 May 2027"
+    },
+    {
+      "name": "H&M",
+      "case": "25-20431",
+      "date": "2026-11-18",
+      "date_label": "18 November 2026",
+      "due": "2027-05-30",
+      "due_label": "30 May 2027"
+    },
+    {
+      "name": "Kappahl",
+      "case": "25-18360",
+      "date": "2026-11-11",
+      "date_label": "11 November 2026",
+      "due": "2027-05-11",
+      "due_label": "11 May 2027"
+    },
+    {
+      "name": "NetOnNet",
+      "case": "25-20478",
+      "date": "2026-11-06",
+      "date_label": "6 November 2026",
+      "due": "2027-05-06",
+      "due_label": "6 May 2027"
+    },
+    {
+      "name": "Coop",
+      "case": "25-20352",
+      "date": "2026-11-05",
+      "date_label": "5 November 2026",
+      "due": "2027-05-05",
+      "due_label": "5 May 2027"
+    },
+    {
+      "name": "XXL",
+      "case": "26-1559",
+      "date": "2026-11-05",
+      "date_label": "5 November 2026",
+      "due": "2027-05-05",
+      "due_label": "5 May 2027"
+    },
+    {
+      "name": "Kronans Apotek",
+      "case": "25-20463",
+      "date": "2026-11-04",
+      "date_label": "4 November 2026",
+      "due": "2027-05-04",
+      "due_label": "4 May 2027"
+    },
+    {
+      "name": "Biltema",
+      "case": "25-18358",
+      "date": "2026-09-11",
+      "date_label": "11 September 2026",
+      "due": "2027-03-31",
+      "due_label": "31 March 2027"
+    },
+    {
+      "name": "Åhléns",
+      "case": "25-18398",
+      "date": "2026-09-11",
+      "date_label": "11 September 2026",
+      "due": "2027-02-01",
+      "due_label": "1 February 2027"
+    },
+    {
+      "name": "MQ",
+      "case": "25-18422",
+      "date": "2026-09-08",
+      "date_label": "8 September 2026",
+      "due": "2027-01-31",
+      "due_label": "31 January 2027"
+    },
+    {
+      "name": "Apotea",
+      "case": "25-18359",
+      "date": "2026-06-26",
+      "date_label": "26 June 2026",
+      "due": "2026-12-18",
+      "due_label": "18 December 2026"
+    }
+  ],
+  "product_cases": [
+    {
+      "case": "25-18817",
+      "date": "2026-11-13",
+      "summary": "PTS asked Samsung Electronics Nordic to remedy web/PDF product-information shortcomings for Galaxy A17 5G and report by 13 February 2027. PTS had not checked the other fixes Samsung reported."
+    },
+    {
+      "case": "25-18818",
+      "date": "2026-11-13",
+      "summary": "PTS asked Samsung Electronics Nordic to remedy web/PDF product-information shortcomings for Galaxy Z Fold 7 and report by 13 February 2027. PTS had not checked the other fixes Samsung reported."
+    },
+    {
+      "case": "25-18819",
+      "date": "2026-11-13",
+      "summary": "PTS asked Samsung Electronics Nordic to remedy web/PDF product-information shortcomings for Galaxy Tab S10 Lite 5G and report by 13 February 2027. PTS had not checked the other fixes Samsung reported."
+    },
+    {
+      "case": "25-18807",
+      "date": "2026-10-22",
+      "summary": "Products: In its decision of 22 October 2026 concerning the Google Pixel 10, PTS asked Google Commerce to fix four remaining problems with the font, contrast and adjustable text spacing in product information. The deadline to fix the problems and report the measures taken is 22 January 2027. PTS had rechecked the earlier findings on 30 September and found that the other problems had been fixed."
+    }
+  ],
+  "statistics_source_date": "2026-11-24",
+  "closure_source_date": "2026-11-27",
+  "reviewed_decisions": 15,
+  "limits": "Read 15 supplied decisions, PTS statistics of 24 November and closure reply of 27 November. No nationwide completeness claim. Earlier correspondence/source discovery was interleaved with Finland; exact start time not captured, so no exact elapsed-budget compliance claimed. Source retrieval ended by 10:59 UTC and supplied-source wording verification completed by 11:06 UTC; subsequent work is presentation/validation only.",
+  "cross_page_dispositions": [
+    {
+      "page": "EAA enforcement tracking.md",
+      "domain": "enforcement",
+      "record": ".github/agents/research/countries/sweden.json",
+      "disposition": "proposed",
+      "reason": "15 decisions, dated statistics and administrative-closure explanation.",
+      "next_action": "Review draft and preserve case/aggregate distinctions.",
+      "pr": 103
+    },
+    {
+      "page": "EAA authorities and reporting by country.md",
+      "domain": "monitoring",
+      "record": ".github/agents/research/countries/sweden.json",
+      "disposition": "research_only",
+      "reason": "Case-specific information-placement and follow-up process handoff; reporting routes unchanged.",
+      "next_action": "Review draft and preserve case/aggregate distinctions.",
+      "pr": 103
+    },
+    {
+      "page": "EAA sanctions.md",
+      "domain": "sanctions",
+      "record": ".github/agents/research/countries/sweden.json",
+      "disposition": "not_applicable",
+      "reason": "Requests to remedy do not establish an imposed penalty or changed statutory maxima.",
+      "next_action": "Review draft and preserve case/aggregate distinctions.",
+      "pr": 103
+    },
+    {
+      "page": "EN 301 549 adoption.md",
+      "domain": "adoption",
+      "record": ".github/agents/research/countries/sweden.json",
+      "disposition": "research_only",
+      "reason": "Case-specific WCAG interpretation references; no EAA OJ status conclusion.",
+      "next_action": "Review draft and preserve case/aggregate distinctions.",
+      "pr": 103
+    }
+  ],
+  "notes": [
+    "2026-12-01: replaces only the public September statistics block, preserving historical claims and all other inherited Sweden content. November email count is service supervision, not all e-commerce.",
+    "The overview attachment’s service rows do not reconcile to the email totals in the earlier document review; use the explicit authority email totals, not a reconstruction. No new CSV/overview count asserted.",
+    "Samsung reported other fixes that PTS had not checked; Google’s other findings were explicitly rechecked. Do not equate these outcomes.",
+    "Apohem/Adlibris/Doro/OnePlus notices to comment remain distinct from the 15 reviewed uppmaning decisions. Exemption submissions are not approvals."
+  ]
+}
