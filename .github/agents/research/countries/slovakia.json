@@ -211,6 +211,61 @@
       "source_type": "monitoring_body",
       "section": "Formulár na podávanie podnetov týkajúcich sa multimodálneho prístupu",
       "evidence": "Official replacement page gives multimodal-access complaint instructions for subtitles, Slovak sign language and audio description; refers to Media Services Act section150. Page reachable. End-to-end form operation not tested."
+    },
+    "source-69671aa2bed94209f43486ff": {
+      "url": "https://www.soi.sk/nahlasit-podnet",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Rendered public inspection-tip form",
+      "evidence": "Chrome displayed name, trader, goods/services, event description, evidence and send controls without a visible failure. Reader-extracted error strings do not establish failure. General public inspection tips, not a complaint under Act 9/2010 or expressly an EAA company/exemption channel. No submission.",
+      "method": "reader plus local Chrome",
+      "origin_freshness": "Live rendered form read on 2026-12-06.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-1c0e2f2009676db14859a616": {
+      "url": "https://www.teleoff.gov.sk/kontakt/vseobecne-kontakty/egovernment/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Electronic correspondence entry",
+      "evidence": "Reader now retrieves the page previously recorded as a certificate-chain failure. E0005755127 is the office electronic box; e-podatelna@teleoff.gov.sk accepts ordinary correspondence without electronic signature, subject to 2 MB. EAA company/exemption purpose is not expressly established; no browser TLS or submission test claimed.",
+      "method": "official-page reader",
+      "origin_freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-bbc20a4ce1f2cc90e9033af7": {
+      "url": "https://www.teleoff.gov.sk/urad/aktuality/tlacove-spravy/od-1-1-2026-plati-nova-vyhlaska-uradu-telekomunikacne-sluzby-musia-byt-plne-pristupne-aj-osoby-so-zdravotnym-postihnutim.html",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "5 December 2025 announcement of decree 345/2025",
+      "evidence": "Regulator describes decree 345/2025, effective 1 January 2026, addressing accessibility of telecom services and disproportionate-burden criteria. Historical enacted-measure guidance, not a new December 2026 measure or imposed sanction. Full decree text checked separately if available.",
+      "method": "official-page reader",
+      "origin_freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-cbae1bdb09bd6ef52e1a680f": {
+      "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/345/20260101",
+      "accessed_on": "2026-12-06",
+      "source_type": "primary_law",
+      "section": "Historical version §§1–5 and history selector",
+      "evidence": "Initial version applies 1 January–31 March 2026. Section 5 delays §3(a) real-time text until 1 April 2026; other provisions commence 1 January. Historical link from regulator is not the current version.",
+      "method": "reader shell recovered in local Chrome",
+      "origin_freshness": "Live Chrome read on 2026-12-06; historical version explicitly identified.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-22da001954583849483271af": {
+      "url": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/345/20260401.html",
+      "accessed_on": "2026-12-06",
+      "source_type": "primary_law",
+      "section": "Current version §§1–5",
+      "evidence": "Version effective from 1 April 2026: §2 service information/web/mobile/support requirements; §3(a) real-time text alongside voice and §3(b) total conversation when video is available; §4 disproportionate-burden assessment criteria. Section 5 distinguishes 1 January general commencement and 1 April §3(a). No dedicated company filing channel or enforcement outcome.",
+      "method": "local Chrome, followed official version-history link",
+      "origin_freshness": "Live Chrome read on 2026-12-06; current version shown from 1 April 2026.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
     }
   },
   "domains": {
@@ -503,7 +558,9 @@
         "Follow-up: Official telecom pages indexed e-podatelna@teleoff.gov.sk for general inspection requests and correspondence, but direct page access still yielded certificate-chain 502; maintainer may verify page/link availability and ask whether the inbox accepts EAA-specific company non-compliance and exemption filings.",
         "Follow-up: SOI general public-inspection-tip form has visible goods/service fields and is included as such; EAA-specific purpose and successful submission remain unverified.",
         "Follow-up: Identify the competent authority and usable route for 112 answering/handling accessibility; do not extend telecom remit automatically.",
-        "Follow-up: Confirm the Council's multimodal-access form covers accessibility of access-to-AVMS services beyond broadcast subtitles/signing/audio-description; current publication stays within the displayed form purpose."
+        "Follow-up: Confirm the Council's multimodal-access form covers accessibility of access-to-AVMS services beyond broadcast subtitles/signing/audio-description; current publication stays within the displayed form purpose.",
+        "6 December 2026 bounded discovery disposition (watcher-thursday-discovery-20261206-slovakia): SOI form renders without visible failure in Chrome; earlier reader error strings do not establish outage. Public-tip purpose remains distinct from company non-compliance/exemptions. Telecom e-government page now readable; general electronic correspondence is not an expressly verified EAA filing channel. Decree 345/2025 checked in current 1 April 2026 version: general commencement 1 January, real-time text in section 3(a) from 1 April. No new enforcement outcome found in bounded official searches. Existing correspondence unchanged.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-slovakia): Research only: recovered SOI and telecom pages corroborate already published general routes. Decree dates and requirements do not introduce a verified company filing channel. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -556,7 +613,8 @@
       "verified_on": null,
       "knowledge_notes": [
         "No public country row is required for research coverage. The bounded search below does not establish absence of enforcement.",
-        "All Monitoring agencies research, 25 September 2026: Read SOI competence page. Search surfaced 2024 annual report with preparation for 2025 law, not confirmed post-application EAA case. No reportable measure in checked material; media/telecom registers not exhausted."
+        "All Monitoring agencies research, 25 September 2026: Read SOI competence page. Search surfaced 2024 annual report with preparation for 2025 law, not confirmed post-application EAA case. No reportable measure in checked material; media/telecom registers not exhausted.",
+        "SOI form renders without visible failure in Chrome; earlier reader error strings do not establish outage. Public-tip purpose remains distinct from company non-compliance/exemptions. Telecom e-government page now readable; general electronic correspondence is not an expressly verified EAA filing channel. Decree 345/2025 checked in current 1 April 2026 version: general commencement 1 January, real-time text in section 3(a) from 1 April. No new enforcement outcome found in bounded official searches. Existing correspondence unchanged."
       ],
       "public_entry_ids": [],
       "attempts": [
@@ -733,6 +791,94 @@
           "reason": "Link repair does not establish new sanctions or enforcement facts.",
           "next_action": "None.",
           "pr": null
+        }
+      ]
+    },
+    {
+      "id": "watcher-thursday-discovery-20261206-slovakia",
+      "country": "Slovakia",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-69671aa2bed94209f43486ff",
+        "source-1c0e2f2009676db14859a616",
+        "source-bbc20a4ce1f2cc90e9033af7",
+        "source-cbae1bdb09bd6ef52e1a680f",
+        "source-22da001954583849483271af"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/slovakia.json",
+          "disposition": "research_only",
+          "reason": "SOI form renders without visible failure in Chrome; earlier reader error strings do not establish outage. Public-tip purpose remains distinct from company non-compliance/exemptions. Telecom e-government page now readable; general electronic correspondence is not an expressly verified EAA filing channel. Decree 345/2025 checked in current 1 April 2026 version: general commencement 1 January, real-time text in section 3(a) from 1 April. No new enforcement outcome found in bounded official searches. Existing correspondence unchanged.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/slovakia.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/slovakia.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/slovakia.json",
+          "disposition": "not_applicable",
+          "reason": "No independently verified new EN edition/adoption finding.",
+          "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-slovakia",
+      "country": "Slovakia",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/slovakia.json",
+          "disposition": "research_only",
+          "reason": "Research only: recovered SOI and telecom pages corroborate already published general routes. Decree dates and requirements do not introduce a verified company filing channel.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/slovakia.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/slovakia.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/slovakia.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }

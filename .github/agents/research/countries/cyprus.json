@@ -93,6 +93,31 @@
         "reviewed_on": "2026-10-30",
         "scope_limit": "Documentary review of the supplied English email, not independent sender authentication. General EAA issue reporting is confirmed; purpose-specific statutory non-compliance and exemption filing procedures, sector routing, deadlines and required contents are not established by this correspondence. Training is outreach, not evidence of inspections, proceedings or sanctions."
       }
+    },
+    "source-e2740c278998b574a3ba8cb4": {
+      "url": "https://e-consultation.gov.cy/diavouleuseis/νομοσχεδιο-με-τιτλο-νομοσ-που-τροποπο-4/",
+      "accessed_on": "2026-12-06",
+      "source_type": "government",
+      "source_date": "2026-09-18",
+      "section": "Ministry introduction and consultation dates",
+      "evidence": "Deputy Ministry of Social Welfare published consultation on a bill amending the 2024 Accessibility of Products and Services Law; consultation21September–12October2026. Introduction explains explicit transposition of an Article29 provision after a Commission request. Contents identify amendment of Article43.",
+      "review_limit": "Local Chrome and web reader confirm correct URL. Prior URL ending τροπο-4 is404; correct ending is τροποπο-4. Proposal only; enactment unverified. Public comment is not government text."
+    },
+    "source-ab408d416bc12c6c84c55908": {
+      "url": "https://web.archive.org/web/20260209150409/https://cylaw.org/nomoi/enop/non-ind/2024_1_57/full.html",
+      "accessed_on": "2026-12-06",
+      "source_type": "legislation",
+      "section": "Archived full law57(I)/2024",
+      "evidence": "Local Chrome rendered the archived Greek law including preamble, definitions and articles24,27,36. Archive timestamp9February2026 15:04:09UTC.",
+      "review_limit": "Archive access only. Live CyLaw remains Cloudflare-blocked; no inference about later amendments or current consolidated law."
+    },
+    "source-f4d946d81f8b978fcc10dcd0": {
+      "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/A065FFBD199C086DC2258B11001F637F/%24file/4996%202%205%202024%20PARARTHMA%201o%20MEROS%20I.pdf",
+      "accessed_on": "2026-12-06",
+      "source_type": "legislation",
+      "section": "Law57(I)/2024, Article15; official Gazette2May2024",
+      "evidence": "Official Gazette copy of the original2024 law was readable. Article15 distinguishes assessment/documentation duties and notification to the competent authority for claimed exceptions, subject to microenterprise qualifications.",
+      "review_limit": "Original enactment, not a current consolidation or evidence the2026 consultation was enacted. No particular mailbox or accepted filing language follows from this provision."
     }
   },
   "domains": {
@@ -289,7 +314,9 @@
         "Update 2026-10-30: the historical awaiting-reply and no-route notes above are superseded in part by the supplied May and October replies. The general email route and English acceptance are now documented; purpose-specific formal complaint, non-compliance and exemption procedures remain unconfirmed.",
         "Follow-up: confirm whether the general mailbox accepts statutory non-compliance and exemption notifications, and any required contents, sector routing or exceptions to email acceptance.",
         "Publication review: isolated source-fidelity review was not performed in this session; local public wording is prepared for review, not published. See the intake for exact wording and review limitations.",
-        "Publication preparation 2026-10-30: dated authority reply additions reviewed for source fidelity; historical questions above are retained. See enforcement/reviews/authority-replies-2026-10-30.json for exact public wording and limits."
+        "Publication preparation 2026-10-30: dated authority reply additions reviewed for source fidelity; historical questions above are retained. See enforcement/reviews/authority-replies-2026-10-30.json for exact public wording and limits.",
+        "Monday closeout 2026-12-06: completed deferred source review; evidence source-e2740c278998b574a3ba8cb4, source-ab408d416bc12c6c84c55908, source-f4d946d81f8b978fcc10dcd0. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-cyprus): Research only: retain consultation as a proposal and original law/archive alternatives as historical text. The live Cyprus law access block remains documented; no enacted amendment or new route is inferred. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -330,7 +357,8 @@
       "knowledge_notes": [
         "No public country row is required for research coverage. The bounded search below does not establish absence of enforcement.",
         "All Monitoring agencies research, 25 September 2026: Read Law 57(I)/2024 context through CyLaw. Powers and cost recovery do not establish actual inspections. No reportable activity identified in this limited search; no comprehensive regulator-register check.",
-        "Correspondence intake 2026-10-30: source-facf110034d8db72c44214ae (.github/agents/research/intakes/cyprus-official-reply-2026-10-16.json) records completed training and information briefings reported on 16 October 2026 for the EAA products field. Preserve as implementation/outreach research only. It does not establish inspections, investigations, warnings, sanctions, event dates/counts or absence of enforcement. Earlier bounded public-source search dates and conclusions remain historical."
+        "Correspondence intake 2026-10-30: source-facf110034d8db72c44214ae (.github/agents/research/intakes/cyprus-official-reply-2026-10-16.json) records completed training and information briefings reported on 16 October 2026 for the EAA products field. Preserve as implementation/outreach research only. It does not establish inspections, investigations, warnings, sanctions, event dates/counts or absence of enforcement. Earlier bounded public-source search dates and conclusions remain historical.",
+        "Monday closeout 2026-12-06: completed deferred source review; evidence source-e2740c278998b574a3ba8cb4, source-ab408d416bc12c6c84c55908, source-f4d946d81f8b978fcc10dcd0. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status. Guidance/coordination/proposals do not establish an actual infringement or penalty."
       ],
       "public_entry_ids": [],
       "attempts": [
@@ -399,6 +427,87 @@
           "reason": "No national standard adoption, edition or reference supplied.",
           "next_action": "No adoption domain or public change; historical routing key retained.",
           "pr": 93
+        }
+      ]
+    },
+    {
+      "id": "watcher-monday-closeout-20261206-cyprus",
+      "country": "Cyprus",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-e2740c278998b574a3ba8cb4",
+        "source-ab408d416bc12c6c84c55908",
+        "source-f4d946d81f8b978fcc10dcd0"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/cyprus.json",
+          "disposition": "research_only",
+          "reason": "Source review retained; no public claim promoted.",
+          "next_action": "Compare with existing public wording before any separately reviewed publication; preserve source limits.",
+          "pr": null
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/cyprus.json",
+          "disposition": "research_only",
+          "reason": "Source review retained; no public claim promoted.",
+          "next_action": "Compare with existing public wording before any separately reviewed publication; preserve source limits.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/cyprus.json",
+          "disposition": "research_only",
+          "reason": "Source review retained; no public claim promoted.",
+          "next_action": "Compare with existing public wording before any separately reviewed publication; preserve source limits.",
+          "pr": null
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No new statutory sanction maximum or national EN adoption evidence in this closeout.",
+          "next_action": "None for this event.",
+          "pr": null
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-cyprus",
+      "country": "Cyprus",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/cyprus.json",
+          "disposition": "research_only",
+          "reason": "Research only: retain consultation as a proposal and original law/archive alternatives as historical text. The live Cyprus law access block remains documented; no enacted amendment or new route is inferred.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/cyprus.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/cyprus.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }

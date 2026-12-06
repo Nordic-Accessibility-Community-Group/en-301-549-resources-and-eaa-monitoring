@@ -185,6 +185,24 @@
         "reviewed_on": "2026-10-06",
         "scope_limit": "Consumer banking and e-commerce remit. Historical activity only where stated; no dedicated webpage, recording format, sanctions, outcomes or present-day activity inferred."
       }
+    },
+    "source-6c2a16afdc72cde9eb99072c": {
+      "url": "https://economie.fgov.be/sites/default/files/Files/Entreprises/Guidelines-accessibilite-services-bancaires.pdf",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "source_date": "2026-10-07",
+      "section": "Sections 4.1–4.2 (pp.18–19), 5.4–5.5 (p.20), 7.3–7.4 (pp.23–25)",
+      "document_sha256": "9a03b7ab434f111738d2905ed841b669ee3a39576d94537fefa50e8b1e0f97f2",
+      "evidence": "Banking guidance requires public information in general terms or a similar document, in written and oral forms. Section 4.2 links the company notification form for exceptions and non-compliance and expressly says successful registration is not approval. Section 7.3 identifies ConsumerConnect and postal complaints to Economic Inspection. These are instructions, not observed intake success or enforcement cases.",
+      "review_limit": "Downloaded official PDF and extracted complete relevant pages; page18 visually verified. No dedicated standalone webpage obligation or oral delivery mechanism inferred. Existing correspondence unchanged; no public wording proposed in this pass."
+    },
+    "source-651a4f40253e7833e6f1b205": {
+      "url": "https://accessibility-exceptions.economie.fgov.be/fr/index",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "section": "Public landing page",
+      "evidence": "Local Chrome shows CSAM authentication using eID/Itsme and the required FPS ECONOMY Accessibility Exceptions organisation role. The landing page is accessible; authenticated fields and submission were not inspected.",
+      "review_limit": "Accepted login limitation. No login, account/role changes or submission. Replaces the stale header/footer-only access description, not the historical attempt."
     }
   },
   "domains": {
@@ -590,7 +608,9 @@
         "Follow-up: Check live form operation/login and reporting deadline; correspondence settles purpose and English email, not technical availability or an unstated deadline. Public-statement question remains unanswered.",
         "2026-10-06 source comparison: Reconcile the consolidated decree and any subsequent delegation/amendment before changing the verified product authority entry.",
         "2026-10-06 update: September 28 and October 6 replies resolve mandatory public availability in terms/equivalent; earlier unanswered-question notes are historical. Dedicated webpage and exact oral delivery method remain unestablished. Product-authority conflict remains unrelated and unresolved.",
-        "Publication preparation 2026-10-30: dated authority reply additions reviewed for source fidelity; historical questions above are retained. See enforcement/reviews/authority-replies-2026-10-30.json for exact public wording and limits."
+        "Publication preparation 2026-10-30: dated authority reply additions reviewed for source fidelity; historical questions above are retained. See enforcement/reviews/authority-replies-2026-10-30.json for exact public wording and limits.",
+        "Monday closeout 2026-12-06: completed deferred source review; evidence source-6c2a16afdc72cde9eb99072c, source-651a4f40253e7833e6f1b205. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-belgium): Research only: public information duties and reporting routes are already present. CSAM/organisation-role login remains an authenticated-intake limitation, not an instruction to the maintainer to log in. Notification is not approval. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -646,7 +666,8 @@
         "All Monitoring agencies research, 25 September 2026: Read 2 July 2025 FOD announcement. Its general statement that Economic Inspection checks e-commerce and banking does not identify a completed or specifically announced inspection campaign. No public entry added from powers/guidance alone.",
         "Cross-page intake 2026-09-25: The monitoring record contains Inter's contextual observations on early enforcement and unavailable statistics. This is not competent monitoring-body verification; retain as a secondary lead, not a finding that enforcement exists or does not exist. Canonical source/provenance: ../../research/belgium.json. This repository-only handoff is not a new country source-verification pass.",
         "2026-10-06 intake: direct Economic Inspection correspondence replaces reliance on the Inter lead for the narrow historical finding below. Previously recorded unknowns remain historical; no counts, issued warnings, fines or outcomes established. Source date differs from observation date.",
-        "On 5 January 2026 Economic Inspection said it could not provide further details about the number of ongoing investigations or complaints received. This is not evidence of zero cases. Source source-371984850c405a313e6925c6."
+        "On 5 January 2026 Economic Inspection said it could not provide further details about the number of ongoing investigations or complaints received. This is not evidence of zero cases. Source source-371984850c405a313e6925c6.",
+        "Monday closeout 2026-12-06: completed deferred source review; evidence source-6c2a16afdc72cde9eb99072c, source-651a4f40253e7833e6f1b205. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status. Guidance/coordination/proposals do not establish an actual infringement or penalty."
       ],
       "public_entry_ids": [
         "belgium-official-reply-20261030"
@@ -959,6 +980,94 @@
           "reason": "Testing overlap does not establish a national EN edition adoption or requirement.",
           "next_action": "Retain current public entry; preserve January reply as research context.",
           "pr": 93
+        }
+      ]
+    },
+    {
+      "id": "watcher-monday-closeout-20261206-belgium",
+      "country": "Belgium",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-6c2a16afdc72cde9eb99072c",
+        "source-651a4f40253e7833e6f1b205"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "research_only",
+          "reason": "Source review retained; no public claim promoted.",
+          "next_action": "Compare with existing public wording before any separately reviewed publication; preserve source limits.",
+          "pr": null
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "research_only",
+          "reason": "Source review retained; no public claim promoted.",
+          "next_action": "Compare with existing public wording before any separately reviewed publication; preserve source limits.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "not_applicable",
+          "reason": "No new statutory sanction maximum or national EN adoption evidence in this closeout.",
+          "next_action": "None for this event.",
+          "pr": null
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "not_applicable",
+          "reason": "No new statutory sanction maximum or national EN adoption evidence in this closeout.",
+          "next_action": "None for this event.",
+          "pr": null
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-belgium",
+      "country": "Belgium",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "research_only",
+          "reason": "Research only: public information duties and reporting routes are already present. CSAM/organisation-role login remains an authenticated-intake limitation, not an instruction to the maintainer to log in. Notification is not approval.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
