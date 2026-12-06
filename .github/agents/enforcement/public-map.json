@@ -292,6 +292,20 @@
         "pl-pfron-monitoring-20261026"
       ],
       "snapshot_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/blob/062378f70c03fc5d8ff7934a34b9b519684e65ba/EAA%20enforcement%20tracking.md"
+    },
+    {
+      "id": "latvia-ptac-monitoring-2025-2026",
+      "countries": [
+        "Latvia"
+      ],
+      "section": "Table of legal enforcement status in the EU",
+      "row_sha256": "2140b752c84bba5884727b4a2a0886f3d0fabee61143167fc43fc365d9e4fa2c",
+      "state": "reviewed",
+      "claim_ids": [
+        "latvia-ptac-2025-accessibility-checks",
+        "latvia-ptac-2026-accessibility-priorities"
+      ],
+      "snapshot_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/pull/112/files"
     }
   ]
 }
