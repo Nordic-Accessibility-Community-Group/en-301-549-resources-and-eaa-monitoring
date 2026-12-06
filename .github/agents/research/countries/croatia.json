@@ -180,6 +180,34 @@
       "accessed_on": "2026-09-27",
       "access": "reachable",
       "method": "web reader"
+    },
+    "source-f6859befe235aa62540ec7b7": {
+      "issuer": "Hrvatska regulatorna agencija za mrežne djelatnosti (HAKOM)",
+      "url": "https://www.hakom.hr/hr/pristupacnost-i-nadzor-trzista-u-podrucju-djelokruga-hakom-a/12769",
+      "source_type": "official_regulator",
+      "language": "hr",
+      "passage": "Sections 2–3 describe EAA supervision over radio-equipment products, electronic communications excluding M2M, rail passenger services and e-books, and the contents of an accessibility complaint. Section 4 concerns requests for accessible information formats, not a confirmed complaint filing channel. Procedures and powers do not establish an actual enforcement case.",
+      "publication_date": null,
+      "accessed_on": "2026-12-06",
+      "access": "reachable",
+      "method": "automated web reader; cache reported yesterday; no origin freshness guarantee"
+    },
+    "source-3ddbf5820701f984653ce14d": {
+      "url": "https://www.hakom.hr/hr/upoznajte-svoja-prava-novi-digitalni-letak-i-tiskana-brosura-hakom-a/12488",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "source_date": "2026-03-10",
+      "section": "Article body and linked 2026 leaflet",
+      "evidence": "HAKOM announces a digital leaflet and printed brochure about electronic-communications consumer rights, including complaints and accessibility. It is March guidance, not a December enforcement development.",
+      "review_limit": "Previously deferred article body now read. No new EAA filing destination or accepted language established."
+    },
+    "source-f0fb6298f77d67a2d3ed4762": {
+      "url": "https://www.hakom.hr/UserDocsImages/2026/zastita_korisnika/HAKOM%20LETAK%20web_2026_v2.pdf?vel=911212",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "section": "PDF page19 (zero-based18), accessibility; publication year2026",
+      "evidence": "Accessibility section describes adapted contracts/bills, trained support, priority fault repair and adapted emergency communication, with qualifications on equipment support. This is general telecom consumer guidance.",
+      "review_limit": "Reader extracted the accessibility page. Do not equate telecom consumer rights with a new EAA-specific complaint route, receiver-side112 oversight or an actual enforcement case."
     }
   },
   "domains": {
@@ -598,7 +626,9 @@
         "Follow-up: Resolve 112 competent oversight body and applicable date from electronic-communications legislation; distinguish network/provider obligations from emergency response.",
         "Follow-up: Resolve HNB/HANFA detailed product/provider allocation under their separate statutory competences; present shared limitation meanwhile.",
         "Run scope: baseline main ef277200cf90a84bb9dccd42036c7e9bac539245 includes merged Belgium PR18 and record. Five pilots and Austria skipped. Only Croatia research/table changed; workflows deferred and events date script untouched. Maximum ten-minute shared research/verification/language budget and two attempts per failing URL.",
-        "Research cutoff: evidence checks and isolated language recheck completed within six minutes of shared ten-minute limit; follow-up searches for unconfirmed routes/statement practice produced no explicit usable confirmation. No full-verification claim. Draft preparation and local checks continue without new research."
+        "Research cutoff: evidence checks and isolated language recheck completed within six minutes of shared ten-minute limit; follow-up searches for unconfirmed routes/statement practice produced no explicit usable confirmation. No full-verification claim. Draft preparation and local checks continue without new research.",
+        "Follow-up 2026-12-06: source-f6859befe235aa62540ec7b7 (HAKOM sections 2–4) supplies EAA remit and complaint-procedure guidance absent from this record. Research-only handoff: verify exact filing destination, sector limitations, accepted languages and prerequisites before any public reporting-row update. The accessible-format request in section 4 is not established as an EAA complaint address. Preserve existing No and Unknown answers; no actual enforcement case or imposed fine established. Publication date not supplied; reader cache yesterday is not publication date. Independent source-fidelity review not performed because no public wording is changed.",
+        "Monday closeout 2026-12-06: completed deferred source review; evidence source-3ddbf5820701f984653ce14d, source-f0fb6298f77d67a2d3ed4762. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status."
       ]
     },
     "sanctions": {
@@ -632,6 +662,16 @@
       "language_check": "language-check.json",
       "source_refs": [
         "source-3257efdf3933571cc5eda85c"
+      ],
+      "additional_research": [
+        {
+          "checked_on": "2026-12-06",
+          "status": "research_only",
+          "note": "HAKOM procedural/supervision powers are not imposed sanctions or new statutory maxima. Preserve current public row. Exact case evidence remains absent.",
+          "source_refs": [
+            "source-f6859befe235aa62540ec7b7"
+          ]
+        }
       ]
     },
     "enforcement": {
@@ -644,7 +684,9 @@
       "verified_on": "2026-09-25",
       "knowledge_notes": [
         "Remaining-entry audit on 25 September 2026: bounded public-source pass, not exhaustive country research. Missing confirmation does not disprove inherited contributor assertions. No correspondence sent.",
-        "All Monitoring agencies research, 25 September 2026: Read extracted 2026 work programme, especially pp.33–35 on users/accessibility. General accessibility projects, passenger rights and operator checks were not sufficiently tied to EAA duties to add a national EAA row. Existing Commission proceeding remains separate. Full sector/case inventory deferred."
+        "All Monitoring agencies research, 25 September 2026: Read extracted 2026 work programme, especially pp.33–35 on users/accessibility. General accessibility projects, passenger rights and operator checks were not sufficiently tied to EAA duties to add a national EAA row. Existing Commission proceeding remains separate. Full sector/case inventory deferred.",
+        "Follow-up 2026-12-06: source-f6859befe235aa62540ec7b7 (HAKOM sections 2–4) supplies EAA remit and complaint-procedure guidance absent from this record. Research-only handoff: verify exact filing destination, sector limitations, accepted languages and prerequisites before any public reporting-row update. The accessible-format request in section 4 is not established as an EAA complaint address. Preserve existing No and Unknown answers; no actual enforcement case or imposed fine established. Publication date not supplied; reader cache yesterday is not publication date. Independent source-fidelity review not performed because no public wording is changed.",
+        "Monday closeout 2026-12-06: completed deferred source review; evidence source-3ddbf5820701f984653ce14d, source-f0fb6298f77d67a2d3ed4762. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status. Guidance/coordination/proposals do not establish an actual infringement or penalty."
       ],
       "public_entry_ids": [
         "commission-croatia-germany-1"
@@ -812,6 +854,94 @@
           "reason": "Existing domain preserved; this discovery establishes no new public change.",
           "next_action": "Continue scoped evidence and legal research.",
           "pr": 71
+        }
+      ]
+    },
+    {
+      "id": "watcher-20261206-croatia-hakom-12769",
+      "country": "Croatia",
+      "source_refs": [
+        "source-f6859befe235aa62540ec7b7"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "Complaint procedure and sector remit need source-fidelity review and exact filing destination before public wording.",
+          "next_action": "Retain scoped research; verify unresolved route before proposing public change."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "Powers and described procedure only; no dated actual enforcement event established.",
+          "next_action": "No public change supported by this source."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "No new statutory maximum or imposed fine established.",
+          "next_action": "No public change supported by this source."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "not_applicable",
+          "reason": "No national standard adoption or edition evidence.",
+          "next_action": "No public change supported by this source."
+        }
+      ]
+    },
+    {
+      "id": "watcher-monday-closeout-20261206-croatia",
+      "country": "Croatia",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-3ddbf5820701f984653ce14d",
+        "source-f0fb6298f77d67a2d3ed4762"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "Source review retained; no public claim promoted.",
+          "next_action": "Compare with existing public wording before any separately reviewed publication; preserve source limits.",
+          "pr": 110
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "Source review retained; no public claim promoted.",
+          "next_action": "Compare with existing public wording before any separately reviewed publication; preserve source limits.",
+          "pr": 110
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "not_applicable",
+          "reason": "No new statutory sanction maximum or national EN adoption evidence in this closeout.",
+          "next_action": "None for this event.",
+          "pr": 110
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "not_applicable",
+          "reason": "No new statutory sanction maximum or national EN adoption evidence in this closeout.",
+          "next_action": "None for this event.",
+          "pr": 110
         }
       ]
     }
