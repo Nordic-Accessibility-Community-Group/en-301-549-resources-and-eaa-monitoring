@@ -5328,6 +5328,139 @@
       ]
     },
     {
+      "id": "watcher-thursday-discovery-20261206-spain",
+      "country": "Spain",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-063b1442b106ae0db9c3b17d",
+        "source-5987ad27452e23420f1996a7",
+        "source-26824ae5954eb1e330f72183",
+        "source-9b55ae85a8ce0e52a950cb22"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "research_only",
+          "reason": "Completed queued interim procedure and actual one-page PDF checks. Current UTAC pages point to general disability complaint instructions while a dedicated procedure is forthcoming. Signed filing under Law 39/2015 Article 16.4 and State/single-community territorial limits are explicit. General mailbox for questions/suggestions is not relabelled as company/exemption intake. Complete regional roster, dedicated company/exemption routes and 112 destination not established by bounded searches. September correspondence and January follow-up unchanged.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "not_applicable",
+          "reason": "No independently verified new EN edition/adoption finding.",
+          "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-spain",
+      "country": "Spain",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [
+        "source-9621e9ac7932c3fa2fac0884"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "proposed",
+          "reason": "Add the current interim public complaint instructions and signed form, with territorial competence qualification. Preserve all correspondence-derived mailbox and language information unchanged; do not relabel the mailbox as statutory exemption intake.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "spain-eaa-complaint-connection-recheck-20261206",
+      "country": "Spain",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-dfdfca84d9d42921be9f3039",
+        "source-745616787ecf2220ee54df2c",
+        "source-35a02e0e48954e9d7c16b1c2"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "proposed",
+          "reason": "6 December 2026 requested EAA-connection recheck: confirmed by UTAC’s own explicit EAA complaint remit and direct interim referral, not inferred from generic consumer/disability terminology. General form uses RDL 1/2013 and statutory registration methods; territorial competence limits remain. Existing correspondence and its mailbox/language claims are unchanged. No complaint submitted and no routing outcome tested.",
+          "next_action": "Retain qualified interim wording and link UTAC referral directly."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "not_applicable",
+          "reason": "Complaint intake instructions are not enforcement outcomes.",
+          "next_action": "No public change."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "not_applicable",
+          "reason": "No new statutory sanction claim researched.",
+          "next_action": "No public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/spain.json",
+          "disposition": "not_applicable",
+          "reason": "No standards adoption finding.",
+          "next_action": "No public change."
+        }
+      ]
+    },
+    {
       "id": "seed-discovery-2-2026-09-25",
       "country": "Sweden",
       "recorded_on": "2026-09-25",
