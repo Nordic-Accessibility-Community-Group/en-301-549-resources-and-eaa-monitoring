@@ -350,6 +350,61 @@
       "retrieved_on": null,
       "access_result": "not_attempted",
       "provenance_note": "User-supplied local Chrome verification report dated 2026-11-16 in this conversation: all five PDF pages reportedly read after security checks. This intake agent read the supplied report, not the original PDFs; no PDF bytes, hashes or original Polish excerpts supplied. Retained as attributed research, not independently verified or publication-reviewed here. Official original locator retained in url; source_type classifies the supplied account available here, not the institution hosting the linked original."
+    },
+    "source-905c8b8efb78eec667fd4afa": {
+      "url": "https://uke.gov.pl/dostepnosc-produktow-i-uslug/dochodzenie-roszczen/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Consumer redress and PFRON notification",
+      "evidence": "Describes provider complaint and public PFRON notification, including dostepnosc@pfron.org.pl and ePUAP /PFRON/SkrytkaESP. This is public redress, not a company self-notification or exemption channel.",
+      "method": "official-page reader",
+      "origin_freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-67b46410f4dc08a18ace565d": {
+      "url": "https://rf.gov.pl/dostepnosc/dla-uslugodawcow/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Company non-compliance reporting; assessment duties",
+      "evidence": "Retail-banking providers generate a PDF in the linked survey, sign it and send it by ePUAP, e-delivery or dostepnosc@rf.gov.pl. Preparation DOCX is not the submission. Article 21 assessment/notification is discussed but the form is not expressly designated as an exemption channel.",
+      "method": "official-page reader",
+      "origin_freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-8efec89be49b2e418d235f4d": {
+      "url": "https://rf.gov.pl/dostepnosc/dla-uslugodawcow/ankieta-zgloszenia-do-rf-niedostepnosci-swiadczonych-uslug-bankowosci/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Survey purpose and initial substantive fields",
+      "evidence": "Form expressly concerns a provider's inaccessible retail-banking services, new/corrected reporting, company details, barriers and remedial plans. Fields read without submission; no accepted filing language or successful submission inferred.",
+      "method": "official-page reader",
+      "origin_freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-b84ae2d9e86cf25f9646c4b4": {
+      "url": "https://rf.gov.pl/banki-mierza-sie-z-dostepnoscia-raport-rzecznika-finansowego/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Report announcement dated 29 June 2026",
+      "evidence": "Announcement describes 520 notifications in the first month and 472 banks; self-reported barriers and corrective plans are not adjudicated infringements or penalties. This historical cohort must not replace the separately recorded 853 self-reports.",
+      "method": "official-page reader",
+      "origin_freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-46a6d69f6b660e15519e4281": {
+      "url": "https://rf.gov.pl/en/aktualnosci_lokalne/dostepnosc-uslug-finansowych-pokazujemy-jak-reagowac-na-bariery/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "30 October 2026 workshop announcement",
+      "evidence": "Describes 23 October workshop on complaints/notifications. Public notification to PFRON is referred to RF for retail banking. Outreach and reporting guidance, not an enforcement decision.",
+      "method": "official-page reader",
+      "origin_freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
     }
   },
   "domains": {
@@ -695,7 +750,9 @@
         "Follow-up: Poland / unanswered PFRON questions — user asked PFRON on 2026-09-24 whether a public company-site accessibility statement is required, monitoring has begun, warnings have been issued, company-monitoring information can be requested, WCAG 2.2/dark mode are tested and time constraints apply; no response appears in the supplied thread. Owner: researcher or PFRON; resolved by dated official reply on each point.",
         "Resolution 2026-10-30: the dedicated-page and unanswered-question follow-ups above describe the historical September position. The 26 October reply answers the general separate-statement question, monitoring commencement, conditional dark-mode assessment, information-access limitations and reporting timing. Issued measures and WCAG 2.2 methodology remain unconfirmed. Canonical intake: intakes/poland-official-reply-2026-10-26.json. Sector-specific filing routes and exemption channels remain unresolved.",
         "Publication preparation 2026-10-30: dated authority reply additions reviewed for source fidelity; historical questions above are retained. See enforcement/reviews/authority-replies-2026-10-30.json for exact public wording and limits.",
-        "Research handoff 2026-11-16: .github/agents/research/intakes/poland-sejm-browser-report-2026-11-16.json and enforcement claims pl-sejm-18677-*, pl-sejm-18678-* and pl-sejm-18679-* retain the supplied Chrome report. PFRON referrals and Financial Ombudsman supervised-entity self-reports are distinct audiences/purposes. The 853 count does not establish a new usable filing route, language policy, dedicated statement, unique-entity total or broad remit; no existing Yes/No, correspondence fact, channel or verification date changed. Independently inspect purpose-specific official guidance before any route change."
+        "Research handoff 2026-11-16: .github/agents/research/intakes/poland-sejm-browser-report-2026-11-16.json and enforcement claims pl-sejm-18677-*, pl-sejm-18678-* and pl-sejm-18679-* retain the supplied Chrome report. PFRON referrals and Financial Ombudsman supervised-entity self-reports are distinct audiences/purposes. The 853 count does not establish a new usable filing route, language policy, dedicated statement, unique-entity total or broad remit; no existing Yes/No, correspondence fact, channel or verification date changed. Independently inspect purpose-specific official guidance before any route change.",
+        "6 December 2026 bounded discovery disposition (watcher-thursday-discovery-20261206-poland): Bounded December discovery checked RF company guidance/form and historical report, October outreach, and UKE public redress. RF non-compliance PDF/sign/send instructions are explicit; exemption destination and other sector-specific company routes remain unknown after targeted searches. Existing PFRON correspondence and the separate 853 self-report cohort are unchanged. Public-sector WAD and unrelated results excluded; no new fine or enforcement decision verified.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-poland): Research only: the RF signed-PDF/email route is already published. Retain Company reports wording: the source reports inaccessible services, not necessarily a concluded legal infringement. Exemption intake remains unknown. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -762,7 +819,8 @@
         "Answer 5 says economic operators provide evidence of meeting EAA accessibility requirements. It does not answer whether WCAG 2.2 is used or establish an EN 301 549 edition or legal adoption. Evidence source-863f6105221a133f04424f72.",
         "2026-11-16 supplied local-browser report: three Sejm originals reportedly read, all five pages. New attributed research claims preserve counts, authority-specific historical no-penalty statements, UKE activity, Financial Ombudsman correspondence/remedies and future plans. See .github/agents/research/intakes/poland-sejm-browser-report-2026-11-16.json. Existing PR #93 correspondence claim, verification dates and public mapping are unchanged. New claims are not independently verified in this intake.",
         "Do not sum 139, 45 and 853: categories/time windows differ and PFRON referrals may overlap with sector records. The 853 figure is not consumer complaints, unique entities or confirmed breaches. No nationwide/current absence of penalties established.",
-        "Reply 18678: received by Sejm 10 August 2026; electronic-timestamp header gives no readable calendar signature date in the supplied report. Retain signature date unknown. PLN 11,752,211.66 at 30 June 2026 is an accessibility-fund balance, excluded from EAA sanctions statistics."
+        "Reply 18678: received by Sejm 10 August 2026; electronic-timestamp header gives no readable calendar signature date in the supplied report. Retain signature date unknown. PLN 11,752,211.66 at 30 June 2026 is an accessibility-fund balance, excluded from EAA sanctions statistics.",
+        "Bounded December discovery checked RF company guidance/form and historical report, October outreach, and UKE public redress. RF non-compliance PDF/sign/send instructions are explicit; exemption destination and other sector-specific company routes remain unknown after targeted searches. Existing PFRON correspondence and the separate 853 self-report cohort are unchanged. Public-sector WAD and unrelated results excluded; no new fine or enforcement decision verified."
       ],
       "public_entry_ids": [
         "poland-official-reply-20261030"
@@ -1310,6 +1368,94 @@
         }
       ],
       "pr": 97
+    },
+    {
+      "id": "watcher-thursday-discovery-20261206-poland",
+      "country": "Poland",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-905c8b8efb78eec667fd4afa",
+        "source-67b46410f4dc08a18ace565d",
+        "source-8efec89be49b2e418d235f4d",
+        "source-b84ae2d9e86cf25f9646c4b4",
+        "source-46a6d69f6b660e15519e4281"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "Bounded December discovery checked RF company guidance/form and historical report, October outreach, and UKE public redress. RF non-compliance PDF/sign/send instructions are explicit; exemption destination and other sector-specific company routes remain unknown after targeted searches. Existing PFRON correspondence and the separate 853 self-report cohort are unchanged. Public-sector WAD and unrelated results excluded; no new fine or enforcement decision verified.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "not_applicable",
+          "reason": "No independently verified new EN edition/adoption finding.",
+          "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-poland",
+      "country": "Poland",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "Research only: the RF signed-PDF/email route is already published. Retain Company reports wording: the source reports inaccessible services, not necessarily a concluded legal infringement. Exemption intake remains unknown.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,46 @@
+{
+  "country": "Lithuania",
+  "date": "2026-12-06",
+  "base_main": "887496d296454c0956ab7e9c1d2b33880b7c84ff",
+  "prior_branch_head": "ac64ec2c07c3271bf0b706b0635d1cb7028d3dc4",
+  "scope": "Bounded queued-source presentation, not a complete country audit. Existing correspondence and old evidence preserved.",
+  "disposition": "Replace the blocked implementing-law link with the working official e-TAR consolidated text, keeping its title. Authority allocations already match the page. RRT deadlines and current-law corroboration remain research evidence; no unverified filing mailbox or change to VVTAT correspondence.",
+  "public_changes": [
+    {
+      "before": "href=\"https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/41fe50327d1e11edbdcebd68a7a0df7e\"",
+      "after": "href=\"https://www.e-tar.lt/portal/lt/legalAct/8869165081dc11ed8df094f359a60216/asr\""
+    }
+  ],
+  "exact_public_wording": [
+    "href=\"https://www.e-tar.lt/portal/lt/legalAct/8869165081dc11ed8df094f359a60216/asr\""
+  ],
+  "public_row_sha256": "d8cc61e4f3b1b85b2a5f13004de4806cf434c2783da21773481ed6b7f390c4c4",
+  "claim_ids": [
+    "monitoring-baf36476b5318c5486466eb1"
+  ],
+  "source_refs": [
+    "source-22ec6e2c8c6ea42e4b921301"
+  ],
+  "source_fidelity": {
+    "reviewer": null,
+    "isolation": "not applicable: no new translated/meaning-sensitive public wording",
+    "verdict": "not applicable",
+    "limits": "Source fidelity is not legal approval. CvdM later choices and CnaM email rely on supplied same-day ordinary-browser observations; no form submitted. Full exact review and corrections recorded in the source review appendix.",
+    "review_scope": "Only new wording; surrounding preserved public text was not re-reviewed."
+  },
+  "reviewer_confirmation_needed": "Confirm the existing implementing-law title now links to the official consolidated e-TAR text. No reporting route or authority scope changes.",
+  "validation": {
+    "preservation": "All prior country objects preserved; only additive claims/evidence/disposition plus scoped public change.",
+    "schema": "No new canonical or expanded monitoring errors against the original branch.",
+    "routing": "Generated from canonical deliveries.",
+    "rendered_github_preview": "Checked in ordinary local Chrome on 6 December 2026 at commit f6f7fcb5aa42ba130975550c0d97c778a5b1996e: five table cells, intended text/links rendered, no raw HTML/code blocks in the country row. This is a rendered-content check, not a responsive or visual design audit.",
+    "ci": "Not claimed; inspect actual PR runs when opened.",
+    "link_languages": "No new link-language audit errors. Existing main failures remain: ERST/AgID/MTM/PTS destinations and README standards link."
+  },
+  "delivery_preparation": {
+    "date": "2026-12-07",
+    "base_main": "31fd1e2464edd6d0787321f6830e565c02d019b7",
+    "note": "Prepared approved queued change against current main. Existing evidence and correspondence preserved; no fresh source verification or browser use.",
+    "validation": "Refreshed to current main; evidence, claims, correspondence and history preserved; schema delta and routing pass. Exact public row matches previously reviewed queue."
+  }
+}

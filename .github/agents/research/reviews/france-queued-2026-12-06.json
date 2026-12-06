@@ -1,0 +1,61 @@
+{
+  "country": "France",
+  "date": "2026-12-06",
+  "base_main": "887496d296454c0956ab7e9c1d2b33880b7c84ff",
+  "prior_branch_head": "887496d296454c0956ab7e9c1d2b33880b7c84ff",
+  "scope": "Bounded queued-source presentation, not a complete country audit. Existing correspondence and old evidence preserved.",
+  "disposition": "Add Arcom public, company non-compliance and qualified exemption routes for e-books/reading software. Preserve DGCCRF correspondence and restricted-portal limitation. Decree interpretation and mixed-regime inspection figures remain research only.",
+  "public_changes": [
+    {
+      "before": "<p><strong>E-books:</strong></p>\n      <ul><li>Public and company reporting: ❓ Unknown.</li></ul>",
+      "after": "<p><strong>E-books — Arcom:</strong></p>\n      <ul><li>Public reports: <a href=\"mailto:accessibilite.livresnumeriques@arcom.fr\">accessibilite.livresnumeriques@arcom.fr</a> (e-books and reading software).</li><li>Company non-compliance: <a href=\"mailto:accessibilite.livresnumeriques@arcom.fr\">accessibilite.livresnumeriques@arcom.fr</a> (e-books and reading software).</li><li>Company exemptions: for fundamental alteration or disproportionate burden, reading-software publishers may notify <a href=\"mailto:accessibilite.livresnumeriques@arcom.fr\">accessibilite.livresnumeriques@arcom.fr</a>; in-scope e-book publishers use Arcom’s restricted campaign portal (see <a href=\"https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre\" hreflang=\"fr\">declaration instructions</a>).</li></ul>"
+    }
+  ],
+  "exact_public_wording": [
+    "E-books — Arcom:\n      Public reports: accessibilite.livresnumeriques@arcom.fr (e-books and reading software).Company non-compliance: accessibilite.livresnumeriques@arcom.fr (e-books and reading software).Company exemptions: for fundamental alteration or disproportionate burden, reading-software publishers may notify accessibilite.livresnumeriques@arcom.fr; in-scope e-book publishers use Arcom’s restricted campaign portal (see declaration instructions)."
+  ],
+  "public_row_sha256": "8620de782bf752b8245e25745e84c4946d2074e8ad335942e37e1efa4c17b267",
+  "claim_ids": [
+    "monitoring-b7c0dbc7a5c1201a30b104f1",
+    "monitoring-51b36f1fc2dc3b6a88589755",
+    "monitoring-d946cd0ee80ca8460c88ab93",
+    "monitoring-5e07f3b4aa9d26ad9984e035"
+  ],
+  "source_refs": [
+    "source-64d407298c4075b128f61f70",
+    "source-20a5454a1cb7a12eed25eae5",
+    "source-cac4b2db007020ae43162434",
+    "source-0087a580e562ad9f43ff46b1"
+  ],
+  "source_fidelity": {
+    "reviewer": "/root/queued_wording_review",
+    "isolation": "fork_turns=none",
+    "verdict": "Supported, including corrected final wording",
+    "limits": "Source fidelity is not legal approval. CvdM later choices and CnaM email rely on supplied same-day ordinary-browser observations; no form submitted. Full exact review and corrections recorded in the source review appendix.",
+    "comparison": {
+      "excerpts": [
+        "tout défaut d’accessibilité",
+        "en informer l’Arcom",
+        "modification fondamentale et/ou charge disproportionnée"
+      ],
+      "literal": "Any accessibility defect; notify Arcom; fundamental alteration and/or disproportionate burden.",
+      "corrections": "Qualified notification grounds and in-scope e-book publishers, preserving the microenterprise no-declaration exception. Final wording rechecked Supported. Restricted authenticated portal not tested."
+    },
+    "review_scope": "Only new wording; surrounding preserved public text was not re-reviewed."
+  },
+  "reviewer_confirmation_needed": "Confirm the email is scoped to e-books/reading software. For exemptions, confirm the distinction between reading-software publishers using email and in-scope e-book publishers using the restricted campaign portal.",
+  "validation": {
+    "preservation": "All prior country objects preserved; only additive claims/evidence/disposition plus scoped public change.",
+    "schema": "No new canonical or expanded monitoring errors against the original branch.",
+    "routing": "Generated from canonical deliveries.",
+    "rendered_github_preview": "Checked in ordinary local Chrome on 6 December 2026 at commit 747104d3e1e5074be4ccc7088d40585f6f6802aa: five table cells, intended text/links rendered, no raw HTML/code blocks in the country row. This is a rendered-content check, not a responsive or visual design audit.",
+    "ci": "Not claimed; inspect actual PR runs when opened.",
+    "link_languages": "No new link-language audit errors. Existing main failures remain: ERST/AgID/MTM/PTS destinations and README standards link."
+  },
+  "delivery_preparation": {
+    "date": "2026-12-07",
+    "base_main": "31fd1e2464edd6d0787321f6830e565c02d019b7",
+    "note": "Prepared approved queued change against current main. Existing evidence and correspondence preserved; no fresh source verification or browser use.",
+    "validation": "Refreshed to current main; evidence, claims, correspondence and history preserved; schema delta and routing pass. Exact public row matches previously reviewed queue."
+  }
+}

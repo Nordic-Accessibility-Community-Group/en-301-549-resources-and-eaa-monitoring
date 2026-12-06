@@ -330,6 +330,57 @@
       "evidence": "Traficom distinguished transactions between users, to which the provider was not a party, from additional services offered by the provider as a trader to consumers. Those additional services created consumer contracts and fell within e-commerce. The customer-support matter did not warrant administrative guidance. Decision issued 28.5.2026.",
       "section": "Asian ratkaisu; Ratkaisun perusteet; decision date at end",
       "source_type": "monitoring_body"
+    },
+    "source-b3b7214f080a429ba7ba0c25": {
+      "issuer": "Traficom",
+      "url": "https://www.saavutettavuusvaatimukset.fi/fi/uutisia-saavutettavuudesta/traficomin-saavutettavuusvalvonnan-vuosi-2025-uusi-koti-uudet-vastuut-ja-ennakoivaa-ohjausta",
+      "source_type": "official_regulator",
+      "language": "fi",
+      "passage": "The 2025 review distinguishes over 200 deficiency notifications and 24 exemption notifications received by end-2025 under the new procedure from separate broader digital-services complaint and monitoring figures. Notifications are not findings of infringement or fines.",
+      "publication_date": null,
+      "accessed_on": "2026-12-06",
+      "access": "reachable",
+      "method": "automated reader; cached observation"
+    },
+    "source-735fe5bf54a9f9b4913e90b2": {
+      "url": "https://www.saavutettavuusvaatimukset.fi/fi/uutisia-saavutettavuudesta/traficomin-saavutettavuusvalvonnan-vuosi-2025-uusi-koti-uudet-vastuut-ja-ennakoivaa-ohjausta",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "2025 review; key figures and new notification procedure; updated 6 March 2026",
+      "evidence": "Over 200 deficiency notifications and 24 exemption notifications by end-2025 concern the new procedure. Separate complaint and website/app monitoring totals cover broader digital-services supervision. Retain the existing manual candidate, not a new discovery; notifications do not establish infringements or fines.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-79a5e36be86ce38dc105e819": {
+      "url": "https://www.saavutettavuusvaatimukset.fi/fi/ilmoitusvelvollisuus-puutteista-ja-poikkeamisperusteista",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Notification duty and covered consumer services",
+      "evidence": "Guidance distinguishes deficiency/corrective-action notices from derogation notices for covered consumer digital services and excludes microenterprises. It corroborates purpose, not authenticated form operation or all product/112 routes.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-8b7999051c0b83696f5e40ae": {
+      "url": "https://www.saavutettavuusvaatimukset.fi/fi/uutisia-saavutettavuudesta",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Traficom news section",
+      "evidence": "News index includes the 2025 review and authority transition guidance; archive items remain historical. Index review is bounded and does not establish complete recall.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-6dfb50ca0cad87759d791a23": {
+      "url": "https://www.saavutettavuusvaatimukset.fi/fi/kanteluiden-paatoslyhennelmat/puutteita-verkkokaupan-saavutettavuudessa",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Decision date and accessibility findings",
+      "evidence": "11 September 2026 e-commerce decision, page updated 1 December, is already recorded in main through the December Finland work. Do not create another case because of the page-update date.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
     }
   },
   "domains": {
@@ -583,7 +634,10 @@
         "2026-10-30: MiiaKirsi reports in testing PR #90 comment 6341467604 that an amendment to the e-book statement requirement is being sought. This is not enactment or a confirmed effective date/scope. Retain current attributed Traficom guidance; check official sources before changing it. See research/intakes/ebook-miia-review-2026-10-30.json for the assessment and public PR #86 revisions.",
         "Metamatrix source-6aedc317cf378d9bcd061e94: verify the claimed Finnish/Swedish boundary between marketing and concluding consumer contracts against current consolidated laws and competent-authority interpretation. The Finnish decision supports only its own marketplace finding; reader retrieval of Finlex returned a shell. Do not publish a comparative rule yet.",
         "Metamatrix source-6aedc317cf378d9bcd061e94: identify and read the precise five-year-old accessibility-statement case before adding that example. The Swedish index was accessible, but related detailed pages failed. Existing statement-updating guidance remains unchanged.",
-        "Metamatrix source-6aedc317cf378d9bcd061e94: single-authority wording is broader than existing repo remit data, which separately assigns 112 emergency answering to the Ministry of the Interior. Do not replace the authority roster based on the blog."
+        "Metamatrix source-6aedc317cf378d9bcd061e94: single-authority wording is broader than existing repo remit data, which separately assigns 112 emergency answering to the Ministry of the Interior. Do not replace the authority roster based on the blog.",
+        "Research-only handoff 2026-12-06: Existing manual EU27 candidate 2025-notification-statistics is retained, not newly discovered. Traficom review identifies over 200 deficiency and 24 exemption notifications by end-2025 under the new EAA-related procedure. Do not combine separate mixed-regime complaints/monitoring totals, infer infringements/fines, or replace September snapshots. Source-fidelity and public wording review remain pending. Evidence: source-b3b7214f080a429ba7ba0c25",
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-finland and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-finland): Research only: notification totals are not infringements or penalties; existing notification routes and September decision are already published. No duplicate enforcement case. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -632,7 +686,9 @@
         "All Monitoring agencies research, 25 September 2026: 30 June newsletter confirms complaints/enquiries concerning newly covered consumer services, without counts/outcomes. Does not corroborate inherited September statistics.",
         "2026-12-01: Two EAA e-commerce complaint decisions added, with original PDFs identifying cases and published summaries supporting public wording. Existing September statistics and June newsletter retained without re-verifying or adding counts. Source-fidelity and B2 reviews: .github/agents/enforcement/reviews/finland-decisions-2026-12-01.json.",
         "Metamatrix comparison source-6aedc317cf378d9bcd061e94: LinkedIn decision source-9a2d892c80af13e350c4c7e7 and original source-26bef06cdc4b0900690fb78b concern the Ministry of Finance, not commercial EAA enforcement. Emoji allegation is not a confirmed violation. Outsourcing example source-2486c4bc9e00da8c51433246 concerns a city. Burden decision source-64ab9a2195897a7a516221fd predates general EAA application. These stay research-only; no new public WAD case entry is proposed.",
-        "Blog comparison: provider responsibility is also supported directly in the 11 September EAA decision. Statement freshness already appears in existing monitoring research. No blanket fine/vite interpretation is inferred from administrative guidance. Full comparison and unresolved legal-definition/source-access questions: .github/agents/research/intakes/finland-decisions-metamatrix-2026-12-01.json."
+        "Blog comparison: provider responsibility is also supported directly in the 11 September EAA decision. Statement freshness already appears in existing monitoring research. No blanket fine/vite interpretation is inferred from administrative guidance. Full comparison and unresolved legal-definition/source-access questions: .github/agents/research/intakes/finland-decisions-metamatrix-2026-12-01.json.",
+        "Research-only handoff 2026-12-06: Existing manual EU27 candidate 2025-notification-statistics is retained, not newly discovered. Traficom review identifies over 200 deficiency and 24 exemption notifications by end-2025 under the new EAA-related procedure. Do not combine separate mixed-regime complaints/monitoring totals, infer infringements/fines, or replace September snapshots. Source-fidelity and public wording review remain pending. Evidence: source-b3b7214f080a429ba7ba0c25",
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-finland and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified."
       ],
       "public_entry_ids": [
         "finland-1"
@@ -1181,6 +1237,133 @@
           "reason": "Decision-specific v3.2.1/WCAG 2.1 reference retained without an EAA OJ or edition-adoption conclusion.",
           "next_action": "Review the scoped draft; retain unresolved comparisons as research questions.",
           "pr": 102
+        }
+      ]
+    },
+    {
+      "id": "watcher-finland-2025-notifications-retained-20261206",
+      "country": "Finland",
+      "source_refs": [
+        "source-b3b7214f080a429ba7ba0c25"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Research-only handoff 2026-12-06: Existing manual EU27 candidate 2025-notification-statistics is retained, not newly discovered. Traficom review identifies over 200 deficiency and 24 exemption notifications by end-2025 under the new EAA-related procedure. Do not combine separate mixed-regime complaints/monitoring totals, infer infringements/fines, or replace September snapshots. Source-fidelity and public wording review remain pending.",
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Research-only handoff 2026-12-06: Existing manual EU27 candidate 2025-notification-statistics is retained, not newly discovered. Traficom review identifies over 200 deficiency and 24 exemption notifications by end-2025 under the new EAA-related procedure. Do not combine separate mixed-regime complaints/monitoring totals, infer infringements/fines, or replace September snapshots. Source-fidelity and public wording review remain pending.",
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
+        }
+      ]
+    },
+    {
+      "id": "watcher-tuesday-closeout-20261206-finland",
+      "country": "Finland",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-735fe5bf54a9f9b4913e90b2",
+        "source-79a5e36be86ce38dc105e819",
+        "source-8b7999051c0b83696f5e40ae",
+        "source-6dfb50ca0cad87759d791a23"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-finland",
+      "country": "Finland",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Research only: notification totals are not infringements or penalties; existing notification routes and September decision are already published. No duplicate enforcement case.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }

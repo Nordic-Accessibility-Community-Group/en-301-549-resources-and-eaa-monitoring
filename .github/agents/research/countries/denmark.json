@@ -331,6 +331,68 @@
       "source_type": "monitoring_body",
       "section": "4.5, 5.1–5.3, 6.1; guidance updated 2026-11-23",
       "evidence": "Section 4.5 distinguishes the normal Virk exemption declaration from an optional bulk spreadsheet with documentation for more than 20 products or services. Section 5 separately addresses non-compliance notification. No submission or acceptance tested."
+    },
+    "source-b41d20243ff8f03636651a78": {
+      "url": "https://erhvervsstyrelsen.dk/vejledning-tilgaengelighedskrav-til-produkter-og-tjenester",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Sections 4.5, 5.1, 5.3 and 6",
+      "evidence": "Guidance updated 23 November 2026 confirms immediate company notification, no later than 14 days after discovery, to mo@erst.dk for its remit. Optional bulk exemption reporting for more than 20 products/services is already represented by merged PR #105; not a new finding. Authority delegation is distinguished from original statutory responsibility.",
+      "method": "official-page reader",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-f9803a6c09f52aa7101fa96e": {
+      "url": "https://digst.dk/tele/telefoni-og-internet/information-til-udbyderne/tilgaengelighed-for-elektroniske-kommunikationstjenester/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Scope, information and exemptions",
+      "evidence": "Consumer electronic-communications providers must assess and document claimed exceptions, retain documentation for at least five years and send information to the relevant control authority. The examined section does not designate a purpose-specific filing endpoint; footer email is not relabelled as statutory intake.",
+      "method": "official-page reader",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-20dd79847211439f46e4e84e": {
+      "url": "https://produkter.dk",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Homepage and navigation",
+      "evidence": "Browser resolves prior empty-reader result. Current portal identifies Erhvervsstyrelsen and provides product-reporting navigation; no site outage inferred.",
+      "method": "ordinary local Chrome",
+      "origin_freshness": "Live browser read 6 December 2026; page publication date unknown.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-75883a3bad1a24e939bf55a7": {
+      "url": "https://produkter.dk/anmeldelser",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Accessibility-product scope and anonymity",
+      "evidence": "Public reporting introduction expressly includes accessibility of routers/modems, Smart TVs/TV boxes, consumer computers/phones and e-readers, with market-placement date qualification. Anonymous reporting offered by omitting identifying details. This is not a company exemption form.",
+      "method": "ordinary local Chrome",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-b36406a3ba3056792e12e4e8": {
+      "url": "https://produkter.dk/anmeldelser/1",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "First reporting step",
+      "evidence": "Product-name and category fields and five-step navigation rendered without sign-in. No data entered or submitted; later-step requirements, accepted languages and delivery not tested.",
+      "method": "ordinary local Chrome",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-1692fb64029e699fe28922cb": {
+      "url": "https://produkter.dk/anmeldelser",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "section": "Reporting introduction and first form step",
+      "evidence": "Lists product categories placed on the market after 28 June 2025; omit contact fields for anonymous reporting. Ordinary Chrome introduction and first step read on 6 December; no submission or accepted-language test."
     }
   },
   "domains": {
@@ -708,6 +770,25 @@
             "eaa_specific": true
           },
           "id": "monitoring-0a2ea47da8f84fc990c50200"
+        },
+        {
+          "id": "monitoring-ac34df34437ba20dc6d5809c",
+          "field": "public_reporting",
+          "assertion": "Lists product categories placed on the market after 28 June 2025; omit contact fields for anonymous reporting. Ordinary Chrome introduction and first step read on 6 December; no submission or accepted-language test.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "source_refs": [
+            "source-1692fb64029e699fe28922cb"
+          ],
+          "scope": "ERST; covered product categories",
+          "review_note": "Narrow presentation check on 6 December 2026; see .github/agents/research/reviews/denmark-queued-2026-12-06.json. Reader observations may be cached; previous same-day browser observations remain explicitly dated. No correspondence, historical source or whole-country verification date changed.",
+          "reporting_route": {
+            "authority": "ERST",
+            "sector": "covered product categories",
+            "channel": "form",
+            "destination": "https://produkter.dk/anmeldelser",
+            "eaa_specific": true
+          }
         }
       ],
       "questions": [
@@ -718,7 +799,9 @@
         "Follow-up: Inspect the existing Produkter.dk form in a normal browser without submitting; record audience, login and language requirements. Its current preservation does not depend on this check.",
         "Before PR: Separate isolated language check completed 2026-09-24; supported corrections applied and rechecked. See final language-review entry for original excerpts, final wording and limits. Ordinary maintainer review remains.",
         "Contributor update received 2026-11-02: the user reports having notified sik@sik.dk about the conflicting email links on the official Orienteringspligt page (visible mo@erst.dk; first letter links to sik@sik.dk, remaining text to mo@erst.dk). The outgoing message itself was not inspected and no authority reply has been supplied. Keep the issue open pending an authority response or a corrected official page; the act of reporting does not verify the intended mailbox or resolve the defect. No public reporting-route change follows from this status update. Resolved for the published link only on 6 November 2026: the ordinary browser showed a single matching label and target (mo@erst.dk). Keep the earlier outreach and reported replies as historical evidence; no public-row change is needed.",
-        "2026-11-27, queued before publication: compare existing Virk-only exemption wording with Erhvervsstyrelsen guidance updated 23 November (§4.5, source-22949453b0797a74a2693f55; https://erhvervsstyrelsen.dk/vejledning-tilgaengelighedskrav-til-produkter-og-tjenester). One declaration per product/service on Virk; for more than 20, the authority describes an optional Excel template with supporting documentation to mo@erst.dk. Distinguish this from ordinary non-compliance reporting under §5.3 and from approval of an exemption. Confirm sector applicability and review exact Danish-to-English public wording before a row edit. No email, delivery, forwarding, form usability or reporting language verified; preserve correspondence."
+        "2026-11-27, queued before publication: compare existing Virk-only exemption wording with Erhvervsstyrelsen guidance updated 23 November (§4.5, source-22949453b0797a74a2693f55; https://erhvervsstyrelsen.dk/vejledning-tilgaengelighedskrav-til-produkter-og-tjenester). One declaration per product/service on Virk; for more than 20, the authority describes an optional Excel template with supporting documentation to mo@erst.dk. Distinguish this from ordinary non-compliance reporting under §5.3 and from approval of an exemption. Confirm sector applicability and review exact Danish-to-English public wording before a row edit. No email, delivery, forwarding, form usability or reporting language verified; preserve correspondence.",
+        "6 December 2026 bounded discovery disposition (watcher-friday-discovery-20261206-denmark): Bounded Friday discovery complete. Produkter.dk public accessibility-reporting introduction and first form step now load in ordinary Chrome, resolving the old empty-reader question. No sign-in at the first step; no submission or accepted-language claim. ERST 23 November bulk-exemption guidance is already represented by merged PR #105 and is not re-alerted. DIGST documentation duty does not verify a specific filing endpoint. Other sector routes and a dedicated public-page mandate remain knowledge limitations. Existing correspondence unchanged.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-denmark): Replace the product reporting homepage with the verified reporting introduction and preserve category/date limits and anonymity instruction. Bulk-exemption guidance is already published. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -771,7 +854,8 @@
       "verified_on": null,
       "knowledge_notes": [
         "Remaining-entry audit on 25 September 2026: bounded public-source pass, not exhaustive country research. Missing confirmation does not disprove inherited contributor assertions. No correspondence sent.",
-        "All Monitoring agencies research, 25 September 2026: Read requirements and reporting guidance; no corroboration of inherited 16 September counts. Guidance uses agency naming that may lag organisational changes; not used to revise authority roster. Existing figures and warning claim retained without promotion."
+        "All Monitoring agencies research, 25 September 2026: Read requirements and reporting guidance; no corroboration of inherited 16 September counts. Guidance uses agency naming that may lag organisational changes; not used to revise authority roster. Existing figures and warning claim retained without promotion.",
+        "Bounded Friday discovery complete. Produkter.dk public accessibility-reporting introduction and first form step now load in ordinary Chrome, resolving the old empty-reader question. No sign-in at the first step; no submission or accepted-language claim. ERST 23 November bulk-exemption guidance is already represented by merged PR #105 and is not re-alerted. DIGST documentation duty does not verify a specific filing endpoint. Other sector routes and a dedicated public-page mandate remain knowledge limitations. Existing correspondence unchanged."
       ],
       "public_entry_ids": [
         "denmark-1"
@@ -1154,6 +1238,107 @@
           "disposition": "research_only",
           "reason": "Section 2.3 names V4.1.1; no current EAA OJ or national adoption finding.",
           "next_action": "Retain dated guidance context; independently check primary citation before public use."
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "already_present",
+          "reason": "Add optional bulk exemption route for more than 20 products or services.",
+          "next_action": "Testing PR #105 verified merged on 6 December 2026; live PR remains subject to second review.",
+          "pr": 105
+        }
+      ],
+      "status": "already_present",
+      "next_action": "Testing PR #105 verified merged on 6 December 2026; live PR remains subject to second review."
+    },
+    {
+      "id": "watcher-friday-discovery-20261206-denmark",
+      "country": "Denmark",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-b41d20243ff8f03636651a78",
+        "source-f9803a6c09f52aa7101fa96e",
+        "source-20dd79847211439f46e4e84e",
+        "source-75883a3bad1a24e939bf55a7",
+        "source-b36406a3ba3056792e12e4e8"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Bounded Friday discovery complete. Produkter.dk public accessibility-reporting introduction and first form step now load in ordinary Chrome, resolving the old empty-reader question. No sign-in at the first step; no submission or accepted-language claim. ERST 23 November bulk-exemption guidance is already represented by merged PR #105 and is not re-alerted. DIGST documentation duty does not verify a specific filing endpoint. Other sector routes and a dedicated public-page mandate remain knowledge limitations. Existing correspondence unchanged.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "not_applicable",
+          "reason": "No independently verified new EN edition/adoption finding.",
+          "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-denmark",
+      "country": "Denmark",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [
+        "source-1692fb64029e699fe28922cb"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "proposed",
+          "reason": "Replace the product reporting homepage with the verified reporting introduction and preserve category/date limits and anonymity instruction. Bulk-exemption guidance is already published.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }

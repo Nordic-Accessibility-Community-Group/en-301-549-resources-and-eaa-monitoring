@@ -1,0 +1,52 @@
+{
+  "country": "Denmark",
+  "date": "2026-12-06",
+  "base_main": "887496d296454c0956ab7e9c1d2b33880b7c84ff",
+  "prior_branch_head": "5dc279351790a09aaaeecff822df2db6eb1a369c",
+  "scope": "Bounded queued-source presentation, not a complete country audit. Existing correspondence and old evidence preserved.",
+  "disposition": "Replace the product reporting homepage with the verified reporting introduction and preserve category/date limits and anonymity instruction. Bulk-exemption guidance is already published.",
+  "public_changes": [
+    {
+      "before": "<li>Public complaints: <a href=\"https://produkter.dk\" hreflang=\"da\">Reporting tool for products</a> (Danish 🇩🇰).</li>",
+      "after": "<li>Public reports: <a href=\"https://produkter.dk/anmeldelser\" hreflang=\"da\">Product accessibility reporting form</a> (listed product categories placed on the market after 28 June 2025; Danish interface; omit contact details to report anonymously).</li>"
+    }
+  ],
+  "exact_public_wording": [
+    "Public reports: Product accessibility reporting form (listed product categories placed on the market after 28 June 2025; Danish interface; omit contact details to report anonymously)."
+  ],
+  "public_row_sha256": "6bad4e1ccee0ef4e21aacf349f1499677db8f303c16af617ae99e287b8d07e86",
+  "claim_ids": [
+    "monitoring-ac34df34437ba20dc6d5809c"
+  ],
+  "source_refs": [
+    "source-1692fb64029e699fe28922cb"
+  ],
+  "source_fidelity": {
+    "reviewer": "/root/friday_wording_review",
+    "isolation": "fork_turns=none",
+    "verdict": "Supported, including corrected final wording",
+    "limits": "Source fidelity is not legal approval. CvdM later choices and CnaM email rely on supplied same-day ordinary-browser observations; no form submitted. Full exact review and corrections recorded in the source review appendix.",
+    "comparison": {
+      "excerpts": [],
+      "literal": "To remain anonymous, omit contact information. Reporting is restricted to the listed categories and placement date.",
+      "corrections": "Added listed product categories and after-28-June-2025 limit; replaced broad anonymity promise with omission instruction. Final wording rechecked Supported.",
+      "excerpt_limit": "Comparison relied on original browser passages supplied to isolated reviewer; full source is not reproduced here."
+    },
+    "review_scope": "Only new wording; surrounding preserved public text was not re-reviewed."
+  },
+  "reviewer_confirmation_needed": "Confirm the product-category and market-date limits, Danish interface and anonymity instruction remain visible. This is a public reporting route, not a company exemption channel.",
+  "validation": {
+    "preservation": "All prior country objects preserved; only additive claims/evidence/disposition plus scoped public change.",
+    "schema": "No new canonical or expanded monitoring errors against the original branch.",
+    "routing": "Generated from canonical deliveries.",
+    "rendered_github_preview": "Checked in ordinary local Chrome on 6 December 2026 at commit 58ac04bd04dccd41ef73da7c712c4de87dd307d8: five table cells, intended text/links rendered, no raw HTML/code blocks in the country row. This is a rendered-content check, not a responsive or visual design audit.",
+    "ci": "Not claimed; inspect actual PR runs when opened.",
+    "link_languages": "No new link-language audit errors. Existing main failures remain: ERST/AgID/MTM/PTS destinations and README standards link."
+  },
+  "delivery_preparation": {
+    "date": "2026-12-07",
+    "base_main": "31fd1e2464edd6d0787321f6830e565c02d019b7",
+    "note": "Prepared approved queued change against current main. Existing evidence and correspondence preserved; no fresh source verification or browser use.",
+    "validation": "Refreshed to current main; evidence, claims, correspondence and history preserved; schema delta and routing pass. Exact public row matches previously reviewed queue."
+  }
+}

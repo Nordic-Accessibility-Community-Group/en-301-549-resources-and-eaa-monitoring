@@ -91,6 +91,52 @@
       "label": "Accessibility Measures (European Accessibility Act) Regulations (S.L. 627.03)",
       "source_type": "⚖️ Official law",
       "review_note": "⚖️ Official law: Accessibility Measures (European Accessibility Act) Regulations (S.L. 627.03)."
+    },
+    "source-24a75ae245d9920f9867679a": {
+      "url": "https://www.crpd.org.mt/investigations/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Investigations",
+      "evidence": "Readable in Chrome after reader failure. Describes disability-discrimination investigations under Cap. 413, amicable resolution and court action. This general service does not explicitly establish a purpose-specific EAA company or exemption route.",
+      "method": "local browser",
+      "origin_freshness": "Direct local Chrome inspection on 2026-12-06.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://www.crpd.org.mt/investigations/"
+    },
+    "source-ecc9e0864f760c039a460a15": {
+      "url": "https://legislation.mt/eli/sl/627.3/eng",
+      "accessed_on": "2026-12-06",
+      "source_type": "primary_law",
+      "section": "S.L. 627.3, pages 1–2, 5, 15–17",
+      "evidence": "Official portal PDF identifies Legal Notice 214 of 2022 as amended by Legal Notice 258 of 2026. Definitions designate CRPD; regulations 13–14 address public service information, corrective action, non-compliance notification and assessments. The exact changes made by the 2026 amendment still require comparison; no new powers are inferred.",
+      "method": "local browser PDF",
+      "origin_freshness": "Direct local Chrome inspection on 2026-12-06.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://legislation.mt/eli/sl/627.3/eng/portalpdf"
+    },
+    "source-64e2e26edb6d49707fb18d6a": {
+      "url": "https://legislation.mt/getpdf/6ae31a4b7b5e692510fdbe3b",
+      "accessed_on": "2026-12-06",
+      "source_type": "primary_law",
+      "section": "Legal Notice 258 of 2026, regulation 59(b), Gazette B2903 (PDF page 31)",
+      "evidence": "The amending instrument replaces only the marginal payment-account references in paragraph (d) of the consumer-banking-services definition in EAA regulation 2: S.L. 371.18 becomes S.L. 371.25 and S.L. 376.12. This is not a new EAA reporting route, sanction or supervision power. Download SHA-256: 0728d3cac823a9cba3137f7beaffd0a4cf6fc30d7cef58a974a8cf10e66e1dc1.",
+      "method": "local browser download; PDF text extraction",
+      "origin_freshness": "Direct local-browser inspection on 2026-12-06.",
+      "review_limit": "Research-only. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-7269014262bbb76a2affde7d": {
+      "url": "https://inclusion.gov.mt/european-accessibility-act/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "EAA authority and user-guidelines sections",
+      "evidence": "Ministry identifies CRPD market surveillance and cooperation with MCCAA/MCA; user guidelines are still advertised as forthcoming in the retrieved page. Focused official-source search did not establish a dedicated company self-notification or exemption destination. General discrimination/inaccessible-public-space forms are not relabelled as verified EAA filing routes.",
+      "method": "official-page reader",
+      "origin_freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+      "review_limit": "Research-only. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
     }
   },
   "domains": {
@@ -232,7 +278,10 @@
         "Follow-up: Malta / Public complaints — ask CRPD or find explicit current CRPD guidance identifying the EAA complaint/report form, email or postal route, including whether the general investigations page accepts EAA product and service matters; owner: research agent or contributor; resolved when official instructions name a usable route and audience.",
         "Follow-up: Malta / Company non-compliance and exemptions — identify separate or shared CRPD destinations, accepted languages, authentication/signature requirements and any deadlines; owner: research agent or contributor; resolved when official guidance or correspondence confirms each purpose.",
         "Follow-up: Malta / Demands statement — seek CRPD or government guidance stating whether the Annex V information must be a dedicated public page comparable to a WAD statement, or whether general terms and conditions/equivalent documents suffice; owner: research agent or contributor; resolved by an explicit official statement.",
-        "Follow-up: Malta / 112 reporting — recheck CRPD guidance before regulation 4(8) takes effect on 28 June 2027 and identify a complaint/company route for answering emergency communications to 112; owner: research agent; resolved by official instructions."
+        "Follow-up: Malta / 112 reporting — recheck CRPD guidance before regulation 4(8) takes effect on 28 June 2027 and identify a complaint/company route for answering emergency communications to 112; owner: research agent; resolved by official instructions.",
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-malta. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
+        "6 December 2026 follow-up disposition (watcher-wednesday-finish-20261206-malta): Legal Notice 258 of 2026 comparison completed: regulation 59(b) replaces payment-account marginal references in the consumer-banking definition of regulation 2 with S.L. 371.25 and 376.12. No new EAA reporting route, sanction or supervision power follows from that clause. Targeted intake check completed; ministry guidance remains forthcoming and purpose-specific company/exemption destination remains unknown.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-malta): Research only: the 2026 amendment changes marginal payment-account references, not EAA reporting routes or powers. No supported new public channel. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -285,7 +334,9 @@
       "verified_on": null,
       "knowledge_notes": [
         "No public country row is required for research coverage. The bounded search below does not establish absence of enforcement.",
-        "All Monitoring agencies research, 25 September 2026: Search found authority-designation release and annual report lead. Annual report could not be retrieved by web or download(403). No case verified; accessible annual report is a concrete next source, not evidence of no activity."
+        "All Monitoring agencies research, 25 September 2026: Search found authority-designation release and annual report lead. Annual report could not be retrieved by web or download(403). No case verified; accessible annual report is a concrete next source, not evidence of no activity.",
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-malta. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
+        "Legal Notice 258 of 2026 comparison completed: regulation 59(b) replaces payment-account marginal references in the consumer-banking definition of regulation 2 with S.L. 371.25 and 376.12. No new EAA reporting route, sanction or supervision power follows from that clause. Targeted intake check completed; ministry guidance remains forthcoming and purpose-specific company/exemption destination remains unknown."
       ],
       "public_entry_ids": [],
       "attempts": [
@@ -311,5 +362,125 @@
       ]
     }
   },
-  "deliveries": []
+  "deliveries": [
+    {
+      "id": "watcher-wednesday-followup-20261206-malta",
+      "country": "Malta",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-24a75ae245d9920f9867679a",
+        "source-ecc9e0864f760c039a460a15"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-wednesday-finish-20261206-malta",
+      "country": "Malta",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-64e2e26edb6d49707fb18d6a",
+        "source-7269014262bbb76a2affde7d"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-malta",
+      "country": "Malta",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Research only: the 2026 amendment changes marginal payment-account references, not EAA reporting routes or powers. No supported new public channel.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    }
+  ]
 }

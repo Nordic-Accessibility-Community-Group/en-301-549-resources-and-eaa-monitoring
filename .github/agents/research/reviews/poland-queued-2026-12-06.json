@@ -1,0 +1,35 @@
+{
+  "country": "Poland",
+  "date": "2026-12-06",
+  "base_main": "887496d296454c0956ab7e9c1d2b33880b7c84ff",
+  "prior_branch_head": "1663fcfe59fd5901bee93a508ed9941c80c0dc15",
+  "scope": "Bounded queued-source presentation, not a complete country audit. Existing correspondence and old evidence preserved.",
+  "disposition": "Research only: the RF signed-PDF/email route is already published. Retain Company reports wording: the source reports inaccessible services, not necessarily a concluded legal infringement. Exemption intake remains unknown.",
+  "public_changes": [],
+  "exact_public_wording": [],
+  "public_row_sha256": "0887444cfc49eb42104063a460cc577a5529cbe9fe09351b5b6d4936b3c55285",
+  "claim_ids": [],
+  "source_refs": [],
+  "source_fidelity": {
+    "reviewer": "/root/friday_wording_review",
+    "isolation": "fork_turns=none",
+    "verdict": "Correction needed on proposed relabelling; change omitted",
+    "reviewed_wording": "Company non-compliance (inaccessible retail banking services):",
+    "literal": "An entity reports the inaccessibility of its own retail banking services.",
+    "reason": "Non-compliance would add a legal conclusion not established by that source passage. Existing Company reports wording retained. No public text change."
+  },
+  "reviewer_confirmation_needed": "None beyond ordinary review.",
+  "validation": {
+    "preservation": "All prior country objects preserved; only additive claims/evidence/disposition plus scoped public change.",
+    "schema": "No new canonical or expanded monitoring errors against the original branch.",
+    "routing": "Generated from canonical deliveries.",
+    "rendered_github_preview": "not applicable: public page unchanged",
+    "ci": "Not claimed; inspect actual PR runs when opened.",
+    "link_languages": "No new link-language audit errors. Existing main failures remain: ERST/AgID/MTM/PTS destinations and README standards link."
+  },
+  "delivery_preparation": {
+    "date": "2026-12-07",
+    "base_main": "31fd1e2464edd6d0787321f6830e565c02d019b7",
+    "note": "Prepared approved queued change against current main. Existing evidence and correspondence preserved; no fresh source verification or browser use."
+  }
+}
