@@ -306,6 +306,13 @@
       "source_type": "monitoring_body",
       "section": "Business notification page, introductory paragraph and visible form controls.",
       "evidence": "The page distinguishes the form for notifying a non-compliant product/service or claiming an EAA exemption from queries, for which it links a separate webform. Business, product/service and contact fields were visible in the web reader. No form submitted; no delivery tested. No accessibility@ccpc.ie email-filing instruction appears in this retrieved page."
+    },
+    "source-e03c5061c6cf94cd13df662c": {
+      "url": "https://www.irishstatutebook.ie/eli/2023/si/636/made/en/pdf",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "As-made S.I. 636/2023, regulations 4 and 14; PDF pages 14 and 23–24",
+      "evidence": "Official PDF downloaded successfully (HTTP 200, 359135 bytes) and relevant pages text-read. Regulation 4(2) allocates service compliance authorities by sector. Regulation 14(2) requires service accessibility information publicly in writing and oral format, accessible to persons with disabilities; 14(4)(b) requires immediate notification to the competent national authorities when a service is non-compliant. This as-made instrument is not a consolidated-current-law check and identifies no new operational filing endpoint."
     }
   },
   "domains": {
@@ -772,7 +779,7 @@
         "Follow-up: establish a ComReg route specifically for112 answering complaints/company reports; ECAS operator form is not a regulator route.",
         "Follow-up: resolve CnaM exemption email from the official Exemptions section and verify company noncompliance intake; obfuscated email/link and403 prevented verification.",
         "Follow-up: NTA public complaint and exemption routes remain unverified after rereading its EAA page.",
-        "Follow-up: official statute remained inaccessible after two rerun attempts. Obtain a readable official copy on a later run; regulator evidence remains separately recorded.",
+        "Resolved 6 December 2026: a readable official as-made S.I. 636/2023 PDF was downloaded and regulations 4 and 14 read. Earlier failed print-page retrieval remains historical. This does not resolve consolidation, sector-specific filing endpoints or a dedicated web-page requirement.",
         "Follow-up: sector statement practice narrowed: ComReg explicitly requires website statements under existing measures, IAA recommends statement documents. No country-wide dedicated-page requirement established; preserve Unknown.",
         "Rerun24 September2026: banking consumer and phone/broadband public routes resolved. Remaining items above were retried and remain unresolved; do not describe all checks as complete.",
         "IAA route visible on 6 October 2026 after performance-cookie consent; submission and later steps untested. Company reporting remains unknown.",
@@ -1361,6 +1368,51 @@
           "disposition": "not_applicable",
           "reason": "Contact correspondence establishes no new enforcement action, sanction or standards-adoption change.",
           "next_action": "No public edit required."
+        }
+      ]
+    },
+    {
+      "id": "ireland-si636-2023-official-readable-pdf",
+      "country": "Ireland",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-e03c5061c6cf94cd13df662c"
+      ],
+      "reason": "Close stale source-access question with the exact official PDF; preserve current public claims.",
+      "next_action": "Review research reconciliation; no public wording proposed.",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "research_only",
+          "reason": "Authority allocation and publication/notification duties are supported by the as-made text, not a new route.",
+          "next_action": "Use alongside sector guidance; check amendments before changing current-law wording."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "not_applicable",
+          "reason": "Legislation is not an enforcement outcome.",
+          "next_action": "No public edit."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "research_only",
+          "reason": "Bounded reading covers regulations 4 and 14, not penalty provisions.",
+          "next_action": "No sanctions change from this reading."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "not_applicable",
+          "reason": "No standards-adoption finding.",
+          "next_action": "No public edit."
         }
       ]
     }

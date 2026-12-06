@@ -2928,6 +2928,51 @@
       ]
     },
     {
+      "id": "ireland-si636-2023-official-readable-pdf",
+      "country": "Ireland",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-e03c5061c6cf94cd13df662c"
+      ],
+      "reason": "Close stale source-access question with the exact official PDF; preserve current public claims.",
+      "next_action": "Review research reconciliation; no public wording proposed.",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "research_only",
+          "reason": "Authority allocation and publication/notification duties are supported by the as-made text, not a new route.",
+          "next_action": "Use alongside sector guidance; check amendments before changing current-law wording."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "not_applicable",
+          "reason": "Legislation is not an enforcement outcome.",
+          "next_action": "No public edit."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "research_only",
+          "reason": "Bounded reading covers regulations 4 and 14, not penalty provisions.",
+          "next_action": "No sanctions change from this reading."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "not_applicable",
+          "reason": "No standards-adoption finding.",
+          "next_action": "No public edit."
+        }
+      ]
+    },
+    {
       "id": "seed-discovery-3-2026-09-25",
       "country": "Italy",
       "recorded_on": "2026-09-25",
@@ -3012,6 +3057,52 @@
           "reason": "Existing domain preserved; this discovery establishes no new public change.",
           "next_action": "Continue scoped evidence and legal research.",
           "pr": 71
+        }
+      ]
+    },
+    {
+      "id": "italy-agid-84-2026-adopted-procedure",
+      "country": "Italy",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-e40dd0672b706f1b5ca752a3",
+        "source-cde7e13e61997ea9f9885510"
+      ],
+      "reason": "Record the adopted regulation as EAA-relevant while preserving its separate Law 4/2004 scope.",
+      "next_action": "Review research reconciliation; no public wording proposed.",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "Dedicated-platform complaint procedure supports existing public route; no company route established.",
+          "next_action": "Retain current public wording; check exact platform instructions before any procedural expansion."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "Adopted supervisory procedure, not an actual proceeding or sanction.",
+          "next_action": "Keep outside case totals."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "Article 8 distinguishes statutory bases; EAA refers to DL82/2022 article24.",
+          "next_action": "Separate scoped legal review before public sanctions wording; no percentage inference."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "not_applicable",
+          "reason": "No new national standards-adoption finding.",
+          "next_action": "No public edit."
         }
       ]
     },
@@ -4459,6 +4550,63 @@
       ]
     },
     {
+      "id": "portugal-discovery-reconciliation-20261206",
+      "country": "Portugal",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-3cde6507a26bb272e8df4a8d",
+        "source-804ae5087281e3f872e1ed17",
+        "source-0019524c919cadb352a3b0cd",
+        "source-a8ae1ba018f47a2e9c7cfa04",
+        "source-5f5035db2b1ebd8e35e57855",
+        "source-2a587c9f934eb6b8dd801b4e",
+        "source-9b1a9e81cb245d3ca9525bce",
+        "source-c4c729753e3922b0b6f57852",
+        "source-e42435343da7c24cc60ab2c0",
+        "source-26ff17007acf2cb096ae7afb",
+        "source-9af5bf516e802070f76ea543"
+      ],
+      "reason": "Close stale guide and strategy-document tasks; preserve ASAE access and regional freshness limits.",
+      "next_action": "Review research reconciliation; no public wording proposed.",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "Four unchanged guides, two ANACOM articles and the now-read payments strategy establish no new operational intake. Strategy page11 LA6 is an accessibility-promotion plan.",
+          "next_action": "No public route change. Retain the separately recorded banking-remit correction; monitor later implementation announcements."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "CMVM September/November summaries concern investment/intermediary/auditor duties; no EAA attribution established. ANACOM guidance is not an enforcement outcome. The reviewed2030strategy is a plan, not completed enforcement.",
+          "next_action": "Do not count these publications as EAA cases. ASAE autumn archive access remains unresolved."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "not_applicable",
+          "reason": "No new EAA penalty or statutory maximum established by these checks.",
+          "next_action": "No public edit."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "Unchanged practical guides retain previously recorded EN301549 references and simulated-testing qualification.",
+          "next_action": "No standards-adoption or legal-force inference."
+        }
+      ],
+      "document_review_completed_on": "2026-12-06",
+      "document_review_source_ref": "source-9af5bf516e802070f76ea543"
+    },
+    {
       "id": "world-discovery-6-2026-09-27-634",
       "country": "Qatar",
       "destinations": [
@@ -5504,20 +5652,20 @@
       "id": "sweden-pts-dmy-contacts-20261202",
       "country": "Sweden",
       "recorded_on": "2026-12-06",
-      "status": "proposed",
+      "status": "already_present",
       "source_refs": [
         "source-e4209eb88650f887cc08d003"
       ],
       "reason": "Maintainer sample review requests future general website/email, with January 2027 lead-in.",
-      "next_action": "Review scoped Sweden draft; await separate clarification of specialist contacts and forms.",
+      "next_action": "Delivered in testing PR #106 and live PR #94; await separate clarification of specialist contacts and forms.",
       "destinations": [
         {
           "page": "EAA authorities and reporting by country.md",
           "record": ".github/agents/research/countries/sweden.json",
           "domain": "monitoring",
-          "disposition": "proposed",
+          "disposition": "already_present",
           "reason": "Future general contact note; current EAA channels preserved.",
-          "next_action": "Maintainer review of draft.",
+          "next_action": "Delivered in testing PR #106 and live PR #94; await separate clarification of specialist contacts and forms.",
           "pr": 106
         },
         {
