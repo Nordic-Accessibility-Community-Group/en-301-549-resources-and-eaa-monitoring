@@ -770,6 +770,7 @@ For possible penalties and other enforcement measures, see <a href="EAA%20sancti
       <p><strong>Products, E-commerce, Banking, Electronic communications, Transport, Audiovisual access and E-books — UTAC contact:</strong></p>
       <ul>
         <li>Public complaints and reports: <a href="mailto:utac@dsca.gob.es">utac@dsca.gob.es</a> (describe the Ley 11/2023 accessibility issue).</li>
+        <li>Public complaints (interim procedure): <a href="https://www.rpdiscapacidad.gob.es/discriminacion/utac-accesibilidad.htm" hreflang="es">UTAC</a> directs users to the <a href="https://www.dsca.gob.es/es/derechos-sociales/discapacidad/derechos-personas-discapacidad/infracciones-y-sanciones" hreflang="es">general disability complaint instructions</a> and <a href="https://www.dsca.gob.es/sites/default/files/derechos-sociales/discapacidad/docs/Modelo_denuncia_13112020.pdf" hreflang="es">signed form</a> while its dedicated procedure is forthcoming. Follow the State/autonomous-community competence rules in those instructions.</li>
         <li>Company reports: <a href="mailto:utac@dsca.gob.es">utac@dsca.gob.es</a>, if within UTAC's competence. Companies outside Spain may use English 🇬🇧 or French 🇫🇷 if they do not speak Spanish or the relevant co-official language (UTAC correspondence, 20 August 2026).</li>
         <li>Company non-compliance (formal authority notification): ❓ Unknown.</li>
         <li>Company exemptions: ❓ Unknown.</li>
