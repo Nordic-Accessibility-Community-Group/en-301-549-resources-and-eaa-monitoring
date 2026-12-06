@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-06",
+  "base_head": "7d0b3f84d74be06da23bfcd31b16049cd23139c7",
+  "scope": "Two Latvia public additions and supporting records; prior research remains.",
+  "wording": {
+    "reporting": "Public reports: NEPLP general reporting channel: send a submission with an electronic signature to neplp@neplp.lv, or use e-address or post.",
+    "enforcement": "PTAC reports 40 accessibility-related checks in 2025. This figure does not show the number of confirmed breaches or fines. Its 2026 priorities include accessibility checks of selected consumer products and websites."
+  },
+  "source_fidelity": {
+    "reviewer": "/root/latvia_public_fidelity",
+    "isolation": "fork_turns=none; neutral language brief, source passages and exact wording only",
+    "verdict": "Supported, including final wording recheck",
+    "sources": [
+      {
+        "url": "https://www.neplp.lv/lv/ka-zinot-neplp",
+        "section": "Written submissions",
+        "literal": "Written submissions about suspected breaches may be sent by e-address, with eParaksts to neplp@neplp.lv, or by post."
+      },
+      {
+        "url": "https://www.neplp.lv/lv/pakalpojumu-pieklustamiba",
+        "section": "Supervisory remit",
+        "literal": "NEPLP supervises accessibility requirements for services providing access to audiovisual media services."
+      },
+      {
+        "url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=",
+        "section": "Page 24 and pp. 38–39",
+        "original": "Veikto pārbaužu skaits pēc jomas; Piekļūstamības prasību nodrošināšana: 40; Uzraudzīt piekļūstamības prasību ievērošanu",
+        "literal": "Number of checks performed by field; ensuring accessibility requirements: 40. Planned supervision covers specified digital products and e-commerce and insurance-service websites."
+      }
+    ],
+    "limits": "Language review is not certification of legal applicability or source authenticity; general route, not EAA-specific form. Check count is not outcomes. PDF screenshot retrieval failed; prior saved browser observation retained."
+  },
+  "readability": {
+    "reviewer": "/root/latvia_public_readability",
+    "isolation": "fork_turns=none; proposed text only",
+    "verdict": "Final enforcement wording clear at B2; no changes needed."
+  },
+  "validation": [
+    "28 enforcement tests pass.",
+    "Latvia canonical/monitoring schema delta passes; all prior evidence and claims preserved unchanged.",
+    "Enforcement record validation passes with only the pre-existing public-row mapping gate bypassed in memory; no validator files changed.",
+    "Full enforcement map failure reproduced on prior head; unrelated legacy row hashes left unchanged.",
+    "Global country validation stops at pre-existing Denmark ID; link audit has existing unrelated gaps, no added link gaps.",
+    "Verification dates and git diff --check pass."
+  ],
+  "visual_review": "No Polypane or browser used for this update, per user instruction. Rendered GitHub table inspection not performed.",
+  "pr_review": {
+    "reviewer": "/root/latvia_public_pr_review",
+    "isolation": "fork_turns=none",
+    "head": "539ad953ee10b766c7348ba90e3ae9c074309d6c",
+    "tree": "cf15a907536acc003d8a49ecf41eb8a950909288",
+    "verdict": "No newly introduced accuracy or blocking defects found.",
+    "validation": "Actual GitHub head/diff checked. Prior evidence and claims preserved. 28 tests rerun and passed. Domain validation passes when only pre-existing row-map gate is bypassed in memory; same full failure reproduced on baseline.",
+    "limits": "No browser, rendered-layout or independent CI verification. No approval or merge."
+  }
+}
