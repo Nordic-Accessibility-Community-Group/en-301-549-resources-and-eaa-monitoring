@@ -2231,6 +2231,13 @@
         "reviewed_on": "2026-12-01",
         "scope_limit": "Dated statistics or service-case administrative closure explanation only. No national completeness or verified-company-compliance conclusion."
       }
+    },
+    "source-e4209eb88650f887cc08d003": {
+      "url": "https://pts.se/nyheter-och-pressmeddelanden/snart-blir-vi-digitaliseringsmyndigheten--sa-kontaktar-du-oss-efter-arsskiftet/",
+      "accessed_on": "2026-12-06",
+      "evidence": "PTS announcement published 2 December 2026: from 1 January 2027 website www.digitaliseringsmyndigheten.se and email dmy@dmy.se. These appear in the authority-wide contact list. The announcement does not specify EAA-specific replacement addresses or new reporting forms. pts.se remains available during a transition period.",
+      "section": "Nya kontaktuppgifter från 1 januari 2027",
+      "source_type": "monitoring_body"
     }
   },
   "domains": {
@@ -2842,6 +2849,17 @@
             "source-61d9662098399982c8c31410"
           ],
           "review_note": "Queued evidence from 13 November carried forward additively onto current main; decision section re-read on 20 November 2026. The amendments enable certain accessibility requirements to be set in ordinary legislation. The decision summary does not specify a new reporting channel, reporting language, dedicated accessibility statement or enforcement outcome. Parliamentary decision verified; implementing ordinary legislation and promulgated SFS citations not checked. No public wording changed. Independent no-history Swedish-to-English review by /root/sweden_ku7_fidelity on 20 November 2026: Supported for this exact assertion and the preceding two qualification sentences after recheck. Source excerpts: 'Beslut fattades 2026-11-11'; 'Antar slutligt det vilande förslaget'; 'Kammaren biföll utskottets förslag'; 'det blir möjligt att i vanlig lag reglera vissa tillgänglighetskrav'; 'Lagändringarna börjar gälla den 1 januari 2027.' Literal renderings: decision taken 11 November 2026; finally adopts the pending proposal; Chamber approved the committee proposal; it becomes possible to regulate certain accessibility requirements in ordinary legislation; amendments enter into force 1 January 2027. Initial categorical negative qualification narrowed to what the decision summary does not specify. Limits: no review of enacted constitutional text, ordinary legislation or enforcement practice; no human approval."
+        },
+        {
+          "id": "monitoring-e243408e93f624b13a0bbc13",
+          "field": "additional_information",
+          "assertion": "From 1 January 2027, Digitaliseringsmyndigheten has website www.digitaliseringsmyndigheten.se and general email dmy@dmy.se.",
+          "status": "verified",
+          "directive_context": "other",
+          "source_refs": [
+            "source-e4209eb88650f887cc08d003"
+          ],
+          "review_note": "Future authority-wide contacts, not verified EAA statutory reporting destinations. Official announcement re-read 6 December 2026. Preserve current specialist email and forms; continued operation after the transition is unresolved. Maintainer reviewed the source and requested this addition on 6 December. Independent no-history Swedish-to-English reviewer /root/swedish_fidelity supported the exact public wording: From January 2027: Digitaliseringsmyndigheten’s website: digitaliseringsmyndigheten.se; general email: dmy@dmy.se. See PTS’s announcement. The reviewer noted that 1 January is more precise; the maintainer explicitly requested the leading phrase From January 2027. General email is contextual classification, not a literal source label. No destination availability or legal-purpose verification claimed."
         }
       ],
       "questions": [
@@ -2864,7 +2882,8 @@
         "20 November 2026: the constitutional second-vote milestone is resolved by the 11 November final decision, effective 1 January 2027. Preserve the April first-vote history. Before changing public operational duties, verify promulgated constitutional text and applicable ordinary-law implementation; no new filing channel, accepted language or dedicated-page duty is inferred. This supersedes only the final-vote component of earlier 2027 follow-ups.",
         "One-time post-draft pass for PR #101, 2026-11-20; opened delivery 81a35ba0-e4bb-11f1-881c-9e68f5adf5f4. Four bounded official-domain searches plus direct reads of the Riksdag's 11 November decision/news, Mediemyndigheten's guidance and the SFS index did not conclusively identify the matching promulgated KU7 constitutional texts and applicable ordinary-law implementation. This is a verification limit, not proof that those texts are absent. Riksdag's article corroborates final adoption and 1 January 2027 commencement: https://www.riksdagen.se/en/news/articles/2026/nov/11/constitutional-amendments-on-accessibility_cmscc4c47f4-bdb0-4240-835b-311f8c520b36en/ . Mediemyndigheten still describes proposed amendments: https://mediemyndigheten.se/digital-inkludering---tillganglighet/nya-krav-pa-tillganglighet/ ; that older wording does not override the final parliamentary decision. SFS index checked: https://svenskforfattningssamling.se/ and its first next-page destination https://svenskforfattningssamling.se/regulations%3Fpage=1.html ; bounded index inspection is not exhaustive. Next step before public-duty changes: identify and read the matching promulgated constitutional PDFs and current implementing provisions, including exact scope and commencement. No new reporting route, accepted language, dedicated statement or enforcement result is established. Public wording and existing Yes/No/correspondence facts remain unchanged. Previously completed portal checks were not repeated; no forms submitted. This completes the single post-draft pass; no repeat on commits/comments.",
         "2026-12-01 handoff: PTS Ellos decision 25-18377 of 24 November interprets equivalent documentation as contractual documentation; a reference and summary in terms were insufficient in that case. Review separately before generalising beyond the case. Enforcement claim se-pts-25-18377-20261124.",
-        "2026-12-01 handoff: PTS reply 27 November says service cases close administratively when decisions are sent; follow-up receives a new case after measures are reported. This is not completion of supervision. Enforcement claim se-pts-administrative-closure-20261127."
+        "2026-12-01 handoff: PTS reply 27 November says service cases close administratively when decisions are sent; follow-up receives a new case after measures are reported. This is not completion of supervision. Enforcement claim se-pts-administrative-closure-20261127.",
+        "Follow-up, 6 December 2026: maintainer reports having sent an email asking where EAA enquiries/reports should go after the January 2027 transition and whether the old contact addresses will remain intact. Await the authority reply. This records the maintainer report, not a read or verified outgoing email. No reply is yet supplied; do not infer continued operation of current addresses or designate dmy@dmy.se as a replacement EAA filing route. Existing forms remain unchanged pending explicit guidance."
       ]
     },
     "sanctions": {
@@ -4503,6 +4522,55 @@
           "reason": "Case-specific WCAG interpretation references; no EAA OJ status conclusion.",
           "next_action": "Review draft and preserve case/aggregate distinctions.",
           "pr": 103
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-dmy-contacts-20261202",
+      "country": "Sweden",
+      "recorded_on": "2026-12-06",
+      "status": "already_present",
+      "source_refs": [
+        "source-e4209eb88650f887cc08d003"
+      ],
+      "reason": "Maintainer sample review requests future general website/email, with January 2027 lead-in.",
+      "next_action": "Delivered in testing PR #106 and live PR #94; await separate clarification of specialist contacts and forms.",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "monitoring",
+          "disposition": "already_present",
+          "reason": "Future general contact note; current EAA channels preserved.",
+          "next_action": "Delivered in testing PR #106 and live PR #94; await separate clarification of specialist contacts and forms.",
+          "pr": 106
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "enforcement",
+          "disposition": "not_applicable",
+          "reason": "General contact announcement establishes no enforcement outcome, sanction change or standards adoption.",
+          "next_action": "No public change.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "sanctions",
+          "disposition": "not_applicable",
+          "reason": "General contact announcement establishes no enforcement outcome, sanction change or standards adoption.",
+          "next_action": "No public change.",
+          "pr": null
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "adoption",
+          "disposition": "not_applicable",
+          "reason": "General contact announcement establishes no enforcement outcome, sanction change or standards adoption.",
+          "next_action": "No public change.",
+          "pr": null
         }
       ]
     }

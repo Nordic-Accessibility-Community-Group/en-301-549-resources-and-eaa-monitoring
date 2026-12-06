@@ -6520,6 +6520,24 @@
       "final_url": "https://www.saavutettavuusvaatimukset.fi/fi/kanteluiden-paatoslyhennelmat/milloin-markkinapaikka-alusta-verkkokauppa",
       "outcome": "content_retrieved",
       "title": "Milloin markkinapaikka-alusta on verkkokauppa?"
+    },
+    {
+      "url": "https://www.digitaliseringsmyndigheten.se/",
+      "language": null,
+      "reason": "Future website announced by PTS for 1 January 2027; destination content/language not yet verified.",
+      "checked_on": "2026-12-06",
+      "final_url": null,
+      "outcome": "future_destination_not_verified",
+      "title": "Digitaliseringsmyndigheten (announced future website)"
+    },
+    {
+      "url": "https://pts.se/nyheter-och-pressmeddelanden/snart-blir-vi-digitaliseringsmyndigheten--sa-kontaktar-du-oss-efter-arsskiftet/",
+      "language": "sv",
+      "reason": "Swedish official announcement read on 6 December 2026.",
+      "checked_on": "2026-12-06",
+      "final_url": "https://pts.se/nyheter-och-pressmeddelanden/snart-blir-vi-digitaliseringsmyndigheten--sa-kontaktar-du-oss-efter-arsskiftet/",
+      "outcome": "content_retrieved",
+      "title": "Snart blir vi Digitaliseringsmyndigheten – så kontaktar du oss efter årsskiftet"
     }
   ]
 }
