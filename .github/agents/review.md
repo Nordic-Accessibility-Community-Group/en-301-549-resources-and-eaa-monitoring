@@ -14,9 +14,23 @@ Source-fidelity/readability reviews are not applicable to process-only changes w
 
 ## PR review and description
 
-Open drafts against the testing repository, never main writes. Before PR creation resolve accuracy blockers, or omit/narrow affected assertions. Put Manual checks before merge near the top: only concrete checks identifying country/claim, action, reason, evidence, owner and resolution criterion; otherwise state None identified beyond ordinary maintainer review. Separately report resolved/omitted Before PR items and Non-blocking follow-up linked to records. A tick requires evidence of resolution, not an AI approval claim.
+Open drafts against the testing repository unless the user explicitly authorises a live-repository PR; never write main directly. Before PR creation resolve accuracy blockers, or omit/narrow affected assertions. A tick requires evidence of resolution, not an AI approval claim.
 
-Describe the final diff: actual file groups, scope, sources/dates, supported changes, inherited/unreviewed material, review results and validation limits. Include source/publication languages, reviewer isolation, exact reviewed text/version, corrections and rechecks where applicable. Do not claim completed human review or CI from an AI result. Rewrite stale descriptions after scope changes.
+Use these three headings, in this order, for every new or rewritten PR description:
+
+### Reviewer, summary:
+
+Briefly explain the problem and resulting change in plain language. Usually one short paragraph is enough. Include only scope, source links and qualifications that help the reviewer understand the change. Describe the final diff, not the work history.
+
+### Reviewer, confirmation needed:
+
+List only concrete decisions or checks the reviewer must perform before merge. State what to inspect and what would confirm it is correct; identify the affected country/claim and link supporting evidence where needed. If no special check remains, write “None beyond ordinary review.” Do not ask the reviewer to repeat completed agent checks or review unrelated known issues.
+
+### Repository checks:
+
+Summarise relevant validation and review results, CI status, known failures and remaining technical limits. Distinguish failures introduced by the PR from pre-existing failures. Link detailed reports, source-to-wording reviews and testing PRs instead of copying logs, hashes or long checklists into the description. Keep non-blocking follow-ups here, with a record link when useful; do not present them as required reviewer confirmation.
+
+Keep all three sections concise and separate reader-facing changes, required reviewer actions and technical evidence. Scale detail to the change; avoid repeating facts across sections. Retain detailed file groups, source/publication languages, reviewer isolation, exact reviewed wording/version, corrections and rechecks in linked evidence or version-bound reports where applicable. Do not claim completed human review or CI from an AI result. Rewrite stale descriptions after scope changes. This structure replaces the former “Manual checks before merge” description heading without removing evidence or approval requirements.
 
 Enforcement and sanctions require a separate no-history PR reviewer given the actual GitHub PR/head/diff, evidence records, this checklist, domain specification and completed review reports. It may read research conclusions and must be different from language reviewers. Check claim-to-evidence mapping, final wording, authorised scope, blockers, preserved history, tests and description. For infrastructure, check behaviour, fixtures, instructions and preservation; no new legal research. Monitoring follows its existing draft evidence/diff review and one-time post-draft check; do not silently add an independent-agent gate there.
 
