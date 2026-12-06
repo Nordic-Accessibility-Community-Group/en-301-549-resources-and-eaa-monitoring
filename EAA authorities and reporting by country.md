@@ -580,9 +580,9 @@ For possible penalties and other enforcement measures, see <a href="EAA%20sancti
       <p><strong>Financial E-commerce and Banking — AFM:</strong></p>
       <ul><li>Public reports: <a href="https://www.afm.nl/nl-nl/contact/contactformulier-consumenten" hreflang="nl">AFM contact form</a> or <a href="mailto:info@afm.nl">info@afm.nl</a> if the form cannot be used.</li><li>Company non-compliance / exemptions: <a href="https://portaal.afm.nl/">AFM Portaal</a> (AFM Portaal account for the organisation required).</li></ul>
       <p><strong>Transport — ILT:</strong></p>
-      <ul><li>Public and company reporting: ❓ Unknown.</li></ul>
+      <ul><li>Public reports (digital accessibility): <a href="https://www.ilent.nl/onderwerpen/passagiersrechten/digitale-toegankelijkheid" hreflang="nl">ILT reporting instructions and form</a>. Report to the carrier first; identify digital accessibility in your ILT report.</li><li>Company reporting: ❓ Unknown.</li></ul>
       <p><strong>Accessibility of audiovisual media and e-books — CvdM:</strong></p>
-      <ul><li>Public reports: <a href="https://toegankelijkheid.cvdm.nl/" hreflang="nl">CvdM accessibility form</a> (anonymous option).</li><li>Company reporting: ❓ Unknown.</li></ul>
+      <ul><li>Public reports: <a href="https://toegankelijkheid.cvdm.nl/" hreflang="nl">CvdM accessibility form</a> (anonymous option).</li><li>Company non-compliance / exemptions: <a href="https://cvdm.formulierenserver.nl/Toegankelijkheid-meldpunt/" hreflang="nl">CvdM notification form</a> (non-compliance, disproportionate burden or fundamental alteration).</li></ul>
       <p><strong>112 emergency calls — Inspectie Justitie en Veiligheid:</strong></p>
       <ul><li>Public reports (accessibility of 112): <a href="https://www.inspectie-jenv.nl/service/contact/professional/contactformulier" hreflang="nl">contact form</a>.</li><li>Company reporting: ❓ Unknown.</li></ul>
     </td>

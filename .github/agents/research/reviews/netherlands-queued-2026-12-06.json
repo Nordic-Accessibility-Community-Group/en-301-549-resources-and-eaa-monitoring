@@ -1,0 +1,55 @@
+{
+  "country": "Netherlands",
+  "date": "2026-12-06",
+  "base_main": "887496d296454c0956ab7e9c1d2b33880b7c84ff",
+  "prior_branch_head": "17630ef0599540d06b4e3b8d41399da935182e54",
+  "scope": "Bounded queued-source presentation, not a complete country audit. Existing correspondence and old evidence preserved.",
+  "disposition": "Add ILT public digital-accessibility reporting instructions and CvdM company non-compliance/exemption form. Retain all other routes and correspondence; no company purpose is inferred for RDI/ILT public forms.",
+  "public_changes": [
+    {
+      "before": "<p><strong>Transport — ILT:</strong></p>\n      <ul><li>Public and company reporting: ❓ Unknown.</li></ul>",
+      "after": "<p><strong>Transport — ILT:</strong></p>\n      <ul><li>Public reports (digital accessibility): <a href=\"https://www.ilent.nl/onderwerpen/passagiersrechten/digitale-toegankelijkheid\" hreflang=\"nl\">ILT reporting instructions and form</a>. Report to the carrier first; identify digital accessibility in your ILT report.</li><li>Company reporting: ❓ Unknown.</li></ul>"
+    },
+    {
+      "before": "<li>Public reports: <a href=\"https://toegankelijkheid.cvdm.nl/\" hreflang=\"nl\">CvdM accessibility form</a> (anonymous option).</li><li>Company reporting: ❓ Unknown.</li>",
+      "after": "<li>Public reports: <a href=\"https://toegankelijkheid.cvdm.nl/\" hreflang=\"nl\">CvdM accessibility form</a> (anonymous option).</li><li>Company non-compliance / exemptions: <a href=\"https://cvdm.formulierenserver.nl/Toegankelijkheid-meldpunt/\" hreflang=\"nl\">CvdM notification form</a> (non-compliance, disproportionate burden or fundamental alteration).</li>"
+    }
+  ],
+  "exact_public_wording": [
+    "Transport — ILT:\n      Public reports (digital accessibility): ILT reporting instructions and form. Report to the carrier first; identify digital accessibility in your ILT report.Company reporting: ❓ Unknown.",
+    "Public reports: CvdM accessibility form (anonymous option).Company non-compliance / exemptions: CvdM notification form (non-compliance, disproportionate burden or fundamental alteration)."
+  ],
+  "public_row_sha256": "4d49b6fd7e3649265020ab282fd32c3e7354341e7cd38e6ab0eef4489af09540",
+  "claim_ids": [
+    "monitoring-2eed1808c07d10d86f3ca33d",
+    "monitoring-1c0582f38d7e65edcef66975"
+  ],
+  "source_refs": [
+    "source-429c9ae78b2f90cf79f7049d",
+    "source-80c8dd31258d3694454777e7"
+  ],
+  "source_fidelity": {
+    "reviewer": "/root/queued_wording_review",
+    "isolation": "fork_turns=none",
+    "verdict": "Supported, including corrected final wording",
+    "limits": "Source fidelity is not legal approval. CvdM later choices and CnaM email rely on supplied same-day ordinary-browser observations; no form submitted. Full exact review and corrections recorded in the source review appendix.",
+    "comparison": {
+      "excerpts": [
+        "Meld uw opmerking dan eerst bij de vervoerder",
+        "U kunt daarnaast ook bij de ILT een melding doen"
+      ],
+      "literal": "First report the observation to the carrier; a report can additionally be made to ILT.",
+      "corrections": "No waiting-for-response condition added. CvdM notification label supported; reason choices rely on supplied ordinary-browser observations, not reviewer access to later steps."
+    },
+    "review_scope": "Only new wording; surrounding preserved public text was not re-reviewed."
+  },
+  "reviewer_confirmation_needed": "None beyond ordinary review.",
+  "validation": {
+    "preservation": "All prior country objects preserved; only additive claims/evidence/disposition plus scoped public change.",
+    "schema": "No new canonical or expanded monitoring errors against the original branch.",
+    "routing": "Generated from canonical deliveries.",
+    "rendered_github_preview": "Checked in ordinary local Chrome on 6 December 2026 at commit 47cb0b3fd1506b078a566fb876e94cf2b26001da: five table cells, intended text/links rendered, no raw HTML/code blocks in the country row. This is a rendered-content check, not a responsive or visual design audit.",
+    "ci": "Not claimed; inspect actual PR runs when opened.",
+    "link_languages": "No new link-language audit errors. Existing main failures remain: ERST/AgID/MTM/PTS destinations and README standards link."
+  }
+}
