@@ -338,6 +338,89 @@
       "accessed_on": "2026-11-02",
       "access": "reachable",
       "method": "Official DOCX downloaded; paragraph/table text extracted and read. Visual review incomplete. 69b325c4617b695b5a75804c7f554ccbd25248e0c7bd7ecab6c64513fec26367"
+    },
+    "source-c4c729753e3922b0b6f57852": {
+      "url": "https://www.cmvm.pt/PInstitucional/ContentDynamic?Input=8CEAE00975A08167B0C98F0334BD7BEDEEA696E13DEA08E115C53175D652705F392EA78576D14776023BCA6C581F3975",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "30 September 2026 decision summary",
+      "evidence": "Full article read in native Chrome. Describes governance/control/information/record duties for investment bodies or intermediaries and unauthorised intermediation. No EAA basis established; do not copy aggregate decisions into EAA totals."
+    },
+    "source-5f5035db2b1ebd8e35e57855": {
+      "url": "https://www.anacom-consumidor.pt/-/comunicar-sem-barreiras-conhece-o-guia-da-anacom-para-pessoas-com-deficiencia-",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "3 December 2026 consumer guidance article",
+      "evidence": "Article reminds readers of accessibility rules applicable from 28 June 2025 and promotes an existing guide for people with disabilities, families and caregivers. Accessible information and support are discussed. No identified enforcement case or newly established filing route; linked guide not re-reviewed."
+    },
+    "source-2a587c9f934eb6b8dd801b4e": {
+      "url": "https://www.anacom-consumidor.pt/-/dia-internacional-das-pessoas-idosas-quando-nem-tudo-se-resolve-numa-aplicacao",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "1 October 2026 consumer guidance article",
+      "evidence": "Explains non-digital alternatives for older consumers: paper bills, telephone/store/postal contacts, trusted-person help and paper complaint books. This general consumer guidance does not establish a new EAA-specific notification channel or enforcement outcome."
+    },
+    "source-0019524c919cadb352a3b0cd": {
+      "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF_Guia+Pr%C3%A1tico+-+Como+Garantir+a+Acessibilidade+em+Materiais+Impressos.docx/e6933797-94df-4038-b228-57cf2383c761",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "Practical-guide unchanged-byte recheck",
+      "evidence": "Official DOCX downloaded HTTP200 on 6 December. SHA-256 d0bb8c9ab309ca56072cbcdcc00db9a733ef16a7e0d19d5cc98826e87c298b96 exactly matches the 2 November downloaded source. Prior substantive findings and qualifications retained; no new filing route, enforcement case or standards adoption inferred.",
+      "sha256": "d0bb8c9ab309ca56072cbcdcc00db9a733ef16a7e0d19d5cc98826e87c298b96"
+    },
+    "source-e42435343da7c24cc60ab2c0": {
+      "url": "https://www.cmvm.pt/PInstitucional/ContentDynamic?Input=BCB80586820F04B1BF6D2E97E2D8D98986C120439833DAB2E08E39AC2783CF4FE2AA868EB50A2C2CD7E875F1F84A2BBF",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "25 November 2026 decision summary",
+      "evidence": "Full article read in native Chrome. Two auditor documentation offences; no EAA attribution established. Preserve distinction between publication date and decision date."
+    },
+    "source-9b1a9e81cb245d3ca9525bce": {
+      "url": "https://www.bportugal.pt/comunicado/banco-de-portugal-publica-terceira-estrategia-nacional-para-os-pagamentos-de-retalho",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "12 November 2026 announcement; Vector I",
+      "evidence": "Announcement of retail-payments strategy through 2030 includes planned promotion of accessibility. It is not evidence of an enacted new obligation or EAA case outcome. Linked strategy PDF opens with its title but substantive text was not extracted; direct retrieval returned403 and browser asset export failed. Preserve the document as an unverified follow-up."
+    },
+    "source-804ae5087281e3f872e1ed17": {
+      "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF_Guia+Pr%C3%A1tico+-+Acessibilidade+no+Atendimento+Presencial.docx/8fe3e929-a89d-4984-96f2-7a01fefc58d0",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "Practical-guide unchanged-byte recheck",
+      "evidence": "Official DOCX downloaded HTTP200 on 6 December. SHA-256 55893a8282c6c4483eb439e114a8411c9c785a12dc66218455ee737e1d9618f4 exactly matches the 2 November downloaded source. Prior substantive findings and qualifications retained; no new filing route, enforcement case or standards adoption inferred.",
+      "sha256": "55893a8282c6c4483eb439e114a8411c9c785a12dc66218455ee737e1d9618f4"
+    },
+    "source-26ff17007acf2cb096ae7afb": {
+      "url": "https://www.cmvm.pt/PInstitucional/Content?Input=E2DB1A277466196F2129A2422B83A824D3370C1BB24376B5FE60677B440DDD2D",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "Public listing of serious and very serious administrative offences",
+      "evidence": "Ordinary browser listing inspected. Newest rows are auditor cases; older displayed rows include investment supervision, intermediary duties and anti-money-laundering duties. Individual linked decision PDFs not read; no EAA outcome or complete absence of enforcement inferred."
+    },
+    "source-a8ae1ba018f47a2e9c7cfa04": {
+      "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF_Guia+Pr%C3%A1tico+-+Como+Realizar+Testes+de+Acessibilidade+em+Aplica%C3%A7%C3%B5es+M%C3%B3veis.docx/237cfc68-bad6-45a3-886b-a3ba84f08e04",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "Practical-guide unchanged-byte recheck",
+      "evidence": "Official DOCX downloaded HTTP200 on 6 December. SHA-256 69b325c4617b695b5a75804c7f554ccbd25248e0c7bd7ecab6c64513fec26367 exactly matches the 2 November downloaded source. Prior substantive findings and qualifications retained; no new filing route, enforcement case or standards adoption inferred.",
+      "sha256": "69b325c4617b695b5a75804c7f554ccbd25248e0c7bd7ecab6c64513fec26367"
+    },
+    "source-9af5bf516e802070f76ea543": {
+      "url": "https://www.bportugal.pt/sites/default/files/documents/2026-11/Estrat%C3%A9gia-Nacional-Pagamentos-Retalho-2030_vf.pdf",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "Strategy2030, November2026; pages5,10–14, especially page11 LA6",
+      "evidence": "User supplied the PDF following failed automated export. All15 pages text-extracted and read; cover and pages10–11 visually checked. Page11 LA6: Promover a acessibilidade na utilização dos pagamentos eletrónicos. This is a strategic line of action to promote accessibility in electronic payments. Pages5/10 describe the FSP cooperative strategy through2030; no specific LA6 deadline, named responsible implementation body, EAA filing channel, new binding accessibility requirement or actual enforcement outcome is stated in this document. Do not treat the2030 strategy horizon as an EAA compliance deadline.",
+      "sha256": "23c9b33fba1251fd499c24ecb18598a8ca238872c381077b77790fe19f93ee71",
+      "provenance": "Maintainer-supplied copy,563544bytes; title/date match previously observed official link. Byte identity with a separately downloaded official copy not independently verified."
+    },
+    "source-3cde6507a26bb272e8df4a8d": {
+      "url": "https://idipd.mtsss.gov.pt/documents/11309/1139454/VF+ANEXO+2+-+Guia+Pr%C3%A1tico+para+Implementa%C3%A7%C3%A3o+do+Decreto-Lei+n.%C2%BA+82_2022.docx/4493beff-39e0-4d62-bd80-f294f7eafda7",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "Practical-guide unchanged-byte recheck",
+      "evidence": "Official DOCX downloaded HTTP200 on 6 December. SHA-256 af23ec84f614b7029a6216da0bf1b921062c1295e0e54a44a4aa64cfddb2f4d7 exactly matches the 2 November downloaded source. Prior substantive findings and qualifications retained; no new filing route, enforcement case or standards adoption inferred.",
+      "sha256": "af23ec84f614b7029a6216da0bf1b921062c1295e0e54a44a4aa64cfddb2f4d7"
     }
   },
   "domains": {
@@ -977,6 +1060,63 @@
           "pr": 95
         }
       ]
+    },
+    {
+      "id": "portugal-discovery-reconciliation-20261206",
+      "country": "Portugal",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-3cde6507a26bb272e8df4a8d",
+        "source-804ae5087281e3f872e1ed17",
+        "source-0019524c919cadb352a3b0cd",
+        "source-a8ae1ba018f47a2e9c7cfa04",
+        "source-5f5035db2b1ebd8e35e57855",
+        "source-2a587c9f934eb6b8dd801b4e",
+        "source-9b1a9e81cb245d3ca9525bce",
+        "source-c4c729753e3922b0b6f57852",
+        "source-e42435343da7c24cc60ab2c0",
+        "source-26ff17007acf2cb096ae7afb",
+        "source-9af5bf516e802070f76ea543"
+      ],
+      "reason": "Close stale guide and strategy-document tasks; preserve ASAE access and regional freshness limits.",
+      "next_action": "Review research reconciliation; no public wording proposed.",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "Four unchanged guides, two ANACOM articles and the now-read payments strategy establish no new operational intake. Strategy page11 LA6 is an accessibility-promotion plan.",
+          "next_action": "No public route change. Retain the separately recorded banking-remit correction; monitor later implementation announcements."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "CMVM September/November summaries concern investment/intermediary/auditor duties; no EAA attribution established. ANACOM guidance is not an enforcement outcome. The reviewed2030strategy is a plan, not completed enforcement.",
+          "next_action": "Do not count these publications as EAA cases. ASAE autumn archive access remains unresolved."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "not_applicable",
+          "reason": "No new EAA penalty or statutory maximum established by these checks.",
+          "next_action": "No public edit."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "Unchanged practical guides retain previously recorded EN301549 references and simulated-testing qualification.",
+          "next_action": "No standards-adoption or legal-force inference."
+        }
+      ],
+      "document_review_completed_on": "2026-12-06",
+      "document_review_source_ref": "source-9af5bf516e802070f76ea543"
     }
   ]
 }

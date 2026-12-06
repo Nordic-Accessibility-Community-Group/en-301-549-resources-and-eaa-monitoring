@@ -223,6 +223,20 @@
       "evidence": "The live login page identifies management of reports about private entities' digital services that do not conform with accessibility obligations and offers SPID, CIE and eIDAS authentication. No authenticated submission was attempted.",
       "source_type": "monitoring_body",
       "section": "Login page"
+    },
+    "source-cde7e13e61997ea9f9885510": {
+      "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=26A02536&atto.dataPubblicazioneGazzetta=2026-05-23&tipoSerie=serie_generale&tipoVigenza=originario",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "Gazzetta Ufficiale no. 118, 23 May 2026, notice 26A02536",
+      "evidence": "Official notice identifies determination 84/2026 of 15 May 2026 and the adopted regulation under Law 4/2004 and Legislative Decree 82/2022. Gazette publication is not substituted for the separate AgID-publication effective-date trigger."
+    },
+    "source-e40dd0672b706f1b5ca752a3": {
+      "url": "https://trasparenza.agid.gov.it/download/10212.html",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_government",
+      "section": "Regulation adopted by determination 84/2026, articles 1, 3, 8–10; official 13-page PDF",
+      "evidence": "Article 1(2) expressly includes services under Legislative Decree 82/2022, separately from Law 4/2004. Article 3(4) provides EAA complaints through the dedicated platform indicated on the AgID website, concerning one service provider per complaint. Article 8(5) refers to sanctions under article 24 of Legislative Decree 82/2022; do not transfer the separate Law 4/2004 percentage rule to EAA cases. This is adopted procedure, not evidence that a penalty has been imposed. No authenticated submission or company-notification channel tested."
     }
   },
   "domains": {
@@ -611,7 +625,7 @@
         "Follow-up: establish112 emergency answering authority and reporting routes.",
         "Research task: follow up on unanswered AgID correspondence to direzione.generale@agid.gov.it; latest reminder15 April2026, no answer reported as of24 September2026. Confirm the responsible team for the outstanding Italy questions and record any reply. Published information mailbox accessibilita@agid.gov.it is an alternative enquiry contact, not a verified statutory reporting route. Owner: contributor/researcher; resolved when a substantive official response or confirmed responsible contact is documented. Do not send correspondence without authorization.",
         "Follow-up: establish whether a regulator requires an EAA public page comparable to a statement beyond terms/equivalent document; current sources establish public information and removal of old declaration for specified private EAA providers.",
-        "Follow-up: review consolidated legislation and June2026 vigilance regulation when institutional access succeeds. No full completeness claim; ten-minute shared research/verification limit observed.",
+        "Partly resolved 6 December 2026: adopted AgID determination 84/2026 (15 May; Gazette notice 23 May) and linked regulation were read. The EAA procedure is recorded in delivery italy-agid-84-2026-adopted-procedure. Do not retain an access-only blocker for this PDF. Consolidated legislation, company intake and remaining sector questions stay separate.",
         "Cross-page handoff 2026-09-25 / seed-discovery-3-2026-09-25: resolved for public reports on 2 October 2026. A live browser check verified AgID's EAA reporting-platform notice and the canonical login page. Public reports for AgID-supervised private digital services are supported; SPID, CIE or eIDAS authentication is required. No authenticated submission was attempted, accepted reporting languages were not established, and the official source describes direct company reporting only as a future evolution. Products, transport terminals, company routes and 112 remain unresolved where separately recorded. Correction 2026-10-08: the required-authentication wording in this historical note is superseded by observed public sign-in options; no exclusive requirement is asserted.",
         "2026-10-08 transfer: two imported evidence identifiers corrected to match their unchanged source-content fingerprints; prior IDs and replacements recorded in the live transfer report. Reporting notice and login checked again; no wider Italian-law audit or authenticated submission performed."
       ]
@@ -838,6 +852,52 @@
           "reason": "Existing domain preserved; this discovery establishes no new public change.",
           "next_action": "Continue scoped evidence and legal research.",
           "pr": 71
+        }
+      ]
+    },
+    {
+      "id": "italy-agid-84-2026-adopted-procedure",
+      "country": "Italy",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-e40dd0672b706f1b5ca752a3",
+        "source-cde7e13e61997ea9f9885510"
+      ],
+      "reason": "Record the adopted regulation as EAA-relevant while preserving its separate Law 4/2004 scope.",
+      "next_action": "Review research reconciliation; no public wording proposed.",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "Dedicated-platform complaint procedure supports existing public route; no company route established.",
+          "next_action": "Retain current public wording; check exact platform instructions before any procedural expansion."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "Adopted supervisory procedure, not an actual proceeding or sanction.",
+          "next_action": "Keep outside case totals."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "Article 8 distinguishes statutory bases; EAA refers to DL82/2022 article24.",
+          "next_action": "Separate scoped legal review before public sanctions wording; no percentage inference."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "not_applicable",
+          "reason": "No new national standards-adoption finding.",
+          "next_action": "No public edit."
         }
       ]
     }
