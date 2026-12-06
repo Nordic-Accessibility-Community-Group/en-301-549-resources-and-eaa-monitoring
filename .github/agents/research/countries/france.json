@@ -333,6 +333,77 @@
       "accessed_on": "2026-09-30",
       "access": "reachable",
       "method": "web reader; relevant passage inspected"
+    },
+    "source-c2282c9262e99773dedba317": {
+      "issuer": "DGCCRF / Démarche numérique",
+      "url": "https://demarche.numerique.gouv.fr/commencer/exemption-accessibilite-num",
+      "source_type": "official_regulator",
+      "language": "fr",
+      "passage": "Ordinary cloud browser rendered the company non-conformity/exemption landing page and explicit ProConnect prerequisite. No login, account, form completion or submission. SignalConso accessibility first step separately rendered product, terminal, service and online-purchase choices; later steps untested.",
+      "publication_date": null,
+      "accessed_on": "2026-12-06",
+      "access": "reachable",
+      "method": "ordinary browser following reader unsupported-browser warning"
+    },
+    "source-fca325490767fe8d4778fa15": {
+      "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/professionnels-vos-produits-et-services-doivent-etre-conformes-la-directive-accessibilite",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Professional obligations and exemptions",
+      "evidence": "DGCCRF guidance links company non-conformity and exemption declarations and requires public service-conformity information. Its summary is not a new dedicated-statement mandate or evidence of actual sanctions.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-e5ab6bbef442cdb31bfad1ae": {
+      "url": "https://www.arcom.fr/nous-connaitre/nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Audiovisual access and book-accessibility sections",
+      "evidence": "Remit page distinguishes audiovisual-access services, digital-site obligations and e-books. It supports remit, not a filing channel by itself.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-a86968349ae9708fcb968090": {
+      "url": "https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Exemption, non-conformity and public reporting questions",
+      "evidence": "Arcom specifies accessibilite.livresnumeriques@arcom.fr for operator non-conformity and public e-book/reading-software reports. Reading-software exemptions use email; e-book publishers use a restricted campaign portal. Preserve the earlier manual candidate; no new discovery or authenticated portal inspection.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-c263221d0dec2521912405da": {
+      "url": "https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/professionnels-comment-declarer-en-ligne-une-exemption-ou-une-non-conformite-aux-exigences-daccessibilite",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Company declarations, 13 November 2025",
+      "evidence": "Official instructions corroborate the declaration platform purpose for non-conformity and exemptions, with description and corrective actions. Existing correspondence about foreign-company access and English report attachments is unchanged.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-3f5116c85eef770c5276e0a4": {
+      "url": "https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/accessibilite-un-apres-lentree-en-vigueur-de-la-directive-europeenne-bilan-de-laction-de-la-dgccrf",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "25 June 2026 activity report",
+      "evidence": "Reports a rail-sector investigation of 38 establishments between April 2025 and March 2026 and three investigations launched in January 2026. Roughly 100 establishments is a planned 2026 total, not completed inspections or EAA-only fines. Compare with existing mixed-regime rail evidence; do not duplicate counts.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-25e08c3027339425163af62f": {
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054888401",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Decree 2026-883, Article 1; initial version",
+      "evidence": "Official decree accessed in local Chrome after reader failure. Adds definitions and authority-to-consumer accessible information on request subject to confidentiality. Browser displayed English translation; original French wording and consolidated context require separate review before public interpretation. No fine or enforcement event inferred.",
+      "method": "local Chrome ordinary browser; displayed English translation",
+      "origin_freshness": "Local browser observation; no origin freshness certification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
     }
   },
   "domains": {
@@ -679,7 +750,9 @@
         "Follow-up: PARTLY RESOLVED 2026-09-25 — DGCCRF answered the company-platform and language questions: French platform; companies outside France may use it and attach English reports. The contributor's later questions on dedicated website statements, monitoring start, warnings, information about companies under monitoring, WCAG 2.2, dark-mode testing and reporting deadlines are unanswered. Do not treat the outgoing questions or Swedish comparisons as evidence of French practice.",
         "Correspondence update 2026-09-25: the formerly unanswered DGCCRF enquiry received an official reply, recorded above. The earlier 2026-01-21 AccessibleEU-related message remains secondary provenance; it is not reclassified.",
         "Follow-up: Post-login form fields, successful submission, precise foreign-user authentication and languages for fields/attachments other than reports remain untested. Public landing page reached 2026-09-25 but reader displayed an unsupported-browser warning. Official correspondence supports foreign-company use and English report attachments; do not require form submission as verification.",
-        "RGAA 5 handoff: announcement source-fcb452c7d5c3bee2d4dbe6d4 lists Arcom and a declaration service. Historical source source-90ac64cea063ac23c4664690 already describes Arcom powers in 2023. Verify consolidated remit and whether the submission service has launched; do not describe powers as first arising with RGAA 5."
+        "RGAA 5 handoff: announcement source-fcb452c7d5c3bee2d4dbe6d4 lists Arcom and a declaration service. Historical source source-90ac64cea063ac23c4664690 already describes Arcom powers in 2023. Verify consolidated remit and whether the submission service has launched; do not describe powers as first arising with RGAA 5.",
+        "Research follow-up 2026-12-06: Browser-accessible company landing page expressly requires ProConnect. This narrows the prior authentication unknown only; foreign-user authentication and post-login intake remain untested. Preserve dated correspondence about English report attachments. SignalConso first-step accessibility categories rendered at https://signal.conso.gouv.fr/fr/accessibilite/faire-un-signalement; no submission tested. Existing manual Arcom e-book/public/company/exemption findings remain queued and must be reviewed before a public row amendment. Evidence: source-c2282c9262e99773dedba317",
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-france and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. ProConnect is a documented login prerequisite; post-login fields, foreign-user authentication and submission remain uninspected. Existing English-report correspondence remains intact. Restricted Arcom publisher portal likewise is not a publicly tested intake."
       ]
     },
     "sanctions": {
@@ -738,7 +811,8 @@
         "Remaining-entry audit on 25 September 2026: bounded public-source pass, not exhaustive country research. Missing confirmation does not disprove inherited contributor assertions. No correspondence sent.",
         "All Monitoring agencies research, 25 September 2026: 4 September release retrieved as PDF text and linked from official press index. Local PDF download returned 403; web screenshot returned no viewable image. Plain-text figures used with exact page reference; visual PDF verification unavailable. Rail investigation covered several legal regimes; its 8% corrective/punitive figure is not labelled EAA-only. Did not re-open browser-denied Auchan court source.",
         "Cross-page update 2026-09-25: official DGCCRF correspondence and the new declaration URL are recorded in ../../research/france.json (merged PR #51). Foreign companies may use the French platform and attach English reports; no English interface or completed submission is inferred. Enforcement page needs only the current destination link; language details remain in monitoring research.",
-        "deque-webinar-2026-09-17: RGAA 5 planning source source-fcb452c7d5c3bee2d4dbe6d4 and historical powers source source-90ac64cea063ac23c4664690 establish no new investigation, decision or imposed penalty. Keep public-sector digital accessibility distinct from EAA enforcement."
+        "deque-webinar-2026-09-17: RGAA 5 planning source source-fcb452c7d5c3bee2d4dbe6d4 and historical powers source source-90ac64cea063ac23c4664690 establish no new investigation, decision or imposed penalty. Keep public-sector digital accessibility distinct from EAA enforcement.",
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-france and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. ProConnect is a documented login prerequisite; post-login fields, foreign-user authentication and submission remain uninspected. Existing English-report correspondence remains intact. Restricted Arcom publisher portal likewise is not a publicly tested intake."
       ],
       "public_entry_ids": [
         "france-1",
@@ -1326,6 +1400,94 @@
           "reason": "RGAA 5 planning and authority context retained in canonical domains.",
           "next_action": "Recheck final RGAA 5, transitional text and declaration-service launch; preserve law/standard distinctions.",
           "pr": 75
+        }
+      ]
+    },
+    {
+      "id": "watcher-france-routes-browser-20261206",
+      "country": "France",
+      "source_refs": [
+        "source-c2282c9262e99773dedba317"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "Research follow-up 2026-12-06: Browser-accessible company landing page expressly requires ProConnect. This narrows the prior authentication unknown only; foreign-user authentication and post-login intake remain untested. Preserve dated correspondence about English report attachments. SignalConso first-step accessibility categories rendered at https://signal.conso.gouv.fr/fr/accessibilite/faire-un-signalement; no submission tested. Existing manual Arcom e-book/public/company/exemption findings remain queued and must be reviewed before a public row amendment.",
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
+        }
+      ]
+    },
+    {
+      "id": "watcher-tuesday-closeout-20261206-france",
+      "country": "France",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-fca325490767fe8d4778fa15",
+        "source-e5ab6bbef442cdb31bfad1ae",
+        "source-a86968349ae9708fcb968090",
+        "source-c263221d0dec2521912405da",
+        "source-3f5116c85eef770c5276e0a4",
+        "source-25e08c3027339425163af62f"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
+          "next_action": "No public change from this event."
         }
       ]
     }
