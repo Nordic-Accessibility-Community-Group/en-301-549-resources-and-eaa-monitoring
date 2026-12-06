@@ -4529,20 +4529,20 @@
       "id": "sweden-pts-dmy-contacts-20261202",
       "country": "Sweden",
       "recorded_on": "2026-12-06",
-      "status": "proposed",
+      "status": "already_present",
       "source_refs": [
         "source-e4209eb88650f887cc08d003"
       ],
       "reason": "Maintainer sample review requests future general website/email, with January 2027 lead-in.",
-      "next_action": "Review scoped Sweden draft; await separate clarification of specialist contacts and forms.",
+      "next_action": "Delivered in testing PR #106 and live PR #94; await separate clarification of specialist contacts and forms.",
       "destinations": [
         {
           "page": "EAA authorities and reporting by country.md",
           "record": ".github/agents/research/countries/sweden.json",
           "domain": "monitoring",
-          "disposition": "proposed",
+          "disposition": "already_present",
           "reason": "Future general contact note; current EAA channels preserved.",
-          "next_action": "Maintainer review of draft.",
+          "next_action": "Delivered in testing PR #106 and live PR #94; await separate clarification of specialist contacts and forms.",
           "pr": 106
         },
         {
