@@ -5501,6 +5501,55 @@
       ]
     },
     {
+      "id": "sweden-pts-dmy-contacts-20261202",
+      "country": "Sweden",
+      "recorded_on": "2026-12-06",
+      "status": "proposed",
+      "source_refs": [
+        "source-e4209eb88650f887cc08d003"
+      ],
+      "reason": "Maintainer sample review requests future general website/email, with January 2027 lead-in.",
+      "next_action": "Review scoped Sweden draft; await separate clarification of specialist contacts and forms.",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "monitoring",
+          "disposition": "proposed",
+          "reason": "Future general contact note; current EAA channels preserved.",
+          "next_action": "Maintainer review of draft.",
+          "pr": 106
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "enforcement",
+          "disposition": "not_applicable",
+          "reason": "General contact announcement establishes no enforcement outcome, sanction change or standards adoption.",
+          "next_action": "No public change.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "sanctions",
+          "disposition": "not_applicable",
+          "reason": "General contact announcement establishes no enforcement outcome, sanction change or standards adoption.",
+          "next_action": "No public change.",
+          "pr": null
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "domain": "adoption",
+          "disposition": "not_applicable",
+          "reason": "General contact announcement establishes no enforcement outcome, sanction change or standards adoption.",
+          "next_action": "No public change.",
+          "pr": null
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-switzerland-2026-09-27",
       "destinations": [
         {
