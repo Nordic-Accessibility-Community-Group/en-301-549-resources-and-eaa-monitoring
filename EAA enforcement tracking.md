@@ -184,6 +184,15 @@ Type can be:
     <td align="left" valign="top">2026-09-25</td>
   </tr>
   <tr>
+    <th scope="row" align="left" valign="top">Latvia</th>
+    <td align="left" valign="top">Monitoring agency</td>
+    <td align="left" valign="top">Reported checks and planned monitoring</td>
+    <td align="left" valign="top"><p>PTAC reports 40 accessibility-related checks in 2025. This figure does not show the number of confirmed breaches or fines. Its 2026 priorities include accessibility checks of selected consumer products and websites.</p>
+      <p><strong>Official authority publication:</strong> <a href="https://www.ptac.gov.lv/lv/media/6596/download?attachment=#page=24" hreflang="lv">PTAC 2025 annual report (PDF, p. 24; 2026 priorities, pp. 38–39)</a>.</p></td>
+    <td align="left" valign="top">2026-12-06</td>
+    <td align="left" valign="top">2026-12-06</td>
+  </tr>
+  <tr>
     <th scope="row" align="left" valign="top">Lithuania</th>
     <td align="left" valign="top">Monitoring agency</td>
     <td align="left" valign="top">Monitoring preparations and complaints</td>

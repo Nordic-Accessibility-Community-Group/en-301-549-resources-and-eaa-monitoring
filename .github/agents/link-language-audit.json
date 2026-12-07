@@ -6544,6 +6544,40 @@
       "language": "da",
       "reason": "Danish official guidance; language supported by the isolated Danish-to-English review recorded in Denmark’s monitoring claim in testing PR #105. Carried over without a new access check.",
       "checked_on": "2026-12-04"
+    },
+    {
+      "url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=#page=24",
+      "language": "lv",
+      "checked_on": "2026-12-06",
+      "reason": "Official Latvian text read 6 December 2026; source-fidelity review confirms source language.",
+      "outcome": "content_retrieved",
+      "final_url": "https://www.ptac.gov.lv/lv/media/6596/download?attachment=#page=24"
+    },
+    {
+      "url": "https://www.neplp.lv/lv/ka-zinot-neplp",
+      "language": "lv",
+      "checked_on": "2026-12-06",
+      "reason": "Official Latvian text read 6 December 2026; source-fidelity review confirms source language.",
+      "outcome": "content_retrieved",
+      "final_url": "https://www.neplp.lv/lv/ka-zinot-neplp"
+    },
+    {
+      "url": "https://www.dsca.gob.es/es/derechos-sociales/discapacidad/derechos-personas-discapacidad/infracciones-y-sanciones",
+      "language": "es",
+      "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "url": "https://www.dsca.gob.es/sites/default/files/derechos-sociales/discapacidad/docs/Modelo_denuncia_13112020.pdf",
+      "language": "es",
+      "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
+      "checked_on": "2026-12-06"
+    },
+    {
+      "url": "https://cvdm.formulierenserver.nl/Toegankelijkheid-meldpunt/",
+      "language": "nl",
+      "reason": "Destination language confirmed in queued-source review or explicitly dated same-day browser observation; no accepted-reporting-language claim.",
+      "checked_on": "2026-12-06"
     }
   ]
 }
