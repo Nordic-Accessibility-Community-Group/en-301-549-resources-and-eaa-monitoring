@@ -24,7 +24,9 @@ Briefly explain the problem and resulting change in plain language. Usually one 
 
 ### Reviewer, confirmation needed:
 
-List only concrete decisions or checks the reviewer must perform before merge. State what to inspect and what would confirm it is correct; identify the affected country/claim and link supporting evidence where needed. If no special check remains, write “None beyond ordinary review.” Do not ask the reviewer to repeat completed agent checks or review unrelated known issues.
+For every PR that changes public-facing content, list concise, concrete maintainer review checks before merge. Identify the affected page and country, the exact new or changed claim or route, and the scope or qualification the reviewer must confirm. Link the public diff and supporting official evidence where useful. Completed source-language, readability, agent PR reviews and automated checks do not replace human review of the proposed publication. Never use “None beyond ordinary review” for a PR with public-facing changes, even when all agent checks pass.
+
+For research-only or process-only PRs with no public-facing changes, “None beyond ordinary review” is permitted when no concrete additional decision remains. Do not ask the reviewer to repeat completed technical checks or investigate unrelated known issues. Recheck this section against the final diff whenever scope changes and before handing off any PR. Human maintainer review remains required; preparation or agent review is not approval to merge or publish.
 
 ### Repository checks:
 
