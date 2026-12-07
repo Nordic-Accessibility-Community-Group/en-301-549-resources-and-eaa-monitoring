@@ -86,6 +86,46 @@
       "evidence": "Nina Gerling identifies Law 5218/2025 as an amendment of Law 4994/2022; this amendment is not explicitly recorded in the reviewed country research.",
       "section": "Greece law row; linked Kodiko consolidation is secondary.",
       "source_type": "other_unverified"
+    },
+    "source-fbe53dc531f8d1f2160d8e7b": {
+      "url": "https://www.eett.gr/epikoinonia/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Contact and consumer communication sections",
+      "evidence": "General EETT mailbox and consumer complaint link are visible. This does not establish purpose-specific EAA company non-conformity or exemption acceptance or accepted languages.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-1eb4ad9ef7cafb44d63627c3": {
+      "url": "https://www.eett.gr/katanalotes/tilefonia-amp-diadiktyo/diacheirisi-kataggelion/armodiotita-eett-epi-kataggelion-katanaloton/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Consumer complaint competence",
+      "evidence": "EETT describes regulatory handling under electronic-communications law; this is not a newly verified EAA-specific company route or evidence of an actual EAA sanction.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-2f3a3a7a71fd596ae497f83a": {
+      "url": "https://www.hellenicparliament.gr/UserFiles/67715b2c-ec81-4f0c-ad6a-476a34d732bd/12804840.pdf",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "7 January 2025 ministry answer, product-authority section",
+      "evidence": "Historical ministry answer identifies industrial-product oversight for computers, e-readers and payment/ATM terminals. Does not resolve remaining service-sector assignments or establish recent enforcement.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-f4bff834246adf13c4f1c79c": {
+      "url": "https://api.et.gr/apiLAW/1/2025/5218/pdf",
+      "accessed_on": "2026-12-06",
+      "source_type": "primary_law",
+      "section": "Law 5218/2025, Part E, Articles 65–69, PDF pages 39–40",
+      "evidence": "Official gazette retrieved. Articles 67–69 add free-movement and collective-action provisions and an administrative sanctions appeal to the hierarchical superior within 30 days of notification. The amendment does not name a new service-authority roster. Source gap closed; public legal wording requires separate fidelity/context review, and no actual proceeding is established.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
     }
   },
   "domains": {
@@ -239,7 +279,9 @@
         "Baseline: Germany PR #24 verified merged directly into main at 2599885348db509337ae775ab438be3fead6817d. No open PR, Greece record or pending Greece branch existed at start.",
         "Budget: bounded research and verification run on 2026-09-24; no forms submitted, accounts created or messages sent.",
         "Follow-up: Await or request an EETT response on company reporting tools, email submission and English-language acceptance; do not infer an accepted route from the unanswered correspondence.",
-        "2026-10-06 source comparison: Read the official amendment and reconcile service-authority allocations before changing public wording."
+        "2026-10-06 source comparison: Read the official amendment and reconcile service-authority allocations before changing public wording.",
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-greece and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. Law 5218/2025 official source gap is resolved for Articles 65–69. The earlier service-allocation question is not answered by this amendment.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-greece): Research only: general contacts and historical authority guidance do not establish purpose-specific EAA company/exemption intake. No supported public addition. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -285,7 +327,8 @@
       "verified_on": null,
       "knowledge_notes": [
         "No public country row is required for research coverage. The bounded search below does not establish absence of enforcement.",
-        "All Monitoring agencies research, 25 September 2026: Search surfaced general e-commerce supervision and unrelated building-accessibility material. DIMEA page fetch failed. No usable primary evidence for an EAA case; scope remains partial, not a national no-enforcement conclusion."
+        "All Monitoring agencies research, 25 September 2026: Search surfaced general e-commerce supervision and unrelated building-accessibility material. DIMEA page fetch failed. No usable primary evidence for an EAA case; scope remains partial, not a national no-enforcement conclusion.",
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-greece and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. Law 5218/2025 official source gap is resolved for Articles 65–69. The earlier service-allocation question is not answered by this amendment."
       ],
       "public_entry_ids": [],
       "attempts": [
@@ -472,6 +515,92 @@
           "reason": "No new fine, imposed sanction, enforcement action or EN 301 549 adoption established by this comparison.",
           "next_action": "Retain existing public entry; follow up only within separately scoped research.",
           "pr": 83
+        }
+      ]
+    },
+    {
+      "id": "watcher-tuesday-closeout-20261206-greece",
+      "country": "Greece",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-fbe53dc531f8d1f2160d8e7b",
+        "source-1eb4ad9ef7cafb44d63627c3",
+        "source-2f3a3a7a71fd596ae497f83a",
+        "source-f4bff834246adf13c4f1c79c"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-greece",
+      "country": "Greece",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "Research only: general contacts and historical authority guidance do not establish purpose-specific EAA company/exemption intake. No supported public addition.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }

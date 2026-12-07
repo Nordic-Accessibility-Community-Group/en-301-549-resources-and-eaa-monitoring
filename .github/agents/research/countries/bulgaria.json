@@ -275,6 +275,31 @@
       "accessed_on": "2026-09-27",
       "access": "reachable",
       "method": "web reader"
+    },
+    "source-4481c2747d88158fe7a40a98": {
+      "url": "https://www.cem.bg/displaynewsbg/1133",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "source_date": "2026-06-03",
+      "section": "Meeting announcement",
+      "evidence": "CEM reports its fourth coordination meeting on media-provider and distributor obligations under the Bulgarian law transposing Directive2019/882. Participants discussed implementation and planned a September cooperation agreement and subtitle rollout.",
+      "review_limit": "Historical official coordination activity; does not establish that the proposed agreement was signed, rollout completed, a breach found or a penalty imposed. Reader cache last month."
+    },
+    "source-987e2c98217c2f45fb9a4ff2": {
+      "url": "https://kzp.bg/bg/kontakti",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "section": "Внимание!",
+      "evidence": "KZP directs complaints/signals/questions to its electronic form or in-person counter. The listed email is reserved for official correspondence with Bulgarian institutions.",
+      "review_limit": "General consumer route; not proof of EAA-specific company non-compliance/exemption intake, accepted languages or authenticated fields. Reader cache today."
+    },
+    "source-c28d63764c7d40ee56560ffc": {
+      "url": "https://www.damtn.government.bg/za-nas/struktura-i-dejnosti/spetsializirana-administratsiya/glavna-direktsiya-np/",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "section": "Market Surveillance directorate; legislation list",
+      "evidence": "Substantive directorate description, product groups, regional structure and the accessibility products/services law are present. No purpose-specific EAA company notification destination was established.",
+      "review_limit": "Access and relevant-section review completed; generic directorate contacts are not promoted to EAA intake."
     }
   },
   "domains": {
@@ -648,7 +673,9 @@
         "Follow-up: Check KZP's logged-in general form for EAA intake and accepted languages without submitting; the existing entry remains qualified as a general route.",
         "Follow-up: Identify usable public, company-defect and exemption routes for other authorities before publishing them.",
         "Follow-up: Seek a government/monitoring-body instruction on a dedicated EAA public page; authority WAD statements are not evidence for that claim.",
-        "Before PR: Separate isolated language check completed 2026-09-24; supported corrections applied and rechecked. See final language-review entry for original excerpts, final wording and limits. Ordinary maintainer review remains."
+        "Before PR: Separate isolated language check completed 2026-09-24; supported corrections applied and rechecked. See final language-review entry for original excerpts, final wording and limits. Ordinary maintainer review remains.",
+        "Monday closeout 2026-12-06: completed deferred source review; evidence source-4481c2747d88158fe7a40a98, source-987e2c98217c2f45fb9a4ff2, source-c28d63764c7d40ee56560ffc. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-bulgaria): Research only: retain coordination news and verified general complaint navigation. No new EAA-specific company route or completed enforcement outcome established. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -700,7 +727,8 @@
       "verified_on": null,
       "knowledge_notes": [
         "No public country row is required for research coverage. The bounded search below does not establish absence of enforcement.",
-        "All Monitoring agencies research, 25 September 2026: Retrieved authority-hosted law text (33-page PDF) through web extraction. Legislative requirements are not evidence of checks. No case identified in these targeted search results; decision registers and all sector authorities not exhaustively reviewed."
+        "All Monitoring agencies research, 25 September 2026: Retrieved authority-hosted law text (33-page PDF) through web extraction. Legislative requirements are not evidence of checks. No case identified in these targeted search results; decision registers and all sector authorities not exhaustively reviewed.",
+        "Monday closeout 2026-12-06: completed deferred source review; evidence source-4481c2747d88158fe7a40a98, source-987e2c98217c2f45fb9a4ff2, source-c28d63764c7d40ee56560ffc. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status. Guidance/coordination/proposals do not establish an actual infringement or penalty."
       ],
       "public_entry_ids": [],
       "attempts": [
@@ -841,6 +869,95 @@
           "reason": "Existing domain preserved; this discovery establishes no new public change.",
           "next_action": "Continue scoped evidence and legal research.",
           "pr": 71
+        }
+      ]
+    },
+    {
+      "id": "watcher-monday-closeout-20261206-bulgaria",
+      "country": "Bulgaria",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-4481c2747d88158fe7a40a98",
+        "source-987e2c98217c2f45fb9a4ff2",
+        "source-c28d63764c7d40ee56560ffc"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "Source review retained; no public claim promoted.",
+          "next_action": "Compare with existing public wording before any separately reviewed publication; preserve source limits.",
+          "pr": null
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "Source review retained; no public claim promoted.",
+          "next_action": "Compare with existing public wording before any separately reviewed publication; preserve source limits.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "not_applicable",
+          "reason": "No new statutory sanction maximum or national EN adoption evidence in this closeout.",
+          "next_action": "None for this event.",
+          "pr": null
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "not_applicable",
+          "reason": "No new statutory sanction maximum or national EN adoption evidence in this closeout.",
+          "next_action": "None for this event.",
+          "pr": null
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-bulgaria",
+      "country": "Bulgaria",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "Research only: retain coordination news and verified general complaint navigation. No new EAA-specific company route or completed enforcement outcome established.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }

@@ -237,6 +237,83 @@
       "source_type": "official_government",
       "section": "Regulation adopted by determination 84/2026, articles 1, 3, 8–10; official 13-page PDF",
       "evidence": "Article 1(2) expressly includes services under Legislative Decree 82/2022, separately from Law 4/2004. Article 3(4) provides EAA complaints through the dedicated platform indicated on the AgID website, concerning one service provider per complaint. Article 8(5) refers to sanctions under article 24 of Legislative Decree 82/2022; do not transfer the separate Law 4/2004 percentage rule to EAA cases. This is adopted procedure, not evidence that a penalty has been imposed. No authenticated submission or company-notification channel tested."
+    },
+    "source-37a557b2c1fdee3f926703c5": {
+      "url": "https://www.agid.gov.it/it/agenzia/difensore-civico-il-digitale",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Separate legal regimes and public reports",
+      "evidence": "Reader failure recovered in Chrome. DCD guidance distinguishes CAD and Law 4/2004 paths from D.Lgs 82/2022 services, directing EAA public reports to segnalazioni.agid.gov.it. Existing authenticated-platform limitation preserved; general completed-case lists are not automatically EAA cases.",
+      "method": "reader failure followed by ordinary local Chrome",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-95ef2bf791d22ad18db9a142": {
+      "url": "https://accessibilita.agid.gov.it/domande-frequenti/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "N_82/22_07, _09, _10 and _11",
+      "evidence": "FAQ confirms documented exception assessments and notification to MIMIT for products/AgID for services, with microenterprise qualification. It does not identify a purpose-specific delivery address. Public-administration declarations remain distinct from EAA private-provider information; statutory fine ranges are not imposed fines.",
+      "method": "official-page reader",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-ee444a210948cff083a6336d": {
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/qualita-di-prodotti-e-servizi/prodotti",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Failed product-index URL",
+      "evidence": "Reader failure followed by browser-confirmed 404. Site navigation recovered a readable product-safety index at /it/mercato-e-consumatori/sicurezza-prodotti; no exact moved EAA-specific article or company filing route established.",
+      "method": "reader plus ordinary local Chrome",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "unreachable"
+    },
+    "source-37032daa170d1e9a64127762": {
+      "url": "https://www.mimit.gov.it/it/per-il-cittadino",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Navigation recovery",
+      "evidence": "Reader could not retrieve this index; local Chrome loaded it and supplied the current Mercato e consumatori navigation. No authority outage inferred.",
+      "method": "reader failure followed by ordinary local Chrome",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-bdfaddaf49dc34d2ff189dad": {
+      "url": "https://www.mimit.gov.it/it/mercato-e-consumatori/sicurezza-prodotti",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Current product-safety index",
+      "evidence": "Current navigation leads here; page modified 23 April 2026, links general safety/CE/GPSR guidance and identifies Direzione generale consumatori e mercato. Generic safety routes are not verified EAA notification or exemption channels.",
+      "method": "ordinary local Chrome",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-5d27506f85b7a645fff641d4": {
+      "url": "https://www.agid.gov.it/it/taxonomy/term/63",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Accessibility news through 2 December 2026",
+      "evidence": "Reader failure recovered in Chrome. Current first page spans 2 December 2026 to March 2025. Existing May EAA regulation and March guidelines are not new discoveries; September public-administration declaration item remains WAD-related. The December 2025 Form maintenance notice is historical, not a current outage.",
+      "method": "reader failure followed by ordinary local Chrome",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-659364491e9c6ee0823704e5": {
+      "url": "https://www.agid.gov.it/it/notizie/intelligenza-artificiale-e-accessibilita-digitale-il-nuovo-webinar-agid-il-9-dicembre",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "2 December announcement for 9 December webinar",
+      "evidence": "AgID announces educational AI/accessibility webinar and refers to EN 301 549 v4.1.1. Record as an official training/standards lead only: not proof of publication, national adoption, harmonisation, mandatory application or an enforcement outcome.",
+      "method": "reader failure followed by ordinary local Chrome",
+      "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
+      "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
     }
   },
   "domains": {
@@ -480,6 +557,8 @@
           "scope": "E-commerce, Banking, Electronic communications, Audiovisual access and E-books",
           "source_refs": [
             "source-73b042966e469ca6e6aa54a8",
+            "source-c504b055f33dedef9d01f38d",
+            "source-73b042966e469ca6e6aa54a8",
             "source-c504b055f33dedef9d01f38d"
           ],
           "id": "monitoring-b85eb190e20473adb2720b29",
@@ -509,6 +588,8 @@
           "directive_context": "EAA",
           "scope": "Transport: websites, mobile services/apps, electronic tickets/ticketing and transport information",
           "source_refs": [
+            "source-73b042966e469ca6e6aa54a8",
+            "source-c504b055f33dedef9d01f38d",
             "source-73b042966e469ca6e6aa54a8",
             "source-c504b055f33dedef9d01f38d"
           ],
@@ -627,7 +708,10 @@
         "Follow-up: establish whether a regulator requires an EAA public page comparable to a statement beyond terms/equivalent document; current sources establish public information and removal of old declaration for specified private EAA providers.",
         "Partly resolved 6 December 2026: adopted AgID determination 84/2026 (15 May; Gazette notice 23 May) and linked regulation were read. The EAA procedure is recorded in delivery italy-agid-84-2026-adopted-procedure. Do not retain an access-only blocker for this PDF. Consolidated legislation, company intake and remaining sector questions stay separate.",
         "Cross-page handoff 2026-09-25 / seed-discovery-3-2026-09-25: resolved for public reports on 2 October 2026. A live browser check verified AgID's EAA reporting-platform notice and the canonical login page. Public reports for AgID-supervised private digital services are supported; SPID, CIE or eIDAS authentication is required. No authenticated submission was attempted, accepted reporting languages were not established, and the official source describes direct company reporting only as a future evolution. Products, transport terminals, company routes and 112 remain unresolved where separately recorded. Correction 2026-10-08: the required-authentication wording in this historical note is superseded by observed public sign-in options; no exclusive requirement is asserted.",
-        "2026-10-08 transfer: two imported evidence identifiers corrected to match their unchanged source-content fingerprints; prior IDs and replacements recorded in the live transfer report. Reporting notice and login checked again; no wider Italian-law audit or authenticated submission performed."
+        "2026-10-08 transfer: two imported evidence identifiers corrected to match their unchanged source-content fingerprints; prior IDs and replacements recorded in the live transfer report. Reporting notice and login checked again; no wider Italian-law audit or authenticated submission performed.",
+        "Cross-page handoff 2026-09-25 / seed-discovery-3-2026-09-25: resolved for public reports on 2 October 2026. A live browser check verified AgID's EAA reporting-platform notice and the canonical login page. Public reports for AgID-supervised private digital services are supported; SPID, CIE or eIDAS authentication is required. No authenticated submission was attempted, accepted reporting languages were not established, and the official source describes direct company reporting only as a future evolution. Products, transport terminals, company routes and 112 remain unresolved where separately recorded.",
+        "6 December 2026 bounded discovery disposition (watcher-friday-discovery-20261206-italy): Bounded Friday discovery complete. DCD guidance and accessibility news recovered in browser. Old product-index URL is 404; current MIMIT product-safety navigation recovered but is not an EAA-purpose filing channel. AgID FAQ confirms authorities/duties without resolving company/exemption delivery. December webinar is an educational standards lead, not national adoption or an enforcement outcome. WAD declaration items and 2025 Form maintenance excluded from EAA/new outage alerts. Existing authenticated-platform limitation, sector/112 and consolidation questions remain knowledge limitations. Existing unanswered correspondence unchanged.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-italy): Research only: existing AgID public intake is already published; recovered MIMIT navigation does not establish a purpose-specific EAA route. Webinar standards mention is not adoption, and WAD items are excluded. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -673,7 +757,8 @@
       "verified_on": null,
       "knowledge_notes": [
         "No public country row is required for research coverage. The bounded search below does not establish absence of enforcement.",
-        "All Monitoring agencies research, 25 September 2026: Search snippets identified procedure/remit, including Law 4/2004 alongside EAA transposition. Both page retrievals failed; no actual EAA measure verified. Do not conflate WAD or large-company older-law oversight with EAA."
+        "All Monitoring agencies research, 25 September 2026: Search snippets identified procedure/remit, including Law 4/2004 alongside EAA transposition. Both page retrievals failed; no actual EAA measure verified. Do not conflate WAD or large-company older-law oversight with EAA.",
+        "Bounded Friday discovery complete. DCD guidance and accessibility news recovered in browser. Old product-index URL is 404; current MIMIT product-safety navigation recovered but is not an EAA-purpose filing channel. AgID FAQ confirms authorities/duties without resolving company/exemption delivery. December webinar is an educational standards lead, not national adoption or an enforcement outcome. WAD declaration items and 2025 Form maintenance excluded from EAA/new outage alerts. Existing authenticated-platform limitation, sector/112 and consolidation questions remain knowledge limitations. Existing unanswered correspondence unchanged."
       ],
       "public_entry_ids": [],
       "attempts": [
@@ -810,6 +895,15 @@
           "next_action": "None for this evidence.",
           "pr": null,
           "domain": "adoption"
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "proposed",
+          "reason": "The current page still labels all Italy EAA public-reporting routes Unknown and points to a legacy portal.",
+          "next_action": "Review the focused draft adding the verified AgID public route while preserving product, terminal, company and 112 unknowns.",
+          "pr": 81,
+          "domain": "monitoring"
         }
       ]
     },
@@ -898,6 +992,96 @@
           "disposition": "not_applicable",
           "reason": "No new national standards-adoption finding.",
           "next_action": "No public edit."
+        }
+      ]
+    },
+    {
+      "id": "watcher-friday-discovery-20261206-italy",
+      "country": "Italy",
+      "recorded_on": "2026-12-06",
+      "status": "research_only",
+      "source_refs": [
+        "source-37a557b2c1fdee3f926703c5",
+        "source-95ef2bf791d22ad18db9a142",
+        "source-ee444a210948cff083a6336d",
+        "source-37032daa170d1e9a64127762",
+        "source-bdfaddaf49dc34d2ff189dad",
+        "source-5d27506f85b7a645fff641d4",
+        "source-659364491e9c6ee0823704e5"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "Bounded Friday discovery complete. DCD guidance and accessibility news recovered in browser. Old product-index URL is 404; current MIMIT product-safety navigation recovered but is not an EAA-purpose filing channel. AgID FAQ confirms authorities/duties without resolving company/exemption delivery. December webinar is an educational standards lead, not national adoption or an enforcement outcome. WAD declaration items and 2025 Form maintenance excluded from EAA/new outage alerts. Existing authenticated-platform limitation, sector/112 and consolidation questions remain knowledge limitations. Existing unanswered correspondence unchanged.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "New public-source evidence routed for assessment; no existing domain claim, correspondence or public wording changed.",
+          "next_action": "Queue research review behind existing country PR; public additions require source and presentation review."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "AgID webinar references EN 301 549 v4.1.1; research lead only, no publication/adoption/harmonisation inference.",
+          "next_action": "Preserve existing adoption record."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-italy",
+      "country": "Italy",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "Research only: existing AgID public intake is already published; recovered MIMIT navigation does not establish a purpose-specific EAA route. Webinar standards mention is not adoption, and WAD items are excluded.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }

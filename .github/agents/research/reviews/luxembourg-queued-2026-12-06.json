@@ -1,0 +1,34 @@
+{
+  "country": "Luxembourg",
+  "date": "2026-12-06",
+  "base_main": "887496d296454c0956ab7e9c1d2b33880b7c84ff",
+  "prior_branch_head": "22f25494b945f31faa3768992625c39774d1d7a2",
+  "scope": "Bounded queued-source presentation, not a complete country audit. Existing correspondence and old evidence preserved.",
+  "disposition": "Research only: equivalent official legal-duty and reporting sources are verified; existing public routes already cover the finding. Missing optional article recommendations remain an accepted access limitation, not an unfinished requirement for this delivery.",
+  "public_changes": [],
+  "exact_public_wording": [],
+  "public_row_sha256": "2a80070d2dbc7626949b0a4d1d1c0b82d8b9c463756697528fe050c866dcf65a",
+  "claim_ids": [],
+  "source_refs": [],
+  "source_fidelity": {
+    "reviewer": null,
+    "isolation": "not applicable: no new translated/meaning-sensitive public wording",
+    "verdict": "not applicable",
+    "limits": "Source fidelity is not legal approval. CvdM later choices and CnaM email rely on supplied same-day ordinary-browser observations; no form submitted. Full exact review and corrections recorded in the source review appendix.",
+    "review_scope": "Only new wording; surrounding preserved public text was not re-reviewed."
+  },
+  "reviewer_confirmation_needed": "None beyond ordinary review.",
+  "validation": {
+    "preservation": "All prior country objects preserved; only additive claims/evidence/disposition plus scoped public change.",
+    "schema": "No new canonical or expanded monitoring errors against the original branch.",
+    "routing": "Generated from canonical deliveries.",
+    "rendered_github_preview": "not applicable: public page unchanged",
+    "ci": "Not claimed; inspect actual PR runs when opened.",
+    "link_languages": "No new link-language audit errors. Existing main failures remain: ERST/AgID/MTM/PTS destinations and README standards link."
+  },
+  "delivery_preparation": {
+    "date": "2026-12-07",
+    "base_main": "31fd1e2464edd6d0787321f6830e565c02d019b7",
+    "note": "Prepared approved queued change against current main. Existing evidence and correspondence preserved; no fresh source verification or browser use."
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "country": "Portugal",
+  "date": "2026-12-06",
+  "base_main": "887496d296454c0956ab7e9c1d2b33880b7c84ff",
+  "prior_branch_head": "6322896ccfe2c79668e7642e48eec88efcb7b0e7",
+  "scope": "Bounded queued-source presentation, not a complete country audit. Existing correspondence and old evidence preserved.",
+  "disposition": "Correct Banco de Portugal banking categories using corrected Article 28; retain the separate CMVM investment remit. Regional historical guidance and ASAE exception remain research/operational limitations; no new filing channel inferred.",
+  "public_changes": [
+    {
+      "before": "<a href=\"https://www.bportugal.pt/\">Banco de Portugal</a> — specified consumer credit, investment and ancillary services, payment services, and electronic money.",
+      "after": "<a href=\"https://www.bportugal.pt/\">Banco de Portugal</a>: credit agreements covered by Article 2(3)(e)(i), payment services, services linked to payment accounts, and electronic money (<a href=\"https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2023-206846995\" hreflang=\"pt\">corrected Article 28 remit</a>)."
+    }
+  ],
+  "exact_public_wording": [
+    "Banco de Portugal: credit agreements covered by Article 2(3)(e)(i), payment services, services linked to payment accounts, and electronic money (corrected Article 28 remit)."
+  ],
+  "public_row_sha256": "9a695b4dd5088a1a3784c9e1248ac0a17be28cda2b8417a1f9f576e6fb0c7d57",
+  "claim_ids": [
+    "monitoring-56014c6971c3e03f2c1bef98"
+  ],
+  "source_refs": [
+    "source-56b6bc9cb811970b75095976"
+  ],
+  "source_fidelity": {
+    "reviewer": "/root/queued_wording_review",
+    "isolation": "fork_turns=none",
+    "verdict": "Supported, including corrected final wording",
+    "limits": "Source fidelity is not legal approval. CvdM later choices and CnaM email rely on supplied same-day ordinary-browser observations; no form submitted. Full exact review and corrections recorded in the source review appendix.",
+    "comparison": {
+      "excerpts": [
+        "subalíneas i), iii), iv) e v)"
+      ],
+      "literal": "Subparagraphs i, iii, iv and v. Investment/ancillary services under ii are allocated separately to CMVM.",
+      "corrections": "Replaced specified consumer credit with credit agreements covered by Article 2(3)(e)(i), avoiding exclusion of mortgage credit. Final wording rechecked Supported."
+    },
+    "review_scope": "Only new wording; surrounding preserved public text was not re-reviewed."
+  },
+  "reviewer_confirmation_needed": "Confirm Banco de Portugal’s listed categories follow corrected Article 28 and CMVM’s separate investment-services remit remains unchanged. No new reporting route is added.",
+  "validation": {
+    "preservation": "All prior country objects preserved; only additive claims/evidence/disposition plus scoped public change.",
+    "schema": "No new canonical or expanded monitoring errors against the original branch.",
+    "routing": "Generated from canonical deliveries.",
+    "rendered_github_preview": "Checked in ordinary local Chrome on 6 December 2026 at commit b0cc0561ff6dbb94ecb6efc791aa2270c9bcb9d6: five table cells, intended text/links rendered, no raw HTML/code blocks in the country row. This is a rendered-content check, not a responsive or visual design audit.",
+    "ci": "Not claimed; inspect actual PR runs when opened.",
+    "link_languages": "No new link-language audit errors. Existing main failures remain: ERST/AgID/MTM/PTS destinations and README standards link."
+  },
+  "delivery_preparation": {
+    "date": "2026-12-07",
+    "base_main": "31fd1e2464edd6d0787321f6830e565c02d019b7",
+    "note": "Prepared approved queued change against current main. Existing evidence and correspondence preserved; no fresh source verification or browser use.",
+    "validation": "Refreshed to current main; evidence, claims, correspondence and history preserved; schema delta and routing pass. Exact public row matches previously reviewed queue."
+  }
+}
