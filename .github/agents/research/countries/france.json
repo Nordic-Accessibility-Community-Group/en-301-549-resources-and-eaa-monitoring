@@ -404,6 +404,34 @@
       "method": "local Chrome ordinary browser; displayed English translation",
       "origin_freshness": "Local browser observation; no origin freshness certification",
       "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-64d407298c4075b128f61f70": {
+      "url": "https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "section": "FAQ, public reports",
+      "evidence": "Public accessibility defects may be reported to this address."
+    },
+    "source-20a5454a1cb7a12eed25eae5": {
+      "url": "https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "section": "FAQ, non-conformity",
+      "evidence": "Operators must take corrective action and notify Arcom at this address."
+    },
+    "source-cac4b2db007020ae43162434": {
+      "url": "https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "section": "FAQ, exemption declarations",
+      "evidence": "Reading-software publishers may declare fundamental alteration or disproportionate burden by email. In-scope e-book publishers instead use restricted portal campaigns. Microenterprise exemption requires no declaration; authenticated portal not inspected."
+    },
+    "source-0087a580e562ad9f43ff46b1": {
+      "url": "https://www.arcom.fr/nous-connaitre-nos-missions/garantir-le-pluralisme-et-la-cohesion-sociale/accessibilite-du-livre",
+      "accessed_on": "2026-12-06",
+      "source_type": "monitoring_body",
+      "section": "FAQ, exemption declarations",
+      "evidence": "Restricted campaign portal applies to in-scope e-book publishers claiming fundamental alteration or disproportionate burden, distinct from software email route. Do not infer universal filing or inspect authenticated contents."
     }
   },
   "domains": {
@@ -728,6 +756,75 @@
           },
           "source_refs": [],
           "id": "monitoring-3c5cb195a3ad0c0d7786f2ba"
+        },
+        {
+          "id": "monitoring-b7c0dbc7a5c1201a30b104f1",
+          "field": "public_reporting",
+          "assertion": "Public accessibility defects may be reported to this address.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "source_refs": [
+            "source-64d407298c4075b128f61f70"
+          ],
+          "scope": "Arcom; e-books and reading software",
+          "review_note": "Narrow presentation check on 6 December 2026; see .github/agents/research/reviews/france-queued-2026-12-06.json. Reader observations may be cached; previous same-day browser observations remain explicitly dated. No correspondence, historical source or whole-country verification date changed.",
+          "reporting_route": {
+            "authority": "Arcom",
+            "sector": "e-books and reading software",
+            "channel": "email",
+            "destination": "accessibilite.livresnumeriques@arcom.fr",
+            "eaa_specific": true
+          }
+        },
+        {
+          "id": "monitoring-51b36f1fc2dc3b6a88589755",
+          "field": "company_reporting",
+          "assertion": "Operators must take corrective action and notify Arcom at this address.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "source_refs": [
+            "source-20a5454a1cb7a12eed25eae5"
+          ],
+          "scope": "Arcom; e-books and reading software non-compliance",
+          "review_note": "Narrow presentation check on 6 December 2026; see .github/agents/research/reviews/france-queued-2026-12-06.json. Reader observations may be cached; previous same-day browser observations remain explicitly dated. No correspondence, historical source or whole-country verification date changed.",
+          "reporting_route": {
+            "authority": "Arcom",
+            "sector": "e-books and reading software non-compliance",
+            "channel": "email",
+            "destination": "accessibilite.livresnumeriques@arcom.fr",
+            "eaa_specific": true
+          }
+        },
+        {
+          "id": "monitoring-d946cd0ee80ca8460c88ab93",
+          "field": "company_reporting",
+          "assertion": "Reading-software publishers may declare fundamental alteration or disproportionate burden by email. In-scope e-book publishers instead use restricted portal campaigns. Microenterprise exemption requires no declaration; authenticated portal not inspected.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "source_refs": [
+            "source-cac4b2db007020ae43162434"
+          ],
+          "scope": "Arcom; reading-software exemptions",
+          "review_note": "Narrow presentation check on 6 December 2026; see .github/agents/research/reviews/france-queued-2026-12-06.json. Reader observations may be cached; previous same-day browser observations remain explicitly dated. No correspondence, historical source or whole-country verification date changed.",
+          "reporting_route": {
+            "authority": "Arcom",
+            "sector": "reading-software exemptions",
+            "channel": "email",
+            "destination": "accessibilite.livresnumeriques@arcom.fr",
+            "eaa_specific": true
+          }
+        },
+        {
+          "id": "monitoring-5e07f3b4aa9d26ad9984e035",
+          "field": "additional_information",
+          "assertion": "Restricted campaign portal applies to in-scope e-book publishers claiming fundamental alteration or disproportionate burden, distinct from software email route. Do not infer universal filing or inspect authenticated contents.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "source_refs": [
+            "source-0087a580e562ad9f43ff46b1"
+          ],
+          "scope": "Arcom; e-book exemption portal",
+          "review_note": "Narrow presentation check on 6 December 2026; see .github/agents/research/reviews/france-queued-2026-12-06.json. Reader observations may be cached; previous same-day browser observations remain explicitly dated. No correspondence, historical source or whole-country verification date changed."
         }
       ],
       "questions": [
@@ -752,7 +849,8 @@
         "Follow-up: Post-login form fields, successful submission, precise foreign-user authentication and languages for fields/attachments other than reports remain untested. Public landing page reached 2026-09-25 but reader displayed an unsupported-browser warning. Official correspondence supports foreign-company use and English report attachments; do not require form submission as verification.",
         "RGAA 5 handoff: announcement source-fcb452c7d5c3bee2d4dbe6d4 lists Arcom and a declaration service. Historical source source-90ac64cea063ac23c4664690 already describes Arcom powers in 2023. Verify consolidated remit and whether the submission service has launched; do not describe powers as first arising with RGAA 5.",
         "Research follow-up 2026-12-06: Browser-accessible company landing page expressly requires ProConnect. This narrows the prior authentication unknown only; foreign-user authentication and post-login intake remain untested. Preserve dated correspondence about English report attachments. SignalConso first-step accessibility categories rendered at https://signal.conso.gouv.fr/fr/accessibilite/faire-un-signalement; no submission tested. Existing manual Arcom e-book/public/company/exemption findings remain queued and must be reviewed before a public row amendment. Evidence: source-c2282c9262e99773dedba317",
-        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-france and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. ProConnect is a documented login prerequisite; post-login fields, foreign-user authentication and submission remain uninspected. Existing English-report correspondence remains intact. Restricted Arcom publisher portal likewise is not a publicly tested intake."
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-france and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. ProConnect is a documented login prerequisite; post-login fields, foreign-user authentication and submission remain uninspected. Existing English-report correspondence remains intact. Restricted Arcom publisher portal likewise is not a publicly tested intake.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-france): Add Arcom public, company non-compliance and qualified exemption routes for e-books/reading software. Preserve DGCCRF correspondence and restricted-portal limitation. Decree interpretation and mixed-regime inspection figures remain research only. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -1488,6 +1586,52 @@
           "disposition": "not_applicable",
           "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
           "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-france",
+      "country": "France",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [
+        "source-64d407298c4075b128f61f70",
+        "source-20a5454a1cb7a12eed25eae5",
+        "source-cac4b2db007020ae43162434",
+        "source-0087a580e562ad9f43ff46b1"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "proposed",
+          "reason": "Add Arcom public, company non-compliance and qualified exemption routes for e-books/reading software. Preserve DGCCRF correspondence and restricted-portal limitation. Decree interpretation and mixed-regime inspection figures remain research only.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }

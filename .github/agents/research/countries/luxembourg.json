@@ -159,6 +159,100 @@
         "reviewed_on": "2026-09-30",
         "scope_limit": "Attributed position as of the reply only. No named cases, counts, nationwide compliance, absence of penalties, specific legal procedure or published-decision outcome inferred. The reply does not explicitly answer the question about publication of decisions."
       }
+    },
+    "source-e27748c4befe38f6c4f4b4e2": {
+      "url": "https://accessibilite-produits-services.public.lu/fr/actualites/articles/distributeurs.html",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "ATM user testing",
+      "evidence": "OSAPS describes user testing of new LuxConstellation ATMs and remaining improvements. This is testing activity, not a sanction or proof that all ATMs comply.",
+      "method": "local browser",
+      "origin_freshness": "Direct local Chrome inspection on 2026-12-06.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://accessibilite-produits-services.public.lu/fr/actualites/articles/distributeurs.html"
+    },
+    "source-9c8daae45d32127c89e33bd2": {
+      "url": "https://accessibilite-produits-services.public.lu/en/actualites/obligationsdeclaratives.html",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Missing reporting-guidance article",
+      "evidence": "Local Chrome displayed 404. Cached search content is historical only. Related official obligations PDF and Guichet reporting guidance cover specific duties, but no exact moved copy or complete replacement was verified.",
+      "method": "reader then local browser",
+      "origin_freshness": "Direct local Chrome inspection on 2026-12-06.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "access_failure",
+      "final_url": "https://accessibilite-produits-services.public.lu/en/actualites/obligationsdeclaratives.html"
+    },
+    "source-db0dea3e7f76d50f9f9a7c11": {
+      "url": "https://accessibilite-produits-services.public.lu/fr/actualites/obligationsdeclaratives.html",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Missing reporting-guidance article",
+      "evidence": "Local Chrome displayed 404. Cached search content is historical only. Related official obligations PDF and Guichet reporting guidance cover specific duties, but no exact moved copy or complete replacement was verified.",
+      "method": "reader then local browser",
+      "origin_freshness": "Direct local Chrome inspection on 2026-12-06.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "access_failure",
+      "final_url": "https://accessibilite-produits-services.public.lu/fr/actualites/obligationsdeclaratives.html"
+    },
+    "source-94f42a9279776c23a33020ae": {
+      "url": "https://accessibilite-produits-services.public.lu/fr/osaps/legislation/obligations.html",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Official obligations overview",
+      "evidence": "Overview links an official service-provider obligations PDF. Related alternative to the missing article, not a verified redirect.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://accessibilite-produits-services.public.lu/fr/osaps/legislation/obligations.html"
+    },
+    "source-aa89dd0a7cad089062cc1c59": {
+      "url": "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/obligations/obligations-prestataires-de-service.pdf",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Article 15, one-page official extract",
+      "evidence": "Service providers prepare Annex II information, make it publicly available in accessible written and oral forms, retain it while the service is available, and immediately notify OSAPS of non-compliance and corrective measures. This extract does not reproduce every recommendation from the missing article.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/obligations/obligations-prestataires-de-service.pdf"
+    },
+    "source-0f5c823e27f1afe6cb8bfd92": {
+      "url": "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/declaration-non-conformite-accessibilite-pm.html",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Non-compliance report by a legal person",
+      "evidence": "Official guidance offers MyGuichet reporting with or without authentication and optional supporting evidence. It concerns a legal person reporting observed non-compliance, including an association; do not infer that this alone verifies every operator self-notification duty. Form submission was not tested.",
+      "method": "official-page reader",
+      "origin_freshness": "Reader-rendered official content; cached retrieval may lag the live origin. Access date is not a publication or change date.",
+      "review_limit": "Research-only. No existing public claim, correspondence or verification date changed.",
+      "access_result": "research_only",
+      "final_url": "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/declaration-non-conformite-accessibilite-pm.html"
+    },
+    "source-96cea6476fa551ce1d026058": {
+      "url": "https://accessibilite-produits-services.public.lu/dam-assets/lgislation/obligations/obligations-prestataires-de-service.pdf",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Article 15, complete official extract",
+      "evidence": "Equivalent official evidence confirms accessible written/oral public service information under Annex II, continuous conformity procedures, immediate non-compliance notification to OSAPS with corrective measures, and cooperation on request. The missing obligations article was searched for in both languages; no full moved copy verified. Legal duties are recovered here, while optional article recommendations/template and contemporary standards commentary remain unverified and are excluded from new assertions.",
+      "method": "official-page reader",
+      "origin_freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+      "review_limit": "Research-only. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
+    },
+    "source-f8fd89888df6bb37e3b27fff": {
+      "url": "https://guichet.public.lu/en/entreprises/commerce/accessibilite-produits-services/declaration-non-conformite-accessibilite-pm.html",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Who is concerned; submitting the report; online services",
+      "evidence": "Official legal-person reporting guidance provides MyGuichet authenticated and unauthenticated options and permits supporting evidence. It is an alternative for reporting instructions, not proof of every recommendation in the missing OSAPS news article. Original article failures and cached historical observations remain preserved.",
+      "method": "official-page reader",
+      "origin_freshness": "Official reader content may be cached; retrieval is not a new publication date.",
+      "review_limit": "Research-only. Prior evidence, claims, correspondence and verification dates preserved.",
+      "access_result": "reachable"
     }
   },
   "domains": {
@@ -345,7 +439,10 @@
         "Follow-up: Confirm whether OSAPS provides a general public-on-request route for oral or alternative-format service information; Article 15(2) establishes public written/oral availability but not the mechanics.",
         "Follow-up: Identify the authority responsible for monitoring accessibility of reception of 112 and other national emergency communications; MyGuichet reporting to OSAPS is verified, but the legal authority clauses checked refer to Article 1(1)–(2), not the separate Article 1(3) scope.",
         "Research completed 24 September 2026 within the ten-minute budget. No form submitted and no email sent.",
-        "Research intake 30 September 2026: In its reply of 25 September 2026, OSAPS said it was still in the testing phase, had been able to resolve all issues, and had not needed to issue warnings or raise issues as yet. Canonical official-correspondence evidence: source-3cc093ad7e6114680d1233c1. Claim stored under enforcement because the monitoring source schema supports only public URLs. No authority, route or statement change established."
+        "Research intake 30 September 2026: In its reply of 25 September 2026, OSAPS said it was still in the testing phase, had been able to resolve all issues, and had not needed to issue warnings or raise issues as yet. Canonical official-correspondence evidence: source-3cc093ad7e6114680d1233c1. Claim stored under enforcement because the monitoring source schema supports only public URLs. No authority, route or statement change established.",
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-luxembourg. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
+        "6 December 2026 follow-up disposition (watcher-wednesday-finish-20261206-luxembourg): Missing-article replacement search completed without a full moved copy. Official Article 15 extract and Guichet recover legal duties and reporting instructions. Optional recommendations/template and standards commentary of the missing article remain unverified; cached text is not restamped as current. This is a documented unresolved access limitation, not a maintainer-accepted exception or proof of no change.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-luxembourg): Research only: equivalent official legal-duty and reporting sources are verified; existing public routes already cover the finding. Missing optional article recommendations remain an accepted access limitation, not an unfinished requirement for this delivery. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -394,7 +491,9 @@
         "No public country row is required for research coverage. The bounded search below does not establish absence of enforcement.",
         "All Monitoring agencies research, 25 September 2026: Read OSAPS homepage and declaration/exemption descriptions; no counts or dated enforcement activity identified. Public-sector website-monitoring data belongs to a different regime and was not used as EAA evidence.",
         "Cross-page intake 2026-09-25: OSAPS correspondence dated 17 November 2025 reports monitoring from 28 June 2025, no warnings as of that reply, nondisclosure of ongoing checks and intended publication of decisions. The original message is not available in this audit; preserve historical date and retrieve it before new public wording. The 24 September 2026 request for later warnings/decisions is unanswered in the canonical record. Canonical source/provenance: ../../research/luxembourg.json. This repository-only handoff is not a new country source-verification pass.",
-        "Intake 30 September 2026 supersedes the earlier unanswered/missing-original notes for this thread: original supplied EML inspected, including the 25 September 2026 reply and quoted November 2025 exchanges. In its reply of 25 September 2026, OSAPS said it was still in the testing phase, had been able to resolve all issues, and had not needed to issue warnings or raise issues as yet. Attributed position as of the reply only. No named cases, counts, nationwide compliance, absence of penalties, specific legal procedure or published-decision outcome inferred. The reply does not explicitly answer the question about publication of decisions."
+        "Intake 30 September 2026 supersedes the earlier unanswered/missing-original notes for this thread: original supplied EML inspected, including the 25 September 2026 reply and quoted November 2025 exchanges. In its reply of 25 September 2026, OSAPS said it was still in the testing phase, had been able to resolve all issues, and had not needed to issue warnings or raise issues as yet. Attributed position as of the reply only. No named cases, counts, nationwide compliance, absence of penalties, specific legal procedure or published-decision outcome inferred. The reply does not explicitly answer the question about publication of decisions.",
+        "Wednesday follow-up 6 December 2026: selected deferred sources and queued public findings reviewed. See watcher-wednesday-followup-20261206-luxembourg. Existing claims, correspondence and verification dates preserved. Missing pages were searched for moved/equivalent official sources; original failures remain recorded. Public wording has not been newly verified.",
+        "Missing-article replacement search completed without a full moved copy. Official Article 15 extract and Guichet recover legal duties and reporting instructions. Optional recommendations/template and standards commentary of the missing article remain unverified; cached text is not restamped as current. This is a documented unresolved access limitation, not a maintainer-accepted exception or proof of no change."
       ],
       "public_entry_ids": [],
       "attempts": [
@@ -646,6 +745,137 @@
           "reason": "No new statutory sanction rules or standards-adoption evidence in the top-level reply.",
           "next_action": "None for public page from this reply.",
           "pr": null
+        }
+      ]
+    },
+    {
+      "id": "watcher-wednesday-followup-20261206-luxembourg",
+      "country": "Luxembourg",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-e27748c4befe38f6c4f4b4e2",
+        "source-9c8daae45d32127c89e33bd2",
+        "source-db0dea3e7f76d50f9f9a7c11",
+        "source-94f42a9279776c23a33020ae",
+        "source-aa89dd0a7cad089062cc1c59",
+        "source-0f5c823e27f1afe6cb8bfd92"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-wednesday-finish-20261206-luxembourg",
+      "country": "Luxembourg",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-96cea6476fa551ce1d026058",
+        "source-f8fd89888df6bb37e3b27fff"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped public-source observations and limitations; no new public assertion or sanction count.",
+          "next_action": "Separate source-to-wording review before proposing public changes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "not_applicable",
+          "reason": "No supported adoption or statutory-maximum change from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-luxembourg",
+      "country": "Luxembourg",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "research_only",
+          "reason": "Research only: equivalent official legal-duty and reporting sources are verified; existing public routes already cover the finding. Missing optional article recommendations remain an accepted access limitation, not an unfinished requirement for this delivery.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/luxembourg.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }

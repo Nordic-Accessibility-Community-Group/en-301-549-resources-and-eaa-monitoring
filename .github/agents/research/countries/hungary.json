@@ -204,6 +204,57 @@
       "accessed_on": "2026-09-27",
       "access": "reachable",
       "method": "web reader"
+    },
+    "source-211f22d0361d4e4692b43ea9": {
+      "issuer": "NMHH",
+      "url": "https://nmhh.hu/cikk/256763/A_Nemzeti_Media_es_Hirkozlesi_Hatosag_2026_evi_felugyeleti_terve",
+      "source_type": "other_unverified",
+      "language": "hu",
+      "passage": "Official-domain search result identifies a 2026 supervisory-plan section HÁF4/2026 concerning accessibility information in general terms. Actual page not opened in this bounded pass. No verified activity, completed inspection, finding or sanction inferred.",
+      "publication_date": null,
+      "accessed_on": "2026-12-06",
+      "access": "unknown",
+      "method": "search result only; direct retrieval deferred"
+    },
+    "source-67b290b8537e1788d697a442": {
+      "url": "https://nmhh.hu/cikk/258457/Digitalisan__akadalyok_nelkul",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Article body, 20 March 2026",
+      "evidence": "Article describes an 18 March conference and future cooperation, including a proposed European digital-networks law. Outreach and proposals are not completed EAA enforcement or a new reporting channel.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-07efbfeacd5ca9e5c4bc92fa": {
+      "url": "https://njt.jog.gov.hu/jogszabaly/2022-17-00-00",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Displayed 1 January 2026 version; sections 5–8",
+      "evidence": "Sections 5–6 address exemption assessment/notification, public written/oral service documentation and immediate non-conformity notification. Section 8 describes powers and conditional sanctions. These provisions do not supply a verified operational company filing destination or an actual case.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-70d1d9bd695df35cc52df423": {
+      "url": "https://nmhh.hu/cikk/256763/A_Nemzeti_Media_es_Hirkozlesi_Hatosag_2026_evi_felugyeleti_terve",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "HÁF4/2026",
+      "evidence": "Plan concerns accessibility information in telecom providers' general terms, for providers with at least 5,000 subscribers excluding the three largest already identified providers. Actual section now read. It establishes a planned examination, not completed checks, violations or penalties; no outcome report established in targeted follow-up.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-630bdf78654a3d1938e97007": {
+      "url": "https://www.mnb.hu/fogyasztovedelem/penzugyi-panasz/tajekoztatas-akadalymentesseg",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Sections I–III",
+      "evidence": "MNB guidance confirms financial scope, provider-first consumer complaint conditions and listed filing methods; sanction powers are conditional. It does not confirm company exemption intake or English acceptance. Existing scoped record retained.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
     }
   },
   "domains": {
@@ -505,7 +556,10 @@
         "Follow-up: Establish public reporting outside MNB and company-defect/exemption destinations before adding routes.",
         "Follow-up: Obtain an explicit MNB accepted-language statement before publishing a language claim.",
         "Follow-up: Seek explicit regulator guidance on a dedicated public page; preserve Unknown while public-documentation evidence remains separately recorded.",
-        "Before PR: Resolved through separate context-isolated Hungarian-to-English language verification on 2026-09-24. Corrected terms-and-conditions meaning, Office of NMHH label, dedicated e-book software, payment-terminal scope and MNB attachments. Final wording rechecked as Supported. Prior blanket Hungarian-reading-reviewer requirements are superseded, not marked as human-completed; ordinary maintainer review remains."
+        "Before PR: Resolved through separate context-isolated Hungarian-to-English language verification on 2026-09-24. Corrected terms-and-conditions meaning, Office of NMHH label, dedicated e-book software, payment-terminal scope and MNB attachments. Final wording rechecked as Supported. Prior blanket Hungarian-reading-reviewer requirements are superseded, not marked as human-completed; ordinary maintainer review remains.",
+        "Unverified discovery lead 2026-12-06: Read NMHH 2026 supervisory plan section HÁF4/2026 and establish its exact EAA scope, covered providers and whether any later report establishes completed work. Search result only; do not promote a plan into completed supervision or publish a new route/statement claim. Queued behind Croatia draft110. Evidence: source-211f22d0361d4e4692b43ea9",
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-hungary and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. HÁF4/2026 is now read; the historical search-only evidence remains for provenance. A plan is not completed supervision or a sanction.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-hungary): Research only: supervision plan is not completed inspections or penalties; known public information duties and banking route already appear on the page. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -552,7 +606,9 @@
       "verified_on": null,
       "knowledge_notes": [
         "No public country row is required for research coverage. The bounded search below does not establish absence of enforcement.",
-        "All Monitoring agencies research, 25 September 2026: Read and downloaded 2026 NKFH inspection programme (5 pages, approx 145 KB). General online-sales and vulnerable-consumer checks are listed, but no explicit EAA accessibility activity identified in its headings. Regional work plans and outcomes not fully checked."
+        "All Monitoring agencies research, 25 September 2026: Read and downloaded 2026 NKFH inspection programme (5 pages, approx 145 KB). General online-sales and vulnerable-consumer checks are listed, but no explicit EAA accessibility activity identified in its headings. Regional work plans and outcomes not fully checked.",
+        "Unverified discovery lead 2026-12-06: Read NMHH 2026 supervisory plan section HÁF4/2026 and establish its exact EAA scope, covered providers and whether any later report establishes completed work. Search result only; do not promote a plan into completed supervision or publish a new route/statement claim. Queued behind Croatia draft110. Evidence: source-211f22d0361d4e4692b43ea9",
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-hungary and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. HÁF4/2026 is now read; the historical search-only evidence remains for provenance. A plan is not completed supervision or a sanction."
       ],
       "public_entry_ids": [],
       "attempts": [
@@ -684,6 +740,134 @@
           "reason": "Existing domain preserved; this discovery establishes no new public change.",
           "next_action": "Continue scoped evidence and legal research.",
           "pr": 71
+        }
+      ]
+    },
+    {
+      "id": "watcher-hungary-nmhh-plan-unread-20261206",
+      "country": "Hungary",
+      "source_refs": [
+        "source-211f22d0361d4e4692b43ea9",
+        "source-70d1d9bd695df35cc52df423"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "research_only",
+          "reason": "Historical search-only lead reviewed on 6 December 2026: HÁF4/2026 plans general-terms accessibility checks for scoped telecom providers. No completed inspection, infringement or penalty established.",
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "research_only",
+          "reason": "Historical search-only lead reviewed on 6 December 2026: HÁF4/2026 plans general-terms accessibility checks for scoped telecom providers. No completed inspection, infringement or penalty established.",
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change in this domain from this evidence.",
+          "next_action": "Research reviewed on 6 December 2026; #110 is merged. Retain source limits and complete separate public-wording review before publication."
+        }
+      ]
+    },
+    {
+      "id": "watcher-tuesday-closeout-20261206-hungary",
+      "country": "Hungary",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-67b290b8537e1788d697a442",
+        "source-07efbfeacd5ca9e5c4bc92fa",
+        "source-70d1d9bd695df35cc52df423",
+        "source-630bdf78654a3d1938e97007"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-hungary",
+      "country": "Hungary",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "research_only",
+          "reason": "Research only: supervision plan is not completed inspections or penalties; known public information duties and banking route already appear on the page.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/hungary.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }

@@ -1,0 +1,53 @@
+{
+  "country": "Ireland",
+  "date": "2026-12-06",
+  "base_main": "887496d296454c0956ab7e9c1d2b33880b7c84ff",
+  "prior_branch_head": "9ce27b04a5972cd62126f2f9cc37d8cb75dfaf1e",
+  "scope": "Bounded queued-source presentation, not a complete country audit. Existing correspondence and old evidence preserved.",
+  "disposition": "Add CnaM exemption engagement email with conditional assessment wording. It is not approval or a newly verified company non-compliance route. Other verified routes are already present.",
+  "public_changes": [
+    {
+      "before": "<td align=\"left\" valign=\"top\">\n      <p><strong>Products, E-commerce and E-books:</strong></p>\n      <ul><li>Public complaints: <a href=\"https://www.ccpc.ie/enforcement-and-regulation/market-surveillance/accessibility/accessibility-for-consumers/accessibility-act-complaint-form\" hreflang=\"en\">CCPC complaint form</a>.</li><li>Company non-compliance / exemptions: <a href=\"https://www.ccpc.ie/enforcement-and-regulation/market-surveillance/accessibility/accessibility-for-businesses/notify-the-ccpc-of-an-accessibility-issue\" hreflang=\"en\">CCPC form</a> (English).</li></ul>\n      <p><strong>Electronic communications and 112 emergency communications:</strong></p>\n      <ul><li>Public complaints (phone/broadband): <a href=\"https://www.comreg.ie/advice-information/consumer-care/contact-our-consumer-care-team/\" hreflang=\"en\">ComReg complaint form</a>.</li><li>Company non-compliance / exemptions (electronic communications): <a href=\"mailto:eaa@comreg.ie\">eaa@comreg.ie</a>.</li><li>Public and company reporting (112): ❓ Unknown.</li></ul>\n      <p><strong>Audiovisual access:</strong></p>\n      <ul><li>Public reports: <a href=\"https://www.cnam.ie/general-public/report-complain/difficulty-accessing-an-audiovisual-media-service/how-can-i-make-a-report/\" hreflang=\"en\">Coimisiún na Meán form</a>.</li><li>Company non-compliance: ❓ Unknown.</li><li>Company exemptions: ❓ Unknown.</li></ul>\n      <p><strong>Transport:</strong></p>\n      <ul><li>Company non-compliance (bus, rail and water): <a href=\"mailto:euaccessibility@nationaltransport.ie\">euaccessibility@nationaltransport.ie</a>.</li><li>Public complaints and enquiries (air): <a href=\"https://www.iaa.ie/consumer-protection/airline-digital-accessibility/accessibility-query-form\" hreflang=\"en\">IAA airline accessibility form</a> (performance cookies required to display the form).</li><li>Company non-compliance / exemptions (air): ❓ Unknown.</li></ul>\n      <p><strong>Banking:</strong></p>\n      <ul><li>Public complaints: <a href=\"mailto:enquiries@centralbank.ie\">enquiries@centralbank.ie</a> (subject: “EAA alleged non-compliance”).</li><li>Company non-compliance: ❓ Unknown.</li><li>Company exemptions: ❓ Unknown.</li></ul>\n    </td>",
+      "after": "<td align=\"left\" valign=\"top\">\n      <p><strong>Products, E-commerce and E-books:</strong></p>\n      <ul><li>Public complaints: <a href=\"https://www.ccpc.ie/enforcement-and-regulation/market-surveillance/accessibility/accessibility-for-consumers/accessibility-act-complaint-form\" hreflang=\"en\">CCPC complaint form</a>.</li><li>Company non-compliance / exemptions: <a href=\"https://www.ccpc.ie/enforcement-and-regulation/market-surveillance/accessibility/accessibility-for-businesses/notify-the-ccpc-of-an-accessibility-issue\" hreflang=\"en\">CCPC form</a> (English).</li></ul>\n      <p><strong>Electronic communications and 112 emergency communications:</strong></p>\n      <ul><li>Public complaints (phone/broadband): <a href=\"https://www.comreg.ie/advice-information/consumer-care/contact-our-consumer-care-team/\" hreflang=\"en\">ComReg complaint form</a>.</li><li>Company non-compliance / exemptions (electronic communications): <a href=\"mailto:eaa@comreg.ie\">eaa@comreg.ie</a>.</li><li>Public and company reporting (112): ❓ Unknown.</li></ul>\n      <p><strong>Audiovisual access:</strong></p>\n      <ul><li>Public reports: <a href=\"https://www.cnam.ie/general-public/report-complain/difficulty-accessing-an-audiovisual-media-service/how-can-i-make-a-report/\" hreflang=\"en\">Coimisiún na Meán form</a>.</li><li>Company non-compliance: ❓ Unknown.</li><li>Company exemptions: <a href=\"mailto:usersupport@cnam.ie\">usersupport@cnam.ie</a> (service providers considering an exemption should <a href=\"https://www.cnam.ie/industry-and-professionals/broadcasting-on-demand-digital/accessibility-of-audiovisual-media-services/industry-obligations/\" hreflang=\"en\">contact the authority</a> and provide any assessment required by legislation).</li></ul>\n      <p><strong>Transport:</strong></p>\n      <ul><li>Company non-compliance (bus, rail and water): <a href=\"mailto:euaccessibility@nationaltransport.ie\">euaccessibility@nationaltransport.ie</a>.</li><li>Public complaints and enquiries (air): <a href=\"https://www.iaa.ie/consumer-protection/airline-digital-accessibility/accessibility-query-form\" hreflang=\"en\">IAA airline accessibility form</a> (performance cookies required to display the form).</li><li>Company non-compliance / exemptions (air): ❓ Unknown.</li></ul>\n      <p><strong>Banking:</strong></p>\n      <ul><li>Public complaints: <a href=\"mailto:enquiries@centralbank.ie\">enquiries@centralbank.ie</a> (subject: “EAA alleged non-compliance”).</li><li>Company non-compliance: ❓ Unknown.</li><li>Company exemptions: ❓ Unknown.</li></ul>\n    </td>"
+    }
+  ],
+  "exact_public_wording": [
+    "\n      Products, E-commerce and E-books:\n      Public complaints: CCPC complaint form.Company non-compliance / exemptions: CCPC form (English).\n      Electronic communications and 112 emergency communications:\n      Public complaints (phone/broadband): ComReg complaint form.Company non-compliance / exemptions (electronic communications): eaa@comreg.ie.Public and company reporting (112): ❓ Unknown.\n      Audiovisual access:\n      Public reports: Coimisiún na Meán form.Company non-compliance: ❓ Unknown.Company exemptions: usersupport@cnam.ie (service providers considering an exemption should contact the authority and provide any assessment required by legislation).\n      Transport:\n      Company non-compliance (bus, rail and water): euaccessibility@nationaltransport.ie.Public complaints and enquiries (air): IAA airline accessibility form (performance cookies required to display the form).Company non-compliance / exemptions (air): ❓ Unknown.\n      Banking:\n      Public complaints: enquiries@centralbank.ie (subject: “EAA alleged non-compliance”).Company non-compliance: ❓ Unknown.Company exemptions: ❓ Unknown.\n    "
+  ],
+  "public_row_sha256": "0fc6272bc6d4d7119a98bc853ea117fee4c956b28d911fa5c023733c9b3cd7a3",
+  "claim_ids": [
+    "monitoring-2d68a9c35abc28d4d9ded4bc"
+  ],
+  "source_refs": [
+    "source-fad9617cb89845f8ce7941ca"
+  ],
+  "source_fidelity": {
+    "reviewer": "/root/friday_wording_review",
+    "isolation": "fork_turns=none",
+    "verdict": "Supported, including corrected final wording",
+    "limits": "Source fidelity is not legal approval. CvdM later choices and CnaM email rely on supplied same-day ordinary-browser observations; no form submitted. Full exact review and corrections recorded in the source review appendix.",
+    "comparison": {
+      "excerpts": [
+        "any assessment"
+      ],
+      "literal": "Providers considering exemption should engage and provide assessments where legislation requires them.",
+      "corrections": "Removed implication of a universal singular assessment or company-wide approval. Final conditional wording rechecked Supported. Email is supported by supplied same-day Chrome label/mailto observation."
+    },
+    "review_scope": "Only new wording; surrounding preserved public text was not re-reviewed."
+  },
+  "reviewer_confirmation_needed": "Confirm this is CnaM exemption engagement for audiovisual-access service providers, not exemption approval or a newly verified company non-compliance route.",
+  "validation": {
+    "preservation": "All prior country objects preserved; only additive claims/evidence/disposition plus scoped public change.",
+    "schema": "No new canonical or expanded monitoring errors against the original branch.",
+    "routing": "Generated from canonical deliveries.",
+    "rendered_github_preview": "Checked in ordinary local Chrome on 6 December 2026 at commit e1914a1f1277b2320bee27eaa8c241246b87a185: five table cells, intended text/links rendered, no raw HTML/code blocks in the country row. This is a rendered-content check, not a responsive or visual design audit.",
+    "ci": "Not claimed; inspect actual PR runs when opened.",
+    "link_languages": "No new link-language audit errors. Existing main failures remain: ERST/AgID/MTM/PTS destinations and README standards link."
+  },
+  "delivery_preparation": {
+    "date": "2026-12-07",
+    "base_main": "31fd1e2464edd6d0787321f6830e565c02d019b7",
+    "note": "Prepared approved queued change against current main. Existing evidence and correspondence preserved; no fresh source verification or browser use.",
+    "validation": "Refreshed to current main; evidence, claims, correspondence and history preserved; schema delta and routing pass. Exact public row matches previously reviewed queue."
+  }
+}

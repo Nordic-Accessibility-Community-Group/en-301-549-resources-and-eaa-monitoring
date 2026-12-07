@@ -207,6 +207,76 @@
       "evidence": "The competent Landesmedienanstalt supervises audiovisual-access services under MStV; section 99d permits affected consumers to request measures and section 109(6) requires compliance and complaint procedures.",
       "section": "Sections 99a–99e and 109(6), PDF pages 89–91 and 101; authority-hosted consolidated text.",
       "source_type": "legislation"
+    },
+    "source-962f113304c5fc116526ecd1": {
+      "url": "https://www.mlbf-barrierefrei.de/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Consumer forms and current news",
+      "evidence": "MLBF homepage retains consumer barrier-report and section 32 application links, current contact details and news. Existing authority remit and company routes are not newly verified by the homepage alone.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-0952ba091256d56b2472f524": {
+      "url": "https://www.mlbf-barrierefrei.de/Aktuelles/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Visible news list",
+      "evidence": "Reviewed current list including disability-day outreach, advisory board, telephone notice, launch and strategies. Historical launch/strategy material is already recorded; no new case inferred from list placement.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-34654da11fe56aa3bc142af7": {
+      "url": "https://www.mlbf-barrierefrei.de/Aktuelles/2026_Tag-der-Menschen-mit-Behinderung.php?ModID=255&FID=4290.675.1",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Disability-day article and fictional-story disclaimer",
+      "evidence": "3 December awareness article expressly uses a fictional person to illustrate barriers. It is not evidence of an investigated business or enforcement case.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-5b9b9c25ecbca81f4ea25153": {
+      "url": "https://www.mlbf-barrierefrei.de/Aktuelles/PM-Beirat.php?ModID=255&FID=4290.665.1",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Article body",
+      "evidence": "Advisory board first met on 18 June 2026. Administrative organisation, not a new sanction or December event.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-e64b2c80281c6a6ce72f6b0f": {
+      "url": "https://www.mlbf-barrierefrei.de/Aktuelles/Achtung-Neue-Telefonnummer.php?ModID=255&FID=4290.664.1",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Telephone notice",
+      "evidence": "MLBF announces +49 391 289 230 23 as its current telephone number; corroborated in the homepage footer. No dated commencement established. Contact-information research, not a new statutory reporting channel.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-cec9a778061b50bab69bacc0": {
+      "url": "https://www.mlbf-barrierefrei.de/Informationen-f%C3%BCr-Unternehmen/",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Service-provider information and contact sections",
+      "evidence": "Guidance distinguishes BFSG public service information from public-sector accessibility statements, allows terms or another visible method, and links the general company contact form. No new purpose-specific exemption route or language acceptance established.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-9333eaf2fd7d5fbe111eb07e": {
+      "url": "https://www.mlbf-barrierefrei.de/Fragen-und-Antworten-zum-Barrierefreiheitsst%C3%A4rkungsgesetz/?La=1",
+      "accessed_on": "2026-12-06",
+      "source_type": "official_regulator",
+      "section": "Provider duties and exceptions",
+      "evidence": "FAQ describes non-conformity correction/notification, public service information and exception assessment. Powers do not demonstrate actual action; no new statutory maxima or intake-language policy established.",
+      "method": "automated official-page reader",
+      "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
+      "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
     }
   },
   "domains": {
@@ -473,7 +543,9 @@
         "Baseline: France PR #23 verified merged directly into main at 85a430fea9698ceadc8f47dd1359b2af2d65d4ce. No open PR, Germany record or pending Germany branch existed at start.",
         "Budget: bounded research and verification run on 2026-09-24; no forms submitted, accounts created or messages sent.",
         "27 September 2026 strategy intake: official MLBF product/service strategies added to shared evidence pool; see enforcement knowledge_notes. Existing authority and reporting routes remain supported; no new route or authority designation established. Retain strategy as research context, with public activity detail routed to enforcement tracking.",
-        "2026-10-06 source comparison: Replace audiovisual-access authority Unknown with competent state media authority and add MStV legal basis. Specific reporting forms and the separate TKG/112 allocation still need verification."
+        "2026-10-06 source comparison: Replace audiovisual-access authority Unknown with competent state media authority and add MStV legal basis. Specific reporting forms and the separate TKG/112 allocation still need verification.",
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-germany and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified.",
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-germany): Research only: current telephone and outreach/board news do not establish new reporting routes or an actual case. Existing company and public routes remain unchanged. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
       ]
     },
     "sanctions": {
@@ -534,7 +606,8 @@
         "Remaining-entry audit on 25 September 2026: bounded public-source pass, not exhaustive country research. Missing confirmation does not disprove inherited contributor assertions. No correspondence sent.",
         "All Monitoring agencies research, 25 September 2026: Initial domain searches did not identify the authority publication; search result led to current MLBF site. 1 June 2026 article states nationwide work began September 2025 and monitoring since then. No individual sanctions identified. Preserve unrelated inherited overlay statement without promotion.",
         "27 September 2026 LinkedIn intake: the supplied share URL did not open; search located the matching Nishant Rai post (activity-7507731595739574272-UFnD). Treat the indexed post as a discovery lead, not primary evidence. Current main lacks MLBF strategy details. Official announcement and both strategies read: document version 8 January, adoption 29 January, announcement 19 February 2026. Record these dates separately. Service strategy sections 3.X.2–3.X.2.3 distinguish active/reactive monitoring, automated preliminary screening, sustained compliance activities and cooperation as risk factors. Governance is a broad secondary paraphrase, not an alternative compliance standard. Section 3.X.4 contains no quantitative minimum inspection target for this strategy period and describes possible enforcement measures, not imposed penalties. Recommended public change: extend the existing Germany monitoring entry with adoption date, active/reactive approach and automated preliminary screening for web services, after independent wording review. Source refs: source-19cee9adc580d2b7fd7139d9, source-02f6841ba6951da00df0d593, source-9f35cc1c887cd74596dfc6df.",
-        "Publication preparation 27 September 2026: user authorised a new suggested PR. Four strategy claims now support the added paragraph. Independent German fidelity and B2 readability checks supported final wording; version-bound report accompanies the PR. Existing monitoring paragraph and unrelated inherited overlay row are unchanged and not newly verified."
+        "Publication preparation 27 September 2026: user authorised a new suggested PR. Four strategy claims now support the added paragraph. Independent German fidelity and B2 readability checks supported final wording; version-bound report accompanies the PR. Existing monitoring paragraph and unrelated inherited overlay row are unchanged and not newly verified.",
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-germany and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified."
       ],
       "public_entry_ids": [
         "commission-croatia-germany-1",
@@ -1063,6 +1136,95 @@
           "reason": "No new fine, imposed sanction, enforcement action or EN 301 549 adoption established by this comparison.",
           "next_action": "Retain existing public entry; follow up only within separately scoped research.",
           "pr": 83
+        }
+      ]
+    },
+    {
+      "id": "watcher-tuesday-closeout-20261206-germany",
+      "country": "Germany",
+      "recorded_on": "2026-12-06",
+      "source_refs": [
+        "source-962f113304c5fc116526ecd1",
+        "source-0952ba091256d56b2472f524",
+        "source-34654da11fe56aa3bc142af7",
+        "source-5b9b9c25ecbca81f4ea25153",
+        "source-e64b2c80281c6a6ce72f6b0f",
+        "source-cec9a778061b50bab69bacc0",
+        "source-9333eaf2fd7d5fbe111eb07e"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "Retain scoped source review without promoting guidance, plans or notifications into actual infringements.",
+          "next_action": "Compare exact proposed public wording with primary evidence in a separate publication review."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
+          "next_action": "No public change from this event."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "not_applicable",
+          "reason": "No supported change to statutory sanction maxima or national standard adoption from this pass.",
+          "next_action": "No public change from this event."
+        }
+      ]
+    },
+    {
+      "id": "watcher-queued-presentation-20261206-germany",
+      "country": "Germany",
+      "recorded_on": "2026-12-06",
+      "status": "ready_for_review",
+      "source_refs": [],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "Research only: current telephone and outreach/board news do not establish new reporting routes or an actual case. Existing company and public routes remain unchanged.",
+          "next_action": "Maintainer review of exact diff; no new source check required."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
+          "next_action": "Retain scoped research evidence without public change."
         }
       ]
     }
