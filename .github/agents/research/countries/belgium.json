@@ -203,6 +203,24 @@
       "section": "Public landing page",
       "evidence": "Local Chrome shows CSAM authentication using eID/Itsme and the required FPS ECONOMY Accessibility Exceptions organisation role. The landing page is accessible; authenticated fields and submission were not inspected.",
       "review_limit": "Accepted login limitation. No login, account/role changes or submission. Replaces the stale header/footer-only access description, not the historical attempt."
+    },
+    "source-63909c18874cd5b823983c78": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "Belgian Economic Inspection / SPF Economie; RE: Question about reporting for the EAA; reply 2026-11-03; private Gmail plain-text body SHA-256 8ed2172c2b1dbe7a99b1dd7b1c318f4420e40d962cfb5949d306146692eea1db",
+      "passage": "On 3 November 2026 the authority said a provider-supplied option to read the prescribed information aloud was sufficient; it did not prescribe a particular app or recording. The provider must supply the option, and the customer cannot be required to buy an app for it.",
+      "attempted_on": "2026-12-08",
+      "retrieved_on": "2026-12-08",
+      "access_result": "reachable",
+      "provenance_note": "Original message body and date read through the authorised Gmail connection. Hash covers the decoded plain-text body, not an EML attachment or authenticated original. No raw email, signatures, personal addresses or mailbox identifiers published. Documentary comparison, not independent sender authentication.",
+      "correspondence_review": {
+        "authority": "Belgian Economic Inspection / SPF Economie",
+        "source_date": "2026-11-03",
+        "document_sha256": "8ed2172c2b1dbe7a99b1dd7b1c318f4420e40d962cfb5949d306146692eea1db",
+        "reviewed_by": "Assistant documentary comparison; independent wording review recorded in the intake report",
+        "reviewed_on": "2026-12-08",
+        "scope_limit": "Historical attributed reply only. No present-day national policy, legal interpretation, case outcome or fresh public-source verification inferred."
+      }
     }
   },
   "domains": {
@@ -593,6 +611,15 @@
           "information_mode": "public_terms_or_equivalent",
           "source_refs": [],
           "id": "monitoring-f0162653cc9c7f80ab1dbb9d"
+        },
+        {
+          "id": "monitoring-b0be908d9d88a0f66f56f67c",
+          "field": "additional_information",
+          "assertion": "The 3 November 2026 reply accepts a provider-supplied read-aloud option for the prescribed information without requiring one particular delivery technology.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "review_note": "Original reply source-63909c18874cd5b823983c78. Scope remains the authority's consumer-banking/e-commerce correspondence, not every EAA authority or website requirement. No specific implementation was tested or approved. A subsequent 18 November message in the mailbox is a draft, not sent correspondence; no waiting-for-reply task is created for it. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
+          "source_refs": []
         }
       ],
       "questions": [
@@ -1068,6 +1095,49 @@
           "disposition": "research_only",
           "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
           "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "retired-sheet-intake-20261208-belgium",
+      "country": "Belgium",
+      "recorded_on": "2026-12-08",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
         }
       ]
     }

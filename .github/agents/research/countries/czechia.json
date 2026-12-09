@@ -161,6 +161,31 @@
       "accessed_on": "2026-09-27",
       "access": "reachable",
       "method": "web reader"
+    },
+    "source-0ebbceff83e36251c073f4ac": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "Czech Ministry of Industry and Trade; RE: Questions about reporting for the EAA; reply 2025-12-10; private Gmail plain-text body SHA-256 4ee67e474b6d7ddeed70e6fbe3b8efc05b439511ce9759fc99ea1a99a8a3a559",
+      "passage": "On 10 December 2025 the Ministry said companies could use official contacts on individual supervisory-authority websites and that English reporting depended on the individual authority. Its belief that English reporting was possible was not an unconditional confirmation for every authority.",
+      "attempted_on": "2026-12-08",
+      "retrieved_on": "2026-12-08",
+      "access_result": "reachable",
+      "provenance_note": "Original message body and date read through the authorised Gmail connection. Hash covers the decoded plain-text body, not an EML attachment or authenticated original. No raw email, signatures, personal addresses or mailbox identifiers published. Documentary comparison, not independent sender authentication.",
+      "correspondence_review": {
+        "authority": "Czech Ministry of Industry and Trade",
+        "source_date": "2025-12-10",
+        "document_sha256": "4ee67e474b6d7ddeed70e6fbe3b8efc05b439511ce9759fc99ea1a99a8a3a559",
+        "reviewed_by": "Assistant documentary comparison; independent wording review recorded in the intake report",
+        "reviewed_on": "2026-12-08",
+        "scope_limit": "Historical attributed reply only. No present-day national policy, legal interpretation, case outcome or fresh public-source verification inferred."
+      }
+    },
+    "source-191e332418bcc85ffa28ea78": {
+      "url": "https://docs.google.com/spreadsheets/d/1b8afwt4z_GD174nr_F95Qbb42OMzqMVmWUP2A9uNdBQ/edit",
+      "accessed_on": "2026-12-08",
+      "source_type": "other_unverified",
+      "section": "Czech!B2:F10; duplicated in Poland!A1:E9",
+      "evidence": "Historical directory: ČOI https://coi.gov.cz/ and podatelna@coi.gov.cz; RRTV https://rrtv.gov.cz/cz/ and podatelna@rrtv.gov.cz; Rail Authority https://du.gov.cz/ and podatelna@du.gov.cz; Civil Aviation Authority https://www.caa.gov.cz/ and podatelna@caa.gov.cz; State Navigation Administration https://sps.gov.cz/ and reditelstvi@sps.gov.cz; ČTÚ https://ctu.gov.cz/ and podatelna@ctu.gov.cz. Regional directory https://www.asociacekraju.cz/asociace; extended-jurisdiction municipal directory https://portal.gov.cz/organy-verejne-moci/?razeni=&ovm_kod_kategorie=KO242&ovm_kod_pravni_formy=. General historical contacts, not verified current purpose-specific EAA intake. The Poland tab is a misplaced Czech duplicate."
     }
   },
   "domains": {
@@ -392,6 +417,17 @@
             "source-2b0ba81038c3d83e714e3689"
           ],
           "id": "monitoring-bd71f1a27299136798a146d5"
+        },
+        {
+          "id": "monitoring-96c07636cc2af68249d50949",
+          "field": "additional_information",
+          "assertion": "The retired sheet preserves a Czech authority contact directory; its Poland tab is a duplicate of Czech material.",
+          "status": "unverified_source",
+          "directive_context": "EAA",
+          "review_note": "The 15 December 2025 Ministry reply says a contact list is attached. The attachment itself was not re-read in this pass, so identity between attachment and sheet is not asserted. source-0ebbceff83e36251c073f4ac separately establishes the dated general-contact advice. Existing statutory remit mapping is retained; English acceptance remains authority-specific. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
+          "source_refs": [
+            "source-191e332418bcc85ffa28ea78"
+          ]
         }
       ],
       "questions": [
@@ -404,7 +440,7 @@
         "Follow-up: Establish the competent authority and usable reporting route for accessibility of the response to 112 emergency calls.",
         "Run scope: baseline main includes merged Cyprus PR #20. Only Czechia research/table files are proposed; workflows deferred and .github/scripts/check-verification-dates.py untouched.",
         "Research cutoff: official-source research and verification stopped within the ten-minute country budget; unsupported routes remain Unknown.",
-        "Follow-up: Email contact awaiting reply. Erik reported on 2026-09-24 that no response has been received to email contact for Czechia. The email date, recipient and original message were not supplied."
+        "Reconciled 2026-12-08: Ministry replies dated 10 and 15 December 2025 answered the request for a directory; do not request the list again. The separate ČOI enquiry sent 17 February 2026 and reminded 15 April 2026 has no substantive reply in the inspected thread. Current purpose-specific channel questions remain distinct. Historical note: Follow-up: Email contact awaiting reply. Erik reported on 2026-09-24 that no response has been received to email contact for Czechia. The email date, recipient and original message were not supplied."
       ]
     },
     "sanctions": {
@@ -691,6 +727,49 @@
           "reason": "Existing domain preserved; this discovery establishes no new public change.",
           "next_action": "Continue scoped evidence and legal research.",
           "pr": 71
+        }
+      ]
+    },
+    {
+      "id": "retired-sheet-intake-20261208-czechia",
+      "country": "Czechia",
+      "recorded_on": "2026-12-08",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/czechia.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/czechia.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/czechia.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/czechia.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
         }
       ]
     }

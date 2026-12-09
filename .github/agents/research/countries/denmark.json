@@ -393,6 +393,42 @@
       "source_type": "monitoring_body",
       "section": "Reporting introduction and first form step",
       "evidence": "Lists product categories placed on the market after 28 June 2025; omit contact fields for anonymous reporting. Ordinary Chrome introduction and first step read on 6 December; no submission or accepted-language test."
+    },
+    "source-16d6e307505364246d9d2b06": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "Danish Business Authority / Market Surveillance; SV: Questions about reporting for the EAA; reply 2026-01-06; private Gmail plain-text body SHA-256 685781b7a6b796977313f0367dc50541c007e919120b532b81c1c7667c0f94b4",
+      "passage": "On 6 January 2026 the authority said product and service monitoring had started and non-compliance had been identified. It told companies that the then-current EN 301 549 edition aligned with WCAG 2.1 AA was sufficient while encouraging preparation for WCAG 2.2. Dark mode was not part of its testing. It identified public reporting via sik.dk/tip and Produkter.dk. The answer did not explicitly confirm that formal warnings had been issued.",
+      "attempted_on": "2026-12-08",
+      "retrieved_on": "2026-12-08",
+      "access_result": "reachable",
+      "provenance_note": "Original message body and date read through the authorised Gmail connection. Hash covers the decoded plain-text body, not an EML attachment or authenticated original. No raw email, signatures, personal addresses or mailbox identifiers published. Documentary comparison, not independent sender authentication.",
+      "correspondence_review": {
+        "authority": "Danish Business Authority / Market Surveillance",
+        "source_date": "2026-01-06",
+        "document_sha256": "685781b7a6b796977313f0367dc50541c007e919120b532b81c1c7667c0f94b4",
+        "reviewed_by": "Assistant documentary comparison; independent wording review recorded in the intake report",
+        "reviewed_on": "2026-12-08",
+        "scope_limit": "Historical attributed reply only. No present-day national policy, legal interpretation, case outcome or fresh public-source verification inferred."
+      }
+    },
+    "source-eec539e1be8fba7b87688dda": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "Danish Business Authority / Market Surveillance; SV: Questions about reporting for the EAA - AKT-01-000528; reply 2026-09-16; private Gmail plain-text body SHA-256 6788238a70f628efc10e9cd775736d59e88ac80bcd2ff19b08b0d5c3541f939d",
+      "passage": "On 16 September 2026 the authority reported 179 online inspections: 165 e-commerce, 12 e-book and 2 banking; 33 product controls; and 73 company-based market-surveillance activities. The reply lists three activity categories; it does not specify whether they overlap or how many unique companies they represent, and it provides no sanctions count.",
+      "attempted_on": "2026-12-08",
+      "retrieved_on": "2026-12-08",
+      "access_result": "reachable",
+      "provenance_note": "Original message body and date read through the authorised Gmail connection. Hash covers the decoded plain-text body, not an EML attachment or authenticated original. No raw email, signatures, personal addresses or mailbox identifiers published. Documentary comparison, not independent sender authentication.",
+      "correspondence_review": {
+        "authority": "Danish Business Authority / Market Surveillance",
+        "source_date": "2026-09-16",
+        "document_sha256": "6788238a70f628efc10e9cd775736d59e88ac80bcd2ff19b08b0d5c3541f939d",
+        "reviewed_by": "Assistant documentary comparison; independent wording review recorded in the intake report",
+        "reviewed_on": "2026-12-08",
+        "scope_limit": "Historical attributed reply only. No present-day national policy, legal interpretation, case outcome or fresh public-source verification inferred."
+      }
     }
   },
   "domains": {
@@ -789,6 +825,15 @@
             "destination": "https://produkter.dk/anmeldelser",
             "eaa_specific": true
           }
+        },
+        {
+          "id": "monitoring-94e5cd31b2832ed2dbf38b78",
+          "field": "additional_information",
+          "assertion": "The 6 January 2026 reply describes use of the then-current EN 301 549/WCAG 2.1 AA reference and no dark-mode testing at that date.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "review_note": "Original reply evidence source-16d6e307505364246d9d2b06. This corrects the retired sheet Countries list!W8 (No) as an oversimplification, not a finding of no EN use. Sheet M8 says 19 December 2025, but these follow-up answers are dated 6 January 2026. Existing public routes already cover the reporting answer; no duplicate open route request. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
+          "source_refs": []
         }
       ],
       "questions": [
@@ -801,7 +846,8 @@
         "Contributor update received 2026-11-02: the user reports having notified sik@sik.dk about the conflicting email links on the official Orienteringspligt page (visible mo@erst.dk; first letter links to sik@sik.dk, remaining text to mo@erst.dk). The outgoing message itself was not inspected and no authority reply has been supplied. Keep the issue open pending an authority response or a corrected official page; the act of reporting does not verify the intended mailbox or resolve the defect. No public reporting-route change follows from this status update. Resolved for the published link only on 6 November 2026: the ordinary browser showed a single matching label and target (mo@erst.dk). Keep the earlier outreach and reported replies as historical evidence; no public-row change is needed.",
         "2026-11-27, queued before publication: compare existing Virk-only exemption wording with Erhvervsstyrelsen guidance updated 23 November (§4.5, source-22949453b0797a74a2693f55; https://erhvervsstyrelsen.dk/vejledning-tilgaengelighedskrav-til-produkter-og-tjenester). One declaration per product/service on Virk; for more than 20, the authority describes an optional Excel template with supporting documentation to mo@erst.dk. Distinguish this from ordinary non-compliance reporting under §5.3 and from approval of an exemption. Confirm sector applicability and review exact Danish-to-English public wording before a row edit. No email, delivery, forwarding, form usability or reporting language verified; preserve correspondence.",
         "6 December 2026 bounded discovery disposition (watcher-friday-discovery-20261206-denmark): Bounded Friday discovery complete. Produkter.dk public accessibility-reporting introduction and first form step now load in ordinary Chrome, resolving the old empty-reader question. No sign-in at the first step; no submission or accepted-language claim. ERST 23 November bulk-exemption guidance is already represented by merged PR #105 and is not re-alerted. DIGST documentation duty does not verify a specific filing endpoint. Other sector routes and a dedicated public-page mandate remain knowledge limitations. Existing correspondence unchanged.",
-        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-denmark): Replace the product reporting homepage with the verified reporting introduction and preserve category/date limits and anonymity instruction. Bulk-exemption guidance is already published. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-denmark): Replace the product reporting homepage with the verified reporting introduction and preserve category/date limits and anonymity instruction. Bulk-exemption guidance is already published. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope.",
+        "Correspondence reconciliation 2026-12-08: Public reporting and access to monitoring information were answered on 6 and 21 January 2026; the 11 February reply supplied monitoring material. Do not copy the spreadsheet public-reporting follow-up as unanswered. Later June/September updates and November document deliveries were identified; their existence is not a new verification of every attachment or current total."
       ]
     },
     "sanctions": {
@@ -855,7 +901,9 @@
       "knowledge_notes": [
         "Remaining-entry audit on 25 September 2026: bounded public-source pass, not exhaustive country research. Missing confirmation does not disprove inherited contributor assertions. No correspondence sent.",
         "All Monitoring agencies research, 25 September 2026: Read requirements and reporting guidance; no corroboration of inherited 16 September counts. Guidance uses agency naming that may lag organisational changes; not used to revise authority roster. Existing figures and warning claim retained without promotion.",
-        "Bounded Friday discovery complete. Produkter.dk public accessibility-reporting introduction and first form step now load in ordinary Chrome, resolving the old empty-reader question. No sign-in at the first step; no submission or accepted-language claim. ERST 23 November bulk-exemption guidance is already represented by merged PR #105 and is not re-alerted. DIGST documentation duty does not verify a specific filing endpoint. Other sector routes and a dedicated public-page mandate remain knowledge limitations. Existing correspondence unchanged."
+        "Bounded Friday discovery complete. Produkter.dk public accessibility-reporting introduction and first form step now load in ordinary Chrome, resolving the old empty-reader question. No sign-in at the first step; no submission or accepted-language claim. ERST 23 November bulk-exemption guidance is already represented by merged PR #105 and is not re-alerted. DIGST documentation duty does not verify a specific filing endpoint. Other sector routes and a dedicated public-page mandate remain knowledge limitations. Existing correspondence unchanged.",
+        "2026-12-08 intake source-16d6e307505364246d9d2b06: Product/service monitoring and examples of non-compliance were reported on 6 January 2026. The sheet Yes for warnings is not independently established by this reply; do not equate findings with a formal warning.",
+        "2026-12-08 intake source-eec539e1be8fba7b87688dda: The original September reply gives 165 e-commerce inspections, not 148 as in dk-inherited-online. 148 belongs to the earlier 16 June 2026 update. Preserve the inherited assertion as history; do not reuse its mixed-date breakdown. No public number or mapping is changed in this research-only PR. Later November attachments exist and require their own detailed comparison before any current totals."
       ],
       "public_entry_ids": [
         "denmark-1"
@@ -1042,7 +1090,8 @@
         "Continue full discrimination/accessibility legal mapping, including amendments, commencement, exceptions and implementing rules.",
         "Research-only routing: no public adoption, EAA monitoring, sanctions or enforcement change established.",
         "Legal mapping lead source-e8cbd37454c12dd7caa8b2d0: Forskelsbehandlingsloven, LBK1001/2017. Reader returned no substantive text; historical consolidation.",
-        "Research-only handoff, 4 Dec 2026: https://erhvervsstyrelsen.dk/vejledning-tilgaengelighedskrav-til-produkter-og-tjenester §2.3 identifies EN 301 549 V4.1.1 as published in September 2026, distinguishing publication from formal EU citation. Danish guidance as of its preparation; not independent verification of current OJ status, national adoption or mandatory WCAG. Check current official EU and Danish standards sources before public use."
+        "Research-only handoff, 4 Dec 2026: https://erhvervsstyrelsen.dk/vejledning-tilgaengelighedskrav-til-produkter-og-tjenester §2.3 identifies EN 301 549 V4.1.1 as published in September 2026, distinguishing publication from formal EU citation. Danish guidance as of its preparation; not independent verification of current OJ status, national adoption or mandatory WCAG. Check current official EU and Danish standards sources before public use.",
+        "Research-only 2026-12-08: source-16d6e307505364246d9d2b06 is a dated operational-methods reply, not evidence of EU citation or national legal adoption of a particular EN edition."
       ],
       "attempts": [
         {
@@ -1339,6 +1388,49 @@
           "disposition": "research_only",
           "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
           "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "retired-sheet-intake-20261208-denmark",
+      "country": "Denmark",
+      "recorded_on": "2026-12-08",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
         }
       ]
     }
