@@ -183,6 +183,24 @@
       "evidence": "Nina Gerling additionally lists TKG 2021 as partial EAA implementation; it is absent from the reviewed country record.",
       "section": "Austria law row; https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011678",
       "source_type": "other_unverified"
+    },
+    "source-5db0a397a45fb53678ecad53": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "Sozialministeriumservice / Marktüberwachung-BaFG; AW: Questions about reporting for the EAA; reply 2025-11-17; private Gmail plain-text body SHA-256 11f688dd8fdd0e08aceffcafeda193eee8a096c2d5e51340a13cbdd2eff082d7",
+      "passage": "On 17 November 2025 the authority said it monitored EAA products and services except emergency communication, had begun monitoring selected products and services under its plan and prioritised consumer tips. It reported no warnings yet because companies had cooperated. Information could be requested by email. Its monitoring used WCAG 2.1 and EN 301 549; dark mode was not then required.",
+      "attempted_on": "2026-12-08",
+      "retrieved_on": "2026-12-08",
+      "access_result": "reachable",
+      "provenance_note": "Original message body and date read through the authorised Gmail connection. Hash covers the decoded plain-text body, not an EML attachment or authenticated original. No raw email, signatures, personal addresses or mailbox identifiers published. Documentary comparison, not independent sender authentication.",
+      "correspondence_review": {
+        "authority": "Sozialministeriumservice / Marktüberwachung-BaFG",
+        "source_date": "2025-11-17",
+        "document_sha256": "11f688dd8fdd0e08aceffcafeda193eee8a096c2d5e51340a13cbdd2eff082d7",
+        "reviewed_by": "Assistant documentary comparison; independent wording review recorded in the intake report",
+        "reviewed_on": "2026-12-08",
+        "scope_limit": "Historical attributed reply only. No present-day national policy, legal interpretation, case outcome or fresh public-source verification inferred."
+      }
     }
   },
   "domains": {
@@ -474,6 +492,15 @@
             "source-a385c2ab84bc324390de06fa"
           ],
           "id": "monitoring-33cd177e1a2e96b5362f5abe"
+        },
+        {
+          "id": "monitoring-00cfd1eee5b37fe39d9a3d58",
+          "field": "additional_information",
+          "assertion": "The 17 November 2025 reply records WCAG 2.1 and EN 301 549 use, no dark-mode testing requirement at that date, and an email route to request monitoring information.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "review_note": "Original reply inspected; canonical correspondence evidence source-5db0a397a45fb53678ecad53. The legacy monitoring source schema cannot represent private correspondence, so source_refs is empty. EN edition and current practice are not established. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
+          "source_refs": []
         }
       ],
       "questions": [
@@ -484,7 +511,8 @@
         "Follow-up: Establish current 112 emergency-answering accessibility supervisory authority and reporting route; do not infer them from operational emergency-service information.",
         "Follow-up: Revisit unavailable RIS pages for current consolidated law, full exceptions/transitions and any regulator-specific page-versus-terms/on-request practice.",
         "Follow-up: Inspect public form login and full input requirements without submission; extraction confirms purpose, not end-to-end operation.",
-        "2026-10-06 source comparison: Verify relevant TKG provisions and 112 scope; avoid adding an unqualified law link."
+        "2026-10-06 source comparison: Verify relevant TKG provisions and 112 scope; avoid adding an unqualified law link.",
+        "Correspondence reconciliation 2026-12-08: Historical November 2025 questions on methods, activity and information requests were answered; do not re-add them as unanswered. An outgoing follow-up on 15 November 2026 asks for current statistics/methods, deadlines, oral-format interpretation and case documents. No later substantive reply was found in the reviewed thread or authority-domain search; this is a bounded mailbox result, not evidence of no enforcement."
       ]
     },
     "sanctions": {
@@ -538,7 +566,8 @@
       "verified_on": null,
       "knowledge_notes": [
         "Remaining-entry audit on 25 September 2026: bounded public-source pass, not exhaustive country research. Missing confirmation does not disprove inherited contributor assertions. No correspondence sent.",
-        "All Monitoring agencies research, 25 September 2026: Ministry market-surveillance explanation and reporting guidance describe remit and possible measures; no dated inspection outcome identified. Existing contributor claims remain unresolved."
+        "All Monitoring agencies research, 25 September 2026: Ministry market-surveillance explanation and reporting guidance describe remit and possible measures; no dated inspection outcome identified. Existing contributor claims remain unresolved.",
+        "2026-12-08 intake source-5db0a397a45fb53678ecad53: The authority described active selected monitoring, prioritised consumer tips and no warnings needed as of 17 November 2025 because companies had cooperated. This supports a narrower dated activity account; it does not substantiate inherited quarterly-report requirements, selection by market share or a universal closure policy. Existing inherited claims and public mappings remain unchanged."
       ],
       "public_entry_ids": [
         "austria-1"
@@ -701,7 +730,8 @@
         "Resolve latest national EN edition, authority, scope and legal effect separately; this pass establishes only the recorded source relationship.",
         "Continue full discrimination/accessibility legal mapping, including amendments, commencement, exceptions and implementing rules.",
         "Research-only routing: no public adoption, EAA monitoring, sanctions or enforcement change established.",
-        "Legal mapping lead source-270bd822846df781d3332df4: Bundes-Behindertengleichstellungsgesetz (BGStG). Reader failed once; search metadata only."
+        "Legal mapping lead source-270bd822846df781d3332df4: Bundes-Behindertengleichstellungsgesetz (BGStG). Reader failed once; search metadata only.",
+        "Research-only 2026-12-08: source-5db0a397a45fb53678ecad53 records operational use of WCAG 2.1 and EN 301 549 in November 2025, not a national edition-adoption or EAA harmonisation finding."
       ],
       "attempts": [
         {
@@ -839,6 +869,49 @@
           "reason": "No new fine, imposed sanction, enforcement action or EN 301 549 adoption established by this comparison.",
           "next_action": "Retain existing public entry; follow up only within separately scoped research.",
           "pr": 83
+        }
+      ]
+    },
+    {
+      "id": "retired-sheet-intake-20261208-austria",
+      "country": "Austria",
+      "recorded_on": "2026-12-08",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/austria.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/austria.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/austria.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/austria.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
         }
       ]
     }

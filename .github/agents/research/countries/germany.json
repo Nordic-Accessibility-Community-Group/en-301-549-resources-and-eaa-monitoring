@@ -277,6 +277,13 @@
       "method": "automated official-page reader",
       "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
       "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-23a7ed9d7816e7eeb53ee6c8": {
+      "url": "https://docs.google.com/spreadsheets/d/1b8afwt4z_GD174nr_F95Qbb42OMzqMVmWUP2A9uNdBQ/edit",
+      "accessed_on": "2026-12-08",
+      "source_type": "other_unverified",
+      "section": "Countries list!C12",
+      "evidence": "Historical contact attempts; original enquiry threads and authority-domain search checked on 2026-12-08. MLBF; dates 2026-01-20, 2026-04-15, 2026-08-14. The January/April enquiry received an automated acknowledgement, not a substantive answer; no substantive reply to the August outreach was found in the inspected search. Current public routes in research supersede the sheet's old contact attempts."
     }
   },
   "domains": {
@@ -530,6 +537,17 @@
             "source-cbf563e148a884dae7db3b0c"
           ],
           "id": "monitoring-11bd62592d41162333f51e8e"
+        },
+        {
+          "id": "monitoring-7a670b6bc747ac93b5e2c311",
+          "field": "additional_information",
+          "assertion": "Historical outreach to MLBF is reconciled with the inspected email conversations.",
+          "status": "unverified_source",
+          "directive_context": "EAA",
+          "review_note": "Recorded contact dates: 2026-01-20, 2026-04-15, 2026-08-14. The January/April enquiry received an automated acknowledgement, not a substantive answer; no substantive reply to the August outreach was found in the inspected search. Current public routes in research supersede the sheet's old contact attempts. Search covers the recorded reporting subject plus relevant authority domains; it cannot prove that no differently titled or unrelated conversation exists. No extra unanswered question added; existing research questions remain the working list. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
+          "source_refs": [
+            "source-23a7ed9d7816e7eeb53ee6c8"
+          ]
         }
       ],
       "questions": [
@@ -1225,6 +1243,49 @@
           "disposition": "research_only",
           "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
           "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "retired-sheet-intake-20261208-germany",
+      "country": "Germany",
+      "recorded_on": "2026-12-08",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
         }
       ]
     }

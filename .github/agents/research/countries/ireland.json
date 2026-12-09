@@ -386,6 +386,24 @@
       "source_type": "monitoring_body",
       "section": "Industry obligations, exemptions",
       "evidence": "Providers considering an exemption should engage and provide any legally required assessment. Email visible and matching mailto in ordinary Chrome on 6 December. Engagement contact, not approval or formal application workflow."
+    },
+    "source-1e6b02780164601b3970ed97": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "CCPC Accessibility Unit; RE: Questions about reporting for the EAA; reply 2026-11-27; private Gmail plain-text body SHA-256 1438e9e5ebd2d4e57da7a79e99360e8183e72b9952073996103c8ad716be36f7",
+      "passage": "On 27 November 2026 CCPC pointed to its public accessibility guidance and annual reports and said it was not in a position to provide detailed commentary beyond published information on individual cases, ongoing assessments, operational activity, enforcement, internal methodologies or unpublished plans.",
+      "attempted_on": "2026-12-08",
+      "retrieved_on": "2026-12-08",
+      "access_result": "reachable",
+      "provenance_note": "Original message body and date read through the authorised Gmail connection. Hash covers the decoded plain-text body, not an EML attachment or authenticated original. No raw email, signatures, personal addresses or mailbox identifiers published. Documentary comparison, not independent sender authentication.",
+      "correspondence_review": {
+        "authority": "CCPC Accessibility Unit",
+        "source_date": "2026-11-27",
+        "document_sha256": "1438e9e5ebd2d4e57da7a79e99360e8183e72b9952073996103c8ad716be36f7",
+        "reviewed_by": "Assistant documentary comparison; independent wording review recorded in the intake report",
+        "reviewed_on": "2026-12-08",
+        "scope_limit": "Historical attributed reply only. No present-day national policy, legal interpretation, case outcome or fresh public-source verification inferred."
+      }
     }
   },
   "domains": {
@@ -861,6 +879,15 @@
             "destination": "usersupport@cnam.ie",
             "eaa_specific": true
           }
+        },
+        {
+          "id": "monitoring-6b25736ecf2733131dad661d",
+          "field": "additional_information",
+          "assertion": "CCPC replied on 27 November 2026 with published-source references and a limit on further operational/case commentary.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "review_note": "Original reply source-1e6b02780164601b3970ed97. This is a response, not an unanswered contact and not evidence of no activity. Existing reporting routes and annual-report statistics are unchanged. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
+          "source_refs": []
         }
       ],
       "questions": [
@@ -929,7 +956,8 @@
         "ComReg’s consumer-care guidance confirms a route for service-accessibility complaints. This does not independently confirm receipt, investigation or resolution of the reported Three complaint.",
         "The case-specific account remains secondary reporting. Primary confirmation was not located within the bounded searches; absence of a public result is not proof that the complaint does not exist. The verified_on roll-up applies only to the general complaints guidance claim, not the Three case or the whole country.",
         "All Monitoring agencies research, 25 September 2026: Followed external lead to primary annual report. Downloaded 5.8 MB, extracted and visually checked p 11. 53 complaints/16 claimed exemptions are EAA-specific; general consumer inspection/prosecution totals excluded. Existing ComReg/Three secondary claim retained unchanged.",
-        "Bounded Friday discovery complete. CnaM exemption-section email resolved in ordinary Chrome as usersupport@cnam.ie with matching mailto; this is exemption engagement, not approval or a company non-compliance destination. IAA public EAA query/complaint first-step form renders after cookie consent without sign-in. Central Bank public route already recorded; no duplicate discovery. NTA company duty/contact confirmed, public/exemption destination not inferred. CCPC news read in browser after reader omitted dynamic entries; no verified new EAA outcome. Existing correspondence and corrected CCPC address unchanged."
+        "Bounded Friday discovery complete. CnaM exemption-section email resolved in ordinary Chrome as usersupport@cnam.ie with matching mailto; this is exemption engagement, not approval or a company non-compliance destination. IAA public EAA query/complaint first-step form renders after cookie consent without sign-in. Central Bank public route already recorded; no duplicate discovery. NTA company duty/contact confirmed, public/exemption destination not inferred. CCPC news read in browser after reader omitted dynamic entries; no verified new EAA outcome. Existing correspondence and corrected CCPC address unchanged.",
+        "2026-12-08 correspondence disposition source-1e6b02780164601b3970ed97: Do not classify the November follow-up as unanswered; the authority referred to public guidance/annual reports and declined further detail. It supplied no new case totals or outcomes."
       ],
       "public_entry_ids": [
         "ireland-1"
@@ -1599,6 +1627,49 @@
           "disposition": "research_only",
           "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
           "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "retired-sheet-intake-20261208-ireland",
+      "country": "Ireland",
+      "recorded_on": "2026-12-08",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/ireland.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
         }
       ]
     }

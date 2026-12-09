@@ -405,6 +405,24 @@
       "origin_freshness": "Read on 2026-12-06; reader retrieval can use cached content; publication dates distinguished from access date.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
+    },
+    "source-7e039f0e4fd36f6094ca3f90": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PFRON; ODP: Questions about reporting for the EAA; reply 2026-11-23; private Gmail plain-text body SHA-256 2bee5c4541e29c4a20246a82bb41a2e5394e2cc6d67f0e9c75e44b28812cd5d9",
+      "passage": "On 23 November 2026 PFRON replied to the request for market-surveillance documents, said disclosure was assessed under applicable Polish law and asked the requester to clarify the subject and scope. No requested case documents or updated figures were supplied in that reply.",
+      "attempted_on": "2026-12-08",
+      "retrieved_on": "2026-12-08",
+      "access_result": "reachable",
+      "provenance_note": "Original message body and date read through the authorised Gmail connection. Hash covers the decoded plain-text body, not an EML attachment or authenticated original. No raw email, signatures, personal addresses or mailbox identifiers published. Documentary comparison, not independent sender authentication.",
+      "correspondence_review": {
+        "authority": "PFRON",
+        "source_date": "2026-11-23",
+        "document_sha256": "2bee5c4541e29c4a20246a82bb41a2e5394e2cc6d67f0e9c75e44b28812cd5d9",
+        "reviewed_by": "Assistant documentary comparison; independent wording review recorded in the intake report",
+        "reviewed_on": "2026-12-08",
+        "scope_limit": "Historical attributed reply only. No present-day national policy, legal interpretation, case outcome or fresh public-source verification inferred."
+      }
     }
   },
   "domains": {
@@ -737,6 +755,15 @@
           "review_note": "Original supplied correspondence inspected 2026-10-30; canonical evidence source-c1a2fd09683fc321f29a68d5. Correspondence kept in shared pool; monitoring source_refs left empty because its legacy source schema accepts only web sources. Publication review pending.",
           "directive_context": "EAA",
           "source_refs": []
+        },
+        {
+          "id": "monitoring-71382c9b307a3ec386a82abb",
+          "field": "additional_information",
+          "assertion": "PFRON requested clarification of the document request on 23 November 2026.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "review_note": "Original reply source-7e039f0e4fd36f6094ca3f90. Do not create a duplicate first-contact reminder from the sheet. The earlier 26 October reply is already recorded. Clarification, not a refusal decision, disclosure or confirmed case outcome. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
+          "source_refs": []
         }
       ],
       "questions": [
@@ -820,7 +847,8 @@
         "2026-11-16 supplied local-browser report: three Sejm originals reportedly read, all five pages. New attributed research claims preserve counts, authority-specific historical no-penalty statements, UKE activity, Financial Ombudsman correspondence/remedies and future plans. See .github/agents/research/intakes/poland-sejm-browser-report-2026-11-16.json. Existing PR #93 correspondence claim, verification dates and public mapping are unchanged. New claims are not independently verified in this intake.",
         "Do not sum 139, 45 and 853: categories/time windows differ and PFRON referrals may overlap with sector records. The 853 figure is not consumer complaints, unique entities or confirmed breaches. No nationwide/current absence of penalties established.",
         "Reply 18678: received by Sejm 10 August 2026; electronic-timestamp header gives no readable calendar signature date in the supplied report. Retain signature date unknown. PLN 11,752,211.66 at 30 June 2026 is an accessibility-fund balance, excluded from EAA sanctions statistics.",
-        "Bounded December discovery checked RF company guidance/form and historical report, October outreach, and UKE public redress. RF non-compliance PDF/sign/send instructions are explicit; exemption destination and other sector-specific company routes remain unknown after targeted searches. Existing PFRON correspondence and the separate 853 self-report cohort are unchanged. Public-sector WAD and unrelated results excluded; no new fine or enforcement decision verified."
+        "Bounded December discovery checked RF company guidance/form and historical report, October outreach, and UKE public redress. RF non-compliance PDF/sign/send instructions are explicit; exemption destination and other sector-specific company routes remain unknown after targeted searches. Existing PFRON correspondence and the separate 853 self-report cohort are unchanged. Public-sector WAD and unrelated results excluded; no new fine or enforcement decision verified.",
+        "2026-12-08 correspondence disposition source-7e039f0e4fd36f6094ca3f90: Latest inspected document-request response asks for subject/scope clarification; no new case statistics or documents are inferred. Do not duplicate the already-recorded October enforcement account."
       ],
       "public_entry_ids": [
         "poland-official-reply-20261030"
@@ -1454,6 +1482,49 @@
           "disposition": "research_only",
           "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
           "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "retired-sheet-intake-20261208-poland",
+      "country": "Poland",
+      "recorded_on": "2026-12-08",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
         }
       ]
     }
