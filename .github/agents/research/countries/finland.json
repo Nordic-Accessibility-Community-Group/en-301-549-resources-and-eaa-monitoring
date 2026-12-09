@@ -381,6 +381,85 @@
       "method": "automated official-page reader",
       "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
       "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-8098d97873d1c8519631b8db": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "Traficom / Digital Accessibility Supervision; RE: Questions about reporting for the EAA; reply 2025-11-12; private Gmail plain-text body SHA-256 549b3cf57610f050d5128b4c8432e3cd6f1497c9cff114765c6054c331c24caa",
+      "passage": "On 12 November 2025 Traficom encouraged use of its form for EAA Article 13(4) non-compliance and Article 14(8) derogation notifications, while allowing other written channels such as email. English submissions were possible, but continued handling entirely in English was not guaranteed; Finnish and Swedish are the official administrative languages.",
+      "attempted_on": "2026-12-08",
+      "retrieved_on": "2026-12-08",
+      "access_result": "reachable",
+      "provenance_note": "Original message body and date read through the authorised Gmail connection. Hash covers the decoded plain-text body, not an EML attachment or authenticated original. No raw email, signatures, personal addresses or mailbox identifiers published. Documentary comparison, not independent sender authentication.",
+      "correspondence_review": {
+        "authority": "Traficom / Digital Accessibility Supervision",
+        "source_date": "2025-11-12",
+        "document_sha256": "549b3cf57610f050d5128b4c8432e3cd6f1497c9cff114765c6054c331c24caa",
+        "reviewed_by": "Assistant documentary comparison; independent wording review recorded in the intake report",
+        "reviewed_on": "2026-12-08",
+        "scope_limit": "Historical attributed reply only. No present-day national policy, legal interpretation, case outcome or fresh public-source verification inferred."
+      }
+    },
+    "source-4ae71c27098a435919dc56cf": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "Traficom / Digital Accessibility Supervision; RE: Questions about reporting for the EAA; reply 2026-04-15; private Gmail plain-text body SHA-256 dcdbc9f5f80355b229779bdf57c9d800c7436112383ab3e084bcb84425570b4a",
+      "passage": "On 15 April 2026 Traficom said there was no strict statutory time window for informing it of accessibility issues and that the question must be assessed case by case. It did not publish real-time monitoring/target information; inspection documents were public by default and could be requested through an official information request.",
+      "attempted_on": "2026-12-08",
+      "retrieved_on": "2026-12-08",
+      "access_result": "reachable",
+      "provenance_note": "Original message body and date read through the authorised Gmail connection. Hash covers the decoded plain-text body, not an EML attachment or authenticated original. No raw email, signatures, personal addresses or mailbox identifiers published. Documentary comparison, not independent sender authentication.",
+      "correspondence_review": {
+        "authority": "Traficom / Digital Accessibility Supervision",
+        "source_date": "2026-04-15",
+        "document_sha256": "dcdbc9f5f80355b229779bdf57c9d800c7436112383ab3e084bcb84425570b4a",
+        "reviewed_by": "Assistant documentary comparison; independent wording review recorded in the intake report",
+        "reviewed_on": "2026-12-08",
+        "scope_limit": "Historical attributed reply only. No present-day national policy, legal interpretation, case outcome or fresh public-source verification inferred."
+      }
+    },
+    "source-df2ecdc0649d01f43866b6ce": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "Traficom / Digital Accessibility Supervision; RE: Questions about reporting for the EAA; reply 2026-03-17; private Gmail plain-text body SHA-256 a9b12dbbe1ef45f304123255d6bcc6156988bb5991a90c98c9579e2d43758f3f",
+      "passage": "On 17 March 2026 Traficom said its EAA-service supervision focused on provider notifications and user complaints; no pre-planned inspection campaigns had been decided and no EAA-service administrative guidance or orders had yet been issued. It identified EN 301 549 v3.2.1 and WCAG 2.1 as its then-used criteria and provided the unit mailbox and public complaint form. These answers describe the position on 17 March 2026 and do not establish the current monitoring position.",
+      "attempted_on": "2026-12-08",
+      "retrieved_on": "2026-12-08",
+      "access_result": "reachable",
+      "provenance_note": "Original message body and date read through the authorised Gmail connection. Hash covers the decoded plain-text body, not an EML attachment or authenticated original. No raw email, signatures, personal addresses or mailbox identifiers published. Documentary comparison, not independent sender authentication.",
+      "correspondence_review": {
+        "authority": "Traficom / Digital Accessibility Supervision",
+        "source_date": "2026-03-17",
+        "document_sha256": "a9b12dbbe1ef45f304123255d6bcc6156988bb5991a90c98c9579e2d43758f3f",
+        "reviewed_by": "Assistant documentary comparison; independent wording review recorded in the intake report",
+        "reviewed_on": "2026-12-08",
+        "scope_limit": "Historical attributed reply only. No present-day national policy, legal interpretation, case outcome or fresh public-source verification inferred."
+      }
+    },
+    "source-b556929c47be9e03555d0a26": {
+      "url": "https://docs.google.com/spreadsheets/d/1b8afwt4z_GD174nr_F95Qbb42OMzqMVmWUP2A9uNdBQ/edit",
+      "accessed_on": "2026-12-08",
+      "source_type": "other_unverified",
+      "section": "Countries list!X10",
+      "evidence": "The undated Finland dark-mode cell says No. The inspected original November 2025–August 2026 reporting threads and targeted authority-mail search did not establish an answer on dark mode."
+    },
+    "source-328ca42ea463d70cfda26115": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "Traficom; TRF-CS1776706 - RE: Questions about reporting for the EAA; reply 2026-08-28; private Gmail plain-text body SHA-256 e8820e7049ffff6251c194574dc5a328373282e204f151c7f9c61bb27f876a27",
+      "passage": "The 28 August 2026 snapshot covers EAA complaints and monitoring cases within the remit of Traficom’s Domain Names and Digital Accessibility Supervision unit and Media Supervision and Market Surveillance unit. It reports service complaints 5 resolved/5 pending, product complaints 0/0, service monitoring 23 resolved/3 pending and product monitoring 0 resolved/14 pending. It excludes complaints assessed outside EAA scope and inspections not specifically selected as EAA inspections. It asks for new information requests as separate emails to saavutettavuus@traficom.fi.",
+      "attempted_on": "2026-12-08",
+      "retrieved_on": "2026-12-08",
+      "access_result": "reachable",
+      "provenance_note": "Original message body and date read through the authorised Gmail connection. Hash covers the decoded plain-text body, not an EML attachment or authenticated original. No raw email, signatures, personal addresses or mailbox identifiers published. Documentary comparison, not independent sender authentication.",
+      "correspondence_review": {
+        "authority": "Traficom",
+        "source_date": "2026-08-28",
+        "document_sha256": "e8820e7049ffff6251c194574dc5a328373282e204f151c7f9c61bb27f876a27",
+        "reviewed_by": "Assistant documentary comparison; independent wording review recorded in the intake report",
+        "reviewed_on": "2026-12-08",
+        "scope_limit": "Historical attributed reply only. No present-day national policy, legal interpretation, case outcome or fresh public-source verification inferred."
+      }
     }
   },
   "domains": {
@@ -481,7 +560,7 @@
           "field": "additional_information",
           "assertion": "Existing English-reporting acceptance and correspondence qualification are retained.",
           "status": "unknown",
-          "review_note": "Existing contributor text: Reporting is accepted in English even if the official languages are Finnish and Swedish. Additional communication needs is not guaranteed to follow in English. Using the reporting tool is preferred since it is designed to gather all the needed information. No original correspondence, author or date supplied for Finland. Public English instructions/form do not independently prove acceptance of all English correspondence. Concise acceptance + qualification moved to reporting; preference/rationale retained here. No new language policy asserted.",
+          "review_note": "Existing contributor text: Reporting is accepted in English even if the official languages are Finnish and Swedish. Additional communication needs is not guaranteed to follow in English. Using the reporting tool is preferred since it is designed to gather all the needed information. No original correspondence, author or date supplied for Finland. Public English instructions/form do not independently prove acceptance of all English correspondence. Concise acceptance + qualification moved to reporting; preference/rationale retained here. No new language policy asserted. Update 2026-12-08: The original 12 November 2025 reply has now been read in Gmail; source-8098d97873d1c8519631b8db supplies dated provenance. The earlier missing-original note is historical. Existing assertion/status retained; no broader language or current route claim.",
           "directive_context": "EAA",
           "existing_text": "Reporting is accepted in English even if the official languages are Finnish and Swedish. Additional communication needs is not guaranteed to follow in English. Using the reporting tool is preferred since it is designed to gather all the needed information.",
           "source_refs": [],
@@ -621,11 +700,40 @@
           "source_refs": [
             "source-5d66c4ea13310618ba4776c6"
           ]
+        },
+        {
+          "id": "monitoring-57c90df0d7bdd10da1b27c0c",
+          "field": "additional_information",
+          "assertion": "Traficom described notification timing as case by case, with no strict time window, in its reply of 15 April 2026.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "review_note": "Original reply source-4ae71c27098a435919dc56cf. This preserves the qualification missing from Countries list!Y10; it is not permission to delay reporting indefinitely or a new interpretation of the law. No live legislation review in this intake. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
+          "source_refs": []
+        },
+        {
+          "id": "monitoring-a01827c705a317689b5e6f89",
+          "field": "additional_information",
+          "assertion": "Traficom identified EN 301 549 v3.2.1 and WCAG 2.1 as its monitoring criteria on 17 March 2026.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "review_note": "Original reply source-df2ecdc0649d01f43866b6ce. Do not convert the reply into a present-day EAA harmonisation or national adoption conclusion. Email-address/public-complaint questions were answered, so they are not imported as pending. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
+          "source_refs": []
+        },
+        {
+          "id": "monitoring-7d61fbb31321f8c4a15884d1",
+          "field": "additional_information",
+          "assertion": "The retired spreadsheet records No for Finland dark-mode testing; the source/date of that answer remain unestablished.",
+          "status": "unverified_source",
+          "directive_context": "EAA",
+          "review_note": "Retained as an unverified historical observation only. No new question is sent and no national testing policy is inferred. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
+          "source_refs": [
+            "source-b556929c47be9e03555d0a26"
+          ]
         }
       ],
       "questions": [
         "Follow-up: Finland / public complaints — find official accepted product and non-digital-service channels; confirm 112 reporting route with Interior. Owner: next researcher; resolved by sector-specific official form/email/postal acceptance.",
-        "Follow-up: Finland / language acceptance — contributor can supply dated provenance for existing English acceptance and correspondence qualification. Preserve entry until contrary official evidence.",
+        "Resolved 2026-12-08: Original Traficom reply of 12 November 2025 inspected; dated English-submission acceptance and the later-correspondence language qualification are now documented by source-8098d97873d1c8519631b8db. No further request for that provenance is needed. Historical question: Follow-up: Finland / language acceptance — contributor can supply dated provenance for existing English acceptance and correspondence qualification. Preserve entry until contrary official evidence.",
         "Follow-up: Finland / forms — inspect login requirements and form controls without submission; current retrieval returned empty shells. Official instructions verify purpose, not end-to-end operation.",
         "Follow-up: Finland / law and information modes — retrieve full consolidated texts; check sector implementing instruments, authority-on-request provisions and any permitted terms/public-on-request alternatives. Current extraction incomplete.",
         "Before PR: Resolved by wording correction and isolated recheck: 112 (answering and accessibility); Exemptions (invoking derogation grounds). No unresolved new assertion retained. Subsequent user instruction standardizes the final label as Exemptions:; explanation retained only in research.",
@@ -637,7 +745,8 @@
         "Metamatrix source-6aedc317cf378d9bcd061e94: single-authority wording is broader than existing repo remit data, which separately assigns 112 emergency answering to the Ministry of the Interior. Do not replace the authority roster based on the blog.",
         "Research-only handoff 2026-12-06: Existing manual EU27 candidate 2025-notification-statistics is retained, not newly discovered. Traficom review identifies over 200 deficiency and 24 exemption notifications by end-2025 under the new EAA-related procedure. Do not combine separate mixed-regime complaints/monitoring totals, infer infringements/fines, or replace September snapshots. Source-fidelity and public wording review remain pending. Evidence: source-b3b7214f080a429ba7ba0c25",
         "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-finland and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified.",
-        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-finland): Research only: notification totals are not infringements or penalties; existing notification routes and September decision are already published. No duplicate enforcement case. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-finland): Research only: notification totals are not infringements or penalties; existing notification routes and September decision are already published. No duplicate enforcement case. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope.",
+        "Correspondence reconciliation 2026-12-08: Reporting address, public complaint route, English handling and timing were answered in November 2025/March–April 2026. Statistics were supplied on 28 August 2026; a new snapshot/product-monitoring request dated 15 November 2026 is distinct. No later substantive statistics reply was found in the inspected thread/domain search. November decision-document correspondence is separate and already represented in research."
       ]
     },
     "sanctions": {
@@ -688,7 +797,8 @@
         "Metamatrix comparison source-6aedc317cf378d9bcd061e94: LinkedIn decision source-9a2d892c80af13e350c4c7e7 and original source-26bef06cdc4b0900690fb78b concern the Ministry of Finance, not commercial EAA enforcement. Emoji allegation is not a confirmed violation. Outsourcing example source-2486c4bc9e00da8c51433246 concerns a city. Burden decision source-64ab9a2195897a7a516221fd predates general EAA application. These stay research-only; no new public WAD case entry is proposed.",
         "Blog comparison: provider responsibility is also supported directly in the 11 September EAA decision. Statement freshness already appears in existing monitoring research. No blanket fine/vite interpretation is inferred from administrative guidance. Full comparison and unresolved legal-definition/source-access questions: .github/agents/research/intakes/finland-decisions-metamatrix-2026-12-01.json.",
         "Research-only handoff 2026-12-06: Existing manual EU27 candidate 2025-notification-statistics is retained, not newly discovered. Traficom review identifies over 200 deficiency and 24 exemption notifications by end-2025 under the new EAA-related procedure. Do not combine separate mixed-regime complaints/monitoring totals, infer infringements/fines, or replace September snapshots. Source-fidelity and public wording review remain pending. Evidence: source-b3b7214f080a429ba7ba0c25",
-        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-finland and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified."
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-finland and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified.",
+        "2026-12-08 intake: source-df2ecdc0649d01f43866b6ce is historical and is superseded for activity totals by source-328ca42ea463d70cfda26115, which supplies dated provenance and counting scope for the existing four fi-inherited-* statistics. No duplicate statistical claims or new totals added. source-4ae71c27098a435919dc56cf supports access to documents by request, not real-time publication. Existing later complaint decisions remain unchanged."
       ],
       "public_entry_ids": [
         "finland-1"
@@ -970,7 +1080,8 @@
         "Continue full discrimination/accessibility legal mapping, including amendments, commencement, exceptions and implementing rules.",
         "Research-only routing: no public adoption, EAA monitoring, sanctions or enforcement change established.",
         "Legal mapping lead source-7666d3be09f22d1c1ae1e00e: Non-Discrimination Act1325/2014. English translation completed2015; later amendments unresolved.",
-        "Research-only handoff source-13f6ea2d38ba7c0eca18f1e3: page 4 of the 11 September decision refers to EN 301 549 v3.2.1 Annex A and WCAG 2.1 for section 7. Retain the case-specific reference; it does not establish EAA harmonisation/OJ citation or a new national edition. Assess only in a separately scoped adoption review."
+        "Research-only handoff source-13f6ea2d38ba7c0eca18f1e3: page 4 of the 11 September decision refers to EN 301 549 v3.2.1 Annex A and WCAG 2.1 for section 7. Retain the case-specific reference; it does not establish EAA harmonisation/OJ citation or a new national edition. Assess only in a separately scoped adoption review.",
+        "Research-only 2026-12-08: source-df2ecdc0649d01f43866b6ce records Traficom's March 2026 methods; its future-standard commentary is not independently verified EU citation or national adoption evidence."
       ],
       "attempts": [
         {
@@ -1364,6 +1475,49 @@
           "disposition": "research_only",
           "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
           "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "retired-sheet-intake-20261208-finland",
+      "country": "Finland",
+      "recorded_on": "2026-12-08",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
         }
       ]
     }

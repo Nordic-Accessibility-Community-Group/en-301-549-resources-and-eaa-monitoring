@@ -137,6 +137,13 @@
       "origin_freshness": "Official reader content may be cached; retrieval is not a new publication date.",
       "review_limit": "Research-only. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
+    },
+    "source-96057333ee0abee04ff2ace2": {
+      "url": "https://docs.google.com/spreadsheets/d/1b8afwt4z_GD174nr_F95Qbb42OMzqMVmWUP2A9uNdBQ/edit",
+      "accessed_on": "2026-12-08",
+      "source_type": "other_unverified",
+      "section": "Countries list!C20",
+      "evidence": "Historical contact attempts; original enquiry threads and authority-domain search checked on 2026-12-08. CRPD; dates 2026-08-14. An out-of-office reply is not a substantive answer. No substantive reply was found in the inspected enquiry thread/domain search. Do not promote personal or temporary cover addresses to EAA reporting destinations."
     }
   },
   "domains": {
@@ -272,6 +279,17 @@
           "directive_context": "EAA",
           "source_refs": [],
           "id": "monitoring-bac636119e2e3acfd4674a3f"
+        },
+        {
+          "id": "monitoring-44213024a49b2a35f9e57f62",
+          "field": "additional_information",
+          "assertion": "Historical outreach to CRPD is reconciled with the inspected email conversations.",
+          "status": "unverified_source",
+          "directive_context": "EAA",
+          "review_note": "Recorded contact dates: 2026-08-14. An out-of-office reply is not a substantive answer. No substantive reply was found in the inspected enquiry thread/domain search. Do not promote personal or temporary cover addresses to EAA reporting destinations. Search covers the recorded reporting subject plus relevant authority domains; it cannot prove that no differently titled or unrelated conversation exists. No extra unanswered question added; existing research questions remain the working list. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
+          "source_refs": [
+            "source-96057333ee0abee04ff2ace2"
+          ]
         }
       ],
       "questions": [
@@ -479,6 +497,49 @@
           "disposition": "research_only",
           "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
           "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "retired-sheet-intake-20261208-malta",
+      "country": "Malta",
+      "recorded_on": "2026-12-08",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/malta.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
         }
       ]
     }

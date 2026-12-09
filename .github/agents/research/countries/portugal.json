@@ -494,6 +494,13 @@
       "source_type": "legislation",
       "section": "Articles 2(3)(e) and corrected 28(1)(e-f)",
       "evidence": "Banco de Portugal is allocated i, iii, iv and v: specified credit agreements, payments, payment-account services, electronic money. Investment and ancillary services under ii belong to CMVM. Consolidation reader displayed 22 November 2026 date, last amendment 2 February 2023; rectification item 3 corroborates."
+    },
+    "source-fda033f6fd11b5ca563085fd": {
+      "url": "https://docs.google.com/spreadsheets/d/1b8afwt4z_GD174nr_F95Qbb42OMzqMVmWUP2A9uNdBQ/edit",
+      "accessed_on": "2026-12-08",
+      "source_type": "other_unverified",
+      "section": "Portugal!A1:A30",
+      "evidence": "Historical general-contact leads: INR https://www.inr.pt/pt/contactos, inr@inr.mtsss.pt; ASAE https://www.asae.gov.pt/a-asae/contactos.aspx, correio.asae@asae.pt; ANACOM https://www.anacom.pt/render.jsp?categoryId=282555, info@anacom.pt; ERC https://www.erc.pt/pt/contactos, info@erc.pt; AMT https://www.amt-autoridade.pt/contacto, geral@amt-autoridade.pt; IMT https://www.gov.pt/entidades/instituto-da-mobilidade-e-dos-transportes-i.p., imt@imt-ip.pt; Banco de Portugal https://www.gov.pt/entidades/banco-de-portugal, info@bportugal.pt; CMVM https://www.gov.pt/entidades/comissao-do-mercado-de-valores-mobiliarios, cmvm@cmvm.pt; IGAC https://www.gov.pt/entidades/igac-inspecao-geral-das-atividades-culturais, igacgeral@igac.pt. Dates, current reachability and EAA-purpose filing acceptance unverified. Press addresses omitted as irrelevant to statutory reports."
     }
   },
   "domains": {
@@ -810,6 +817,17 @@
           ],
           "scope": "Banco de Portugal; banking",
           "review_note": "Narrow presentation check on 6 December 2026; see .github/agents/research/reviews/portugal-queued-2026-12-06.json. Reader observations may be cached; previous same-day browser observations remain explicitly dated. No correspondence, historical source or whole-country verification date changed."
+        },
+        {
+          "id": "monitoring-f4cf11a543328f791cbef6ac",
+          "field": "additional_information",
+          "assertion": "The retired sheet supplies historical general contact leads for nine Portuguese bodies, not confirmed EAA filing destinations.",
+          "status": "unverified_source",
+          "directive_context": "EAA",
+          "review_note": "INR/IDiPD institutional history and current statutory roles remain as already researched. The sheet's speculation that INR/ASAE probably handle e-commerce is excluded; retain verified sector remits. IDiPD replies of 27 May and 3 June 2026 were re-read and are already reflected in the record. Do not import No reply from the sheet or re-open answered centralisation/forwarding questions. Purpose-specific channels and language remain separate existing questions. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
+          "source_refs": [
+            "source-fda033f6fd11b5ca563085fd"
+          ]
         }
       ],
       "questions": [
@@ -1294,6 +1312,49 @@
           "disposition": "research_only",
           "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
           "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "retired-sheet-intake-20261208-portugal",
+      "country": "Portugal",
+      "recorded_on": "2026-12-08",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/portugal.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
         }
       ]
     }
