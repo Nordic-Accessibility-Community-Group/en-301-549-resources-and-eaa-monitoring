@@ -1,8 +1,17 @@
 {
   "version": 1,
-  "authorized_on": "2026-12-06",
+  "authorized_on": "2026-12-07",
   "timezone": "Europe/Stockholm",
-  "activation": "Existing cloud watcher automation; preserve Friday local time and add Monday–Thursday at the same time. Do not create a duplicate.",
+  "activation": "Existing cloud watcher automation; one weekly Tuesday run at the preserved 09:00 Europe/Stockholm time. Do not create a duplicate.",
+  "weekly_run_day": "TU",
+  "batch_selection": "all_batches",
+  "internal_batch_order": [
+    "MO",
+    "TU",
+    "WE",
+    "TH",
+    "FR"
+  ],
   "repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
   "state_branch": "watcher/pilot-state",
   "batches": {
@@ -46,6 +55,7 @@
   },
   "research_minutes_per_run": 30,
   "research_minutes_per_country_max": 10,
+  "research_minutes_total_max": 150,
   "monthly_sample_size": 5,
   "asae_access_exception": "ASAE archive inaccessible in maintainer mobile and desktop browsers; content unknown. Retry during scheduled Portugal checks, suppress repeated requests for the same incident.",
   "local_time": "09:00"

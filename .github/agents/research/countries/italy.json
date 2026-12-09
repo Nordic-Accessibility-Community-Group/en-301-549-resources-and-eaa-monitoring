@@ -314,6 +314,13 @@
       "origin_freshness": "Read 6 December 2026 using the recorded method. Ordinary-browser observations are live; reader cache dates are not source publication dates. Page publication date unknown unless stated.",
       "review_limit": "Research-only. No public wording or independent language review. Prior evidence, claims, correspondence and verification dates preserved.",
       "access_result": "reachable"
+    },
+    "source-078140885cbf9c9c05d7a7d4": {
+      "url": "https://docs.google.com/spreadsheets/d/1b8afwt4z_GD174nr_F95Qbb42OMzqMVmWUP2A9uNdBQ/edit",
+      "accessed_on": "2026-12-08",
+      "source_type": "other_unverified",
+      "section": "Countries list!C16",
+      "evidence": "Historical contact attempts; original enquiry threads and authority-domain search checked on 2026-12-08. AgID; dates 2026-01-20, 2026-04-15, 2026-08-14. No substantive reply was found in the inspected enquiry threads/domain search. Later public-source research is not undone by an unanswered email."
     }
   },
   "domains": {
@@ -695,6 +702,17 @@
           "directive_context": "EAA",
           "source_refs": [],
           "id": "monitoring-4b2de08ea6717bdcf5aabf20"
+        },
+        {
+          "id": "monitoring-79c36b803dee48064ca525a6",
+          "field": "additional_information",
+          "assertion": "Historical outreach to AgID is reconciled with the inspected email conversations.",
+          "status": "unverified_source",
+          "directive_context": "EAA",
+          "review_note": "Recorded contact dates: 2026-01-20, 2026-04-15, 2026-08-14. No substantive reply was found in the inspected enquiry threads/domain search. Later public-source research is not undone by an unanswered email. Search covers the recorded reporting subject plus relevant authority domains; it cannot prove that no differently titled or unrelated conversation exists. No extra unanswered question added; existing research questions remain the working list. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
+          "source_refs": [
+            "source-078140885cbf9c9c05d7a7d4"
+          ]
         }
       ],
       "questions": [
@@ -1082,6 +1100,49 @@
           "disposition": "research_only",
           "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
           "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "retired-sheet-intake-20261208-italy",
+      "country": "Italy",
+      "recorded_on": "2026-12-08",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/italy.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
         }
       ]
     }

@@ -300,6 +300,13 @@
       "section": "Market Surveillance directorate; legislation list",
       "evidence": "Substantive directorate description, product groups, regional structure and the accessibility products/services law are present. No purpose-specific EAA company notification destination was established.",
       "review_limit": "Access and relevant-section review completed; generic directorate contacts are not promoted to EAA intake."
+    },
+    "source-14ea91ee1cd0a368c15444ed": {
+      "url": "https://docs.google.com/spreadsheets/d/1b8afwt4z_GD174nr_F95Qbb42OMzqMVmWUP2A9uNdBQ/edit",
+      "accessed_on": "2026-12-08",
+      "source_type": "other_unverified",
+      "section": "Countries list!C4",
+      "evidence": "Historical contact attempts; original enquiry threads and authority-domain search checked on 2026-12-08. Ministry of e-Government; dates 2026-01-20, 2026-04-15, 2026-08-14, 2026-11-18. A substantive reply on 29 January 2026 explained sectoral EAA responsibility and separate WAD work. The later request is for introductions/contact details at sector authorities; no later substantive reply was found in the inspected thread/domain search. Do not retain the sheet No answer flag as a description of the entire exchange."
     }
   },
   "domains": {
@@ -664,6 +671,17 @@
           "review_note": "Presentation-only regrouping at contributor request. Only the reporting cell changes. Labels reuse recorded authority/sector mappings; shared sectors/channels may be grouped to avoid repetition. Public complaints, company non-compliance and exemptions are separate. If all channels are unestablished, one 'Reporting channels: Unknown' item is used. Unknown describes the research gap, not absence of a channel or authority. Existing destinations, language notes, conditions and contributor details are retained. No new route, translation claim, law interpretation, or current-source verification is introduced. Prior language-review results apply to the retained wording; the historical exact row snapshots above precede this layout change. All other cells, Yes/No answers and the events-calendar script are unchanged. Full repository CI not run in this presentation pass.",
           "source_refs": [],
           "id": "monitoring-463ea19acf159b9463a1a708"
+        },
+        {
+          "id": "monitoring-1c11f117a1c532b858a6b18e",
+          "field": "additional_information",
+          "assertion": "Historical outreach to Ministry of e-Government is reconciled with the inspected email conversations.",
+          "status": "unverified_source",
+          "directive_context": "EAA",
+          "review_note": "Recorded contact dates: 2026-01-20, 2026-04-15, 2026-08-14, 2026-11-18. A substantive reply on 29 January 2026 explained sectoral EAA responsibility and separate WAD work. The later request is for introductions/contact details at sector authorities; no later substantive reply was found in the inspected thread/domain search. Do not retain the sheet No answer flag as a description of the entire exchange. Search covers the recorded reporting subject plus relevant authority domains; it cannot prove that no differently titled or unrelated conversation exists. No extra unanswered question added; existing research questions remain the working list. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
+          "source_refs": [
+            "source-14ea91ee1cd0a368c15444ed"
+          ]
         }
       ],
       "questions": [
@@ -958,6 +976,49 @@
           "disposition": "research_only",
           "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
           "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "retired-sheet-intake-20261208-bulgaria",
+      "country": "Bulgaria",
+      "recorded_on": "2026-12-08",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/bulgaria.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
         }
       ]
     }

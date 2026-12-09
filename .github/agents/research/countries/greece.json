@@ -126,6 +126,13 @@
       "method": "automated official-page reader",
       "origin_freshness": "Reader crawl ranges from today to older snapshots; no uncached origin verification",
       "review_limit": "Research-only source review. No existing public claim, correspondence or verification date changed."
+    },
+    "source-9c78f452f3698d11640823da": {
+      "url": "https://docs.google.com/spreadsheets/d/1b8afwt4z_GD174nr_F95Qbb42OMzqMVmWUP2A9uNdBQ/edit",
+      "accessed_on": "2026-12-08",
+      "source_type": "other_unverified",
+      "section": "Countries list!C13",
+      "evidence": "Historical contact attempts; original enquiry threads and authority-domain search checked on 2026-12-08. EETT; dates 2026-04-15, 2026-08-14. No substantive reply was found in the inspected enquiry thread/domain search. The earlier non-government introduction is already recorded; do not treat it as an official reporting acceptance."
     }
   },
   "domains": {
@@ -262,6 +269,17 @@
             "source-659ca176a8bd6ccf3dd11718"
           ],
           "id": "monitoring-7b603d87ddeb2ef5e1d82524"
+        },
+        {
+          "id": "monitoring-2b5b1750860254bfac664f62",
+          "field": "additional_information",
+          "assertion": "Historical outreach to EETT is reconciled with the inspected email conversations.",
+          "status": "unverified_source",
+          "directive_context": "EAA",
+          "review_note": "Recorded contact dates: 2026-04-15, 2026-08-14. No substantive reply was found in the inspected enquiry thread/domain search. The earlier non-government introduction is already recorded; do not treat it as an official reporting acceptance. Search covers the recorded reporting subject plus relevant authority domains; it cannot prove that no differently titled or unrelated conversation exists. No extra unanswered question added; existing research questions remain the working list. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
+          "source_refs": [
+            "source-9c78f452f3698d11640823da"
+          ]
         }
       ],
       "questions": [
@@ -601,6 +619,49 @@
           "disposition": "research_only",
           "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
           "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "retired-sheet-intake-20261208-greece",
+      "country": "Greece",
+      "recorded_on": "2026-12-08",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
+          "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
+          "pr": 124
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/greece.json",
+          "disposition": "research_only",
+          "reason": "No new claim for this destination established by the retired-sheet intake.",
+          "next_action": "No change from this intake.",
+          "pr": 124
         }
       ]
     }

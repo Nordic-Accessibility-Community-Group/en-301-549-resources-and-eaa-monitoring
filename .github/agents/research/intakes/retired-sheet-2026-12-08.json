@@ -1,0 +1,212 @@
+{
+  "id": "retired-sheet-intake-20261208",
+  "reviewed_on": "2026-12-08",
+  "base_commit": "21cf61e44baf6838dc791b6b5a5bd4f363a64fd1",
+  "scope": "Retired workbook comparison and relevant original email reconciliation only. No public pages, runtime state, schedule, correspondence or publication maps changed.",
+  "workbook": {
+    "url": "https://docs.google.com/spreadsheets/d/1b8afwt4z_GD174nr_F95Qbb42OMzqMVmWUP2A9uNdBQ/edit",
+    "modified_time": "2026-12-08T08:50:25.138Z",
+    "tabs": [
+      "Countries list",
+      "First email",
+      "Follow up email",
+      "Poland",
+      "Portugal",
+      "Czech"
+    ],
+    "date_semantics": "Data entry dates are not automatically reply dates. Blank dates remain unknown; historical No/Yes flags are not current national facts.",
+    "reliability": "Maintainer clarified on 8 December 2026 that the workbook was manually entered and may contain errors. Treat it as a lead index, not independent authority evidence. Original replies take precedence; sheet-only observations/contact lists remain unverified. No Yes/No, date or missing-response flag is automatically migrated as fact."
+  },
+  "included": [
+    {
+      "country": "Austria",
+      "record": ".github/agents/research/countries/austria.json",
+      "result": "Historical methods/activity reply recovered; existing statement/language facts not duplicated."
+    },
+    {
+      "country": "Denmark",
+      "record": ".github/agents/research/countries/denmark.json",
+      "result": "Historical methods recovered; EN No/warnings Yes qualified; mixed-date inherited statistics discrepancy documented without changing public totals."
+    },
+    {
+      "country": "Finland",
+      "record": ".github/agents/research/countries/finland.json",
+      "result": "Original language-reply provenance recovered, stale provenance question resolved, timing/methods preserved, dark-mode source remains unknown; existing August statistics not duplicated."
+    },
+    {
+      "country": "Czechia",
+      "record": ".github/agents/research/countries/czechia.json",
+      "result": "Directory retained once under Czechia; Ministry list request answered; separate ČOI enquiry distinguished; no Polish authority import."
+    },
+    {
+      "country": "Portugal",
+      "record": ".github/agents/research/countries/portugal.json",
+      "result": "Only useful general-contact leads retained; speculation/press addresses excluded and already-recorded IDiPD replies not duplicated."
+    },
+    {
+      "country": "Bulgaria",
+      "record": ".github/agents/research/countries/bulgaria.json",
+      "result": "Minimal outreach chronology retained; no duplicate question or personal address imported."
+    },
+    {
+      "country": "Croatia",
+      "record": ".github/agents/research/countries/croatia.json",
+      "result": "Minimal outreach chronology retained; no duplicate question or personal address imported."
+    },
+    {
+      "country": "Germany",
+      "record": ".github/agents/research/countries/germany.json",
+      "result": "Minimal outreach chronology retained; no duplicate question or personal address imported."
+    },
+    {
+      "country": "Greece",
+      "record": ".github/agents/research/countries/greece.json",
+      "result": "Minimal outreach chronology retained; no duplicate question or personal address imported."
+    },
+    {
+      "country": "Hungary",
+      "record": ".github/agents/research/countries/hungary.json",
+      "result": "Minimal outreach chronology retained; no duplicate question or personal address imported."
+    },
+    {
+      "country": "Italy",
+      "record": ".github/agents/research/countries/italy.json",
+      "result": "Minimal outreach chronology retained; no duplicate question or personal address imported."
+    },
+    {
+      "country": "Malta",
+      "record": ".github/agents/research/countries/malta.json",
+      "result": "Minimal outreach chronology retained; no duplicate question or personal address imported."
+    },
+    {
+      "country": "Ireland",
+      "record": ".github/agents/research/countries/ireland.json",
+      "result": "Later CCPC response replaces stale no-answer interpretation; no new totals."
+    },
+    {
+      "country": "Poland",
+      "record": ".github/agents/research/countries/poland.json",
+      "result": "November request-for-clarification status retained; misplaced Czech directory excluded."
+    },
+    {
+      "country": "Belgium",
+      "record": ".github/agents/research/countries/belgium.json",
+      "result": "Later oral-format clarification retained; unsent draft not recorded as pending authority reply."
+    }
+  ],
+  "excluded_or_already_recorded": {
+    "Cyprus": "14 May and 16 October replies already recorded; October thread re-read. Do not import sheet No answer. Purpose-specific filing questions remain distinct.",
+    "Estonia": "25 September replies already represented; November update request is distinct from the sheet initial enquiry.",
+    "France": "25 September reporting-platform reply already recorded; November follow-up is distinct.",
+    "Latvia": "Historical reply already retained with testing, warnings, confidentiality and timing limits; no duplicate claim.",
+    "Lithuania": "1 December VVTAT reply already recorded; old August reminder not imported as unanswered.",
+    "Luxembourg": "November 2025 and September 2026 replies already retained; November 2026 update request is distinct.",
+    "Netherlands": "Reporting route/language and conditional timing already recorded; November follow-up does not erase the earlier answers.",
+    "Romania": "Existing research distinguishes the ANPD contact from EAA enforcement and records the missing original ADR attachment; no blanket reporting acceptance copied.",
+    "Slovakia": "19 February company-reporting reply already retained; November purpose-specific follow-up is separate.",
+    "Slovenia": "Existing record identifies IRSID correspondence as WAD; spreadsheet testing/route answers are not imported as EAA facts.",
+    "Sweden": "Existing, later PTS research supersedes the sheet shorthand; no new fact from the sheet.",
+    "First email / Follow up email": "Outreach templates, not evidence of authority answers; not copied.",
+    "Poland tab": "Czech directory duplicate; retained once under Czechia.",
+    "Personal/press contacts": "Personal addresses, signatures, telephone numbers and press-only addresses omitted. Relevant institutional leads remain explicitly unverified."
+  },
+  "mail_search_limits": "All three result pages of reporting-for-the-EAA subject search inspected, targeted authority-domain searches and relevant full threads read. Drafts and auto-replies are not substantive answers. No-result statements apply only to inspected searches/threads; no new messages sent. Attachments were not newly audited in this pass.",
+  "review": {
+    "source_fidelity": {
+      "reviewer": "/root/retirement_fidelity",
+      "isolation": "fork_turns=none; original English passages and proposed summaries only",
+      "reviewed_on": "2026-12-08",
+      "result": "Supported after four corrections and recheck",
+      "corrections": [
+        "Danish category overlap/unique-company count left unspecified",
+        "Finnish March account explicitly historical",
+        "Finnish August two-unit remit retained",
+        "Irish limit narrowed to detailed commentary"
+      ],
+      "limits": "Linguistic comparison only. Message-header dates checked by intake author, not independently established by reviewer from body excerpts. No legal applicability or sender authentication.",
+      "items": [
+        {
+          "source": "Sozialministeriumservice / Marktüberwachung-BaFG reply 2025-11-17",
+          "exact_reviewed_summary": "On 17 November 2025 the authority said it monitored EAA products and services except emergency communication, had begun monitoring selected products and services under its plan and prioritised consumer tips. It reported no warnings yet because companies had cooperated. Information could be requested by email. Its monitoring used WCAG 2.1 and EN 301 549; dark mode was not then required.",
+          "verdict": "Supported"
+        },
+        {
+          "source": "Danish Business Authority / Market Surveillance reply 2026-01-06",
+          "exact_reviewed_summary": "On 6 January 2026 the authority said product and service monitoring had started and non-compliance had been identified. It told companies that the then-current EN 301 549 edition aligned with WCAG 2.1 AA was sufficient while encouraging preparation for WCAG 2.2. Dark mode was not part of its testing. It identified public reporting via sik.dk/tip and Produkter.dk. The answer did not explicitly confirm that formal warnings had been issued.",
+          "verdict": "Supported"
+        },
+        {
+          "source": "Danish Business Authority / Market Surveillance reply 2026-09-16",
+          "exact_reviewed_summary": "On 16 September 2026 the authority reported 179 online inspections: 165 e-commerce, 12 e-book and 2 banking; 33 product controls; and 73 company-based market-surveillance activities. The reply lists three activity categories; it does not specify whether they overlap or how many unique companies they represent, and it provides no sanctions count.",
+          "verdict": "Supported"
+        },
+        {
+          "source": "Traficom / Digital Accessibility Supervision reply 2025-11-12",
+          "exact_reviewed_summary": "On 12 November 2025 Traficom encouraged use of its form for EAA Article 13(4) non-compliance and Article 14(8) derogation notifications, while allowing other written channels such as email. English submissions were possible, but continued handling entirely in English was not guaranteed; Finnish and Swedish are the official administrative languages.",
+          "verdict": "Supported"
+        },
+        {
+          "source": "Traficom / Digital Accessibility Supervision reply 2026-04-15",
+          "exact_reviewed_summary": "On 15 April 2026 Traficom said there was no strict statutory time window for informing it of accessibility issues and that the question must be assessed case by case. It did not publish real-time monitoring/target information; inspection documents were public by default and could be requested through an official information request.",
+          "verdict": "Supported"
+        },
+        {
+          "source": "Traficom / Digital Accessibility Supervision reply 2026-03-17",
+          "exact_reviewed_summary": "On 17 March 2026 Traficom said its EAA-service supervision focused on provider notifications and user complaints; no pre-planned inspection campaigns had been decided and no EAA-service administrative guidance or orders had yet been issued. It identified EN 301 549 v3.2.1 and WCAG 2.1 as its then-used criteria and provided the unit mailbox and public complaint form. These answers describe the position on 17 March 2026 and do not establish the current monitoring position.",
+          "verdict": "Supported"
+        },
+        {
+          "source": "Traficom reply 2026-08-28",
+          "exact_reviewed_summary": "The 28 August 2026 snapshot covers EAA complaints and monitoring cases within the remit of Traficom’s Domain Names and Digital Accessibility Supervision unit and Media Supervision and Market Surveillance unit. It reports service complaints 5 resolved/5 pending, product complaints 0/0, service monitoring 23 resolved/3 pending and product monitoring 0 resolved/14 pending. It excludes complaints assessed outside EAA scope and inspections not specifically selected as EAA inspections. It asks for new information requests as separate emails to saavutettavuus@traficom.fi.",
+          "verdict": "Supported"
+        },
+        {
+          "source": "Czech Ministry of Industry and Trade reply 2025-12-10",
+          "exact_reviewed_summary": "On 10 December 2025 the Ministry said companies could use official contacts on individual supervisory-authority websites and that English reporting depended on the individual authority. Its belief that English reporting was possible was not an unconditional confirmation for every authority.",
+          "verdict": "Supported"
+        },
+        {
+          "source": "CCPC Accessibility Unit reply 2026-11-27",
+          "exact_reviewed_summary": "On 27 November 2026 CCPC pointed to its public accessibility guidance and annual reports and said it was not in a position to provide detailed commentary beyond published information on individual cases, ongoing assessments, operational activity, enforcement, internal methodologies or unpublished plans.",
+          "verdict": "Supported"
+        },
+        {
+          "source": "PFRON reply 2026-11-23",
+          "exact_reviewed_summary": "On 23 November 2026 PFRON replied to the request for market-surveillance documents, said disclosure was assessed under applicable Polish law and asked the requester to clarify the subject and scope. No requested case documents or updated figures were supplied in that reply.",
+          "verdict": "Supported"
+        },
+        {
+          "source": "Belgian Economic Inspection / SPF Economie reply 2026-11-03",
+          "exact_reviewed_summary": "On 3 November 2026 the authority said a provider-supplied option to read the prescribed information aloud was sufficient; it did not prescribe a particular app or recording. The provider must supply the option, and the customer cannot be required to buy an app for it.",
+          "verdict": "Supported"
+        }
+      ]
+    },
+    "independent_pr_review": {
+      "reviewer": "/root/retirement_pr_review",
+      "reviewed_on": "2026-12-08",
+      "reviewed_head": "04bd9be7cdcb3a1bbf79f5a9d0ec6c9a4816995a",
+      "base": "21cf61e44baf6838dc791b6b5a5bd4f363a64fd1",
+      "result": "One privacy correction: remove unnecessary account identifier from workbook URL. Corrected and verified locally; no further substantive findings. Final publication checked separately.",
+      "checks": "All 17 published patches compared; existing evidence preserved; all 11 new correspondence fingerprints and header dates match supplied originals; public Markdown unchanged; 28 enforcement tests pass; broad failures reproduced on base.",
+      "limits": "No fresh public-source research, attachment audit, independent sender authentication or human approval. Source-to-wording review assessed through the isolated review report."
+    },
+    "human_review": "required; not performed",
+    "readability": "Not applicable: no public-facing wording changed."
+  },
+  "validation": {
+    "targeted_comparison": "PASS: 15 changed country files; 17 new monitoring claims; no new shared or expanded-monitoring schema errors; new evidence fingerprints/references valid; existing evidence and factual claims preserved except appended Finland provenance. All root public Markdown byte-identical to base.",
+    "enforcement_tests": "28 passed",
+    "verification_dates": "14 markers checked",
+    "country_records": "Pre-existing Danish non-hash claim ID prevents broad checker completion; reproduced on unchanged base.",
+    "country_record_tests": "12 tests: 6 pass, 6 errors from the same existing Danish ID; same result on unchanged base.",
+    "enforcement_check": "Existing public-map mismatch; reproduced on unchanged base. No public maps/rows changed.",
+    "link_languages": "Existing nine link audit errors; reproduced on unchanged base. No public links changed.",
+    "inherited_fingerprints": "Italy source-3e7e8e58c3f9cf1b5ba72311 has an existing fingerprint mismatch; original object retained byte-for-byte, not repaired in this intake.",
+    "ci": "No GitHub Actions runs returned for the initial PR head; final head checked separately."
+  },
+  "timing": {
+    "research_cutoff": "2026-12-08",
+    "scope_limit": "Bounded workbook/mail comparison. No fresh country web research; later attachments identified but not audited. Per-country wall-clock durations were not separately measured."
+  }
+}
