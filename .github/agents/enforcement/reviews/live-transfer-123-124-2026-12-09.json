@@ -1,0 +1,37 @@
+{
+  "reviewed_on": "2026-12-09",
+  "reviewer": "/root/live123124_review",
+  "isolation": "fork_turns=none; independent transfer reviewer, distinct from recorded language reviewer",
+  "live_pr": 102,
+  "reviewed_head": "848b91598476a81b37a6304a840c81e6fba0e3e4",
+  "base": "0dacad7210fce6f03be5f6e2009f242a319e98e2",
+  "sources": [
+    {
+      "repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pr": 123,
+      "head": "e81a9276f0d18e54cab95fe87fa6b2a428cfc736"
+    },
+    {
+      "repository": "erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing",
+      "pr": 124,
+      "head": "2dfb03161d63dd3e0f42477a384f587d845f850e"
+    }
+  ],
+  "verdict": "No substantive findings",
+  "checks": [
+    "Actual GitHub additions/removals across 19 files exactly match combined test PR changes; existing live differences preserved.",
+    "Root public Markdown unchanged; existing evidence, claims, dates and uncertainty preserved.",
+    "Historical source-fidelity report retained unchanged. References to PR 124 in transferred intake/delivery records refer to the testing repository.",
+    "All 27 countries appear once across all five Tuesday batches at 09:00 Europe/Stockholm. Limits remain 30 minutes per batch, 10 per country and 150 overall; checkpoints, lease rules and access exceptions retained.",
+    "Watcher operational repository and state branch remain in the testing repository. This transfer does not create, rerun or reschedule cloud automations.",
+    "Independent reviewer reran 28 enforcement and 9 watcher tests: all passed."
+  ],
+  "author_validation": {
+    "verification_dates": "14 markers checked",
+    "transfer": "Exact added/removed lines match both source PRs; all uploaded blob hashes verified.",
+    "baseline_failures": "Enforcement public-map mismatch also stops country-record checker; four existing overlay-page link-language errors. Same failures on live main after normalising checkout paths.",
+    "ci_reviewed_head": "Content checks succeeded: https://github.com/Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring/actions/runs/48259514902"
+  },
+  "limits": "Transfer review only. No fresh country research, original-email authentication, attachment audit, browser inspection or human publication approval. Broader baseline failures and CI checked by author, not independently rerun by reviewer. This report-only follow-up does not alter reviewed content.",
+  "human_review": "Required before merge; not replaced by agent review."
+}
