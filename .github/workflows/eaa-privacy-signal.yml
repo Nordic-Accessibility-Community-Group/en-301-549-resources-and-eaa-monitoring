@@ -1,0 +1,16 @@
+name: EAA privacy PR signal
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review, edited, closed]
+
+permissions: {}
+
+jobs:
+  signal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Signal PR activity without checking out PR code
+        run: echo 'PR activity received; the separate trusted workflow starts the privacy controller.'
