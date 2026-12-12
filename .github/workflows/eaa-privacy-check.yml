@@ -1,0 +1,41 @@
+name: Trusted EAA privacy check
+
+on:
+  workflow_run:
+    workflows: [EAA privacy PR signal]
+    types: [completed]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eaa-privacy-app-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' || github.event.workflow_run.event == 'pull_request')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment: privacy-gate-dispatch
+    steps:
+      - name: Checkout reviewed controller only
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          repository: erikgustafsson/eaa-privacy-gate-control
+          ref: 7dad665c8d471651bd09db88e216d57b42c2bafd
+          path: trusted-controller
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Require controller release on protected main before exposing the App key
+        run: git -C trusted-controller merge-base --is-ancestor 7dad665c8d471651bd09db88e216d57b42c2bafd refs/remotes/origin/main
+      - name: Check current PRs using existing GitHub App
+        env:
+          EAA_GATE_PRIVATE_KEY: ${{ secrets.KONTROLLKOD }}
+          EAA_CONTROLLER_SHA: 7dad665c8d471651bd09db88e216d57b42c2bafd
+        run: python3 trusted-controller/event.py
