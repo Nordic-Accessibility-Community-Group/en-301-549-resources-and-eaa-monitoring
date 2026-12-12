@@ -12,6 +12,16 @@ Use only erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing unless t
 
 Record important evidence in relevant research files and assess monitoring, sanctions, enforcement and future registered destinations under [evidence.md](evidence.md). Public scope and necessary research handoffs are distinct. A missing public result never means a missing research record should be silently discarded.
 
+## Live review and sync-back
+
+Live review corrections stay in their live PR. After every merge into `Nordic-Accessibility-Community-Group/en-301-549-resources-and-eaa-monitoring:main`, compare current live and testing main. Delivery is complete only when testing contains that live merge, or a reviewed no-change disposition records why no content transfer is needed. An open sync-back PR is pending, not completed delivery.
+
+Before starting new testing work, check for live merges not yet incorporated and open sync-back PRs. Prepare or reuse the sync-back first; keep dependent work pending or base it explicitly on that branch. Unrelated work may continue without overwriting overlapping changes.
+
+The existing PR-event automation may create and check one draft sync-back PR into testing under [the sync-back procedure](evidence-routing/README.md#live-merge-sync-back). Preserve both histories with a merge of live main into a branch based on current testing main; do not copy files wholesale, reset testing to live, or squash/rebase away the live ancestry. Preserve testing-only evidence, changes and pending work. Resolve mechanical conflicts from evidence; flag any substantive choice for maintainer review instead of silently choosing a side. Equal content alone does not establish shared ancestry.
+
+Sync-back preparation is authorised; merging is not. Never approve, merge, enable auto-merge or write either main branch automatically. The maintainer must explicitly approve merging each sync-back PR. No new research, publication, schedule changes or correspondence is authorised by a live merge.
+
 ## Presentation formatting
 
 In HTML tables embedded in Markdown, do not put an empty or whitespace-only line immediately before a `<p>` tag. Keep the paragraph directly after the preceding HTML line: a blank line can end the HTML block and cause indented markup to display as plain text/code. Check the rendered GitHub preview after editing table paragraphs. This rule applies to monitoring, sanctions, enforcement and future pages.
