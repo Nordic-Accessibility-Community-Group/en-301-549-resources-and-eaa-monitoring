@@ -1705,6 +1705,48 @@
       ]
     },
     {
+      "id": "watcher-20261215-croatia-nn114-2026",
+      "country": "Croatia",
+      "recorded_on": "2026-12-15",
+      "source_refs": [
+        "source-4a5bba7fa646d5a2b130c38f"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "proposed",
+          "reason": "NN 114/2026 changes the Article 25(2) audiovisual-access authority name and the public row still uses the superseded statutory name.",
+          "next_action": "Human maintainer review of the Croatia authority-name correction and amendment note in this draft."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "The amendment adds inspection and cost-allocation powers, not a dated enforcement action.",
+          "next_action": "Retain in research; propose a public enforcement update only if an actual proceeding or action is verified."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "The amendment changes statutory offence provisions, but does not establish an imposed fine or by itself prove a changed maximum.",
+          "next_action": "A separately scoped sanctions review should compare the consolidated pre- and post-amendment ranges before any public change."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "not_applicable",
+          "reason": "The amendment does not establish a national EN 301 549 adoption or edition milestone.",
+          "next_action": "No adoption-page change from this evidence."
+        }
+      ]
+    },
+    {
       "id": "world-discovery-9-2026-09-27-531",
       "country": "Curaçao",
       "destinations": [

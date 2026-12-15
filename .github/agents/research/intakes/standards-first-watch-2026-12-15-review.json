@@ -1,0 +1,89 @@
+{
+  "id": "standards-first-watch-2026-12-15-source-review",
+  "date": "2026-12-15",
+  "reviewer": "standards_source_review",
+  "isolation": "fork_turns=none; neutral language brief, original passages, source URLs and proposed wording only; no research records or desired verdicts supplied",
+  "scope": "Three public meaning-sensitive additions in EAA and WAD standards.md. Full-row technical or legal applicability claims not re-reviewed.",
+  "comparisons": [
+    {
+      "entry": "EN 17161",
+      "source_url": "https://standardsdevelopment.bsigroup.com/projects/2025-03131",
+      "section": "Publication accordion",
+      "source_excerpt": "Publication start date:09/08/2027",
+      "literal_rendering": "Publication starts on 9 August 2027.",
+      "initial_wording": "BSI’s national publication target is 2027-08-09.",
+      "initial_verdict": "Ambiguous",
+      "correction_reason": "Could imply completed publication; preserve the source milestone label.",
+      "reviewed_wording": "BSI lists 2027-08-09 as the publication start date in its national timeline.",
+      "final_verdict": "Supported",
+      "limit": "Supplied original browser transcription; reviewer direct reader could not retrieve BSI."
+    },
+    {
+      "entry": "EN 17210",
+      "sources": [
+        {
+          "url": "https://standardsdevelopment.bsigroup.com/projects/2025-01619",
+          "section": "Publication accordion",
+          "source_excerpt": "Publication start date:21/05/2027",
+          "literal_rendering": "Publication starts on 21 May 2027."
+        },
+        {
+          "url": "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-02-26-en-17210-2021/",
+          "section": "Article date and third introductory paragraph",
+          "source_excerpt": "POSTED: 2026-02-26; publish the final European Standard in autumn next year",
+          "literal_rendering": "The February 2026 announcement anticipates final European publication in autumn 2027."
+        }
+      ],
+      "initial_wording": "BSI’s national timeline lists 2027-05-21; CEN-CENELEC’s February 2026 announcement expects the European Standard in autumn 2027. These forecasts differ.",
+      "initial_verdict": "Ambiguous",
+      "correction_reason": "Omitted publication-start label and implied competing forecasts for one event; retain separate scopes.",
+      "reviewed_wording": "BSI’s national timeline lists a publication start date of 2027-05-21. CEN-CENELEC’s February 2026 announcement expects publication of the final European Standard in autumn 2027.",
+      "final_verdict": "Supported",
+      "limit": "BSI assessed from supplied browser transcription; CEN-CENELEC page directly retrieved by reviewer."
+    },
+    {
+      "entry": "TR 101 551",
+      "source_url": "https://www.etsi.org/deliver/etsi_tr/101500_101599/101551/02.01.01_60/tr_101551v020101p.pdf",
+      "sections": [
+        "Cover",
+        "European foreword, page 5",
+        "Introduction, page 6",
+        "Scope, page 7"
+      ],
+      "source_excerpt": "TR 101 551 V2.1.1 (2026-02); This document supersedes CEN/CLC/ETSI TR 101551:2014 and CEN/CLC/ETSI/TR 101 552:2014.",
+      "literal_rendering": "Version 2.1.1 is dated February 2026. It replaces both specified 2014 reports.",
+      "reviewed_wording": "Supporting procurement guidance is now published as CEN/CLC/ETSI TR 101 551 V2.1.1 (February 2026). It combines and supersedes the 2014 editions of TR 101 551 and TR 101 552, covering accessibility award criteria and conformity assessment for public ICT procurement.",
+      "final_verdict": "Supported",
+      "limit": "Official final PDF directly retrieved by reviewer. Scope summary is not exhaustive and does not make guidance mandatory."
+    }
+  ],
+  "correction_recheck": "All corrected final sentences returned Supported by same isolated reviewer; unchanged TR sentence remained Supported.",
+  "limits": [
+    "Language fidelity only, not certification of source authenticity, current legal applicability or PR approval.",
+    "Existing unrelated public wording not reviewed.",
+    "Human review of public additions remains required before merge."
+  ],
+  "repository_checks": {
+    "json_parse": "passed",
+    "git_diff_check": "passed locally before parent PR preparation",
+    "link_languages": "Five errors in README/overlays reproduce on unchanged base20991ba; none in this PR.",
+    "link_language_audit": "Full audit reports five errors outside changed Standards file: README CONTRIBUTING link and four overlays links. No Standards errors; baseline comparison deferred to coordinating agent.",
+    "ci": {
+      "head": "ae179ae301ee88ca3e55ad61fa15aa7544f6d7a3",
+      "content": "success",
+      "content_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/actions/runs/49633282793",
+      "privacy_gate": "success"
+    },
+    "rendered_github": "Root read GitHub rendered preview of proposed branch: edited EN17161/EN17210 table cells and supporting-guidance paragraph render as content, not raw markup. No broader visual/accessibility audit; no Polypane."
+  },
+  "reviewed_public_file_sha256": "ac5d376bca19e0440d8ca7ad6aa38ae1827742c7300eb2a676ce893d6204e254",
+  "pr_review": {
+    "reviewer": "first_watch_pr_review",
+    "isolation": "fork_turns=none; actual GitHub PR/head/diff and evidence reviewed independently",
+    "pr": 134,
+    "reviewed_head": "ae179ae301ee88ca3e55ad61fa15aa7544f6d7a3",
+    "reviewed_on": "2026-12-15",
+    "verdict": "No material findings",
+    "scope": "All three PR files, final source wording, retained observations, PR description and actual Content check result. No new legal research or independent visual review."
+  }
+}

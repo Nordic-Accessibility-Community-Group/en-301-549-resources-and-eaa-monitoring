@@ -61,23 +61,25 @@ Applicability includes the beneficial use of a standard to improve accessibility
       <td align="left" valign="top">V3.2.1 supports WAD requirements for websites and mobile apps, within the requirements covered by its OJ citation. It is expected to be replaced by V4.1.1 for this purpose once that version is cited under the WAD in the Official Journal.</td>
       <td align="left" valign="top">2026-12-14</td>
     </tr>
-    <!-- last_verified: 2026-10-01 -->
+    <!-- last_verified: 2026-12-15 -->
+    <!-- Scope of this check: publication and schedule; existing applicability retained. -->
     <tr>
       <th scope="row" align="left" valign="top"><a href="https://www.evs.ee/en/evs-en-17161-2019" hreflang="en">EN 17161:2019: Design for All: Accessibility following a Design for All approach in products, goods and services: Extending the range of users</a> (standard catalogue)<br><br>An organisational approach to embedding accessibility and diverse user needs in product and service development.</th>
       <td align="left" valign="top">No</td>
-      <td align="left" valign="top">Revision in progress: <a href="https://www.dinmedia.de/en/draft-standard/din-en-17161/394454915" hreflang="en">prEN 17161: Design for All approach: Managing accessibility of products and services</a>.<br><br><a href="https://standardsdevelopment.bsigroup.com/projects/2025-03131" hreflang="en">BSI development schedule</a>.</td>
+      <td align="left" valign="top">Revision in progress: <a href="https://www.dinmedia.de/en/draft-standard/din-en-17161/394454915" hreflang="en">prEN 17161: Design for All approach: Managing accessibility of products and services</a>.<br><br><a href="https://standardsdevelopment.bsigroup.com/projects/2025-03131" hreflang="en">BSI lists 2027-08-09 as the publication start date in its national timeline</a>.</td>
       <td align="left" valign="top">Revision under M/587 supports accessibility management for covered products and services; does not replace product-specific requirements.</td>
       <td align="left" valign="top">Supporting organisational guidance; does not replace WAD technical conformance checks.</td>
-      <td align="left" valign="top">2026-10-01</td>
+      <td align="left" valign="top">2026-12-15</td>
     </tr>
-    <!-- last_verified: 2026-10-01 -->
+    <!-- last_verified: 2026-12-15 -->
+    <!-- Scope of this check: publication and schedule; existing applicability retained. -->
     <tr>
       <th scope="row" align="left" valign="top"><a href="https://www.evs.ee/en/evs-en-17210-2021" hreflang="en">EN 17210:2021: Accessibility and usability of the built environment: Functional requirements</a> (standard catalogue)<br><br>Functional accessibility requirements for buildings and outdoor environments, including construction and adaptation.</th>
       <td align="left" valign="top">No</td>
-      <td align="left" valign="top">Revision in progress: <a href="https://www.dinmedia.de/en/draft-standard/din-en-17210/395206900" hreflang="en">prEN 17210: Requirements and recommendations</a>.<br><br><a href="https://standardsdevelopment.bsigroup.com/projects/2025-01619" hreflang="en">BSI development schedule</a>. <a href="https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-02-26-en-17210-2021/" hreflang="en">Publication expected in autumn 2027</a>.</td>
+      <td align="left" valign="top">Revision in progress: <a href="https://www.dinmedia.de/en/draft-standard/din-en-17210/395206900" hreflang="en">prEN 17210: Requirements and recommendations</a>.<br><br><a href="https://standardsdevelopment.bsigroup.com/projects/2025-01619" hreflang="en">BSI’s national timeline lists a publication start date of 2027-05-21</a>. <a href="https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-02-26-en-17210-2021/" hreflang="en">CEN-CENELEC’s February 2026 announcement expects publication of the final European Standard in autumn 2027</a>.</td>
       <td align="left" valign="top">Revision supports accessibility of built environments used for covered services. Article 4(4) leaves application of Annex III requirements to Member States; check national law.</td>
       <td align="left" valign="top">Not applicable</td>
-      <td align="left" valign="top">2026-10-01</td>
+      <td align="left" valign="top">2026-12-15</td>
     </tr>
   </tbody>
 </table>
@@ -172,9 +174,14 @@ Applicability includes the beneficial use of a standard to improve accessibility
 
 ## Why include EN 17161 and EN 17210?
 
-They complete the six principal standards being developed or revised for the EAA under M/587. The <a href="https://interoperable-europe.ec.europa.eu/collection/rolling-plan-ict-standardisation/accessibility-ict-products-and-services-rp-2026" hreflang="en">Commission’s 2026 standardisation plan</a> also identifies supporting work on procurement and conformity-assessment reports, CEN/CLC/ETSI TR 101 551 and TR 101 552. These are useful candidates for a separate supporting-guidance list.
+They complete the six principal standards being developed or revised for the EAA under M/587.
 
 <!-- last_verified: 2026-10-01 -->
 Swedish supervisory authority PTS describes standards as voluntary guidance that can improve quality and accessibility. Its <a href="https://pts.se/digital-inkludering/lagkrav/introduktion-till-tillganglighetsdirektivet/#lite-om-standarder" hreflang="sv">introduction to the EAA, section on standards (Swedish)</a> highlights EN 301 549, EN 17161 and EN 17210, alongside work on standards for support services, non-digital information and emergency communications. This is explanatory guidance from a supervisory authority; the table above records publication and OJ citation status separately. Source page updated 2025-11-04.
 
 For WAD citation updates, consult the <a href="https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/accessibility-websites-and-mobile-applications_en" hreflang="en">Commission’s harmonised-standards listing</a> and its <a href="https://digital-strategy.ec.europa.eu/en/policies/web-accessibility-directive-standards-and-harmonisation" hreflang="en">WAD standards and harmonisation guidance</a>. Update each row only after checking the relevant standards-body record and, for harmonisation, the OJ legal act.
+
+## Supporting procurement guidance
+
+<!-- last_verified: 2026-12-15 -->
+Supporting procurement guidance is now published as <a href="https://www.etsi.org/deliver/etsi_tr/101500_101599/101551/02.01.01_60/tr_101551v020101p.pdf" hreflang="en">CEN/CLC/ETSI TR 101 551 V2.1.1 (February 2026)</a> (PDF). It combines and supersedes the 2014 editions of TR 101 551 and TR 101 552, covering accessibility award criteria and conformity assessment for public ICT procurement.
