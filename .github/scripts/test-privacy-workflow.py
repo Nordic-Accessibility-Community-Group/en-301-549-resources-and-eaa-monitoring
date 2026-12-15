@@ -32,13 +32,15 @@ class WorkflowBoundaryTests(unittest.TestCase):
     def test_checker_fetches_only_pinned_controller_and_verifies_release_before_key(self):
         data = read_yaml(CHECK)
         self.assertEqual(data['permissions'], {'contents': 'read'})
+        self.assertNotIn('env', data)
         job = data['jobs']['check']
         self.assertEqual(job['environment'], 'privacy-gate-dispatch')
+        self.assertEqual(job['runs-on'], 'ubuntu-24.04')
         self.assertIn("github.ref == 'refs/heads/main'", job['if'])
         self.assertNotIn('env', job)
         steps = job['steps']
-        self.assertEqual(len(steps), 3)
-        checkout, release, check = steps
+        self.assertEqual(len(steps), 4)
+        checkout, release, install, check = steps
         self.assertRegex(checkout['uses'], r'^actions/checkout@[0-9a-f]{40}$')
         self.assertEqual(checkout['with']['repository'], 'erikgustafsson/eaa-privacy-gate-control')
         pin = checkout['with']['ref']
@@ -48,6 +50,14 @@ class WorkflowBoundaryTests(unittest.TestCase):
         self.assertEqual(release['run'], f'git -C trusted-controller merge-base --is-ancestor {pin} refs/remotes/origin/main')
         self.assertNotIn('env', checkout)
         self.assertNotIn('env', release)
+        self.assertNotIn('env', install)
+        self.assertEqual(set(install), {'name', 'run'})
+        self.assertEqual(install['run'],
+                         'sudo apt-get update -qq\n'
+                         'sudo apt-get install -y --no-install-recommends '
+                         'tesseract-ocr=5.3.4-1build5 '
+                         'tesseract-ocr-eng=1:4.1.0-2 '
+                         'tesseract-ocr-swe=1:4.1.0-2\n')
         self.assertEqual(check['env'], {'EAA_GATE_PRIVATE_KEY': '${{ secrets.KONTROLLKOD }}', 'EAA_CONTROLLER_SHA': pin})
         self.assertEqual(check['run'], 'python3 trusted-controller/event.py')
 
