@@ -28,12 +28,12 @@ jobs:
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           repository: erikgustafsson/eaa-privacy-gate-control
-          ref: 67ae15a6817b083ad0a51270d08768adfb3842ac
+          ref: 7a2da962ebab0e5758bbff3c09883d882a43c767
           path: trusted-controller
           persist-credentials: false
           fetch-depth: 0
       - name: Require controller release on protected main before exposing the App key
-        run: git -C trusted-controller merge-base --is-ancestor 67ae15a6817b083ad0a51270d08768adfb3842ac refs/remotes/origin/main
+        run: git -C trusted-controller merge-base --is-ancestor 7a2da962ebab0e5758bbff3c09883d882a43c767 refs/remotes/origin/main
       - name: Install pinned OCR dependencies without App credentials
         run: |
           sudo apt-get update -qq
@@ -41,5 +41,5 @@ jobs:
       - name: Check current PRs using existing GitHub App
         env:
           EAA_GATE_PRIVATE_KEY: ${{ secrets.KONTROLLKOD }}
-          EAA_CONTROLLER_SHA: 67ae15a6817b083ad0a51270d08768adfb3842ac
+          EAA_CONTROLLER_SHA: 7a2da962ebab0e5758bbff3c09883d882a43c767
         run: python3 trusted-controller/event.py
