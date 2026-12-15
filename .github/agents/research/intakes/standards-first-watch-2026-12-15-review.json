@@ -66,7 +66,24 @@
   "repository_checks": {
     "json_parse": "passed",
     "git_diff_check": "passed locally before parent PR preparation",
-    "link_languages": "New TR link and changed BSI/CEN link text have en destinations read in original English; original ETSI eWPM links preserved.",
-    "visual_review": "Not performed; no Polypane used."
+    "link_languages": "Five errors in README/overlays reproduce on unchanged base20991ba; none in this PR.",
+    "link_language_audit": "Full audit reports five errors outside changed Standards file: README CONTRIBUTING link and four overlays links. No Standards errors; baseline comparison deferred to coordinating agent.",
+    "ci": {
+      "head": "ae179ae301ee88ca3e55ad61fa15aa7544f6d7a3",
+      "content": "success",
+      "content_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/actions/runs/49633282793",
+      "privacy_gate": "success"
+    },
+    "rendered_github": "Root read GitHub rendered preview of proposed branch: edited EN17161/EN17210 table cells and supporting-guidance paragraph render as content, not raw markup. No broader visual/accessibility audit; no Polypane."
+  },
+  "reviewed_public_file_sha256": "ac5d376bca19e0440d8ca7ad6aa38ae1827742c7300eb2a676ce893d6204e254",
+  "pr_review": {
+    "reviewer": "first_watch_pr_review",
+    "isolation": "fork_turns=none; actual GitHub PR/head/diff and evidence reviewed independently",
+    "pr": 134,
+    "reviewed_head": "ae179ae301ee88ca3e55ad61fa15aa7544f6d7a3",
+    "reviewed_on": "2026-12-15",
+    "verdict": "No material findings",
+    "scope": "All three PR files, final source wording, retained observations, PR description and actual Content check result. No new legal research or independent visual review."
   }
 }

@@ -528,6 +528,12 @@
           "method": "web_reader",
           "date": "2026-12-15",
           "outcome": "readable"
+        },
+        {
+          "method": "web_reader_find",
+          "date": "2026-12-15",
+          "outcome": "readable",
+          "detail": "Life cycle line explicitly gives 60.60 achieved on 2026-08-18."
         }
       ],
       "language": "en"
@@ -794,7 +800,8 @@
     "public_table_baseline": "2026-10-01; related-standards rows 2026-10-16; EN 301 549 Updated 2026-12-14",
     "tr_lead_original_source": "https://interoperable-europe.ec.europa.eu/collection/rolling-plan-ict-standardisation/accessibility-ict-products-and-services-rp-2026",
     "tr_lead_previous_note": "Supporting work on TR 101 551 and TR 101 552 identified as candidates for separate guidance list. Replaced on public page only after final report read; prior lead retained here.",
-    "en17210_previous_forecast": "Autumn 2027 from CEN-CENELEC remains visible; BSI national forecast does not silently replace it."
+    "en17210_previous_forecast": "Autumn 2027 from CEN-CENELEC remains visible; BSI national forecast does not silently replace it.",
+    "date_scope": "Only the two materially changed public rows and new guidance paragraph receive 2026-12-15 markers; scope comments distinguish schedule verification from retained applicability. Unchanged and blocked rows keep prior dates."
   },
   "changes_proposed": [
     {
@@ -855,6 +862,6 @@
     "cost": null,
     "cost_note": "Not available from tools.",
     "elapsed_seconds": null,
-    "elapsed_note": "Parent records elapsed run time; no estimate invented."
+    "elapsed_note": "Research start/per-country timing was not retained across compaction; elapsed duration and cost are unavailable and not estimated."
   }
 }
