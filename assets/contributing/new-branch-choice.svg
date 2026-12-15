@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="196" viewBox="0 0 300 196" role="img" aria-labelledby="title desc">
+  <title id="title">Save the edit on a new branch</title>
+  <desc id="desc">The new branch option is selected, the name is fix-template-typo, and the final button is Propose changes.</desc>
+  <rect x="1" y="1" width="298" height="194" rx="8" fill="#ffffff" stroke="#68727d"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#24292f">
+    <circle cx="20" cy="27" r="7" stroke="#68727d" stroke-width="2" fill="white"/>
+    <text x="38" y="32">Commit directly to main</text>
+    <circle cx="20" cy="61" r="7" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+    <circle cx="20" cy="61" r="4" fill="#0969da"/>
+    <text x="38" y="66" font-weight="600">Create a new branch</text>
+    <rect x="37" y="82" width="240" height="40" rx="5" fill="#f6f8fa" stroke="#68727d"/>
+    <text x="48" y="107" font-family="monospace">fix-template-typo</text>
+    <rect x="13" y="143" width="172" height="38" rx="6" fill="#1a7f37"/>
+    <text x="26" y="168" fill="white" font-weight="600">Propose changes</text>
+  </g>
+</svg>

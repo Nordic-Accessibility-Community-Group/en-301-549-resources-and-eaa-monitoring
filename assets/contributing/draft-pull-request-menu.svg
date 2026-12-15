@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="152" viewBox="0 0 300 152" role="img" aria-labelledby="title desc">
+  <title id="title">Choose the type of pull request</title>
+  <desc id="desc">The arrow beside Create pull request opens a menu with Create pull request and Create draft pull request.</desc>
+  <rect width="300" height="152" rx="8" fill="#ffffff"/>
+  <g font-family="system-ui, sans-serif" font-size="16">
+    <rect x="11" y="9" width="246" height="38" rx="6" fill="#1a7f37"/>
+    <text x="24" y="34" fill="#ffffff" font-weight="600">Create pull request</text>
+    <path d="M215 10v36" stroke="#ffffff"/>
+    <path d="m229 25 6 7 6-7z" fill="#ffffff"/>
+    <rect x="11" y="53" width="278" height="91" rx="6" fill="#ffffff" stroke="#68727d"/>
+    <text x="26" y="81" fill="#24292f">Create pull request</text>
+    <rect x="16" y="96" width="268" height="42" rx="4" fill="#eff6ff" stroke="#0969da" stroke-width="2"/>
+    <text x="26" y="123" fill="#1f2328" font-weight="600">Create draft pull request</text>
+  </g>
+</svg>
