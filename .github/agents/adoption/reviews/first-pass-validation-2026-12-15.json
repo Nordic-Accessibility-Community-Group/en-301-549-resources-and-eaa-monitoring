@@ -1,0 +1,43 @@
+{
+  "reviewed_on": "2026-12-15",
+  "base": "20991ba1b5a08499aa5f196e9a5ee8ec12a7b3ae",
+  "focused_checks": {
+    "new_claim_contracts_passed": 22,
+    "changed_public_row_hashes_and_claim_mappings": [
+      "Australia",
+      "Iceland",
+      "Switzerland"
+    ],
+    "historical_claims_sources_and_other_domains_preserved": [
+      ".github/agents/research/countries/australia.json",
+      ".github/agents/research/countries/brazil.json",
+      ".github/agents/research/countries/canada.json",
+      ".github/agents/research/countries/germany.json",
+      ".github/agents/research/countries/iceland.json",
+      ".github/agents/research/countries/india.json",
+      ".github/agents/research/countries/japan.json",
+      ".github/agents/research/countries/kenya.json",
+      ".github/agents/research/countries/mexico.json",
+      ".github/agents/research/countries/new zealand.json",
+      ".github/agents/research/countries/norway.json",
+      ".github/agents/research/countries/switzerland.json",
+      ".github/agents/research/countries/turkey.json",
+      ".github/agents/research/countries/united kingdom.json",
+      ".github/agents/adoption/european-standard.json"
+    ],
+    "routing_index": "matches canonical projection",
+    "adoption_tests": "27 passed",
+    "verification_dates": "passed",
+    "git_diff_check": "passed"
+  },
+  "known_baseline_failures": {
+    "check_adoption.py --require-coverage": "Duplicate adoption row: existing parser only reads td cells and misreads the current th row headings. Reproduced on unchanged base. Focused new-claim and three changed-row checks above are separate, not a full validator pass.",
+    "check-country-records.py": "Unchanged Poland monitoring claim22 lacks reporting_route. Reproduced on unchanged base. Changed14 country schemas separately pass.",
+    "check-link-languages.py": "Same five errors on base and work: README CONTRIBUTING link and four overlays links."
+  },
+  "limitations": [
+    "Source fidelity review covers the new public wording, not all historical assertions.",
+    "Local npx/Markdown/HTML and lychee tools unavailable; actual GitHub Content checks will be recorded after PR creation.",
+    "No automated result replaces maintainer review."
+  ]
+}

@@ -284,6 +284,17 @@
       "source_type": "other_unverified",
       "section": "Countries list!C12",
       "evidence": "Historical contact attempts; original enquiry threads and authority-domain search checked on 2026-12-08. MLBF; dates 2026-01-20, 2026-04-15, 2026-08-14. The January/April enquiry received an automated acknowledgement, not a substantive answer; no substantive reply to the August outreach was found in the inspected search. Current public routes in research supersede the sheet's old contact attempts."
+    },
+    "source-b57409700fc1bc41cb1d1321": {
+      "issuer": "DIN",
+      "url": "https://www.din.de/resource/blob/1292464/5c8483b447ba772adf43c57a5f65148a/2026-11-bildschirmversion-data.pdf",
+      "source_type": "official_standard_body",
+      "language": "de",
+      "passage": "The November 2026 bulletin, pages 67–68, proposes withdrawal of DIN EN 301549:2022-06 as technically outdated, says EN 301549:2026 can be used, and allows objections until 31 December 2026. Its separate European-standard section lists EN 301549 V4.1.1:2026-09 replacing V3.2.1. Proposed DIN withdrawal and European publication are distinct.",
+      "publication_date": "2026-11",
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "web reader; relevant source passages read"
     }
   },
   "domains": {
@@ -898,6 +909,28 @@
           "next_review_due": "2026-10-27",
           "existing_text": null,
           "review_note": "Verified only as a narrowly scoped source-reference statement; no latest-edition, nationwide legal adoption or applicability conclusion. Exact wording independently checked in discovery-8-review-2026-09-27.json; no public row."
+        },
+        {
+          "id": "adoption-germany-withdrawal-proposal-20261215",
+          "aspect": "reference",
+          "statement": "DIN’s November 2026 bulletin proposes withdrawal of DIN EN 301549:2022-06, with objections until 31 December 2026; it separately lists European EN V4.1.1:2026-09.",
+          "scope": "Research-only discovery. Does not establish completed national withdrawal, publication of a new DIN adoption, legal incorporation or approval to add a public country row.",
+          "stage": "planned",
+          "status": "verified",
+          "source_refs": [
+            "source-b57409700fc1bc41cb1d1321"
+          ],
+          "event_dates": [
+            {
+              "kind": "target",
+              "value": "2026-12-31"
+            }
+          ],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2026-12-22",
+          "existing_text": null,
+          "review_note": "Research-only observation from the bounded first monitoring pass. Earlier claims, sources, public mappings and correspondence are retained. This does not certify the full country record or establish an unobserved legal/status change."
         }
       ],
       "questions": [
@@ -905,7 +938,8 @@
         "Continue full discrimination/accessibility legal mapping, including amendments, commencement, exceptions and implementing rules.",
         "Research-only routing: no public adoption, EAA monitoring, sanctions or enforcement change established.",
         "Legal mapping lead source-1ef9c675724dc6a29da65238: Behindertengleichstellungsgesetz. Source identified; no provision-level currentness claim.",
-        "Catalogue also lists German and English original languages; English-version title wording does not mean the purchased product is English-only. Coordinate German record with separate PR72 before merging."
+        "Catalogue also lists German and English original languages; English-version title wording does not mean the purchased product is English-only. Coordinate German record with separate PR72 before merging.",
+        "2026-12-15 first pass: After the 31 December objection deadline, verify the DIN withdrawal outcome and any current national replacement catalogue item; retain this as a research-only country lead."
       ],
       "attempts": [
         {
@@ -947,6 +981,14 @@
           "note": "DIN Media lists DIN EN 301549:2022-06 with EN 301 549 V3.2.1:2021 (source notation 2021-03) as its English version.",
           "run_id": "world-discovery-8-2026-09-27",
           "url": "https://www.dinmedia.de/en/standard/din-en-301549/353869627?indexName=prod_dinmedia_products"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://www.din.de/resource/blob/1292464/5c8483b447ba772adf43c57a5f65148a/2026-11-bildschirmversion-data.pdf",
+          "note": "Read bulletin pages 67–68: proposed withdrawal of DIN EN 301549:2022-06 with objections until 31 December 2026. A separate European-standard entry lists EN V4.1.1:2026-09. No completed German withdrawal, new DIN edition, legal incorporation or public country row inferred.",
+          "run_id": "adoption-first-pass-2026-12-15"
         }
       ],
       "last_monthly_review": null,
@@ -1286,6 +1328,49 @@
           "reason": "No new claim for this destination established by the retired-sheet intake.",
           "next_action": "No change from this intake.",
           "pr": 124
+        }
+      ]
+    },
+    {
+      "id": "adoption-first-pass-2026-12-15-germany",
+      "country": "Germany",
+      "recorded_on": "2026-12-15",
+      "destinations": [
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "New national-standard candidate/metadata retained in adoption research; not a verified public change.",
+          "next_action": "After the 31 December objection deadline, verify the DIN withdrawal outcome and any current national replacement catalogue item; retain this as a research-only country lead.",
+          "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "This national-standard observation establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "This national-standard observation establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/germany.json",
+          "disposition": "research_only",
+          "reason": "This national-standard observation establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
         }
       ]
     }

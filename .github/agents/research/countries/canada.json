@@ -167,6 +167,17 @@
       "reference": "Accessible Transportation for Persons with Disabilities Regulations, sections 11-14",
       "passage": "Section 11 names CAN/CSA-B651.2-07 (R2017), clauses 1.4 and 3-7 and Annexes B/C excluding notes, as amended from time to time, for kiosk hardware/software controlled by covered transport providers. Sections 13-14 require assistance and maintenance. Publication of B651.2:25 alone does not prove replacement of the legal reference.",
       "method": "Official consolidated legislation retrieved and read."
+    },
+    "source-2b7f3926cfab5d37b0a1e889": {
+      "issuer": "Government of Canada, Canada Gazette",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors255-eng.html",
+      "source_type": "official_law",
+      "language": "en",
+      "passage": "SOR/2025-255 was registered on 5 December 2025. Section 18 sets commencement at the second anniversary, with sections 7–14, 16 and 17 at the third. Part 1.1 defines the Canadian ICT standard as amended from time to time; section 19.9 permits a more recently published ETSI EN 301 549 edition as an alternative. The enactment and future duties are distinct.",
+      "publication_date": "2025-12-17",
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "web reader; relevant source passages read"
     }
   },
   "domains": {
@@ -420,6 +431,23 @@
           "next_review_due": "2026-10-09",
           "existing_text": null,
           "review_note": "Research-only uncertainty. Not included in public_claim_ids. Do not infer absence of work, automatic national adoption or legal effect."
+        },
+        {
+          "id": "adoption-canada-commencement-recheck-20261215",
+          "aspect": "reference",
+          "statement": "The enacted SOR/2025-255 still distinguishes its 2025 registration from second- and third-anniversary commencement, and retains the newer-ETSI-edition alternative in section 19.9.",
+          "scope": "Narrow recheck of the already recorded Canadian regulation; not a new Canadian EN edition or a claim that future duties already apply.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-2b7f3926cfab5d37b0a1e889"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "Research-only observation from the bounded first monitoring pass. Earlier claims, sources, public mappings and correspondence are retained. This does not certify the full country record or establish an unobserved legal/status change."
         }
       ],
       "questions": [
@@ -427,7 +455,8 @@
         "Round 2 (2026-09-27): Official standard identity and publication month rechecked; announcement date/voluntary use remain supported by the earlier record, not a fresh full review. Follow-up: assess amendments or legal use separately.",
         "2026-10-02: No announced national V4.1.1 adoption timetable was found in ASC ICT listing and targeted searches. National revision plan remains unknown. The enacted s19.9 alternative route is distinct from Canadian adoption; do not change national edition to V4.1.1 based on that permission.",
         "2026-10-02: Selected federal/Ontario/Manitoba digital provisions checked, not every province, territory or accessibility subject. A government transition-direction search result reports rescission of the federal Standard on Web Accessibility; retain as a lead for a separately bounded full policy check, not a verified public assertion.",
-        "2026-10-02 scope correction: the Adoption page is limited to EN 301 549 adoption, references and revision work. Broader accessibility laws, WCAG and unrelated standards remain research-only; removed public claim IDs: adoption-canada-provincial-20261002. All evidence, claims and prior reviews retained."
+        "2026-10-02 scope correction: the Adoption page is limited to EN 301 549 adoption, references and revision work. Broader accessibility laws, WCAG and unrelated standards remain research-only; removed public claim IDs: adoption-canada-provincial-20261002. All evidence, claims and prior reviews retained.",
+        "2026-12-15 first pass: Continue the Canadian catalogue/version check separately; this pass verified the already-recorded regulatory timing and dynamic-reference route, not every linked Canadian standard."
       ],
       "attempts": [
         {
@@ -564,6 +593,30 @@
           "outcome": "unreachable",
           "note": "web reader failed; ministry guidance inspected instead",
           "run_id": "accessibility-laws-2026-10-02"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://accessible.canada.ca/news/accessibility-standards-canada-adopts-globally-recognized-accessibility-standard-ict-products",
+          "note": "Official 31 May 2024 announcement still describes adoption of EN 301 549:2021 as CAN/ASC–EN 301 549:2024 and voluntary use.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors255-eng.html",
+          "note": "Read registration, Part 1.1 definitions, section 19.9 and coming-into-force section 18. Registration 5 December 2025 is distinct from second/third-anniversary commencement. Existing public dates and newer-ETSI alternative remain supported; no newly operative duty is claimed.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:accessible.canada.ca \"EN 301 549\" \"2026\" \"adopts\"",
+          "note": "No useful new edition announcement retrieved in this bounded search. Absence of a result is not proof of no revision.",
+          "run_id": "adoption-first-pass-2026-12-15"
         }
       ],
       "last_monthly_review": null,
