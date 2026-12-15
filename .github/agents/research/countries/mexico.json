@@ -46,6 +46,17 @@
       "accessed_on": "2026-09-27",
       "access": "reachable",
       "method": "web reader"
+    },
+    "source-f3322bce98d064327af42e71": {
+      "issuer": "Secretaría de Economía",
+      "url": "https://platiica.economia.gob.mx/normalizacion/nmx-r-099-scfi-2018/",
+      "source_type": "official_government",
+      "language": "es",
+      "passage": "The official catalogue labels NMX-R-099-SCFI-2018 VIGENTE, gives its DOF publication as 23 November 2018 and entry into force as 22 January 2019, and describes ICT accessibility requirements for public procurement.",
+      "publication_date": null,
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "web reader; relevant source passages read"
     }
   },
   "domains": {
@@ -204,11 +215,29 @@
           "next_review_due": "2026-10-27",
           "existing_text": null,
           "review_note": "Round 2: source inspected for this narrow claim. Does not verify unrelated claims or current legal applicability. Prior assertions and sources retained in history."
+        },
+        {
+          "id": "adoption-mexico-catalogue-recheck-20261215",
+          "aspect": "reference",
+          "statement": "The official catalogue continues to label NMX-R-099-SCFI-2018 VIGENTE, with the recorded 2018 publication and January 2019 entry-into-force dates.",
+          "scope": "Narrow catalogue-status recheck. The standard foreword separately supports modified EN V1.1.2 adoption; no V4 replacement established.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-f3322bce98d064327af42e71"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "Research-only observation from the bounded first monitoring pass. Earlier claims, sources, public mappings and correspondence are retained. This does not certify the full country record or establish an unobserved legal/status change."
         }
       ],
       "questions": [
         "Follow-up: establish precise EN equivalence/edition from the standard and gazette; catalogue equivalence fields conflict. Preserve inherited Adopted and V1.1.2:2015 pending that check.",
-        "Round 2 (2026-09-27): Resolved EN edition and modified relationship from the standard preface. Catalogue equivalence fields conflict; preface is the basis for the public wording. Preserve prior uncertainty and source history. Follow-up: check amendments and compulsory-use claims separately."
+        "Round 2 (2026-09-27): Resolved EN edition and modified relationship from the standard preface. Catalogue equivalence fields conflict; preface is the basis for the public wording. Preserve prior uncertainty and source history. Follow-up: check amendments and compulsory-use claims separately.",
+        "2026-12-15 first pass: No V4 replacement was established. Retain modified adoption based on the foreword; do not let generic catalogue concordance metadata override it."
       ],
       "attempts": [
         {
@@ -233,6 +262,22 @@
           "note": "NMX-R-099-SCFI-2018 catalogue: publication in DOF 23 November 2018; entry into force 22 January 2019; status vigente. Catalogue equivalence fields are inconsistent (NEQ and Idéntica); the standard preface, not those fields, supports modified adoption.",
           "run_id": "adoption-round-2-2026-09-27",
           "url": "https://platiica.economia.gob.mx/normalizacion/nmx-r-099-scfi-2018/"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://platiica.economia.gob.mx/normalizacion/nmx-r-099-scfi-2018/",
+          "note": "Official catalogue labels NMX-R-099-SCFI-2018 VIGENTE and states publication 23 November 2018 and entry into force 22 January 2019. A generic concordance field is not used to override the standard foreword.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://www.cedhnl.org.mx/bs/discapacidad/docs/NMX-TICs.pdf",
+          "note": "Read cover and foreword: explicitly modified adoption of Spanish EN V1.1.2:2015 for Mexican public procurement, including language/regulatory adaptations.",
+          "run_id": "adoption-first-pass-2026-12-15"
         }
       ],
       "last_monthly_review": null,

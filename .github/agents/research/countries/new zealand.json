@@ -35,6 +35,17 @@
       "accessed_on": "2026-09-27",
       "access": "reachable",
       "method": "ordinary browser; draft status and sections 2, 3.4, 3.5, 4.4 inspected"
+    },
+    "source-4fbaf9ccd19d560501156205": {
+      "issuer": "New Zealand Government Chief Digital Officer / Department of Internal Affairs",
+      "url": "https://www.digital.govt.nz/standards-and-guidance/nz-government-web-standards/digital-accessibility-standard/draft-das",
+      "source_type": "official_government",
+      "language": "en",
+      "passage": "The draft page says consultation ran 13 July–7 August 2026 and a final version is expected early 2027. Square brackets remain unconfirmed; section 2 leaves start date, issuing authority and mandated agencies unresolved, while section 3.4 uses a bracketed EN 301 549 V4.1.1 reference.",
+      "publication_date": null,
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "web reader; relevant source passages read"
     }
   },
   "domains": {
@@ -154,11 +165,29 @@
           "next_review_due": "2026-10-04",
           "existing_text": null,
           "review_note": "Round 2: source inspected for this narrow claim. Does not verify unrelated claims or current legal applicability. Prior assertions and sources retained in history."
+        },
+        {
+          "id": "adoption-new-zealand-draft-status-recheck-20261215",
+          "aspect": "reference",
+          "statement": "The DAS page still presents a consultation draft, with a final version expected early 2027 and the V4.1.1 reference, start date and mandated scope provisional.",
+          "scope": "Proposed government standard, not an enacted or operative national requirement.",
+          "stage": "draft",
+          "status": "verified",
+          "source_refs": [
+            "source-4fbaf9ccd19d560501156205"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2026-12-22",
+          "existing_text": null,
+          "review_note": "Research-only observation from the bounded first monitoring pass. Earlier claims, sources, public mappings and correspondence are retained. This does not certify the full country record or establish an unobserved legal/status change."
         }
       ],
       "questions": [
         "Follow-up: monitor final DAS publication, bracketed EN edition, start date and mandated agencies. No final obligation established. Monitoring-page handoff: draft section 3.5 proposes public accessibility statements; consider jurisdiction registration and inspect final text before any monitoring-page addition.",
-        "Round 2 (2026-09-27): Draft and provisional reference unchanged. Follow up on final publication, start date, issuing authority and mandated agencies. Monitoring handoff: sections 3.5 and 4.4 propose statements, monitoring/reporting and GCDO testing; no monitoring domain exists, so register scope and verify final text before publishing."
+        "Round 2 (2026-09-27): Draft and provisional reference unchanged. Follow up on final publication, start date, issuing authority and mandated agencies. Monitoring handoff: sections 3.5 and 4.4 propose statements, monitoring/reporting and GCDO testing; no monitoring domain exists, so register scope and verify final text before publishing.",
+        "2026-12-15 first pass: Recheck the final DAS, issuing authority, mandated scope and start date after the early-2027 target; do not promote the current draft."
       ],
       "attempts": [
         {
@@ -183,6 +212,14 @@
           "note": "Initial web-reader response empty/challenged; the one ordinary-browser fallback succeeded, recorded separately.",
           "run_id": "adoption-round-2-2026-09-27",
           "url": "https://www.digital.govt.nz/standards-and-guidance/nz-government-web-standards/digital-accessibility-standard/draft-das"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://www.digital.govt.nz/standards-and-guidance/nz-government-web-standards/digital-accessibility-standard/draft-das",
+          "note": "Read draft status, consultation dates, expected early-2027 final publication and sections 2–3.4. The authority, start date, mandated agencies and bracketed V4.1.1 reference remain unresolved; no draft-to-final transition.",
+          "run_id": "adoption-first-pass-2026-12-15"
         }
       ],
       "last_monthly_review": null,
