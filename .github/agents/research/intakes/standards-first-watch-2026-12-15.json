@@ -1,0 +1,860 @@
+{
+  "id": "standards-first-watch-2026-12-15",
+  "date": "2026-12-15",
+  "scope": "First scheduled-scope Standards check: all 13 public standard rows plus both supporting TR leads. This is a one-off run authorised by the user; no schedule change.",
+  "base_main": "20991ba",
+  "status": "research_complete_with_one_access_limitation; public additions source-reviewed and awaiting maintainer review",
+  "coverage": {
+    "public_rows_attempted": 13,
+    "public_rows_with_current_official_body_read": 12,
+    "public_rows_with_blocked_current_body": 1,
+    "supporting_leads_checked": 2,
+    "supporting_report_supersession_identified": true,
+    "material_standard_edition_change_supported": false
+  },
+  "rows": [
+    {
+      "standard": "EN 303 919",
+      "result": "unchanged",
+      "source_refs": [
+        "s303919",
+        "etsi-report-67004",
+        "etsi-schedule-67004"
+      ],
+      "checked_on": "2026-12-15",
+      "scope": "Publication/edition and development status only; no new clause-level or national-law interpretation."
+    },
+    {
+      "standard": "prEN 18339",
+      "result": "unchanged",
+      "source_refs": [
+        "din18339",
+        "bsi-2026-00344"
+      ],
+      "checked_on": "2026-12-15",
+      "scope": "Publication/edition and development status only; no new clause-level or national-law interpretation."
+    },
+    {
+      "standard": "prEN 18340",
+      "result": "unchanged",
+      "source_refs": [
+        "evs18340",
+        "bsi-2026-00428"
+      ],
+      "checked_on": "2026-12-15",
+      "scope": "Publication/edition and development status only; no new clause-level or national-law interpretation."
+    },
+    {
+      "standard": "EN 301 549",
+      "result": "unchanged_public_row",
+      "source_refs": [
+        "s301549",
+        "etsi-report-64282",
+        "etsi-schedule-64282"
+      ],
+      "checked_on": "2026-12-15",
+      "scope": "Publication/edition and development status only; no new clause-level or national-law interpretation."
+    },
+    {
+      "standard": "EN 17161",
+      "result": "proposed_schedule_addition",
+      "source_refs": [
+        "evs17161",
+        "din17161",
+        "bsi-2025-03131"
+      ],
+      "checked_on": "2026-12-15",
+      "scope": "Publication/edition and development status only; no new clause-level or national-law interpretation."
+    },
+    {
+      "standard": "EN 17210",
+      "result": "proposed_qualified_forecast_addition",
+      "source_refs": [
+        "evs17210",
+        "din17210",
+        "bsi-2025-01619",
+        "cen17210"
+      ],
+      "checked_on": "2026-12-15",
+      "scope": "Publication/edition and development status only; no new clause-level or national-law interpretation."
+    },
+    {
+      "standard": "ISO/IEC 20071-31",
+      "result": "unchanged",
+      "source_refs": [
+        "iso20071-base",
+        "iso20071"
+      ],
+      "checked_on": "2026-12-15",
+      "scope": "Publication/edition and development status only; no new clause-level or national-law interpretation."
+    },
+    {
+      "standard": "ISO 21801-1",
+      "result": "access_limitation",
+      "source_refs": [
+        "iso21801",
+        "iso21801-index",
+        "iso21801-fr"
+      ],
+      "checked_on": "2026-12-15",
+      "scope": "Publication/edition and development status only; no new clause-level or national-law interpretation."
+    },
+    {
+      "standard": "ISO 24495-1",
+      "result": "unchanged",
+      "source_refs": [
+        "iso24495"
+      ],
+      "checked_on": "2026-12-15",
+      "scope": "Publication/edition and development status only; no new clause-level or national-law interpretation."
+    },
+    {
+      "standard": "ISO/IEC 23859",
+      "result": "unchanged",
+      "source_refs": [
+        "iso23859"
+      ],
+      "checked_on": "2026-12-15",
+      "scope": "Publication/edition and development status only; no new clause-level or national-law interpretation."
+    },
+    {
+      "standard": "CSA/ASC B651.2",
+      "result": "unchanged",
+      "source_refs": [
+        "asc6512",
+        "csa6512"
+      ],
+      "checked_on": "2026-12-15",
+      "scope": "Publication/edition and development status only; no new clause-level or national-law interpretation."
+    },
+    {
+      "standard": "BS 8300-1",
+      "result": "unchanged",
+      "source_refs": [
+        "bs8300-1"
+      ],
+      "checked_on": "2026-12-15",
+      "scope": "Publication/edition and development status only; no new clause-level or national-law interpretation."
+    },
+    {
+      "standard": "BS 8300-2",
+      "result": "unchanged",
+      "source_refs": [
+        "bs8300-2"
+      ],
+      "checked_on": "2026-12-15",
+      "scope": "Publication/edition and development status only; no new clause-level or national-law interpretation."
+    }
+  ],
+  "supporting_leads": [
+    {
+      "report": "TR 101 551",
+      "result": "published_revision_identified",
+      "source_refs": [
+        "tr101551-download",
+        "tr101551-final"
+      ]
+    },
+    {
+      "report": "TR 101 552",
+      "result": "superseded_by_combined_TR_101551_2026",
+      "source_refs": [
+        "tr101551-final"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s303919",
+      "url": "https://www.etsi.org/deliver/etsi_en/303900_303999/303919/01.01.01_60/en_303919v010101p.pdf",
+      "issuer": "ETSI",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "Cover identifies EN 303 919 V1.1.1 (2026-09). No replacement identified in checked publication/schedule.",
+      "publication_date": "2026-09",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "s301549",
+      "url": "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf",
+      "issuer": "ETSI",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "Cover identifies EN 301 549 V4.1.1 (2026-09). No replacement identified in checked publication/schedule.",
+      "publication_date": "2026-09",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "etsi-report-67004",
+      "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=67004",
+      "issuer": "ETSI",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "reader_error",
+      "factual_summary": "Reader failure only; alternate official eWPM schedule read by coordinating agent.",
+      "publication_date": null,
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "reader_error",
+          "detail": "Tool could not retrieve URL; no HTTP status established."
+        }
+      ]
+    },
+    {
+      "id": "etsi-schedule-67004",
+      "url": "https://portal.etsi.org/eWPM/index.html#/schedule?WKI_ID=67004",
+      "issuer": "ETSI",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "browser_readable",
+      "factual_summary": "EN 303 919: publication target 2026-09-01, achieved 2026-09-02; delivery to Commission achieved 2026-09-23; OJ citation target 2026-12-16, achieved field blank. A schedule is not an OJ act.",
+      "publication_date": null,
+      "attempts": [
+        {
+          "method": "local_chrome",
+          "date": "2026-12-15",
+          "outcome": "readable",
+          "reviewer": "root; separate local-browser task"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "etsi-report-64282",
+      "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=64282",
+      "issuer": "ETSI",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "reader_error",
+      "factual_summary": "Reader failure only; alternate official eWPM schedule read by coordinating agent.",
+      "publication_date": null,
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "reader_error",
+          "detail": "Tool could not retrieve URL; no HTTP status established."
+        }
+      ]
+    },
+    {
+      "id": "etsi-schedule-64282",
+      "url": "https://portal.etsi.org/eWPM/index.html#/schedule?WKI_ID=64282",
+      "issuer": "ETSI",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "browser_readable",
+      "factual_summary": "EN 301 549: publication target 2026-09-03, achieved 2026-09-02; delivery to Commission achieved 2026-10-30; OJ citation target 2027-01-22, achieved field blank. A schedule is not an OJ act.",
+      "publication_date": null,
+      "attempts": [
+        {
+          "method": "local_chrome",
+          "date": "2026-12-15",
+          "outcome": "readable",
+          "reviewer": "root; separate local-browser task"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "bsi-2026-00344",
+      "url": "https://standardsdevelopment.bsigroup.com/projects/2026-00344",
+      "issuer": "BSI",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "browser_readable",
+      "factual_summary": "prEN 18339 national project remains in progress; Publication start date 2027-08-23. Future project milestone, not proof of final EN publication.",
+      "publication_date": null,
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "reader_error",
+          "detail": "Tool could not retrieve URL; no HTTP status established."
+        },
+        {
+          "method": "local_chrome",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "bsi-2026-00428",
+      "url": "https://standardsdevelopment.bsigroup.com/projects/2026-00428",
+      "issuer": "BSI",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "browser_readable",
+      "factual_summary": "prEN 18340 national project remains in progress; Publication start date 2027-08-20. Future project milestone, not proof of final EN publication.",
+      "publication_date": null,
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "reader_error",
+          "detail": "Tool could not retrieve URL; no HTTP status established."
+        },
+        {
+          "method": "local_chrome",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "bsi-2025-03131",
+      "url": "https://standardsdevelopment.bsigroup.com/projects/2025-03131",
+      "issuer": "BSI",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "browser_readable",
+      "factual_summary": "prEN 17161 national project remains in progress; Publication start date 2027-08-09. Future project milestone, not proof of final EN publication.",
+      "publication_date": null,
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "reader_error",
+          "detail": "Tool could not retrieve URL; no HTTP status established."
+        },
+        {
+          "method": "local_chrome",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "bsi-2025-01619",
+      "url": "https://standardsdevelopment.bsigroup.com/projects/2025-01619",
+      "issuer": "BSI",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "browser_readable",
+      "factual_summary": "prEN 17210 national project remains in progress; Publication start date 2027-05-21. Future project milestone, not proof of final EN publication.",
+      "publication_date": null,
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "reader_error",
+          "detail": "Tool could not retrieve URL; no HTTP status established."
+        },
+        {
+          "method": "local_chrome",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "din18339",
+      "url": "https://www.dinmedia.de/en/draft-standard/din-en-18339/401146761",
+      "issuer": "DIN Media",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "DIN EN 18339:2026-05 remains labelled Draft; issue date 2026-04-03.",
+      "publication_date": "2026-05",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "evs18340",
+      "url": "https://www.evs.ee/en/pren-18340",
+      "issuer": "EVS",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "General information labels prEN 18340 Draft. Product no longer available for purchase; this does not establish withdrawal or final publication.",
+      "publication_date": null,
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "evs17161",
+      "url": "https://www.evs.ee/en/evs-en-17161-2019",
+      "issuer": "EVS",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "EN 17161:2019 valid from 2019-03-15; history also lists draft prEN 17161.",
+      "publication_date": "2019-03-15",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "evs17210",
+      "url": "https://www.evs.ee/en/evs-en-17210-2021",
+      "issuer": "EVS",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "EN 17210:2021 valid from 2021-02-01; history also lists draft prEN 17210.",
+      "publication_date": "2021-02-01",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "din17161",
+      "url": "https://www.dinmedia.de/en/draft-standard/din-en-17161/394454915",
+      "issuer": "DIN Media",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "DIN EN 17161:2025-09 labelled Draft; German and English prEN 17161:2025.",
+      "publication_date": "2025-09",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "din17210",
+      "url": "https://www.dinmedia.de/en/draft-standard/din-en-17210/395206900",
+      "issuer": "DIN Media",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "DIN EN 17210:2025-10 labelled Draft; requirements and recommendations; references relationship with EAA.",
+      "publication_date": "2025-10",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "cen17210",
+      "url": "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-02-26-en-17210-2021/",
+      "issuer": "CEN-CENELEC",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "Article plans drafting completion by end 2026 and final European Standard publication in autumn 2027. BSI national publication-start milestone is May 2027; these are recorded as distinct scopes, not proof of final publication.",
+      "publication_date": "2026-02-26",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "iso20071-base",
+      "url": "https://www.iso.org/standard/86525.html",
+      "issuer": "ISO",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "reader_error",
+      "factual_summary": "Base URL failed; official query variant retrieved.",
+      "publication_date": null,
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "reader_error",
+          "detail": "Tool could not retrieve URL; no HTTP status established."
+        }
+      ]
+    },
+    {
+      "id": "iso20071",
+      "url": "https://www.iso.org/standard/86525.html?browse=ics",
+      "issuer": "ISO",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "ISO/IEC 20071-31:2026, first edition published August 2026, lifecycle stage 60.60 achieved 2026-08-18.",
+      "publication_date": "2026-08-18",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "iso21801",
+      "url": "https://www.iso.org/standard/71711.html",
+      "issuer": "ISO",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "blocked",
+      "factual_summary": "Direct reader failed; local Chrome displayed Cloudflare security-verification page, not the catalogue. Indexed official result mentions 2025 confirmation but is not current retrieval evidence. Prior public dates unchanged.",
+      "publication_date": null,
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "reader_error",
+          "detail": "Tool could not retrieve URL; no HTTP status established."
+        },
+        {
+          "method": "local_chrome",
+          "date": "2026-12-15",
+          "outcome": "security_challenge",
+          "detail": "Cloudflare security verification; no catalogue body read, no challenge solved."
+        }
+      ]
+    },
+    {
+      "id": "iso21801-index",
+      "url": "https://committee.iso.org/ics/11.180.01/x/",
+      "issuer": "ISO",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "reader_error",
+      "factual_summary": "Official alternative located in search; reader could not retrieve it.",
+      "publication_date": null,
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "reader_error",
+          "detail": "Tool could not retrieve URL; no HTTP status established."
+        }
+      ]
+    },
+    {
+      "id": "iso21801-fr",
+      "url": "https://www.iso.org/cms/live/live/fr/sites/isoorg/contents/data/standard/07/17/71711.html?browse=tc",
+      "issuer": "ISO",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "reader_error",
+      "factual_summary": "Official language alternative located in search; reader could not retrieve it.",
+      "publication_date": null,
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "reader_error",
+          "detail": "Tool could not retrieve URL; no HTTP status established."
+        }
+      ]
+    },
+    {
+      "id": "iso24495",
+      "url": "https://www.iso.org/standard/78907.html",
+      "issuer": "ISO",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "ISO 24495-1:2023, edition 1, Published June 2023, lifecycle 60.60 achieved 2023-06-20.",
+      "publication_date": "2023-06-20",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "iso23859",
+      "url": "https://www.iso.org/standard/77178.html",
+      "issuer": "ISO",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "ISO/IEC 23859:2023, edition 1, Published July 2023, lifecycle 60.60 achieved 2023-07-04.",
+      "publication_date": "2023-07-04",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "asc6512",
+      "url": "https://accessible.canada.ca/standards-and-technical-guides/standards-and-technical-guides-database/csa-asc-b6512-accessible-design-self-service-interactive-devices-including-automated-banking-machines",
+      "issuer": "Accessibility Standards Canada",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "browser_readable",
+      "factual_summary": "Status Published, publication year 2025; official link points to CSA/ASC B651.2:25. Page modified 2026-08-20, not standard publication date.",
+      "publication_date": "2025",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "reader_error",
+          "detail": "Tool could not retrieve URL; no HTTP status established."
+        },
+        {
+          "method": "local_chrome",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "csa6512",
+      "url": "https://www.csagroup.org/wp-content/uploads/2431490.pdf",
+      "issuer": "CSA Group / Accessibility Standards Canada",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "Cover and update-service page identify CSA/ASC B651.2:25, January 2025.",
+      "publication_date": "2025-01",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "bs8300-1",
+      "url": "https://knowledge.bsigroup.com/products/design-of-an-accessible-and-inclusive-built-environment-external-environment-code-of-practice",
+      "issuer": "BSI",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "BS 8300-1:2018, Current, published 2018-01-31.",
+      "publication_date": "2018-01-31",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "bs8300-2",
+      "url": "https://knowledge.bsigroup.com/products/design-of-an-accessible-and-inclusive-built-environment-buildings-code-of-practice",
+      "issuer": "BSI",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "BS 8300-2:2018, Current, published 2018-01-31.",
+      "publication_date": "2018-01-31",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "tr101551-download",
+      "url": "https://portal.etsi.org/webapp/ewp/copy_file.asp?wki_id=73734",
+      "issuer": "ETSI",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "browser_readable",
+      "factual_summary": "Publication download entry for TR 101 551 V2.1.1 (2026-02); exact final PDF link recovered from visible browser page.",
+      "publication_date": "2026-02",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable",
+          "detail": "Publication metadata read, download URL absent in text extraction."
+        },
+        {
+          "method": "local_chrome",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "tr101551-final",
+      "url": "https://www.etsi.org/deliver/etsi_tr/101500_101599/101551/02.01.01_60/tr_101551v020101p.pdf",
+      "issuer": "ETSI / CEN / CENELEC",
+      "source_type": "official_standards_body",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "factual_summary": "Final report V2.1.1 (February 2026). Foreword page 5 supersedes both 2014 TR 101 551 and TR 101 552, merges procurement and conformity-assessment scopes. Cover, foreword, introduction and scope read; no clause-by-clause compliance assessment.",
+      "publication_date": "2026-02",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ],
+      "language": "en"
+    },
+    {
+      "id": "ec-wad-list",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/accessibility-websites-and-mobile-applications_en",
+      "issuer": "European Commission",
+      "source_type": "official_eu_institution",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "language": "en",
+      "publication_date": null,
+      "factual_summary": "Current listing includes Decision 2018/2048 and its 2021 amendment; interpretation and EUR-Lex verification owned by coordinating agent.",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ]
+    },
+    {
+      "id": "ec-wad-guidance",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/web-accessibility-directive-standards-and-harmonisation",
+      "issuer": "European Commission",
+      "source_type": "official_eu_institution",
+      "accessed_on": "2026-12-15",
+      "access_outcome": "readable",
+      "language": "en",
+      "publication_date": null,
+      "factual_summary": "Guidance last updated 2026-11-23 still identifies EN 301 549 V3.2.1 for WAD. Legal-act check owned by coordinating agent.",
+      "attempts": [
+        {
+          "method": "web_reader",
+          "date": "2026-12-15",
+          "outcome": "readable"
+        }
+      ]
+    }
+  ],
+  "oj_check": {
+    "owner": "coordinating agent",
+    "record_path": ".github/agents/adoption/european-standard.json",
+    "scope": "Separate current Commission and EUR-Lex checks. Blank achieved schedule fields are not conclusive proof of no citation. No OJ public row is restamped by this intake."
+  },
+  "preserved_observations": {
+    "public_table_baseline": "2026-10-01; related-standards rows 2026-10-16; EN 301 549 Updated 2026-12-14",
+    "tr_lead_original_source": "https://interoperable-europe.ec.europa.eu/collection/rolling-plan-ict-standardisation/accessibility-ict-products-and-services-rp-2026",
+    "tr_lead_previous_note": "Supporting work on TR 101 551 and TR 101 552 identified as candidates for separate guidance list. Replaced on public page only after final report read; prior lead retained here.",
+    "en17210_previous_forecast": "Autumn 2027 from CEN-CENELEC remains visible; BSI national forecast does not silently replace it."
+  },
+  "changes_proposed": [
+    {
+      "page": "EAA and WAD standards.md",
+      "entry": "EN 17161",
+      "change": "Add BSI national publication-start milestone 2027-08-09; retain draft status and future-plan qualification."
+    },
+    {
+      "page": "EAA and WAD standards.md",
+      "entry": "EN 17210",
+      "change": "Show BSI national publication-start milestone 2027-05-21 alongside CEN-CENELEC forecast for final European publication in autumn 2027; preserve their distinct scope, without treating them as the same event."
+    },
+    {
+      "page": "EAA and WAD standards.md",
+      "entry": "Supporting procurement guidance",
+      "change": "Replace deferred TR lead with published V2.1.1 February 2026 report combining and superseding both 2014 reports."
+    }
+  ],
+  "routing": {
+    "standards": {
+      "disposition": "proposed",
+      "record_path": ".github/agents/research/intakes/standards-first-watch-2026-12-15.json",
+      "reason": "Two forecast details and published supporting-report supersession."
+    },
+    "adoption": {
+      "disposition": "research_only",
+      "record_path": ".github/agents/adoption/european-standard.json",
+      "reason": "Coordinating agent records shared ETSI delivery and OJ checks; supporting TR is not a new country adoption."
+    },
+    "monitoring": {
+      "disposition": "not_applicable",
+      "reason": "No new authority, reporting route or sector remit."
+    },
+    "enforcement": {
+      "disposition": "not_applicable",
+      "reason": "No authority action or outcome."
+    },
+    "sanctions": {
+      "disposition": "not_applicable",
+      "reason": "No sanction rule or amount."
+    }
+  },
+  "limitations": [
+    "ISO 21801-1 current catalogue blocked in both reader and browser; historical confirmed-2025 text and its dates unchanged. Indexed snippets are leads only.",
+    "BSI dates describe the publication-start milestone of national projects, which is not the final European publication milestone; neither is completion evidence.",
+    "ETSI schedule targets remain forecasts; legal citation checked separately by coordinating agent.",
+    "Catalogue/release status checked; full technical compliance, applicability cells and existing correspondence not re-researched.",
+    "No claim that zero search results prove absence of newer publications."
+  ],
+  "review": {
+    "source_fidelity": "Supported after correcting two BSI milestone labels; exact final wording recorded in separate review report.",
+    "reviewer": "standards_source_review",
+    "isolation": "fork_turns=none; original passages and exact proposed wording only",
+    "human_public_review": "required_before_merge",
+    "report": "standards-first-watch-2026-12-15-review.json"
+  },
+  "metrics": {
+    "cost": null,
+    "cost_note": "Not available from tools.",
+    "elapsed_seconds": null,
+    "elapsed_note": "Parent records elapsed run time; no estimate invented."
+  }
+}
