@@ -1,0 +1,27 @@
+{
+  "isolation": "no_history",
+  "reviewer": "eu_date_fidelity",
+  "reviewed_on": "2026-12-15",
+  "rows": {
+    "European Union": {
+      "verdict": "Supported",
+      "row_sha256": "4e95b3e961aeadf17e1f663d895981a262a2b449094ea60f9b2b78c23ba2c051",
+      "claim_ids": [
+        "adoption-europe-round2-cell-1",
+        "adoption-eu-oj-20261215-cell-2",
+        "adoption-europe-round2-cell-3",
+        "adoption-eu-oj-20261215-cell-4"
+      ],
+      "source_refs": [
+        "https://portal.etsi.org/webapp/WorkProgram/Frame_WorkItemList.asp?SearchPage=TRUE&butExpertSearch=Search&includeNonActiveTB=FALSE&includeSubProjectCode=FALSE&optDisplay=10&qCLUSTER_BOOLEAN=OR&qETSI_ALL=&qFREQUENCIES_BOOLEAN=OR&qINCLUDE_MOVED_ON=&qINCLUDE_SUB_TB=True&qKEYWORD_BOOLEAN=OR&qMandate_List=%27M%2F587%27&qREPORT_TYPE=SUMMARY&qSORT=HIGHVERSION&qSTOPPING_OUTDATED=&qSTOP_FLG=N"
+      ],
+      "wording": [
+        "OJ citation target: 2027-01-22",
+        "ETSI lists OJ citation for V4.1.1 as its next milestone. The target is not confirmation of citation."
+      ],
+      "literal_meaning": "The work programme lists citation as planned next status, not a completed event.",
+      "scope": "Independent review covers changed wording only. Unchanged claims retain the prior source-fidelity review.",
+      "prior_review": ".github/agents/adoption/reviews/round-2-source-fidelity-2026-09-27.json"
+    }
+  }
+}
