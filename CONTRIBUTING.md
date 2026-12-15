@@ -2,6 +2,8 @@
 
 If you want to update something in this repository, open the file you want to change. You can edit it in your browser and ask a maintainer to review your changes when you’re ready.
 
+For a walkthrough with screenshots and speaker notes, <a href="assets/contributing/making-changes-in-github.pptx?raw=true" hreflang="en">download Making changes in GitHub (PowerPoint)</a>.
+
 Sign in to GitHub with write access to this repository. If GitHub asks you to fork it, see [how to contribute without write access](#contribute-without-write-access).
 
 ## 1. Edit and preview the file
