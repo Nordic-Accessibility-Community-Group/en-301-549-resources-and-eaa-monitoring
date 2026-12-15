@@ -688,25 +688,6 @@
         "next_review_due": "2026-12-22",
         "existing_text": null,
         "review_note": "Supersedes the previous public target. Prior claims, evidence and disputed forecasts are retained. This timetable does not establish OJ legal effect."
-      },
-      {
-        "id": "adoption-eu-oj-20261215-cell-4",
-        "aspect": "reference",
-        "statement": "Decision (EU) 2021/1339 cites V3.2.1 for the WAD. ETSI lists OJ citation for V4.1.1 as its next milestone. The target is not confirmation of citation.",
-        "scope": "Only the revised planning date and its status were rechecked; historical WAD and publication dates retain their previous evidence.",
-        "stage": "final",
-        "status": "verified",
-        "source_refs": [
-          "source-9f91cff7242e92d7593b7701",
-          "source-a9fda83268683c7cb00f3cd7",
-          "source-caee1b292ef4f262a7fa2373"
-        ],
-        "event_dates": [],
-        "attempted_on": "2026-12-15",
-        "verified_on": "2026-12-15",
-        "next_review_due": "2026-12-22",
-        "existing_text": null,
-        "review_note": "Supersedes the previous public target. Prior claims, evidence and disputed forecasts are retained. This timetable does not establish OJ legal effect."
       }
     ],
     "questions": [
@@ -864,12 +845,12 @@
     ],
     "last_monthly_review": null,
     "last_full_review": null,
-    "public_row_sha256": "1738cf5abbe6ee11cc4f7eab10d9feed8cb536abee19ef89d4f1444800c8e865",
+    "public_row_sha256": "5effe092a7567463ea2626fb185b50edddbe5234d27e33759aa5b887b41889bd",
     "public_claim_ids": [
       "adoption-europe-round2-cell-1",
       "adoption-eu-oj-20261215-cell-2",
       "adoption-europe-round2-cell-3",
-      "adoption-eu-oj-20261215-cell-4"
+      "adoption-europe-round2-cell-4"
     ],
     "public_cells": {
       "0": [],
@@ -883,7 +864,7 @@
         "adoption-europe-round2-cell-3"
       ],
       "4": [
-        "adoption-eu-oj-20261215-cell-4"
+        "adoption-europe-round2-cell-4"
       ],
       "5": []
     },
