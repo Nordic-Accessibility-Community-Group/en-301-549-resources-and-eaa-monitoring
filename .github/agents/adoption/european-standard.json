@@ -143,6 +143,17 @@
       "accessed_on": "2026-09-30",
       "access": "reachable",
       "method": "ordinary browser; schedule target and achieved columns inspected"
+    },
+    "source-caee1b292ef4f262a7fa2373": {
+      "issuer": "ETSI",
+      "url": "https://portal.etsi.org/webapp/WorkProgram/Frame_WorkItemList.asp?SearchPage=TRUE&butExpertSearch=Search&includeNonActiveTB=FALSE&includeSubProjectCode=FALSE&optDisplay=10&qCLUSTER_BOOLEAN=OR&qETSI_ALL=&qFREQUENCIES_BOOLEAN=OR&qINCLUDE_MOVED_ON=&qINCLUDE_SUB_TB=True&qKEYWORD_BOOLEAN=OR&qMandate_List=%27M%2F587%27&qREPORT_TYPE=SUMMARY&qSORT=HIGHVERSION&qSTOPPING_OUTDATED=&qSTOP_FLG=N",
+      "source_type": "official_standard_body",
+      "language": "en",
+      "passage": "M/587 work programme, REN/HF-00301561 (EN 301 549 V4.1.1): OJ citation is the next planned milestone, dated 22 January 2027. This is not evidence of completed citation under either directive.",
+      "publication_date": "2026-12-14",
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "ETSI work programme entry read on 15 December; confirms the 14 December observation recorded in testing PR #130."
     }
   },
   "adoption": {
@@ -645,6 +656,57 @@
         "next_review_due": "2026-10-07",
         "existing_text": null,
         "review_note": "Historical webinar/blog forecast only. Contributor flagged the ETSI schedule date as obsolete on 30 September. Although a fresh browser check still displays the same target and blank achieved field, its current planning relevance is disputed. Do not contrast forecasts as established current deadlines; require a dated authoritative clarification and directive-specific OJ evidence."
+      },
+      {
+        "id": "adoption-eu-oj-20261215-cell-2",
+        "aspect": "date",
+        "statement": "V3.2.1 WAD citation: 2021-08-12V4.1.1 published: 2026-09-02OJ citation target: 2027-01-22",
+        "scope": "Only the revised planning date and its status were rechecked; historical WAD and publication dates retain their previous evidence.",
+        "stage": "planned",
+        "status": "verified",
+        "source_refs": [
+          "source-9f91cff7242e92d7593b7701",
+          "source-a9fda83268683c7cb00f3cd7",
+          "source-caee1b292ef4f262a7fa2373"
+        ],
+        "event_dates": [
+          {
+            "kind": "citation",
+            "value": "2021-08-12"
+          },
+          {
+            "kind": "publication",
+            "value": "2026-09-02"
+          },
+          {
+            "kind": "target",
+            "value": "2027-01-22"
+          }
+        ],
+        "attempted_on": "2026-12-15",
+        "verified_on": "2026-12-15",
+        "next_review_due": "2026-12-22",
+        "existing_text": null,
+        "review_note": "Supersedes the previous public target. Prior claims, evidence and disputed forecasts are retained. This timetable does not establish OJ legal effect."
+      },
+      {
+        "id": "adoption-eu-oj-20261215-cell-4",
+        "aspect": "reference",
+        "statement": "Decision (EU) 2021/1339 cites V3.2.1 for the WAD. ETSI lists OJ citation for V4.1.1 as its next milestone. The target is not confirmation of citation.",
+        "scope": "Only the revised planning date and its status were rechecked; historical WAD and publication dates retain their previous evidence.",
+        "stage": "final",
+        "status": "verified",
+        "source_refs": [
+          "source-9f91cff7242e92d7593b7701",
+          "source-a9fda83268683c7cb00f3cd7",
+          "source-caee1b292ef4f262a7fa2373"
+        ],
+        "event_dates": [],
+        "attempted_on": "2026-12-15",
+        "verified_on": "2026-12-15",
+        "next_review_due": "2026-12-22",
+        "existing_text": null,
+        "review_note": "Supersedes the previous public target. Prior claims, evidence and disputed forecasts are retained. This timetable does not establish OJ legal effect."
       }
     ],
     "questions": [
@@ -791,16 +853,23 @@
         "outcome": "reachable",
         "note": "Target and achieved columns inspected. Visible date does not resolve contributor warning that schedule is obsolete.",
         "run_id": "deque-webinar-2026-09-17"
+      },
+      {
+        "on": "2026-12-15",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Frame_WorkItemList.asp?SearchPage=TRUE&butExpertSearch=Search&includeNonActiveTB=FALSE&includeSubProjectCode=FALSE&optDisplay=10&qCLUSTER_BOOLEAN=OR&qETSI_ALL=&qFREQUENCIES_BOOLEAN=OR&qINCLUDE_MOVED_ON=&qINCLUDE_SUB_TB=True&qKEYWORD_BOOLEAN=OR&qMandate_List=%27M%2F587%27&qREPORT_TYPE=SUMMARY&qSORT=HIGHVERSION&qSTOPPING_OUTDATED=&qSTOP_FLG=N",
+        "method": "ETSI work programme: EN 301 549 V4.1.1, item 2",
+        "outcome": "reachable",
+        "note": "Supersedes the earlier timetable observation only; directive-specific citation remains a separate check."
       }
     ],
     "last_monthly_review": null,
     "last_full_review": null,
-    "public_row_sha256": "e7d13d0f1ddf95143ea09ed62f7817c17502e06161986ec19eca2ecc32241ec6",
+    "public_row_sha256": "1738cf5abbe6ee11cc4f7eab10d9feed8cb536abee19ef89d4f1444800c8e865",
     "public_claim_ids": [
       "adoption-europe-round2-cell-1",
-      "adoption-europe-round2-cell-2",
+      "adoption-eu-oj-20261215-cell-2",
       "adoption-europe-round2-cell-3",
-      "adoption-europe-round2-cell-4"
+      "adoption-eu-oj-20261215-cell-4"
     ],
     "public_cells": {
       "0": [],
@@ -808,17 +877,17 @@
         "adoption-europe-round2-cell-1"
       ],
       "2": [
-        "adoption-europe-round2-cell-2"
+        "adoption-eu-oj-20261215-cell-2"
       ],
       "3": [
         "adoption-europe-round2-cell-3"
       ],
       "4": [
-        "adoption-europe-round2-cell-4"
+        "adoption-eu-oj-20261215-cell-4"
       ],
       "5": []
     },
-    "review_report": ".github/agents/adoption/reviews/round-2-source-fidelity-2026-09-27.json"
+    "review_report": ".github/agents/adoption/reviews/eu-oj-target-2026-12-15.json"
   },
   "deliveries": [
     {
@@ -981,6 +1050,50 @@
           "disposition": "not_applicable",
           "reason": "No country-specific agency, power or action established.",
           "next_action": "No change proposed.",
+          "pr": null
+        }
+      ]
+    },
+    {
+      "id": "eu-etsi-64282-oj-target-20261214",
+      "source_refs": [
+        "source-caee1b292ef4f262a7fa2373"
+      ],
+      "destinations": [
+        {
+          "page": "EN 301 549 adoptation.md",
+          "domain": "adoption",
+          "record": ".github/agents/adoption/european-standard.json",
+          "disposition": "proposed",
+          "reason": "ETSI planning date has changed; Standards already carries the same target from #130.",
+          "next_action": "Verify any actual citation against the directive-specific OJ act.",
+          "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No national authority, enforcement case or sanction is identified.",
+          "next_action": "No change.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No national authority, enforcement case or sanction is identified.",
+          "next_action": "No change.",
+          "pr": null
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No national authority, enforcement case or sanction is identified.",
+          "next_action": "No change.",
           "pr": null
         }
       ]
