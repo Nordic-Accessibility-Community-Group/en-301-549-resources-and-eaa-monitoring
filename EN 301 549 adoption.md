@@ -38,10 +38,10 @@ This table tracks adoption, references and proposals involving EN 301 549. Stand
   <tr>
     <th scope="row" align="left" valign="top">European Union</th>
     <td align="left" valign="top">Published standard; WAD reference</td>
-    <td align="left" valign="top">V3.2.1 WAD citation: 2021-08-12<br>V4.1.1 published: 2026-09-02<br>OJ citation target: 2026-12-16</td>
+    <td align="left" valign="top">V3.2.1 WAD citation: 2021-08-12<br>V4.1.1 published: 2026-09-02<br>OJ citation target: 2027-01-22</td>
     <td align="left" valign="top">V3.2.1:2021 (WAD citation)<br>V4.1.1:2026 (published)</td>
-    <td align="left" valign="top"><a href="https://eur-lex.europa.eu/eli/dec_impl/2021/1339/oj/eng" hreflang="en">Decision (EU) 2021/1339</a> cites V3.2.1 for the <a href="https://digital-strategy.ec.europa.eu/en/policies/web-accessibility-directive-standards-and-harmonisation" hreflang="en">WAD</a>. The <a href="https://portal.etsi.org/eWPM/index.html#/schedule?WKI_ID=64282" hreflang="en">ETSI schedule</a> records V4.1.1 publication and a target for OJ citation; its achieved citation date is blank. The target is not confirmation of citation.</td>
-    <td align="left" valign="top">2026-09-27</td>
+    <td align="left" valign="top"><a href="https://eur-lex.europa.eu/eli/dec_impl/2021/1339/oj/eng" hreflang="en">Decision (EU) 2021/1339</a> cites V3.2.1 for the <a href="https://digital-strategy.ec.europa.eu/en/policies/web-accessibility-directive-standards-and-harmonisation" hreflang="en">WAD</a>. <a href="https://portal.etsi.org/eWPM/index.html#/schedule?WKI_ID=64282" hreflang="en">ETSI</a> lists OJ citation for V4.1.1 as its next milestone. The target is not confirmation of citation.</td>
+    <td align="left" valign="top">2026-12-15</td>
   </tr>
   <tr>
     <th scope="row" align="left" valign="top">Iceland</th>
