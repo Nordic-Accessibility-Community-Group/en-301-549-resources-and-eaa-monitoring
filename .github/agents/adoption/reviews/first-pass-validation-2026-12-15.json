@@ -28,7 +28,8 @@
     "routing_index": "matches canonical projection",
     "adoption_tests": "27 passed",
     "verification_dates": "passed",
-    "git_diff_check": "passed"
+    "git_diff_check": "passed",
+    "previous_delivery_events_attempts_questions": "Preserved in all 15 changed records."
   },
   "known_baseline_failures": {
     "check_adoption.py --require-coverage": "Duplicate adoption row: existing parser only reads td cells and misreads the current th row headings. Reproduced on unchanged base. Focused new-claim and three changed-row checks above are separate, not a full validator pass.",
@@ -37,7 +38,30 @@
   },
   "limitations": [
     "Source fidelity review covers the new public wording, not all historical assertions.",
-    "Local npx/Markdown/HTML and lychee tools unavailable; actual GitHub Content checks will be recorded after PR creation.",
-    "No automated result replaces maintainer review."
-  ]
+    "No automated result replaces maintainer review.",
+    "Local npx/Markdown/HTML and lychee tools unavailable; actual GitHub Content checks passed on the recorded head."
+  ],
+  "pr_review": {
+    "reviewer": "first_watch_pr_review",
+    "isolation": "fork_turns=none; actual GitHub PR/head/diff and evidence reviewed independently",
+    "pr": 135,
+    "reviewed_head": "e91b80a9dd0bfa7867b1917bc3bd1e6b89b041d7",
+    "reviewed_on": "2026-12-15",
+    "verdict": "No material content/source/history findings; technical Privacy Gate blocker before merge",
+    "scope": "All 21 files; 22 new claims; exact three public rows, row hashes and mappings; six new routing projections; preservation; description and actual check results. No new legal research or independent visual check."
+  },
+  "ci": {
+    "head": "e91b80a9dd0bfa7867b1917bc3bd1e6b89b041d7",
+    "content": "success",
+    "content_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/actions/runs/49634416649",
+    "privacy_gate": "failure: 12 possible-personal-id alerts",
+    "privacy_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/runs/152864257090"
+  },
+  "privacy_finding_review": {
+    "result": "All 12 exact alerts independently traced with the protected controller scanner to official SNV catalogue URLs containing the EN standard number and edition. No personal identifier found.",
+    "proposed_resolution": "Separate protected-controller review of 12 exact line/category/path fingerprints; do not alter official source URLs, add broad exemptions or change the checker from this content PR.",
+    "local_trial": "Against exact PR head: current policy 12 alerts; proposed exact exceptions 0 alerts; 1 commit checked; retired-history guard active. This trial is not an App approval and the active policy was not changed.",
+    "status": "Before merge technical blocker; proposal prepared separately and requires maintainer decision."
+  },
+  "github_rendering": "Root read GitHub rendered branch preview: Australia, Iceland and Switzerland appear as six-cell table rows with readable text and links. No broader visual/accessibility audit and no Polypane."
 }
