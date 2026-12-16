@@ -1,0 +1,65 @@
+{
+  "country": "Sweden",
+  "as_of": "2026-12-16",
+  "base_commit": "ddf69673246f1aafe806b5a5185a329fe93d7f91",
+  "source_language": "Swedish",
+  "publication_language": "English",
+  "reviewer": "Codex, drafting context",
+  "scope": "Only the new MTM material and the changed Swedish service information advice. Existing PTS figures, reporting routes, constitutional timetable and other countries are outside this review.",
+  "sections": [
+    {
+      "page": "EAA enforcement tracking.md",
+      "wording": "As of 23 November 2026, the Swedish Agency for Accessible Media (MTM) had three open investigations into e-book services. They covered the Storytel and BookBeat apps and the Studora website. MTM chose the services based on company size and number of users. It had set no deadlines for fixes. MTM had received seven accessibility complaints that year. None had led to an investigation on its own.",
+      "row_sha256": "08ff56602c2910ae0468cd3c77f751480a17488e449da249a056d6a1b97c1937",
+      "claims": [
+        "se-mtm-services-20261123",
+        "se-mtm-complaints-20261123"
+      ],
+      "evidence": [
+        "source-4340332ab399aaf428ed83b7"
+      ],
+      "comparison": "Answers 1, 2 and 4 date the case status and selection. The seven complaints are a separate year-to-date measure. The process document explains future rechecks only."
+    },
+    {
+      "page": "Accessibility Statement Template.md",
+      "wording": [
+        "Include information about how your service meets accessibility requirements in your general terms and conditions or an equivalent document. Make this information accessible to the public in both written and spoken form.",
+        "You do not need to pre-record the spoken information. Built-in text-to-speech may meet the requirement if both the information and the read-aloud function are accessible. Each solution needs an individual assessment of how it works in practice."
+      ],
+      "claims": [
+        "monitoring-3bf7da506968d40126b58e81",
+        "monitoring-c9c39ff1f427623b78f1546e"
+      ],
+      "evidence": [
+        "source-76b86aa92ad7a1cd2d4cc10d",
+        "source-8a024efb87dff93ea3c332a5",
+        "source-4340332ab399aaf428ed83b7"
+      ],
+      "comparison": "Public instructions cover form and placement. Answer 5 allows a possible solution, subject to individual assessment. It gives no general assurance about screen readers."
+    },
+    {
+      "page": "EAA authorities and reporting by country.md",
+      "wording": [
+        "MTM currently performs all checks of e-book apps and websites manually. It uses WCAG 2.2 levels A and AA as its only technical guidance and assesses compliance against Swedish accessibility law and regulations.",
+        "In 2027, MTM plans to check how users sign in, navigate and read in apps and on websites. It also plans to check fiction e-book files published that year and offered on the Swedish market. Both priorities cover providers established in Sweden. MTM can check constitutionally protected files only once the necessary legal changes take effect. See the plan on MTM’s e-book supervision page."
+      ],
+      "claims": [
+        "monitoring-44da8fe53eebdefd1752a82a",
+        "monitoring-893ad39a24312105117ea3b6"
+      ],
+      "evidence": [
+        "source-4340332ab399aaf428ed83b7",
+        "source-f43e5f60845635f5410a6b36",
+        "source-2e52364b0d17097a1c673d4c"
+      ],
+      "comparison": "Answer 3 describes the manual method. The annual plan on pages 2–3 describes future work, including conditions for protected files."
+    }
+  ],
+  "review_status": {
+    "source_comparison": "Drafting author compared wording with the Swedish sources on 16 December 2026.",
+    "independent_source_fidelity": "Not performed",
+    "independent_readability": "Not performed",
+    "independent_pr_review": "Pending",
+    "maintainer_review": "Pending"
+  }
+}
