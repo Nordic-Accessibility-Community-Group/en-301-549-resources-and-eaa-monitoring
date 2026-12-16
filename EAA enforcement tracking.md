@@ -68,15 +68,13 @@ Type can be:
     <td align="left" valign="top">Monitoring agency</td>
     <td align="left" valign="top">Active monitoring</td>
     <td align="left" valign="top">
-      <ul>
-        <li><strong>E-commerce:</strong> 179 online inspections (148 on e-commerce, 12 on e-books and 2 on bank service) (2026-09-16).</li>
-        <li><strong>Products:</strong> 33 control of products. (2026-09-16)</li>
-        <li><strong>Company-Based Market Surveillance:</strong> 73. (2026-09-16)</li>
-        <li>Authorities in Denmark began in mid-2025 to notify at least one major online retailer of accessibility issues on their website, framed as a warning rather than formal enforcement. No fines or other measures have been reported.</li>
-      </ul>
-      </td>
+      <p>The Danish Safety Technology Authority reviewed <strong>Google Pixel 10</strong> instructions and photos of the phone and its packaging. It found problems with labelling, packaging information and text spacing in the instructions. On 3 November 2025, it issued guidance and took no further action in that case.</p>
+      <p>On 14 September 2026, the Danish Business Authority told <strong>Apollo</strong> it was considering an order to fix problems found during a follow-up inspection. Apollo said it added spoken versions of its service description, instructions and accessibility information on 23 September. Based on Apollo’s documentation, the authority found that the service met the requirements and closed the case on 6 October 2026.</p>
+      <p>As of 5 November 2026, the Danish Business Authority reported no sanctions or fines against e-commerce services.</p>
+      <p>On 16 September 2026, the Danish Business Authority reported <strong>179 online inspections</strong> (165 in e-commerce, 12 in e-books and 2 in banking). It also reported 33 product checks and 73 company-based market surveillance activities.</p>
+    </td>
     <td align="left" valign="top">2025-10-03</td>
-    <td align="left" valign="top">2026-09-16</td>
+    <td align="left" valign="top">2026-12-16</td>
   </tr>
   <tr>
     <th scope="row" align="left" valign="top">Estonia</th>
@@ -255,7 +253,7 @@ Type can be:
     <td align="left" valign="top">Active monitoring</td>
     <td align="left" valign="top">
       <p>Products: In three decisions dated 13 November 2026, PTS asked Samsung Electronics Nordic to fix accessibility problems in web and PDF product information for the Galaxy A17 5G, Galaxy Z Fold 7 and Galaxy Tab S10 Lite 5G. The deadline to fix the problems and report the measures taken is 13 February 2027. PTS had not checked the other fixes reported by Samsung.</p>
-      <p>Products: In its decision of 22 October 2026 concerning the Google Pixel 10, PTS asked Google Commerce to fix four remaining problems with the font, contrast and adjustable text spacing in product information. The deadline to fix the problems and report the measures taken is 22 January 2027. PTS had rechecked the earlier findings on 30 September and found that the other problems had been fixed.</p>
+      <p>When PTS rechecked the <strong>Google Pixel 10</strong> product information on 30 September 2026, it found the same problem on four support pages. Users could not increase text spacing in the Google apps dialog. PTS found that Google had fixed the other issues. In its decision of 22 October 2026, PTS asked Google Commerce to fix the problem and report the changes by 22 January 2027.</p>
       <p>E-commerce: In the following decisions, PTS asked each company to fix the accessibility problems found in its online shop and its information about accessibility. Each deadline covers both fixing the problems and sending PTS a written report. The findings included missing accessibility information in the general terms or an equivalent document.</p>
       <ul>
         <li>Ellos: decision 24 November 2026; deadline 24 May 2027.</li>
@@ -293,7 +291,7 @@ Type can be:
     </ul>
     </td>
     <td align="left" valign="top">2025-10-15</td>
-    <td align="left" valign="top">2026-12-01</td>
+    <td align="left" valign="top">2026-12-16</td>
   </tr>
 </table>
 
