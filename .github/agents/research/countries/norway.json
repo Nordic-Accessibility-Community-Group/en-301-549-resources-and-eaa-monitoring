@@ -34,6 +34,28 @@
       "accessed_on": "2026-09-27",
       "access": "reachable",
       "method": "web reader"
+    },
+    "source-015e2d3579fa63eb5214db70": {
+      "issuer": "Uu-tilsynet",
+      "url": "https://www.uutilsynet.no/regelverk/kva-seier-forskrifta/153",
+      "source_type": "official_government",
+      "language": "nn",
+      "passage": "The public-sector web guidance identifies EN 301 549 V3.2.1. The 12 additional WCAG criteria and accessibility-statement requirement apply from 1 February 2023; this is not a new national edition or EAA commencement date.",
+      "publication_date": null,
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "web reader; relevant source passages read"
+    },
+    "source-42396fc9d19a79cb6e752f44": {
+      "issuer": "Norsk Elektroteknisk Komite (NEK)",
+      "url": "https://www.nek.no/wp-content/uploads/2026/11/NotificationListNek-2026-nov-02.pdf",
+      "source_type": "official_standard_body",
+      "language": "no",
+      "passage": "Search-index lead only: November 2026 notification page 14 lists NEK EN 301549:2026, edition 2026-09, replacing NEK EN 301549:2021 edition 2021-06. Actual PDF was not retrieved in two reader attempts; no final verification.",
+      "publication_date": null,
+      "accessed_on": "2026-12-15",
+      "access": "unreachable",
+      "method": "official-source search lead; two failed web-reader attempts"
     }
   },
   "domains": {
@@ -225,11 +247,46 @@
           "next_review_due": "2026-10-27",
           "existing_text": null,
           "review_note": "Round 2: source inspected for this narrow claim. Does not verify unrelated claims or current legal applicability. Prior assertions and sources retained in history."
+        },
+        {
+          "id": "adoption-norway-legal-reference-recheck-20261215",
+          "aspect": "reference",
+          "statement": "Uu-tilsynet continues to identify EN V3.2.1 for public-sector web requirements.",
+          "scope": "This recheck does not answer the separate national NEK publication/supersession question.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-015e2d3579fa63eb5214db70"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "Research-only observation from the bounded first monitoring pass. Earlier claims, sources, public mappings and correspondence are retained. This does not certify the full country record or establish an unobserved legal/status change."
+        },
+        {
+          "id": "adoption-norway-national-edition-candidate-20261215",
+          "aspect": "reference",
+          "statement": "A NEK search-index excerpt points to a national 2026 edition replacing the 2021 edition; direct source verification remains outstanding.",
+          "scope": "Unverified national-standard candidate. Do not infer the exact ETSI edition, Norwegian legal-reference change or EAA applicability.",
+          "stage": "unknown",
+          "status": "unverified_source",
+          "source_refs": [
+            "source-42396fc9d19a79cb6e752f44"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": null,
+          "next_review_due": "2026-12-22",
+          "existing_text": null,
+          "review_note": "Research-only observation from the bounded first monitoring pass. Earlier claims, sources, public mappings and correspondence are retained. This does not certify the full country record or establish an unobserved legal/status change."
         }
       ],
       "questions": [
         "Follow-up: establish national adoption date and separate WAD/EAA/EEA applicability. The inherited 2025-06-28 date remains unverified; Nkom hosting a translation does not establish that commencement date.",
-        "Round 2 (2026-09-27): The inherited 2025-06-28 date is still unsupported. Public row now describes the evidenced WAD reference and dates only the 12 additional WCAG criteria/accessibility-statement requirement. National standards adoption remains a separate unresolved question. Monitoring handoff: inspect the authority guidance on public-sector statement duties; register a monitoring domain/destination before a public addition (no monitoring domain currently exists)."
+        "Round 2 (2026-09-27): The inherited 2025-06-28 date is still unsupported. Public row now describes the evidenced WAD reference and dates only the 12 additional WCAG criteria/accessibility-statement requirement. National standards adoption remains a separate unresolved question. Monitoring handoff: inspect the authority guidance on public-sector statement duties; register a monitoring domain/destination before a public addition (no monitoring domain currently exists).",
+        "2026-12-15 first pass: Next authorised pass: read NEK November notification page 14 or a distinct current national catalogue record. If confirmed, separate national 2026 publication from the unchanged public-sector legal V3.2.1 reference."
       ],
       "attempts": [
         {
@@ -285,6 +342,40 @@
           "note": "Discovery only; actual retrieved sources and limitations recorded separately. Search strings reconstructed from this round tool history; no snippet treated as evidence.",
           "run_id": "adoption-round-2-2026-09-27",
           "query": "site:uutilsynet.no \"EN 301 549\" \"1. februar 2023\""
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://www.uutilsynet.no/regelverk/kva-seier-forskrifta/153",
+          "note": "Read public-sector web guidance: EN V3.2.1 remains identified; 12 additional WCAG criteria and the statement requirement date to 1 February 2023. National standard publication is a separate question.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "\"NEK EN 301549:2026\" (nek.no and online.standard.no)",
+          "note": "Official PDF index excerpt lists a 2026-09 national edition replacing the 2021 edition. Both direct reader attempts failed; indexed text is a candidate only. online.standard.no search access was robots-blocked.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://www.nek.no/wp-content/uploads/2026/11/NotificationListNek-2026-nov-02.pdf",
+          "note": "Reader could not retrieve the notification PDF; second request used #page=14. The indexed excerpt is not direct source verification. Two-attempt cap reached; no further access attempt in this run.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://www.nek.no/wp-content/uploads/2026/11/NotificationListNek-2026-nov-02.pdf",
+          "note": "Reader could not retrieve the notification PDF; second request used #page=14. The indexed excerpt is not direct source verification. Two-attempt cap reached; no further access attempt in this run.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 2
         }
       ],
       "last_monthly_review": null,
@@ -399,6 +490,49 @@
         }
       ],
       "country": "Norway"
+    },
+    {
+      "id": "adoption-first-pass-2026-12-15-norway",
+      "country": "Norway",
+      "recorded_on": "2026-12-15",
+      "destinations": [
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/norway.json",
+          "disposition": "research_only",
+          "reason": "New national-standard candidate/metadata retained in adoption research; not a verified public change.",
+          "next_action": "Next authorised pass: read NEK November notification page 14 or a distinct current national catalogue record. If confirmed, separate national 2026 publication from the unchanged public-sector legal V3.2.1 reference.",
+          "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "This national-standard observation establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "This national-standard observation establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/norway.json",
+          "disposition": "research_only",
+          "reason": "This national-standard observation establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        }
+      ]
     }
   ]
 }

@@ -124,6 +124,28 @@
       "reference": "Catalogue title, current status and scope",
       "passage": "BS 8300-2:2018 is listed as Current, published 31 January 2018. Guidance on accessible buildings, including entrances, reception areas, circulation and facilities. Recommendations primarily concern new developments but may support assessment and improvement of existing environments.",
       "method": "Official catalogue read; full paid text and terminal-specific clauses not inspected."
+    },
+    "source-5a84d69aae87b1912c75c797": {
+      "issuer": "British Standards Institution",
+      "url": "https://knowledge.bsigroup.com/products/accessibility-requirements-for-ict-products-and-services-2",
+      "source_type": "official_standard_body",
+      "language": "en",
+      "passage": "BSI labels BS EN 301549:2021 Current and gives 30 June 2021 as publication date. Its displayed status alone does not establish whether the separately recorded revision-project publication target has been achieved.",
+      "publication_date": null,
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "web reader; relevant source passages read"
+    },
+    "source-f6f2d91a6cc4750ca99d36ff": {
+      "issuer": "British Standards Institution",
+      "url": "https://standardsdevelopment.bsigroup.com/projects/2026-00429",
+      "source_type": "official_standard_body",
+      "language": "en",
+      "passage": "The revision-project page shows stages 1–4 Complete. Stage 5 Approval and stage 6 Publication are not complete. The expanded publication stage displays Publication start date 09/12/2026. A displayed start date does not establish completed publication or a new national edition.",
+      "publication_date": null,
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "ordinary Chrome browser; source content inspected by root agent"
     }
   },
   "domains": {
@@ -411,6 +433,40 @@
           "next_review_due": "2026-10-09",
           "existing_text": null,
           "review_note": "Research-only uncertainty. Not included in public_claim_ids. Do not infer absence of work, automatic national adoption or legal effect."
+        },
+        {
+          "id": "adoption-united-kingdom-catalogue-recheck-20261215",
+          "aspect": "reference",
+          "statement": "BSI currently displays BS EN 301549:2021 as Current, published 30 June 2021.",
+          "scope": "The separate revision-project target remains unverified because its page was not readable; no V4 transition inferred.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-5a84d69aae87b1912c75c797"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2026-12-22",
+          "existing_text": null,
+          "review_note": "Research-only observation from the bounded first monitoring pass. Earlier claims, sources, public mappings and correspondence are retained. This does not certify the full country record or establish an unobserved legal/status change."
+        },
+        {
+          "id": "adoption-united-kingdom-revision-stage-recheck-20261215",
+          "aspect": "reference",
+          "statement": "BSI project 2026-00429 shows approval and publication stages incomplete, despite its displayed 9 December 2026 publication-start date.",
+          "scope": "This is a stage/target distinction, not a completed new British edition or established ETSI version.",
+          "stage": "planned",
+          "status": "verified",
+          "source_refs": [
+            "source-f6f2d91a6cc4750ca99d36ff"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2026-12-22",
+          "existing_text": null,
+          "review_note": "Browser recheck of project stage only; no public change. Earlier observations retained. This research-only observation was not part of the three-row isolated wording review."
         }
       ],
       "questions": [
@@ -418,7 +474,9 @@
         "Round 2 (2026-09-27): Resolved publication and supersession using BSI. Exact EN 301 549:2021 designation used instead of inferring a version string from an internal identifier. Follow-up: catalogue amendments and legal use remain separate checks.",
         "2026-10-02: Confirm the ETSI edition associated with BSI project2026-00429 and eventual BS publication. Active revision work and planned publication-stage start are established; explicit V4.1.1 national designation remains unconfirmed. National publication does not automatically change UK legal requirements.",
         "2026-10-02: GOV.UK scope/guidance used for legal overview. Direct legislation.gov.uk retrieval failed (reg6 rate limit, reg7/EqualityAct s20 unsupported reader type; reg7 browser blocked). Do not claim a full consolidated statutory audit or a new legal EN designation.",
-        "2026-10-02 scope correction: the Adoption page is limited to EN 301 549 adoption, references and revision work. Broader accessibility laws, WCAG and unrelated standards remain research-only; removed public claim IDs: adoption-united-kingdom-laws-20261002, adoption-united-kingdom-iso-20261002. All evidence, claims and prior reviews retained."
+        "2026-10-02 scope correction: the Adoption page is limited to EN 301 549 adoption, references and revision work. Broader accessibility laws, WCAG and unrelated standards remain research-only; removed public claim IDs: adoption-united-kingdom-laws-20261002, adoption-united-kingdom-iso-20261002. All evidence, claims and prior reviews retained.",
+        "2026-12-15 first pass: Use one ordinary-browser fallback for project 2026-00429; verify whether the 9 December publication-start target was achieved, exact national publication and EN edition.",
+        "2026-12-15 browser follow-up resolved project access: approval and publication are incomplete. Recheck completion and exact national/ETSI edition; the elapsed publication-start date alone is not achievement."
       ],
       "attempts": [
         {
@@ -594,6 +652,32 @@
           "outcome": "unreachable",
           "note": "web reader unsupported XHTML",
           "run_id": "accessibility-laws-2026-10-02"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://knowledge.bsigroup.com/products/accessibility-requirements-for-ict-products-and-services-2",
+          "note": "Catalogue labels BS EN 301549:2021 Current and publication 30 June 2021. Does not verify completion of the separate revision project.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://standardsdevelopment.bsigroup.com/projects/2026-00429",
+          "note": "Reader could not retrieve project 2026-00429. The previously recorded publication-start target of 9 December 2026 is not treated as achieved.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "url": "https://standardsdevelopment.bsigroup.com/projects/2026-00429",
+          "on": "2026-12-15",
+          "method": "ordinary Chrome browser",
+          "outcome": "reachable",
+          "note": "Fallback succeeded. Stages 1–4 complete, stages 5 Approval and 6 Publication not complete; publication-start date 9 December 2026 remains a target rather than completed publication.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 2
         }
       ],
       "last_monthly_review": null,

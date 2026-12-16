@@ -35,6 +35,17 @@
       "accessed_on": "2026-09-27",
       "access": "reachable",
       "method": "web reader"
+    },
+    "source-bb04bd3a2b8411f1a4c330a3": {
+      "issuer": "Bureau of Indian Standards",
+      "url": "https://www.services.bis.gov.in/php/BIS_2.0/bisconnect/pow_new/Pow/download_pow_pdf_dept_commtt/66/424/",
+      "source_type": "official_standard_body",
+      "language": "en",
+      "passage": "The LITD 35 programme of work generated 14 December 2026 lists IS 17802 (Part 1):2021 among published standards, reaffirmed December 2024, with two amendments and the EN 301 549 relationship Modified/Technically Equivalent. Separate entries under Finalized Draft Indian Standards under Print do not establish publication of a replacement.",
+      "publication_date": "2026-12-14",
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "web reader; relevant source passages read"
     }
   },
   "domains": {
@@ -163,11 +174,29 @@
           "next_review_due": "2026-10-27",
           "existing_text": null,
           "review_note": "Round 2: source inspected for this narrow claim. Does not verify unrelated claims or current legal applicability. Prior assertions and sources retained in history."
+        },
+        {
+          "id": "adoption-india-amendments-catalogue-20261215",
+          "aspect": "reference",
+          "statement": "BIS lists IS 17802 (Part 1):2021 as published, reaffirmed in December 2024, with two amendments.",
+          "scope": "Catalogue metadata only. The amendment texts, dates and any change to the EN edition or legal scope remain to be checked; reaffirmation is not a new edition.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-bb04bd3a2b8411f1a4c330a3"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "Research-only observation from the bounded first monitoring pass. Earlier claims, sources, public mappings and correspondence are retained. This does not certify the full country record or establish an unobserved legal/status change."
         }
       ],
       "questions": [
         "Follow-up: inspect BIS IS 17802 Part 1, amendments and exact EN basis; the BIS programme-of-work result suggests a modified/technically equivalent relationship, but its PDF was not inspected.",
-        "Round 2 (2026-09-27): Resolved technical relationship in the BIS foreword. Follow-up: prefer a BIS-hosted accessible copy and independently research any mandatory scope only if required; do not infer it from publication."
+        "Round 2 (2026-09-27): Resolved technical relationship in the BIS foreword. Follow-up: prefer a BIS-hosted accessible copy and independently research any mandatory scope only if required; do not infer it from publication.",
+        "2026-12-15 first pass: Read the two amendments and identify their dates/content before claiming an edition or substantive requirements change. The accessible BIS /66/424/ route replaces a failed retrieval route, not historical evidence."
       ],
       "attempts": [
         {
@@ -207,6 +236,40 @@
           "note": "Discovery only; actual retrieved sources and limitations recorded separately. Search strings reconstructed from this round tool history; no snippet treated as evidence.",
           "run_id": "adoption-round-2-2026-09-27",
           "query": "site:bis.gov.in \"17802\" \"301\""
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://www.services.bis.gov.in/php/BIS_2.0/bisconnect/pow_new/Pow/download_pow_pdf_dept_commtt/67/424/",
+          "note": "BIS programme PDF route /67/424/ was not accessible through the reader. Stop this URL after the second failed attempt.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://www.services.bis.gov.in/php/BIS_2.0/bisconnect/pow_new/Pow/download_pow_pdf_dept_commtt/67/424/",
+          "note": "BIS programme PDF route /67/424/ was not accessible through the reader. Stop this URL after the second failed attempt.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 2
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:bis.gov.in \"17802\" \"2026\"",
+          "note": "Found a distinct official programme PDF route /66/424/, subsequently read. Indexed references alone were not treated as evidence.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://www.services.bis.gov.in/php/BIS_2.0/bisconnect/pow_new/Pow/download_pow_pdf_dept_commtt/66/424/",
+          "note": "Read BIS programme of work generated 14 December 2026: IS 17802 Part 1:2021 is published, reaffirmed December 2024, two amendments, Modified/Technically Equivalent to EN 301 549. Drafts under print are separate from published standards; amendment texts and exact changed requirements were not inspected.",
+          "run_id": "adoption-first-pass-2026-12-15"
         }
       ],
       "last_monthly_review": null,
@@ -321,6 +384,49 @@
         }
       ],
       "country": "India"
+    },
+    {
+      "id": "adoption-first-pass-2026-12-15-india",
+      "country": "India",
+      "recorded_on": "2026-12-15",
+      "destinations": [
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/india.json",
+          "disposition": "research_only",
+          "reason": "New national-standard candidate/metadata retained in adoption research; not a verified public change.",
+          "next_action": "Read the two amendments and identify their dates/content before claiming an edition or substantive requirements change. The accessible BIS /66/424/ route replaces a failed retrieval route, not historical evidence.",
+          "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "This national-standard observation establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "This national-standard observation establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "This national-standard observation establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        }
+      ]
     }
   ]
 }
