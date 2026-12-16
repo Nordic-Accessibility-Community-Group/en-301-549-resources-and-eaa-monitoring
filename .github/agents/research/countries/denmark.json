@@ -429,6 +429,206 @@
         "reviewed_on": "2026-12-08",
         "scope_limit": "Historical attributed reply only. No present-day national policy, legal interpretation, case outcome or fresh public-source verification inferred."
       }
+    },
+    "source-ca1bea486a552794aed2d342": {
+      "url": "https://www.retsinformation.dk/api/pdf/231114#page=10",
+      "accessed_on": "2026-12-16",
+      "source_type": "legislation",
+      "section": "Act 801/2022, section 35(1)–(2)",
+      "evidence": "Prepare the information before providing the service. Publish it in accessible written and oral forms."
+    },
+    "source-08fc090e5bd6824b68bcb7fd": {
+      "url": "https://erhvervsstyrelsen.dk/vejledning-tilgaengelighed-e-handelstjenester",
+      "accessed_on": "2026-12-16",
+      "source_type": "monitoring_body",
+      "section": "3.1, general requirements for e-commerce services",
+      "evidence": "Provide an overview, usage instructions and an explanation of compliance in the terms or an equivalent document before use. A screen reader being able to read the text alone does not count as oral publication."
+    },
+    "source-7b41423c7763fe04cd902239": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "AKT-01-000528, access decision of 16 November 2026, p. 1",
+      "passage": "The authority sets no specific oral format and considers TTS plugins suitable. GSpeech is an example. Missing oral information is a recurring inspection finding.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "SHA-256 of the supplied file. Documentary review only. No independent authentication.",
+      "correspondence_review": {
+        "authority": "Danish Business Authority (Erhvervsstyrelsen)",
+        "source_date": "2026-11-16",
+        "document_sha256": "07d9daf4c10094437c1eb527851c589ffcd2e6f02a93ed7629aaf58af34f8394",
+        "reviewed_by": "Codex, source comparison",
+        "reviewed_on": "2026-12-16",
+        "scope_limit": "General response. No endorsement of an entire plugin, specific browser API or implementation in an individual case."
+      }
+    },
+    "source-4521a16aa1984d07223fb4da": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "TIL-02-001611, report 10764, items 1.4–1.5, guidance and dispatch log",
+      "passage": "On 5 September 2025 the authority found no oral service description or instructions and no written or oral explanation of compliance. It also found booking and image-description problems. Guidance was sent on 8 September.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "SHA-256 of the supplied file. Documentary review only. No independent authentication.",
+      "correspondence_review": {
+        "authority": "Danish Safety Technology Authority (Sikkerhedsstyrelsen)",
+        "source_date": "2025-09-05",
+        "document_sha256": "73ddd6a87c283b83ed6e955089520051209e38bd2dab7efdbfd1aa9f6699b390",
+        "reviewed_by": "Codex, source comparison",
+        "reviewed_on": "2026-12-16",
+        "scope_limit": "No further action at that point. A separate follow-up took place in 2026."
+      }
+    },
+    "source-fb180caa8a7448992762b2f0": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "TIL-02-004440, report 22962, items 4 (hearing), 10 (provider response) and 7 (decision)",
+      "passage": "Report dated 7 September 2026. The notice of 14 September gives 14 September as inspection date and invites comments by 28 September before a possible order. Apollo reported on 25 September that it added oral versions of Om Apollo, Kundeservice and Webtilgængelighed on 23 September and addressed seven other issues. On 6 October the authority found that the service met the requirements based on the submitted documentation and closed the case.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "SHA-256 of the supplied file. Documentary review only. No independent authentication.",
+      "correspondence_review": {
+        "authority": "Danish Business Authority (Erhvervsstyrelsen)",
+        "source_date": "2026-10-06",
+        "document_sha256": "c5e825df0763d266a0b24e03758623d3c0c462024fb956a7847a7c8c6e65c417",
+        "reviewed_by": "Codex, source comparison",
+        "reviewed_on": "2026-12-16",
+        "scope_limit": "The company supplied the implementation date. No separate retest, specific speech technology or issued order is documented."
+      }
+    },
+    "source-cc235768414df84831f7e17b": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "TIL-02-002000, report 12508, items 1.1.4–1.1.5, guidance, dispatch and provider response",
+      "passage": "Report dated 24 October 2025. The letter cites 27 October and was sent that day. No oral overview or terms used as instructions, no written or oral accessibility statement. The popup and payment flow presented barriers. The company contacted its web agency and expected a fix that week.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "SHA-256 of the supplied file. Documentary review only. No independent authentication.",
+      "correspondence_review": {
+        "authority": "Danish Safety Technology Authority (Sikkerhedsstyrelsen)",
+        "source_date": "2025-10-27",
+        "document_sha256": "69c30370376ed0765fe04e045890af4a5109ff4aaa64049ddc10dfd0edd3acbc",
+        "reviewed_by": "Codex, source comparison",
+        "reviewed_on": "2026-12-16",
+        "scope_limit": "Guidance concluded the case. A promise does not establish implementation or approval of Accessibly."
+      }
+    },
+    "source-9a661177ca0689553080c4dd": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "TIL-02-003441, report 18547, items 1.1.4–1.1.5 and 1.1.11.1, guidance pp. 2–4 and dispatch",
+      "passage": "Report dated 3 May 2026. The letter cites 8 May and was sent that day. Oral versions of Om Telmore and Hjælp and an explanation of compliance were missing. The chat could not explain accessibility or compatibility with assistive technology. Product accessibility information was absent for iPhone 17 Pro, iPhone 17e and Pixel 10 Pro XL.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "SHA-256 of the supplied file. Documentary review only. No independent authentication.",
+      "correspondence_review": {
+        "authority": "Danish Business Authority (Erhvervsstyrelsen)",
+        "source_date": "2026-05-08",
+        "document_sha256": "3d4233eeee9c24e486d27affdde5a44a92b2be9d5cfac2e7e07e2c1b205b8ff9",
+        "reviewed_by": "Codex, source comparison",
+        "reviewed_on": "2026-12-16",
+        "scope_limit": "The product disclosure duty depends on receiving supplier information. The authority did not know whether Telmore had received it. The Pro XL is distinct from the Pixel 10 case."
+      }
+    },
+    "source-d1bfa3bba58d614caf93ffe1": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PRT-10-001201, item 15 (control report pp. 2–12) and item 17 (guidance pp. 1–3)",
+      "passage": "Google Pixel 10, GK2MP. Documents requested 17 September 2025 and supplied 2 October. Report dated 29 October records 16 failed points out of 74 and zero samples. CE marking and EU declaration passed. The review found no manufacturer contact address on the phone, insufficient sensory alternatives on the product and packaging, and inadequate instructions on text spacing, the interface and accessibility features. The letter of 3 November limits the marking review to supplied photos and states that no further action would be taken in this case.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "SHA-256 of the supplied file. Documentary review only. No independent authentication.",
+      "correspondence_review": {
+        "authority": "Danish Safety Technology Authority (Sikkerhedsstyrelsen)",
+        "source_date": "2025-11-03",
+        "document_sha256": "d8e2c604ff58341fb2ada9b7c4627e37fee7cb52a85be23893bc7c7ea512469a",
+        "reviewed_by": "Codex, source comparison",
+        "reviewed_on": "2026-12-16",
+        "scope_limit": "Use the identifier inside the file. TIL-01-018725 appears only in the filename. The count is of checklist points. No practical handset test, remediation deadline or later compliance established."
+      }
+    },
+    "source-78c081671f7c881af331030f": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "AKT-01-000528, access decision of 5 November 2026, p. 1",
+      "passage": "The authority reported that it had not yet initiated a sanction or issued a fine against an e-commerce service. The enclosed register was dated 4 November.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "SHA-256 of the extracted text of page 1, trimmed and with whitespace runs replaced by one space, encoded as UTF-8. Original PDF digest unavailable. Documentary review only.",
+      "correspondence_review": {
+        "authority": "Danish Business Authority (Erhvervsstyrelsen)",
+        "source_date": "2026-11-05",
+        "document_sha256": "d9e31dc401a0dec77102befc451bbc6cc80c008054867fe37a60defddfd0528a",
+        "reviewed_by": "Codex, source comparison",
+        "reviewed_on": "2026-12-16",
+        "scope_limit": "Limited to this authority, e-commerce services and the reply date. Does not exclude guidance or notices. No new totals calculated from the register."
+      }
+    },
+    "source-a57f701555ee526ebf2139cb": {
+      "url": "https://www.apollorejser.dk/om-apollo/webtilgaengelighed",
+      "source_type": "external_party_statement",
+      "reference": "Apollo, Webtilgængelighed",
+      "passage": "A listen link points to an MP3 file. Its production method and presence on 23 September are unknown.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "Public page text only. No playback test, deployment date, cause or regulatory acceptance inferred."
+    },
+    "source-bce6fd443437088adbf0430c": {
+      "url": "https://www.apollorejser.dk/kundeservice",
+      "source_type": "external_party_statement",
+      "reference": "Apollo, Kundeservice",
+      "passage": "A listen link points to an MP3 file. Its production method and presence on 23 September are unknown.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "Public page text only. No playback test, deployment date, cause or regulatory acceptance inferred."
+    },
+    "source-57f27593b100ff3d46035e22": {
+      "url": "https://www.lirumlarumleg.dk/pages/webtilgaengelighed",
+      "source_type": "external_party_statement",
+      "reference": "Lirum Larum Leg, Webtilgængelighed",
+      "passage": "The company describes Accessibly App and a text-to-speech function. Installation date unknown.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "Public page text only. No playback test, deployment date, cause or regulatory acceptance inferred."
+    },
+    "source-98b245cd69de4b5549118d83": {
+      "url": "https://www.telmore.dk/om-telmore",
+      "source_type": "external_party_statement",
+      "reference": "Telmore, om-telmore",
+      "passage": "Read aloud, pause and stop controls are visible.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "Public page text only. No playback test, deployment date, cause or regulatory acceptance inferred."
+    },
+    "source-ebdef1d426f41a66ffe042f6": {
+      "url": "https://www.telmore.dk/hjaelp",
+      "source_type": "external_party_statement",
+      "reference": "Telmore, hjaelp",
+      "passage": "Read aloud, pause and stop controls are visible.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "Public page text only. No playback test, deployment date, cause or regulatory acceptance inferred."
+    },
+    "source-6e66c2949e735fe4db0cc77b": {
+      "url": "https://www.telmore.dk/tilgaengelighed",
+      "source_type": "external_party_statement",
+      "reference": "Telmore, tilgaengelighed",
+      "passage": "Read aloud, pause and stop controls are visible. The statement dates its first version to 19 June 2026 and describes work on oral access to all three categories. This date does not date the controls.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "Public page text only. No playback test, deployment date, cause or regulatory acceptance inferred."
     }
   },
   "domains": {
@@ -834,6 +1034,28 @@
           "directive_context": "EAA",
           "review_note": "Original reply evidence source-16d6e307505364246d9d2b06. This corrects the retired sheet Countries list!W8 (No) as an oversimplification, not a finding of no EN use. Sheet M8 says 19 December 2025, but these follow-up answers are dated 6 January 2026. Existing public routes already cover the reporting answer; no duplicate open route request. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
           "source_refs": []
+        },
+        {
+          "id": "monitoring-ca7d6710180504f1e7f88a24",
+          "field": "service_information",
+          "assertion": "For covered e-commerce services, the service description, instructions for use and explanation of compliance must be accessible in writing and orally before use. Screen reader compatibility alone is insufficient.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "information_mode": "public_terms_or_equivalent",
+          "review_note": "Section 35 and guidance section 3.1 support proactive publication. The older on-request-only hypothesis does not describe this e-commerce duty. No separate page requirement inferred.",
+          "source_refs": [
+            "source-ca1bea486a552794aed2d342",
+            "source-08fc090e5bd6824b68bcb7fd"
+          ]
+        },
+        {
+          "id": "monitoring-8b541708789f08eed88e3fe4",
+          "field": "service_information",
+          "assertion": "The Danish Business Authority said on 16 November 2026 that TTS plugins can meet the oral format requirement.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "review_note": "Official correspondence source-7b41423c7763fe04cd902239 (AKT-01-000528, p. 1). The project recommends on-demand speech from current text for easier maintenance. Audio recordings or videos with spoken information are alternatives. The preference is editorial. The authority did not rank formats.",
+          "source_refs": []
         }
       ],
       "questions": [
@@ -847,7 +1069,8 @@
         "2026-11-27, queued before publication: compare existing Virk-only exemption wording with Erhvervsstyrelsen guidance updated 23 November (§4.5, source-22949453b0797a74a2693f55; https://erhvervsstyrelsen.dk/vejledning-tilgaengelighedskrav-til-produkter-og-tjenester). One declaration per product/service on Virk; for more than 20, the authority describes an optional Excel template with supporting documentation to mo@erst.dk. Distinguish this from ordinary non-compliance reporting under §5.3 and from approval of an exemption. Confirm sector applicability and review exact Danish-to-English public wording before a row edit. No email, delivery, forwarding, form usability or reporting language verified; preserve correspondence.",
         "6 December 2026 bounded discovery disposition (watcher-friday-discovery-20261206-denmark): Bounded Friday discovery complete. Produkter.dk public accessibility-reporting introduction and first form step now load in ordinary Chrome, resolving the old empty-reader question. No sign-in at the first step; no submission or accepted-language claim. ERST 23 November bulk-exemption guidance is already represented by merged PR #105 and is not re-alerted. DIGST documentation duty does not verify a specific filing endpoint. Other sector routes and a dedicated public-page mandate remain knowledge limitations. Existing correspondence unchanged.",
         "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-denmark): Replace the product reporting homepage with the verified reporting introduction and preserve category/date limits and anonymity instruction. Bulk-exemption guidance is already published. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope.",
-        "Correspondence reconciliation 2026-12-08: Public reporting and access to monitoring information were answered on 6 and 21 January 2026; the 11 February reply supplied monitoring material. Do not copy the spreadsheet public-reporting follow-up as unanswered. Later June/September updates and November document deliveries were identified; their existence is not a new verification of every attachment or current total."
+        "Correspondence reconciliation 2026-12-08: Public reporting and access to monitoring information were answered on 6 and 21 January 2026; the 11 February reply supplied monitoring material. Do not copy the spreadsheet public-reporting follow-up as unanswered. Later June/September updates and November document deliveries were identified; their existence is not a new verification of every attachment or current total.",
+        "Has the authority documented acceptance of speech generated from current page text on demand in an individual case? Follow up on technical evidence only. The general position on TTS plugins is already documented in AKT-01-000528."
       ]
     },
     "sanctions": {
@@ -895,15 +1118,18 @@
       "jurisdiction_group": "EU",
       "created_on": "2026-09-25",
       "research_state": "partially_researched",
-      "search_result": "not_assessed",
-      "attempted_on": "2026-09-25",
-      "verified_on": null,
+      "search_result": "reportable_activity_found",
+      "attempted_on": "2026-12-16",
+      "verified_on": "2026-12-16",
       "knowledge_notes": [
         "Remaining-entry audit on 25 September 2026: bounded public-source pass, not exhaustive country research. Missing confirmation does not disprove inherited contributor assertions. No correspondence sent.",
         "All Monitoring agencies research, 25 September 2026: Read requirements and reporting guidance; no corroboration of inherited 16 September counts. Guidance uses agency naming that may lag organisational changes; not used to revise authority roster. Existing figures and warning claim retained without promotion.",
         "Bounded Friday discovery complete. Produkter.dk public accessibility-reporting introduction and first form step now load in ordinary Chrome, resolving the old empty-reader question. No sign-in at the first step; no submission or accepted-language claim. ERST 23 November bulk-exemption guidance is already represented by merged PR #105 and is not re-alerted. DIGST documentation duty does not verify a specific filing endpoint. Other sector routes and a dedicated public-page mandate remain knowledge limitations. Existing correspondence unchanged.",
         "2026-12-08 intake source-16d6e307505364246d9d2b06: Product/service monitoring and examples of non-compliance were reported on 6 January 2026. The sheet Yes for warnings is not independently established by this reply; do not equate findings with a formal warning.",
-        "2026-12-08 intake source-eec539e1be8fba7b87688dda: The original September reply gives 165 e-commerce inspections, not 148 as in dk-inherited-online. 148 belongs to the earlier 16 June 2026 update. Preserve the inherited assertion as history; do not reuse its mixed-date breakdown. No public number or mapping is changed in this research-only PR. Later November attachments exist and require their own detailed comparison before any current totals."
+        "2026-12-08 intake source-eec539e1be8fba7b87688dda: The original September reply gives 165 e-commerce inspections, not 148 as in dk-inherited-online. 148 belongs to the earlier 16 June 2026 update. Preserve the inherited assertion as history; do not reuse its mixed-date breakdown. No public number or mapping is changed in this research-only PR. Later November attachments exist and require their own detailed comparison before any current totals.",
+        "2026-12-16. The dated September reply supersedes dk-inherited-online, dk-inherited-products and dk-inherited-company for publication. The 148 figure was from June. Keep the four inherited claims as history. The unnamed mid-2025 warning in dk-inherited-warning remains unverified. Apollo is a separately documented example. Replace the unbounded absence claim with the 5 November reply limited to e-commerce.",
+        "The case register gives one report date while some letters give a later inspection date. Keep both and distinguish them from dispatch. The authority accepted the documented Apollo measures. No case file establishes that it assessed dynamic TTS. See source-7b41423c7763fe04cd902239 for its general reply. No overlay endorsement follows.",
+        "For the Pixel 10 comparison see Sweden, se-pts-25-18807-20261022. Both authorities identified spacing issues in different material. Checklist failures and repeated web observations are different units."
       ],
       "public_entry_ids": [
         "denmark-1"
@@ -927,6 +1153,22 @@
           ],
           "limitations": "Read requirements and reporting guidance; no corroboration of inherited 16 September counts. Guidance uses agency naming that may lag organisational changes; not used to revise authority roster. Existing figures and warning claim retained without promotion. Sources_checked includes attempted URLs; failed retrievals above are not verification. Limited public-source pass; no correspondence sent.",
           "next_check": "Follow the country-specific source gaps above in a new authorised pass; preserve existing contributor claims pending provenance."
+        },
+        {
+          "attempted_on": "2026-12-16",
+          "scope": "Five supplied files, September figures, November replies, Danish law, guidance and later site observations.",
+          "sources_checked": [
+            "https://www.retsinformation.dk/api/pdf/231114#page=10",
+            "https://erhvervsstyrelsen.dk/vejledning-tilgaengelighed-e-handelstjenester",
+            "https://www.apollorejser.dk/om-apollo/webtilgaengelighed",
+            "https://www.apollorejser.dk/kundeservice",
+            "https://www.lirumlarumleg.dk/pages/webtilgaengelighed",
+            "https://www.telmore.dk/om-telmore",
+            "https://www.telmore.dk/hjaelp",
+            "https://www.telmore.dk/tilgaengelighed"
+          ],
+          "limitations": "Targeted document and page checks. No independent retest or new national totals.",
+          "next_check": "Prioritise technical evidence of an individual TTS assessment."
         }
       ],
       "claims": [
@@ -1042,14 +1284,205 @@
           "source_refs": [
             "source-8493fb492d32ba929346de88"
           ]
+        },
+        {
+          "id": "dk-activity-20260916",
+          "kind": "statistics",
+          "text": "On 16 September 2026, the Danish Business Authority reported 179 online inspections (165 in e-commerce, 12 in e-books and 2 in banking). It also reported 33 product checks and 73 company-based market surveillance activities.",
+          "authority_or_court": "Danish Business Authority (Erhvervsstyrelsen)",
+          "case_identifier": null,
+          "sectors": [
+            "Products",
+            "E-commerce",
+            "Banking",
+            "E-books"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Danish Act No. 801 of 7 June 2022 on accessibility requirements for products and services.",
+          "action_type": "Activity update",
+          "procedural_stage": "ongoing_monitoring",
+          "stage_detail": "Original reply of 16 September replaces the mixed June and September figures.",
+          "event_on": "2026-09-16",
+          "published_on": null,
+          "verified_on": "2026-12-16",
+          "status": "verified",
+          "statistics": {
+            "as_of": "2026-09-16",
+            "period": "Snapshot at reply date. Start date unspecified.",
+            "units": "Online inspections, product checks and company-based surveillance activities.",
+            "counting_basis": "The authority supplied the total and its three online categories. Product and company-based figures were reported separately.",
+            "overlap_note": "Overlap across groups and the number of unique companies are unknown. Individual cases are not added."
+          },
+          "uncertainty": "No basis for combining the three activity groups.",
+          "next_check": "Compare only like-for-like figures in any later update.",
+          "source_refs": [
+            "source-eec539e1be8fba7b87688dda"
+          ]
+        },
+        {
+          "id": "dk-pixel-10-20251103",
+          "kind": "case",
+          "text": "The Danish Safety Technology Authority reviewed Google Pixel 10 instructions and photos of the phone and its packaging. It found problems with labelling, packaging information and text spacing in the instructions. On 3 November 2025, it issued guidance and took no further action in that case.",
+          "authority_or_court": "Danish Safety Technology Authority (Sikkerhedsstyrelsen)",
+          "case_identifier": "PRT-10-001201",
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Danish Act No. 801 of 7 June 2022 on accessibility requirements for products and services.",
+          "action_type": "Document and marking checks followed by guidance",
+          "procedural_stage": "closed",
+          "stage_detail": "The authority identified deficiencies and issued guidance without a corrective order.",
+          "event_on": "2025-11-03",
+          "published_on": null,
+          "verified_on": "2026-12-16",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "A limited review of submitted material does not demonstrate hands-on testing or correction.",
+          "next_check": "Use dated follow-up records before reporting any further action.",
+          "source_refs": [
+            "source-d1bfa3bba58d614caf93ffe1"
+          ]
+        },
+        {
+          "id": "dk-apollo-initial-20250908",
+          "kind": "case",
+          "text": "Apollo received guidance after the authority found missing service information and barriers in the booking process.",
+          "authority_or_court": "Danish Safety Technology Authority (Sikkerhedsstyrelsen)",
+          "case_identifier": "TIL-02-001611",
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Danish Act No. 801 of 7 June 2022 on accessibility requirements for products and services (section 35 and Annex 4 for service information).",
+          "action_type": "Guidance",
+          "procedural_stage": "closed",
+          "stage_detail": "Inspection on 5 September 2025. Guidance sent on 8 September without further action in this file.",
+          "event_on": "2025-09-08",
+          "published_on": null,
+          "verified_on": "2026-12-16",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "Closure did not confirm conformity.",
+          "next_check": "See the separate 2026 follow-up, TIL-02-004440.",
+          "source_refs": [
+            "source-4521a16aa1984d07223fb4da"
+          ]
+        },
+        {
+          "id": "dk-apollo-follow-up-20261006",
+          "kind": "case",
+          "text": "On 14 September 2026, the Danish Business Authority told Apollo it was considering an order to fix problems found during a follow-up inspection. Apollo said it added spoken versions of its service description, instructions and accessibility information on 23 September. Based on Apollo’s documentation, the authority found that the service met the requirements and closed the case on 6 October 2026.",
+          "authority_or_court": "Danish Business Authority (Erhvervsstyrelsen)",
+          "case_identifier": "TIL-02-004440",
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Danish Act No. 801 of 7 June 2022 on accessibility requirements for products and services (section 35 and Annex 4 for service information).",
+          "action_type": "Notice of a possible order and closure after corrective measures",
+          "procedural_stage": "closed",
+          "stage_detail": "The notice was sent on 14 September. The provider reported action on 25 September. The authority decided on the supplied records on 6 October.",
+          "event_on": "2026-10-06",
+          "published_on": null,
+          "verified_on": "2026-12-16",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "Current MP3 links do not establish which technology was reviewed.",
+          "next_check": "Look for dated technical evidence or a retest record.",
+          "source_refs": [
+            "source-4521a16aa1984d07223fb4da",
+            "source-fb180caa8a7448992762b2f0",
+            "source-a57f701555ee526ebf2139cb",
+            "source-bce6fd443437088adbf0430c"
+          ]
+        },
+        {
+          "id": "dk-lirum-guidance-20251027",
+          "kind": "case",
+          "text": "Lirum Larum Leg received guidance about missing information and barriers to navigating and paying.",
+          "authority_or_court": "Danish Safety Technology Authority (Sikkerhedsstyrelsen)",
+          "case_identifier": "TIL-02-002000",
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Danish Act No. 801 of 7 June 2022 on accessibility requirements for products and services (section 35 and Annex 4 for service information).",
+          "action_type": "Guidance",
+          "procedural_stage": "closed",
+          "stage_detail": "Guidance and company response on 27 October 2025.",
+          "event_on": "2025-10-27",
+          "published_on": null,
+          "verified_on": "2026-12-16",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The later description of Accessibly does not establish cause, correction or regulator acceptance.",
+          "next_check": "Seek dated deployment evidence and any later assessment.",
+          "source_refs": [
+            "source-cc235768414df84831f7e17b",
+            "source-57f27593b100ff3d46035e22"
+          ]
+        },
+        {
+          "id": "dk-telmore-guidance-20260508",
+          "kind": "case",
+          "text": "Telmore received guidance about oral information, support and missing product information.",
+          "authority_or_court": "Danish Business Authority (Erhvervsstyrelsen)",
+          "case_identifier": "TIL-02-003441",
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Danish Act No. 801 of 7 June 2022 on accessibility requirements for products and services (section 35 and Annex 4 for service information).",
+          "action_type": "Guidance",
+          "procedural_stage": "closed",
+          "stage_detail": "The authority took no further action in this file. A later statement and read-aloud controls are separate observations.",
+          "event_on": "2026-05-08",
+          "published_on": null,
+          "verified_on": "2026-12-16",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The control labels do not establish the speech engine, date of installation or inspector approval.",
+          "next_check": "Check deployment history or any later assessment before attributing the change to the inspection.",
+          "source_refs": [
+            "source-9a661177ca0689553080c4dd",
+            "source-98b245cd69de4b5549118d83",
+            "source-ebdef1d426f41a66ffe042f6",
+            "source-6e66c2949e735fe4db0cc77b"
+          ]
+        },
+        {
+          "id": "dk-ecommerce-reply-20261105",
+          "kind": "monitoring_activity",
+          "text": "As of 5 November 2026, the Danish Business Authority reported no sanctions or fines against e-commerce services.",
+          "authority_or_court": "Danish Business Authority (Erhvervsstyrelsen)",
+          "case_identifier": "AKT-01-000528",
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Danish Act No. 801 of 7 June 2022 on accessibility requirements for products and services.",
+          "action_type": "Dated response on e-commerce sanctions",
+          "procedural_stage": "ongoing_monitoring",
+          "stage_detail": "Reply limited to sanctions and fines in this area as of 5 November.",
+          "event_on": "2026-11-05",
+          "published_on": null,
+          "verified_on": "2026-12-16",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "No conclusion about other authorities, sectors or later measures.",
+          "next_check": "Use dated follow-up records before reporting any further action.",
+          "source_refs": [
+            "source-78c081671f7c881af331030f"
+          ]
         }
       ],
       "questions": [
         {
           "priority": "Follow-up",
-          "question": "Supply the 16 September report and provenance for the retailer warning.",
-          "owner": "Maintainer / future authorised researcher",
-          "resolved_when": "Confirm units, scope, overlap and whether sector subtotals are partial; qualify no-fines wording by source/date."
+          "question": "What source identifies the original unnamed retailer warning in mid-2025?",
+          "owner": "Enforcement researcher",
+          "resolved_when": "A dated source identifies the action. The 16 September figures have already been reconciled."
         },
         {
           "priority": "Follow-up",
@@ -1062,6 +1495,18 @@
           "question": "Erhvervsstyrelsen guidance §4.5 describes spot checks of submitted exemptions; §6 distinguishes direct/delegated oversight (source-22949453b0797a74a2693f55, https://erhvervsstyrelsen.dk/vejledning-tilgaengelighedskrav-til-produkter-og-tjenester, accessed 2026-11-27). Retain as procedural context, not a dated case or outcome.",
           "owner": "Future authorised enforcement researcher",
           "resolved_when": "A dated official action or outcome, not the general guidance alone, supports a public case."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "Which technical evidence underpinned the Apollo decision?",
+          "owner": "Enforcement researcher",
+          "resolved_when": "A dated link, attachment or inspection record identifies the implementation and any retest."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "When did Lirum and Telmore deploy their read-aloud tools?",
+          "owner": "Enforcement researcher",
+          "resolved_when": "Dated records show implementation, any link to the inspections and any follow-up assessment separately."
         }
       ]
     },
@@ -1431,6 +1876,64 @@
           "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
           "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
           "pr": 124
+        }
+      ]
+    },
+    {
+      "id": "denmark-enforcement-20261216",
+      "country": "Denmark",
+      "recorded_on": "2026-12-16",
+      "source_refs": [
+        "source-ca1bea486a552794aed2d342",
+        "source-08fc090e5bd6824b68bcb7fd",
+        "source-7b41423c7763fe04cd902239",
+        "source-eec539e1be8fba7b87688dda",
+        "source-78c081671f7c881af331030f",
+        "source-4521a16aa1984d07223fb4da",
+        "source-fb180caa8a7448992762b2f0",
+        "source-cc235768414df84831f7e17b",
+        "source-9a661177ca0689553080c4dd",
+        "source-d1bfa3bba58d614caf93ffe1",
+        "source-a57f701555ee526ebf2139cb",
+        "source-bce6fd443437088adbf0430c",
+        "source-57f27593b100ff3d46035e22",
+        "source-98b245cd69de4b5549118d83",
+        "source-ebdef1d426f41a66ffe042f6",
+        "source-6e66c2949e735fe4db0cc77b"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Section 35, guidance and the TTS reply support the Denmark update in Accessibility Statement Template.md. No dedicated page or particular product required by these sources.",
+          "next_action": "Keep the current reporting routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Case outcomes do not change statutory penalties or powers.",
+          "next_action": "No change to the sanctions table."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "proposed",
+          "reason": "Correct September counts and distinguish the Pixel guidance, Apollo follow-up and dated e-commerce reply.",
+          "next_action": "Review the proposed wording and its evidence before merge.",
+          "pr": 140
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Inspection evidence does not establish a new national standards reference.",
+          "next_action": "No change to the adoption table."
         }
       ]
     }
