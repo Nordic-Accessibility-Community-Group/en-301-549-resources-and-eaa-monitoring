@@ -9302,6 +9302,52 @@
       ]
     },
     {
+      "id": "sweden-hm-language-scope-20261216",
+      "country": "Sweden",
+      "recorded_on": "2026-12-16",
+      "source_refs": [
+        "source-ef71ce3859137ab4ee6124bb",
+        "source-0572174c9cf03a47dabcfb64",
+        "source-333d475efcbb346f537c45aa",
+        "source-176fbb9cac3a574d7e25a156"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "No change to the remit of PTS or its reporting routes.",
+          "next_action": "Keep the public page unchanged."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The disclosure decision does not change penalties or enforcement powers.",
+          "next_action": "Keep the public page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "H&M describes a wider language-tagging issue in a Swedish case. The material establishes no additional proceeding or verified outcome in another market.",
+          "next_action": "Check follow-up evidence before describing any wider effects.",
+          "pr": 141
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "No new evidence on national standards adoption.",
+          "next_action": "Keep the public page unchanged."
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-switzerland-2026-09-27",
       "destinations": [
         {

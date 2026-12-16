@@ -2383,6 +2383,44 @@
         "reviewed_on": "2026-12-16",
         "scope_limit": "Caption identifiers only. The workbook supplies the observations and the decision supplies their status."
       }
+    },
+    "source-0572174c9cf03a47dabcfb64": {
+      "url": null,
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "source_type": "external_party_statement",
+      "reference": "H&M submission of 2 October 2026 to PTS, 25-20431, document 39, p. 2, section 2.4. Earlier release (PDF SHA-256 789b88623d50c6490fed928d903e913ef4165c0675ceff8dfec2c556488f3f8a).",
+      "passage": "Findings 2, 18, 29 and 63 concern language attributes on mixed-language links. Marking the whole link instead of just the text in another language can cause screen readers to mispronounce words. H&M said a manual fix on Swedish pages would be temporary and would leave the problem on other markets.",
+      "provenance_note": "Company account in a copy disclosed by PTS. Compared the visible text of all five scanned pages. No inference from obscured text."
+    },
+    "source-333d475efcbb346f537c45aa": {
+      "url": null,
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "source_type": "external_party_statement",
+      "reference": "H&M submission of 2 October 2026 to PTS, 25-20431, document 39, p. 2, section 2.4. Revised release of 1 December 2026 (PDF SHA-256 b1e62a2e7cec5d580a90a7174490aa37f7fb3823e719f38727b6ae3e2cc277b0).",
+      "passage": "The newly visible sentence in section 2.4 states that the problem extends beyond the Swedish pages and hm.com (sv). It does not identify any particular additional market, site or app.",
+      "provenance_note": "Company account in a copy disclosed by PTS. Compared the visible text of all five scanned pages. No inference from obscured text."
+    },
+    "source-176fbb9cac3a574d7e25a156": {
+      "url": null,
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS disclosure decision 26-18273, document 2, 1 December 2026, pp. 1–3. Related supervision file 25-20431, document 39.",
+      "passage": "PTS granted partial access. Page 3 identifies one sentence in section 2.4 for release. Details of the planned work, timing and technical solutions remain partly withheld.",
+      "provenance_note": "Reviewed the supplied decision and compared the two disclosed copies. The decision concerns access to records.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-01",
+        "document_sha256": "c1726e12b4edbe816229e74ce93951a988fd5fe69b00f35bbfbd518b1771cc64",
+        "reviewed_by": "Codex, documentary comparison",
+        "reviewed_on": "2026-12-16",
+        "scope_limit": "PTS confirms the extent of disclosure. H&M is the source of the statement about other markets."
+      }
     }
   },
   "domains": {
@@ -3149,7 +3187,8 @@
         "Samsung reported other fixes that PTS had not checked; Google’s other findings were explicitly rechecked. Do not equate these outcomes.",
         "Apohem/Adlibris/Doro/OnePlus notices to comment remain distinct from the 15 reviewed uppmaning decisions. Exemption submissions are not approvals.",
         "Bounded Friday discovery complete. MTM FAQ updated 1 December and official October memorandum distinguish January 2027 constitutional change from proposed, not adopted, implementing changes for 1 June 2027. MTM announces form maintenance on 7 December, not a permanent withdrawal. Konsumentverket explicitly supports public reports about transport websites/apps/tickets; Transportstyrelsen and exemption destinations remain unverified. Pending PTS January contact clarification, existing correspondence and legacy claims unchanged. Source-fidelity/public-wording review required before publication.",
-        "2026-12-16. Preserve the existing case ID. The October decision cites the full typography provision, while the workbook identifies the same text-spacing issue four times. Compare Denmark PRT-10-001201 for instructions and labelling. The two records do not establish testing of identical hardware variants."
+        "2026-12-16. Preserve the existing case ID. The October decision cites the full typography provision, while the workbook identifies the same text-spacing issue four times. Compare Denmark PRT-10-001201 for instructions and labelling. The two records do not establish testing of identical hardware variants.",
+        "2026-12-16. Swedish supervision and possible effects in other markets (H&M, 25-20431, se-pts-25-20431-20261118). H&M says the language-tagging problem behind findings 2, 18, 29 and 63 extends beyond its Swedish pages and hm.com (sv). The earlier release already explained why a Swedish-only fix would leave problems elsewhere. The one sentence released on 1 December makes the wider scope explicit. A fix could benefit users in other markets, but the records do not establish which markets share the issue or whether a fix was deployed. The Swedish inspection does not establish that PTS tested other countries or required changes there. See sweden-hm-language-scope-20261216."
       ],
       "public_entry_ids": [
         "sweden-1"
@@ -3205,6 +3244,13 @@
           "sources_checked": [],
           "limitations": "Documents supplied on request. No live reproduction. No review of unrelated Swedish cases.",
           "next_check": "After 22 January 2027 request the corrective report, any PTS recheck and follow-up decision, including any linked case number."
+        },
+        {
+          "attempted_on": "2026-12-16",
+          "scope": "Compared both releases of H&M’s submission (25-20431, document 39, section 2.4) against the PTS disclosure decision (26-18273, document 2).",
+          "sources_checked": [],
+          "limitations": "Documents supplied on request. The disclosure decision adds no enforcement action. No independent testing of other markets.",
+          "next_check": "If a follow-up report identifies affected language versions, record where H&M reports deploying a fix and what PTS actually verified."
         }
       ],
       "claims": [
@@ -4057,6 +4103,12 @@
           "question": "What did Google report by 22 January 2027 and what did PTS find on follow-up in 25-18807?",
           "owner": "Enforcement researcher",
           "resolved_when": "The corrective report and any PTS reassessment or decision establish the status after the deadline."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "In 25-20431, does the follow-up on findings 2, 18, 29 and 63 document any changes beyond the Swedish service?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "A dated report or recheck identifies the affected markets and distinguishes H&M’s reported changes from findings verified by PTS."
         }
       ]
     },
@@ -4947,6 +4999,52 @@
           "disposition": "research_only",
           "reason": "Inspection evidence does not establish a new national standards reference.",
           "next_action": "No change to the adoption table."
+        }
+      ]
+    },
+    {
+      "id": "sweden-hm-language-scope-20261216",
+      "country": "Sweden",
+      "recorded_on": "2026-12-16",
+      "source_refs": [
+        "source-ef71ce3859137ab4ee6124bb",
+        "source-0572174c9cf03a47dabcfb64",
+        "source-333d475efcbb346f537c45aa",
+        "source-176fbb9cac3a574d7e25a156"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "No change to the remit of PTS or its reporting routes.",
+          "next_action": "Keep the public page unchanged."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The disclosure decision does not change penalties or enforcement powers.",
+          "next_action": "Keep the public page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "H&M describes a wider language-tagging issue in a Swedish case. The material establishes no additional proceeding or verified outcome in another market.",
+          "next_action": "Check follow-up evidence before describing any wider effects.",
+          "pr": 141
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "No new evidence on national standards adoption.",
+          "next_action": "Keep the public page unchanged."
         }
       ]
     }
