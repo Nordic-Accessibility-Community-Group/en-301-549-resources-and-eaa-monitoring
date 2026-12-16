@@ -1,0 +1,56 @@
+{
+  "review_date": "2026-12-16",
+  "scope": "Live transfer of merged testing PRs #140 and #141.",
+  "reviewed_versions": {
+    "testing_140_merge": "030b401a749d2d11b0847c455156564bb7417ac4",
+    "testing_141_merge": "ddf69673246f1aafe806b5a5185a329fe93d7f91",
+    "live_base": "74db5ff0310c03aa1c4f0ec4419648825dda6870",
+    "initial_combined_content": "d6f73584b351e7104e682d158bf20efa26ce3604",
+    "final_content": "2293badb168c3992b0917769800924a87870a7e4"
+  },
+  "transfer": {
+    "result": "Pass with two recorded research-wording clarifications.",
+    "details": [
+      "Eight content files initially matched the merged testing versions exactly.",
+      "The final content changes only one research-note clause and one delivery reason, also mirrored in the generated routing index.",
+      "All original evidence objects, correspondence, claims and public wording are unchanged by those clarifications.",
+      "Live CONTRIBUTING.md and assets/contributing/making-changes-in-github.pptx are preserved.",
+      "The earlier review record is preserved as historical; this supplement records subsequent reviews."
+    ]
+  },
+  "reviews": {
+    "source_fidelity": {
+      "isolation": "Separate no-history source-to-wording reviewers; original passages and exact proposed wording only.",
+      "result": "Eight public-text segments and seven final research passages supported within the supplied sources.",
+      "corrections": "Two research passages were narrowed and rechecked: uncertainty about individually named markets, and the subject of a disclosure decision.",
+      "limits": "No authentication, independent technical retest or legal certification. Full source excerpts and detailed comparisons remain in the private working record."
+    },
+    "readability": {
+      "isolation": "Separate no-history B2 reviewer of public wording.",
+      "result": "Mostly suitable; one technical counting category retained for source precision.",
+      "limits": "Agent readability review does not replace human publication review."
+    },
+    "independent_pr": {
+      "isolation": "Separate no-history PR reviewer, distinct from source-language reviewers.",
+      "result": "No material content or transfer findings at the final content version.",
+      "scope": "Actual remote diffs, source mappings, preservation, routing, public qualifications and reviewer instructions.",
+      "limits": "Private originals assessed through the completed source-language reports and evidence metadata; unchanged legacy claims not freshly fact-checked."
+    },
+    "rendering": {
+      "method": "Ordinary Chrome, GitHub rendered preview.",
+      "scope": "Changed Denmark and Sweden enforcement passages and Denmark statement-template section.",
+      "result": "Paragraphs, columns, lists and headings rendered normally.",
+      "limits": "Desktop check only; not a full accessibility audit."
+    }
+  },
+  "validation": {
+    "enforcement_tests": "28 passed.",
+    "scoped_checks": "Country schemas, evidence fingerprints and references, source preservation, routing projection, row hashes and diff whitespace passed.",
+    "legacy_mapping": "14 unmatched rows on the source base, 13 after the change; no new mismatch.",
+    "other_known_failures": "Existing country-record, sanctions, adoption and link-audit failures remain. Twelve existing before/after source-check logs match apart from timings.",
+    "limits": "The twelve wider checks were compared from existing logs; scoped checks and enforcement tests were freshly run. Final live CI status is recorded in the PR description."
+  },
+  "human_review": "Required before merge. Agent reviews and CI do not approve publication.",
+  "sync_back": "After maintainer merge, include the two live research clarifications and this review record in the existing sync-back process.",
+  "preservation": "No main branch, backups, schedules or source documents changed during PR preparation."
+}
