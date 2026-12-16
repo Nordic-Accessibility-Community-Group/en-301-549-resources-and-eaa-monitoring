@@ -9348,6 +9348,55 @@
       ]
     },
     {
+      "id": "sweden-mtm-ebooks-20261216",
+      "country": "Sweden",
+      "recorded_on": "2026-12-16",
+      "source_refs": [
+        "source-4340332ab399aaf428ed83b7",
+        "source-cd78e4d87b9d3073ac35e75b",
+        "source-f43e5f60845635f5410a6b36",
+        "source-2e52364b0d17097a1c673d4c",
+        "source-76b86aa92ad7a1cd2d4cc10d",
+        "source-8a024efb87dff93ea3c332a5"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Describe manual reviews and the 2027 plan in the Sweden row. The Sweden section of Accessibility Statement Template.md addresses the written and spoken information duty and the limits of the MTM reply.",
+          "next_action": "Review both texts against answers 3 and 5, the public guidance and the later plan.",
+          "pr": 142
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The reply reports no corrective decisions and sets out no change to sanctions.",
+          "next_action": "Keep the sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Record the dated status of the three e-book investigations. Keep complaints separate from these cases and from PTS figures.",
+          "next_action": "Check for dated decisions, deadlines, rechecks or closures for each service before updating the November snapshot.",
+          "pr": 142
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Use of WCAG as technical guidance does not establish national adoption of a standard.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-switzerland-2026-09-27",
       "destinations": [
         {

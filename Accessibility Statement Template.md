@@ -48,9 +48,16 @@ The directive says that an assessment needs to be made and documented to be able
 
 ### Countries with stated demands
 #### Sweden
-In Sweden you need to have at least a summary of how you comply with the EAA in the General terms and conditions. It is OK to link to more information in the Accessibility statement which is easier administration. For complying with *oral format* it is enough to be accessible for usage with users assistive technology as reading tools or screen readers.
+
+Include information about how your service meets accessibility requirements in your general terms and conditions or an equivalent document. Make this information accessible to the public in both written and spoken form.
 
 Sweden requires information about a service’s accessibility to describe the service, how it works, which accessibility requirements apply and how those requirements are met. The information must also explain how compliance is ensured and identify any requirements covered by exemptions invoked by the service provider.
+
+##### E-book services
+
+You do not need to pre-record the spoken information. Built-in text-to-speech may meet the requirement if both the information and the read-aloud function are accessible. Each solution needs an individual assessment of how it works in practice.
+
+See <a href="https://www.mtm.se/tillganglighetslagen-och-tillsyn/vagledning/for-leverantorer-som-tillhandahaller-e-bocker/" hreflang="sv">MTM’s guidance for e-book providers</a> for the information you need to provide.
 
 #### Denmark
 

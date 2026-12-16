@@ -289,6 +289,7 @@ Type can be:
         </li>
         <li>In its reply of 27 November 2026, PTS explained that service supervision cases are closed for administrative reasons when a decision is sent. A new case is opened when the company reports its measures, allowing PTS to check whether the company followed the request. Closing the first case does not mean that supervision has ended.</li>
     </ul>
+      <p>As of 23 November 2026, the Swedish Agency for Accessible Media (MTM) had three open investigations into <strong>e-book services</strong>. They covered the Storytel and BookBeat apps and the Studora website. MTM chose the services based on company size and number of users. It had set no deadlines for fixes. MTM had received seven accessibility complaints that year. None had led to an investigation on its own.</p>
     </td>
     <td align="left" valign="top">2025-10-15</td>
     <td align="left" valign="top">2026-12-16</td>

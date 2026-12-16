@@ -2421,6 +2421,70 @@
         "reviewed_on": "2026-12-16",
         "scope_limit": "PTS confirms the extent of disclosure. H&M is the source of the statement about other markets."
       }
+    },
+    "source-4340332ab399aaf428ed83b7": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "MTM, Ärende-11186, reply of 23 November 2026, answers 1–5",
+      "passage": "1. “MTM inledde tillsynen i maj 2026.” “Tillsynsärendena omfattar apparna Storytel och BookBeat samt webbplatsen Studora.” Three cases involving three businesses, one service each, all still open. Seven complaints received in 2026 up to the reply. “Ingen av dessa har i sig lett till att ett tillsynsärende har inletts.” 2. “Vid urvalet till de första tillsynsärendena har vi utgått från företagens storlek och antal användare.” 3. “Som tekniskt stöd i granskningarna använder vi för närvarande endast WCAG 2.2, nivå AA. Det omfattar kriterierna på både nivå A och AA.” “Granskningarna genomförs för närvarande helt manuellt.” Swedish law governs the assessment. 4. No corrective decisions or deadlines yet. A full review follows any deadline. 5. “Bestämmelsen anger inte att den muntliga informationen måste vara förinspelad.” “En inbyggd uppläsningsfunktion kan vara ett sätt att uppfylla kravet.” Individual assessment of practical accessibility of both the information and the function. No such assessment in a case to date.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "Direct authority reply. Swedish excerpts and English summaries. SHA-256 covers the decoded plain-text part including quoted correspondence. Sender attribution is documentary only. Personal details and the full thread are withheld.",
+      "correspondence_review": {
+        "authority": "Swedish Agency for Accessible Media (MTM)",
+        "source_date": "2026-11-23",
+        "document_sha256": "fcfb29019cfdc7f4c416bdfe1cd415d0d8afad65350847a3e480d948fe3578e9",
+        "reviewed_by": "Codex, direct source comparison",
+        "reviewed_on": "2026-12-16",
+        "scope_limit": "Status, method and interpretation as reported on the reply date. The reference identifies the enquiry, not an investigation. No finding against a provider or approval of a particular tool."
+      }
+    },
+    "source-cd78e4d87b9d3073ac35e75b": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "MTM-H 2025/645, Tillsynsprocess ver.1, revised 6 May 2026, sections 3.2.1, 4.1.2, 5.3.1 and 7",
+      "passage": "Annual planning uses risk analysis. The review protocol covers applicable requirements. After a deadline to remedy deficiencies, MTM conducts a fresh assessment. Newly identified deficiencies during an active case receive a separate report, request and reasonable deadline within that case. Section 7 deals separately with formal orders.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "Process document supplied with the reply. SHA-256 covers the retained 19-page PDF. The date is its revision date.",
+      "correspondence_review": {
+        "authority": "Swedish Agency for Accessible Media (MTM)",
+        "source_date": "2026-05-06",
+        "document_sha256": "9448d392a313161a17efcfe0992ce3eb66b63ceca6b3c506ad743633dd8908b7",
+        "reviewed_by": "Codex, direct source comparison",
+        "reviewed_on": "2026-12-16",
+        "scope_limit": "Procedure only. No evidence that a provider received an order, missed a deadline or underwent a recheck."
+      }
+    },
+    "source-f43e5f60845635f5410a6b36": {
+      "url": "https://www.mtm.se/tillganglighetslagen-och-tillsyn/tillsyn/mtms-tillsyn-av-e-bocker/",
+      "accessed_on": "2026-12-16",
+      "source_type": "monitoring_body",
+      "section": "MTM:s tillsyn av e-böcker, Så går granskningen till",
+      "evidence": "MTM supervises consumer e-book services under an annual plan or following reports. The page links to the 2027 plan and distinguishes responsibility for files and software."
+    },
+    "source-2e52364b0d17097a1c673d4c": {
+      "url": "https://www.mtm.se/app/uploads/2026/12/Tillsynsplan-2027.pdf#page=1",
+      "accessed_on": "2026-12-16",
+      "source_type": "monitoring_body",
+      "section": "MTM-H 2026/732, Tillsynsplan 2027, pp. 2–3, Tillsyn and Prioriterade områden",
+      "evidence": "The 2027 plan covers software of operators established in Sweden, from sign-in through navigation and reading. It prioritises fiction files published in 2027 and supplied on the Swedish market by responsible operators established in Sweden. Constitutional protection makes review conditional on legislative changes taking effect. Audience size, complaints and earlier findings may inform selection."
+    },
+    "source-76b86aa92ad7a1cd2d4cc10d": {
+      "url": "https://www.mtm.se/tillganglighetslagen-och-tillsyn/vagledning/for-leverantorer-som-tillhandahaller-e-bocker/",
+      "accessed_on": "2026-12-16",
+      "source_type": "monitoring_body",
+      "section": "Information about the service, Hur ni ska lämna informationen",
+      "evidence": "Provide accessible public information in speech and writing, including how the service meets requirements in the general terms or equivalent document. This page describes the duty. The reply discusses how to provide spoken information."
+    },
+    "source-8a024efb87dff93ea3c332a5": {
+      "url": "https://pts.se/digital-inkludering/lagen-om-vissa-produkters-och-tjansters-tillganglighet/information-om-tjanstens-tillganglighet/",
+      "accessed_on": "2026-12-16",
+      "source_type": "monitoring_body",
+      "section": "Information om tjänstens tillgänglighet, how to provide information",
+      "evidence": "Public information in accessible written and spoken form accompanies the service. Include information on how the service meets the requirements in the general terms or equivalent documentation."
     }
   },
   "domains": {
@@ -3079,6 +3143,54 @@
           ],
           "scope": "MTM; constitutionally protected e-books",
           "review_note": "Narrow presentation check on 6 December 2026; see .github/agents/research/reviews/sweden-queued-2026-12-06.json. Reader observations may be cached; previous same-day browser observations remain explicitly dated. No correspondence, historical source or whole-country verification date changed."
+        },
+        {
+          "id": "monitoring-3bf7da506968d40126b58e81",
+          "field": "service_information",
+          "assertion": "Include information about how your service meets accessibility requirements in your general terms and conditions or an equivalent document. Make this information accessible to the public in both written and spoken form.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "source_refs": [
+            "source-76b86aa92ad7a1cd2d4cc10d",
+            "source-8a024efb87dff93ea3c332a5"
+          ],
+          "scope": "Swedish service accessibility information under the EAA.",
+          "review_note": "MTM and PTS guidance agree on both formats and where to include the information. Neither passage states that a summary and link always suffice."
+        },
+        {
+          "id": "monitoring-c9c39ff1f427623b78f1546e",
+          "field": "service_information",
+          "assertion": "In a reply on 23 November 2026, the Swedish Agency for Accessible Media (MTM) explained that providers do not have to pre-record the spoken information. Built-in text-to-speech may meet the requirement if both the information and the read-aloud function are accessible. Each solution needs an individual assessment of how it works in practice. At the time, MTM had never assessed such a solution in an investigation.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "source_refs": [
+            "source-76b86aa92ad7a1cd2d4cc10d"
+          ],
+          "scope": "MTM interpretation of section 24 of Ordinance (2023:676) for service information, distinct from reading the e-book itself.",
+          "review_note": "Direct MTM reply source-4340332ab399aaf428ed83b7, answer 5. The public guidance supports the underlying duty only. MTM gave no general ruling on whether a user’s own screen reader suffices and did not endorse a particular tool."
+        },
+        {
+          "id": "monitoring-44da8fe53eebdefd1752a82a",
+          "field": "additional_information",
+          "assertion": "On 23 November 2026, MTM said all its checks of e-book apps and websites were manual. WCAG 2.2 levels A and AA were its only technical guidance. MTM assessed compliance against Swedish accessibility law and regulations.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "source_refs": [],
+          "scope": "MTM checks of software for e-book services as of 23 November 2026.",
+          "review_note": "Direct MTM reply source-4340332ab399aaf428ed83b7, answer 3. Section 6 of Act (2023:254), Annex 2 to Ordinance (2023:676) and KRFS 2025:1 for e-book software. WCAG 2.2 describes the review method only. The reply is retained as correspondence in the enforcement evidence pool."
+        },
+        {
+          "id": "monitoring-893ad39a24312105117ea3b6",
+          "field": "additional_information",
+          "assertion": "In 2027, MTM plans to check how users sign in, navigate and read in apps and on websites. It also plans to check fiction e-book files published in 2027 and offered on the Swedish market. Both priorities cover providers established in Sweden. MTM can check constitutionally protected files only once the necessary legal changes take effect. See the 2027 plan on MTM’s e-book supervision page.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "source_refs": [
+            "source-f43e5f60845635f5410a6b36",
+            "source-2e52364b0d17097a1c673d4c"
+          ],
+          "scope": "MTM e-book supervision priorities for 2027.",
+          "review_note": "The November reply anticipated publication in December. The subsequent plan is separate evidence of intended work. It does not show that checks began or establish a date when all legal changes will apply."
         }
       ],
       "questions": [
@@ -3104,7 +3216,8 @@
         "2026-12-01 handoff: PTS reply 27 November says service cases close administratively when decisions are sent; follow-up receives a new case after measures are reported. This is not completion of supervision. Enforcement claim se-pts-administrative-closure-20261127.",
         "Follow-up, 6 December 2026: maintainer reports having sent an email asking where EAA enquiries/reports should go after the January 2027 transition and whether the old contact addresses will remain intact. Await the authority reply. This records the maintainer report, not a read or verified outgoing email. No reply is yet supplied; do not infer continued operation of current addresses or designate dmy@dmy.se as a replacement EAA filing route. Existing forms remain unchanged pending explicit guidance.",
         "6 December 2026 bounded discovery disposition (watcher-friday-discovery-20261206-sweden): Bounded Friday discovery complete. MTM FAQ updated 1 December and official October memorandum distinguish January 2027 constitutional change from proposed, not adopted, implementing changes for 1 June 2027. MTM announces form maintenance on 7 December, not a permanent withdrawal. Konsumentverket explicitly supports public reports about transport websites/apps/tickets; Transportstyrelsen and exemption destinations remain unverified. Pending PTS January contact clarification, existing correspondence and legacy claims unchanged. Source-fidelity/public-wording review required before publication.",
-        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-sweden): Add Konsumentverket transport public-reporting route and a qualified MTM e-book commencement note. January constitutional change is distinct from proposed June legislation. Preserve PTS correspondence, general January contacts and specialist routes. One-day form maintenance stays operational only. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-sweden): Add Konsumentverket transport public-reporting route and a qualified MTM e-book commencement note. January constitutional change is distinct from proposed June legislation. Preserve PTS correspondence, general January contacts and specialist routes. One-day form maintenance stays operational only. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope.",
+        "Has MTM assessed built-in text-to-speech for spoken service information in a specific case since its 23 November 2026 reply?"
       ]
     },
     "sanctions": {
@@ -3188,7 +3301,10 @@
         "Apohem/Adlibris/Doro/OnePlus notices to comment remain distinct from the 15 reviewed uppmaning decisions. Exemption submissions are not approvals.",
         "Bounded Friday discovery complete. MTM FAQ updated 1 December and official October memorandum distinguish January 2027 constitutional change from proposed, not adopted, implementing changes for 1 June 2027. MTM announces form maintenance on 7 December, not a permanent withdrawal. Konsumentverket explicitly supports public reports about transport websites/apps/tickets; Transportstyrelsen and exemption destinations remain unverified. Pending PTS January contact clarification, existing correspondence and legacy claims unchanged. Source-fidelity/public-wording review required before publication.",
         "2026-12-16. Preserve the existing case ID. The October decision cites the full typography provision, while the workbook identifies the same text-spacing issue four times. Compare Denmark PRT-10-001201 for instructions and labelling. The two records do not establish testing of identical hardware variants.",
-        "2026-12-16. Swedish supervision and possible effects in other markets (H&M, 25-20431, se-pts-25-20431-20261118). H&M says the language-tagging problem behind findings 2, 18, 29 and 63 extends beyond its Swedish pages and hm.com (sv). The earlier release already explained why a Swedish-only fix would leave problems elsewhere. The one sentence released on 1 December makes the wider scope explicit. A fix could benefit users in other markets, but the records do not name individual additional markets or establish whether a fix was deployed. The Swedish inspection does not establish that PTS tested other countries or required changes there. See sweden-hm-language-scope-20261216."
+        "2026-12-16. Swedish supervision and possible effects in other markets (H&M, 25-20431, se-pts-25-20431-20261118). H&M says the language-tagging problem behind findings 2, 18, 29 and 63 extends beyond its Swedish pages and hm.com (sv). The earlier release already explained why a Swedish-only fix would leave problems elsewhere. The one sentence released on 1 December makes the wider scope explicit. A fix could benefit users in other markets, but the records do not name individual additional markets or establish whether a fix was deployed. The Swedish inspection does not establish that PTS tested other countries or required changes there. See sweden-hm-language-scope-20261216.",
+        "MTM reply of 23 November 2026, answer 2. Complaints, tips and reports from providers can prompt a review. MTM considers severity, repeat reports concerning the same company and whether it reported the issue itself. Complaints and company reports also inform the next annual risk analysis. The 2026 plan was unchanged. MTM subsequently published its 2027 plan.",
+        "MTM-H 2025/645, section 5.3.1, p. 12. New issues during an active recheck stay in the same case with their own report, request and deadline. Distinguish this from new information after closure and from the PTS procedure.",
+        "MTM reply, answer 6. The records request concerned one ongoing case. MTM described postal delivery subject to acceptance of possible copying fees. The reply does not establish receipt of the individual case file."
       ],
       "public_entry_ids": [
         "sweden-1"
@@ -3251,6 +3367,18 @@
           "sources_checked": [],
           "limitations": "Documents supplied on request. The disclosure decision adds no enforcement action. No independent testing of other markets.",
           "next_check": "If a follow-up report identifies affected language versions, record where H&M reports deploying a fix and what PTS actually verified."
+        },
+        {
+          "attempted_on": "2026-12-16",
+          "scope": "MTM reply of 23 November 2026, process document MTM-H 2025/645, service information and the subsequent 2027 plan.",
+          "sources_checked": [
+            "https://www.mtm.se/tillganglighetslagen-och-tillsyn/tillsyn/mtms-tillsyn-av-e-bocker/",
+            "https://www.mtm.se/app/uploads/2026/12/Tillsynsplan-2027.pdf#page=1",
+            "https://www.mtm.se/tillganglighetslagen-och-tillsyn/vagledning/for-leverantorer-som-tillhandahaller-e-bocker/",
+            "https://pts.se/digital-inkludering/lagen-om-vissa-produkters-och-tjansters-tillganglighet/information-om-tjanstens-tillganglighet/"
+          ],
+          "limitations": "The November case status comes from the direct reply. The indexed Swedish plan was readable in full. Direct PDF retrieval was unreliable, so the public link goes to the MTM page listing it. No individual case decisions were reviewed.",
+          "next_check": "Check for dated decisions, deadlines, rechecks or closures for each service before updating the November snapshot."
         }
       ],
       "claims": [
@@ -4047,6 +4175,94 @@
           "source_refs": [
             "source-5a3a17b0757ee413f6e692af"
           ]
+        },
+        {
+          "id": "se-mtm-services-20261123",
+          "kind": "statistics",
+          "text": "As of 23 November 2026, the Swedish Agency for Accessible Media (MTM) had three open investigations into e-book services. They covered the Storytel and BookBeat apps and the Studora website. MTM chose the services based on company size and number of users. It had set no deadlines for fixes.",
+          "authority_or_court": "Swedish Agency for Accessible Media (MTM)",
+          "case_identifier": null,
+          "sectors": [
+            "E-books"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Section 6 of Act (2023:254), Annex 2 to Ordinance (2023:676) and KRFS 2025:1 for e-book software.",
+          "action_type": "Initial selection of e-book services",
+          "procedural_stage": "ongoing_monitoring",
+          "stage_detail": "MTM began supervising e-book services in May 2026. Individual opening dates are unknown. All three investigations were open on the date of the reply.",
+          "event_on": "2026-11-23",
+          "published_on": null,
+          "verified_on": "2026-12-16",
+          "status": "verified",
+          "statistics": {
+            "as_of": "2026-11-23",
+            "period": "May 2026 to 23 November 2026",
+            "units": "MTM e-book supervision cases",
+            "counting_basis": "Three cases, each concerning one service from a different company. All three remained open and zero had closed.",
+            "overlap_note": "The named services are the same three cases. Keep MTM counts separate from complaints and from PTS statistics."
+          },
+          "uncertainty": "No individual opening dates, decisions requiring corrective action or findings of infringement established.",
+          "next_check": "Check for dated decisions, deadlines, rechecks or closures for each service before updating the November snapshot.",
+          "source_refs": [
+            "source-4340332ab399aaf428ed83b7"
+          ]
+        },
+        {
+          "id": "se-mtm-complaints-20261123",
+          "kind": "statistics",
+          "text": "MTM had received seven accessibility complaints that year. None had led to an investigation on its own.",
+          "authority_or_court": "Swedish Agency for Accessible Media (MTM)",
+          "case_identifier": null,
+          "sectors": [
+            "E-books"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Section 6 of Act (2023:254), Annex 2 to Ordinance (2023:676) and KRFS 2025:1 for e-book software.",
+          "action_type": "Accessibility complaints received",
+          "procedural_stage": "complaint_lodged",
+          "stage_detail": "MTM records complaints separately from investigations.",
+          "event_on": "2026-11-23",
+          "published_on": null,
+          "verified_on": "2026-12-16",
+          "status": "verified",
+          "statistics": {
+            "as_of": "2026-11-23",
+            "period": "1 January to 23 November 2026",
+            "units": "Accessibility complaints received by MTM",
+            "counting_basis": "Seven reports. Zero had led individually to a supervision case.",
+            "overlap_note": "A complaint may concern a service under investigation. Do not add complaints to cases."
+          },
+          "uncertainty": "Complaints can inform risk assessment. No separate count of unique complainants, companies or confirmed violations.",
+          "next_check": "Check any later annual total for its reporting period and scope.",
+          "source_refs": [
+            "source-4340332ab399aaf428ed83b7"
+          ]
+        },
+        {
+          "id": "se-mtm-procedure-20261123",
+          "kind": "monitoring_activity",
+          "text": "After a deadline for fixes expires, MTM reviews the relevant software in full again before deciding whether to close the case or take further steps. New information received after closure goes into a supplementary case.",
+          "authority_or_court": "Swedish Agency for Accessible Media (MTM)",
+          "case_identifier": null,
+          "sectors": [
+            "E-books"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Section 6 of Act (2023:254), Annex 2 to Ordinance (2023:676) and KRFS 2025:1 for e-book software.",
+          "action_type": "Procedure for follow-up",
+          "procedural_stage": "unknown",
+          "stage_detail": "No deadlines, closures or post-closure checks reported by 23 November 2026.",
+          "event_on": "2026-11-23",
+          "published_on": null,
+          "verified_on": "2026-12-16",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The process describes future steps. The first three cases were still open.",
+          "next_check": "Check for dated decisions, deadlines, rechecks or closures for each service before updating the November snapshot.",
+          "source_refs": [
+            "source-4340332ab399aaf428ed83b7",
+            "source-cd78e4d87b9d3073ac35e75b"
+          ]
         }
       ],
       "questions": [
@@ -4109,6 +4325,12 @@
           "question": "In 25-20431, does the follow-up on findings 2, 18, 29 and 63 document any changes beyond the Swedish service?",
           "owner": "Sweden enforcement researcher",
           "resolved_when": "A dated report or recheck identifies the affected markets and distinguishes H&M’s reported changes from findings verified by PTS."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "Has MTM issued decisions or checked fixes for Storytel, BookBeat or Studora since 23 November 2026?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "A later dated reply or decision identifies the service, measures, any deadline and what MTM has checked."
         }
       ]
     },
@@ -5045,6 +5267,55 @@
           "disposition": "research_only",
           "reason": "No new evidence on national standards adoption.",
           "next_action": "Keep the public page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-mtm-ebooks-20261216",
+      "country": "Sweden",
+      "recorded_on": "2026-12-16",
+      "source_refs": [
+        "source-4340332ab399aaf428ed83b7",
+        "source-cd78e4d87b9d3073ac35e75b",
+        "source-f43e5f60845635f5410a6b36",
+        "source-2e52364b0d17097a1c673d4c",
+        "source-76b86aa92ad7a1cd2d4cc10d",
+        "source-8a024efb87dff93ea3c332a5"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Describe manual reviews and the 2027 plan in the Sweden row. The Sweden section of Accessibility Statement Template.md addresses the written and spoken information duty and the limits of the MTM reply.",
+          "next_action": "Review both texts against answers 3 and 5, the public guidance and the later plan.",
+          "pr": 142
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The reply reports no corrective decisions and sets out no change to sanctions.",
+          "next_action": "Keep the sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Record the dated status of the three e-book investigations. Keep complaints separate from these cases and from PTS figures.",
+          "next_action": "Check for dated decisions, deadlines, rechecks or closures for each service before updating the November snapshot.",
+          "pr": 142
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Use of WCAG as technical guidance does not establish national adoption of a standard.",
+          "next_action": "Keep the adoption page unchanged."
         }
       ]
     }
