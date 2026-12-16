@@ -79,6 +79,17 @@
       "accessed_on": "2026-09-27",
       "access": "reachable",
       "method": "web reader"
+    },
+    "source-17cff6231c119e0914affab7": {
+      "issuer": "ABNT; copy hosted by Câmara dos Deputados",
+      "url": "https://www2.camara.leg.br/a-camara/estruturaadm/gestao-na-camara-dos-deputados/responsabilidade-social-e-ambiental/acessibilidade/pdfs/ABNTNBR17225AcessibilidadeDigitalparaWeb.pdf",
+      "source_type": "official_standard_body",
+      "language": "pt",
+      "passage": "ABNT NBR 17225:2025 identifies its first edition as 11 March 2025. Section 6, Material de apoio, links the ETSI EN 301 549 V3.2.1 PDF among supporting materials. This does not state identical national adoption.",
+      "publication_date": "2025-03-11",
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "web reader; relevant source passages read"
     }
   },
   "domains": {
@@ -226,12 +237,30 @@
           "next_review_due": "2026-10-27",
           "existing_text": null,
           "review_note": "Round 2: source inspected for this narrow claim. Does not verify unrelated claims or current legal applicability. Prior assertions and sources retained in history."
+        },
+        {
+          "id": "adoption-brazil-reference-recheck-20261215",
+          "aspect": "reference",
+          "statement": "The parliamentary copy of ABNT NBR 17225:2025 retains the EN V3.2.1 link in its supporting-material section.",
+          "scope": "Narrow source relationship recheck; no new edition, adoption or legal-effect finding.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-17cff6231c119e0914affab7"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "Research-only observation from the bounded first monitoring pass. Earlier claims, sources, public mappings and correspondence are retained. This does not certify the full country record or establish an unobserved legal/status change."
         }
       ],
       "questions": [
         "Determine whether a separate instrument establishes EN adoption, equivalence or legal obligations; this standard reference does not settle that question.",
         "The earlier FNDE procurement lead remains uninspected; investigate only if needed for a separately scoped claim.",
-        "Round 2 (2026-09-27): Partial PDF recheck only. Bibliography found; encoded section 6 hyperlink not independently resolved in this round. Earlier verified source-fidelity evidence retained. Follow-up remains whether another instrument establishes adoption or legal use."
+        "Round 2 (2026-09-27): Partial PDF recheck only. Bibliography found; encoded section 6 hyperlink not independently resolved in this round. Earlier verified source-fidelity evidence retained. Follow-up remains whether another instrument establishes adoption or legal use.",
+        "2026-12-15 first pass: No revised EN adoption was established. A future latest-edition audit should use an accessible ABNT catalogue; the reviewed PDF only verifies the existing 2025 relationship."
       ],
       "attempts": [
         {
@@ -290,6 +319,22 @@
           "note": "PDF retrieved; bibliography item 11 includes an EN 301 549 V2.1.2 reference. Text search for the encoded V3.2.1 hyperlink did not resolve it this round. Earlier source-fidelity review and source records retained; this retrieval does not reverify the entire row.",
           "run_id": "adoption-round-2-2026-09-27",
           "url": "https://www2.camara.leg.br/a-camara/estruturaadm/gestao-na-camara-dos-deputados/responsabilidade-social-e-ambiental/acessibilidade/pdfs/ABNTNBR17225AcessibilidadeDigitalparaWeb.pdf"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://www2.camara.leg.br/a-camara/estruturaadm/gestao-na-camara-dos-deputados/responsabilidade-social-e-ambiental/acessibilidade/pdfs/ABNTNBR17225AcessibilidadeDigitalparaWeb.pdf",
+          "note": "Read first-edition cover and section 6 supporting material. The 2025 standard still links EN V3.2.1 as supporting material; this is not identical adoption or a nationwide legal duty.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "\"17225\" \"2026\" (official gov.br / abnt.org.br sources)",
+          "note": "Results included unrelated legislative numbers; none established a revised national standard. No absence conclusion.",
+          "run_id": "adoption-first-pass-2026-12-15"
         }
       ],
       "last_monthly_review": null,

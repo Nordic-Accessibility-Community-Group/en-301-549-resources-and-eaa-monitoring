@@ -24,6 +24,28 @@
       "accessed_on": "2026-09-27",
       "access": "reachable",
       "method": "web PDF reader, cover"
+    },
+    "source-7f3194cdf46de41f8cc4f9a4": {
+      "issuer": "Icelandic Standards (ÍST)",
+      "url": "https://stadlar.is/stadlabudin/vara/?ProductName=prEN-301549-1",
+      "source_type": "official_standard_body",
+      "language": "is",
+      "passage": "Actual catalogue heading ÍST EN 301549:2026; Gildistaka 15.10.2026 and advertised 15 October 2026. The prior 2021 item says Fellur úr gildi 15.10.2026. Product URL slugs contain prEN but the inspected titles and status identify the national 2026 and 2021 entries, not a draft inferred from the URL. Exact ETSI V-number and statutory use are not shown.",
+      "publication_date": null,
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "ordinary Chrome browser; source content inspected by root agent"
+    },
+    "source-0bf38bf928a48cddd54e6834": {
+      "issuer": "Icelandic Standards (ÍST)",
+      "url": "https://stadlar.is/stadlabudin/vara/?ProductName=prEN-301549-2",
+      "source_type": "official_standard_body",
+      "language": "is",
+      "passage": "Actual heading ÍST EN 301549:2021; status Fellur úr gildi 15.10.2026 (ceases to be valid on 15 October 2026). The displayed link was followed to the separate 2026 item.",
+      "publication_date": null,
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "ordinary Chrome browser; actual catalogue status and new-edition link inspected by root agent"
     }
   },
   "domains": {
@@ -183,12 +205,88 @@
           "next_review_due": "2026-10-27",
           "existing_text": null,
           "review_note": "User-requested Version-column normalization. Previous year-only designation retained in historical claim adoption-iceland-deeper-cell-3."
+        },
+        {
+          "id": "adoption-iceland-national-edition-20261215",
+          "aspect": "adoption",
+          "statement": "Adopted",
+          "scope": "National standards-body catalogue shows the final 2026 national edition; no legal mandate inferred.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-7f3194cdf46de41f8cc4f9a4"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "New browser-verified observation. Earlier observations and evidence retained; national-standard events and legal events remain distinct. Exact public wording receives isolated source-fidelity review in .github/agents/adoption/reviews/national-updates-2026-12-15.json."
+        },
+        {
+          "id": "adoption-iceland-national-edition-date-20261215",
+          "aspect": "date",
+          "statement": "Standard effective: 2026-10-15",
+          "scope": "Date of national standard effectiveness/publication, not a statutory commencement date.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-7f3194cdf46de41f8cc4f9a4"
+          ],
+          "event_dates": [
+            {
+              "kind": "effective",
+              "value": "2026-10-15"
+            }
+          ],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "New browser-verified observation. Earlier observations and evidence retained; national-standard events and legal events remain distinct. Exact public wording receives isolated source-fidelity review in .github/agents/adoption/reviews/national-updates-2026-12-15.json."
+        },
+        {
+          "id": "adoption-iceland-national-edition-label-20261215",
+          "aspect": "edition",
+          "statement": "2026 national edition (ETSI version unconfirmed)",
+          "scope": "The national year is verified; the precise ETSI V-number is not inferred from it.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-7f3194cdf46de41f8cc4f9a4"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "New browser-verified observation. Earlier observations and evidence retained; national-standard events and legal events remain distinct. Exact public wording receives isolated source-fidelity review in .github/agents/adoption/reviews/national-updates-2026-12-15.json."
+        },
+        {
+          "id": "adoption-iceland-national-edition-catalogue-20261215",
+          "aspect": "scope",
+          "statement": "ÍST EN 301549:2026. The 2021 edition ceased to be valid on 15 October 2026.",
+          "scope": "Current national catalogue observation; no change in statutory requirements established.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-7f3194cdf46de41f8cc4f9a4",
+            "source-0bf38bf928a48cddd54e6834"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "New browser-verified observation. Earlier observations and evidence retained; national-standard events and legal events remain distinct. Exact public wording receives isolated source-fidelity review in .github/agents/adoption/reviews/national-updates-2026-12-15.json."
         }
       ],
       "questions": [
         "Follow-up: obtain an Icelandic Standards catalogue entry and separately establish WAD/EEA legal scope; no precise primary result established in bounded searches.",
         "Round 2 (2026-09-27): No inspectable ÍST catalogue source located; inherited adoption unchanged. Next useful action: locate a precise national identifier/catalogue entry or supplied primary evidence, not repeated generic searches.",
-        "Deeper round (2026-09-27): National catalogue identity and standard-effective date resolved. Separately investigate legal/procurement use if required. Check whether the separate FprEN consultation (deadline 2026-08-22) progresses to national publication; do not replace current edition based on a draft."
+        "Deeper round (2026-09-27): National catalogue identity and standard-effective date resolved. Separately investigate legal/procurement use if required. Check whether the separate FprEN consultation (deadline 2026-08-22) progresses to national publication; do not replace current edition based on a draft.",
+        "2026-12-15 first pass: Use one ordinary-browser fallback for the existing ÍST catalogue URL and inspect any supersession/new edition, retaining the 2021 evidence meanwhile.",
+        "2026-12-15 browser follow-up resolved national-catalogue access and established the 2026 edition. Confirm the exact ETSI V-number from national standard text or explicit equivalence metadata; no statutory-reference update inferred."
       ],
       "attempts": [
         {
@@ -300,34 +398,77 @@
           "outcome": "reachable",
           "note": "EN version/year mapping for user-requested label change; no fresh national audit.",
           "run_id": "adoption-version-labels-2026-09-27"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://stadlar.is/stadlabudin/vara/?ProductName=prEN-301549-2",
+          "note": "Reader could not retrieve the catalogue record; prior publication/edition claims remain unchanged.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:stadlar.is \"EN 301549\" \"2026\"",
+          "note": "No useful official result; no conclusion that a new edition is absent.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:stadlar.is \"ÍST EN 301549\"",
+          "note": "No useful alternative catalogue URL found.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "url": "https://stadlar.is/stadlabudin/vara/?ProductName=prEN-301549-2",
+          "on": "2026-12-15",
+          "method": "ordinary Chrome browser",
+          "outcome": "reachable",
+          "note": "Fallback succeeded. 2021 catalogue heading and Fellur úr gildi 15.10.2026 were visible; followed displayed link to 2026 entry.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 2
+        },
+        {
+          "url": "https://stadlar.is/stadlabudin/vara/?ProductName=prEN-301549-1",
+          "on": "2026-12-15",
+          "method": "ordinary Chrome browser",
+          "outcome": "reachable",
+          "note": "Read actual 2026 national item heading and Gildistaka 15.10.2026. Exact ETSI V-number not visible.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
         }
       ],
       "last_monthly_review": null,
       "last_full_review": null,
-      "public_row_sha256": "5def8c046bf6d3acdf0e27fbe4fc0c824f2354e659a3a7b27b46938dadfb3288",
+      "public_row_sha256": "c157e67a6b41db604d311e178c60befa4636bdde80a18f3996d2eecc5711ab73",
       "public_claim_ids": [
-        "adoption-iceland-deeper-cell-1",
-        "adoption-iceland-deeper-cell-2",
-        "adoption-iceland-version-label",
-        "adoption-iceland-deeper-cell-4"
+        "adoption-iceland-national-edition-20261215",
+        "adoption-iceland-national-edition-date-20261215",
+        "adoption-iceland-national-edition-label-20261215",
+        "adoption-iceland-national-edition-catalogue-20261215"
       ],
       "public_cells": {
         "0": [],
         "1": [
-          "adoption-iceland-deeper-cell-1"
+          "adoption-iceland-national-edition-20261215"
         ],
         "2": [
-          "adoption-iceland-deeper-cell-2"
+          "adoption-iceland-national-edition-date-20261215"
         ],
         "3": [
-          "adoption-iceland-version-label"
+          "adoption-iceland-national-edition-label-20261215"
         ],
         "4": [
-          "adoption-iceland-deeper-cell-4"
+          "adoption-iceland-national-edition-catalogue-20261215"
         ],
         "5": []
       },
-      "review_report": ".github/agents/adoption/reviews/version-labels-2026-09-27.json"
+      "review_report": ".github/agents/adoption/reviews/national-updates-2026-12-15.json"
     }
   },
   "deliveries": [
@@ -498,6 +639,49 @@
         }
       ],
       "country": "Iceland"
+    },
+    {
+      "id": "adoption-first-pass-2026-12-15-iceland-public",
+      "country": "Iceland",
+      "recorded_on": "2026-12-15",
+      "destinations": [
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/iceland.json",
+          "disposition": "proposed",
+          "reason": "Supported national standard or legal-reference update proposed on the Adoption page.",
+          "next_action": "Review the exact public wording and official source before merging.",
+          "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "This national-standard/legal-reference event establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "This national-standard/legal-reference event establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/iceland.json",
+          "disposition": "research_only",
+          "reason": "This national-standard/legal-reference event establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        }
+      ]
     }
   ]
 }

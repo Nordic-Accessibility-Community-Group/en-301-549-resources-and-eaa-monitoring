@@ -172,7 +172,8 @@
       "questions": [
         "Follow-up: obtain TSE catalogue and exact edition/date; no inspectable primary result established in bounded searches.",
         "Round 2 (2026-09-27): Government platform statement is only a scoped lead. Next useful action: obtain a TSE catalogue record with TS identifier, EN edition and adoption/publication date.",
-        "Deeper round (2026-09-27): TSE identity, acceptance, source edition and separate translation date resolved. Check future amendments and legal/procurement use separately; no mandatory scope inferred from national standard status."
+        "Deeper round (2026-09-27): TSE identity, acceptance, source edition and separate translation date resolved. Check future amendments and legal/procurement use separately; no mandatory scope inferred from national standard status.",
+        "2026-12-15 first pass: Use one ordinary-browser fallback for the exact TSE catalogue URL, checking national publication and translation dates separately from any newer EN edition."
       ],
       "attempts": [
         {
@@ -300,6 +301,31 @@
           "outcome": "reachable",
           "note": "EN version/year mapping for user-requested label change; no fresh national audit.",
           "run_id": "adoption-version-labels-2026-09-27"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://intweb.tse.org.tr/Standard/Standard/Standard.aspx?081118051115108051104119110104055048065082077055103076076056084105047051104051110076085057097102065111105120071070082088101056114104069120101121108122119122071052079098119049047051082103098108102079097083050067116086076072077108090104075078106083119048053080109048072100072080087053101108083054100057111108068054077102048088101056086052068084117049107111099043055087081086101067054115074102119089065054121068065066052075105050050081069068087097114081061061",
+          "note": "Reader could not retrieve the TSE catalogue record (reader reported a rewritten URL with a trailing equals sign). Earlier adoption/translation dates remain unaltered.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:intweb.tse.org.tr \"EN 301549\" 2026",
+          "note": "No useful official replacement item found.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:tse.org.tr \"TS EN 301549\" \"2021\"",
+          "note": "No useful official alternative item found.",
+          "run_id": "adoption-first-pass-2026-12-15"
         }
       ],
       "last_monthly_review": null,

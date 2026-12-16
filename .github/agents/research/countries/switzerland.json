@@ -57,6 +57,28 @@
       "accessed_on": "2026-09-27",
       "access": "reachable",
       "method": "web PDF reader, cover"
+    },
+    "source-772f22ea88b8f081565f5795": {
+      "issuer": "Swiss Association for Standardization (SNV)",
+      "url": "https://connect.snv.ch/de/sn-en-301549-2026",
+      "source_type": "official_standard_body",
+      "language": "de",
+      "passage": "The 2021 catalogue still displays Aktuell but has an explicit Neuste Ausgabe link to SN EN 301549:2026. The 2026 item displays Aktuell with issue date and valid-from date 1 October 2026. The inspected page establishes a newer national edition, not withdrawal of every 2021 copy or a statutory-reference change. Exact ETSI V-number is not established by the catalogue year alone.",
+      "publication_date": null,
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "ordinary Chrome browser; source content inspected by root agent"
+    },
+    "source-e0d859c42d30b44a7048f903": {
+      "issuer": "Swiss Association for Standardization (SNV)",
+      "url": "https://connect.snv.ch/de/sn-en-301549-2021",
+      "source_type": "official_standard_body",
+      "language": "de",
+      "passage": "Actual heading SN EN 301549:2021; status Aktuell remains displayed. Its Neuste Ausgabe (latest edition) link leads to the separate SN EN 301549:2026 item. This is not a recorded withdrawal of the 2021 edition.",
+      "publication_date": null,
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "ordinary Chrome browser; actual catalogue status and new-edition link inspected by root agent"
     }
   },
   "domains": {
@@ -236,12 +258,88 @@
           "next_review_due": "2026-10-27",
           "existing_text": null,
           "review_note": "User-requested Version-column normalization. Previous year-only designation retained in historical claim adoption-switzerland-deeper-cell-3."
+        },
+        {
+          "id": "adoption-switzerland-national-edition-20261215",
+          "aspect": "adoption",
+          "statement": "Adopted",
+          "scope": "National standards-body catalogue shows the final 2026 national edition; no legal mandate inferred.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-772f22ea88b8f081565f5795"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "New browser-verified observation. Earlier observations and evidence retained; national-standard events and legal events remain distinct. Exact public wording receives isolated source-fidelity review in .github/agents/adoption/reviews/national-updates-2026-12-15.json."
+        },
+        {
+          "id": "adoption-switzerland-national-edition-date-20261215",
+          "aspect": "date",
+          "statement": "Published: 2026-10-01",
+          "scope": "Date of national standard effectiveness/publication, not a statutory commencement date.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-772f22ea88b8f081565f5795"
+          ],
+          "event_dates": [
+            {
+              "kind": "publication",
+              "value": "2026-10-01"
+            }
+          ],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "New browser-verified observation. Earlier observations and evidence retained; national-standard events and legal events remain distinct. Exact public wording receives isolated source-fidelity review in .github/agents/adoption/reviews/national-updates-2026-12-15.json."
+        },
+        {
+          "id": "adoption-switzerland-national-edition-label-20261215",
+          "aspect": "edition",
+          "statement": "2026 national edition (ETSI version unconfirmed)",
+          "scope": "The national year is verified; the precise ETSI V-number is not inferred from it.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-772f22ea88b8f081565f5795"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "New browser-verified observation. Earlier observations and evidence retained; national-standard events and legal events remain distinct. Exact public wording receives isolated source-fidelity review in .github/agents/adoption/reviews/national-updates-2026-12-15.json."
+        },
+        {
+          "id": "adoption-switzerland-national-edition-catalogue-20261215",
+          "aspect": "scope",
+          "statement": "SN EN 301549:2026. Listed as current by SNV; the 2021 catalogue points to it as the latest edition.",
+          "scope": "Current national catalogue observation; no change in statutory requirements established.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-772f22ea88b8f081565f5795",
+            "source-e0d859c42d30b44a7048f903"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "New browser-verified observation. Earlier observations and evidence retained; national-standard events and legal events remain distinct. Exact public wording receives isolated source-fidelity review in .github/agents/adoption/reviews/national-updates-2026-12-15.json."
         }
       ],
       "questions": [
         "Follow-up: distinguish eCH guidance, standards-body adoption and enacted obligations. A government bill-message PDF is only an uninspected proposal lead.",
         "Round 2 (2026-09-27): eCH source supports WCAG guidance but does not settle the inherited EN reference. Next useful action: obtain a precise SNV catalogue identifier or official instrument explicitly referencing EN 301 549.",
-        "Deeper round (2026-09-27): National adoption, publication and supersession resolved using SNV. Legal/procurement use and exact equivalence grade require separate evidence. Earlier eCH/WCAG guidance does not determine national EN adoption."
+        "Deeper round (2026-09-27): National adoption, publication and supersession resolved using SNV. Legal/procurement use and exact equivalence grade require separate evidence. Earlier eCH/WCAG guidance does not determine national EN adoption.",
+        "2026-12-15 first pass: Use one ordinary-browser fallback for the SNV catalogue to inspect current/superseded status and any newer national edition; legal references require separate sources.",
+        "2026-12-15 browser follow-up resolved national-catalogue access and established the 2026 edition. Confirm the exact ETSI V-number from national standard text or explicit equivalence metadata; no statutory-reference update inferred."
       ],
       "attempts": [
         {
@@ -345,34 +443,77 @@
           "outcome": "reachable",
           "note": "EN version/year mapping for user-requested label change; no fresh national audit.",
           "run_id": "adoption-version-labels-2026-09-27"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://connect.snv.ch/de/sn-en-301549-2021",
+          "note": "Reader could not retrieve SNV record; search access also reported robots restriction. No fresh current-edition or legal-effect verification.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:snv.ch \"SN EN 301549\" \"2026\"",
+          "note": "No useful accessible official alternative found.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:snv.ch \"SN EN 301549:2021\"",
+          "note": "No useful accessible official alternative found; do not infer continued current status from absence.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "url": "https://connect.snv.ch/de/sn-en-301549-2021",
+          "on": "2026-12-15",
+          "method": "ordinary Chrome browser",
+          "outcome": "reachable",
+          "note": "Fallback succeeded. 2021 item still says Aktuell but explicitly links Neuste Ausgabe to the 2026 item; did not infer 2021 withdrawal.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 2
+        },
+        {
+          "url": "https://connect.snv.ch/de/sn-en-301549-2026",
+          "on": "2026-12-15",
+          "method": "ordinary Chrome browser",
+          "outcome": "reachable",
+          "note": "Read actual 2026 national item heading and Aktuell, issue date and valid-from date 1 October 2026. Exact ETSI V-number not visible.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
         }
       ],
       "last_monthly_review": null,
       "last_full_review": null,
-      "public_row_sha256": "9fec77e7d7f162db59a9e43eb89afc0b79f7258e37b3e96303b65e5fab96d852",
+      "public_row_sha256": "bd658304a801e0df2623f04d5943b6aeaf1da5b7e8224b323fd4c1f0556f9f8f",
       "public_claim_ids": [
-        "adoption-switzerland-deeper-cell-1",
-        "adoption-switzerland-deeper-cell-2",
-        "adoption-switzerland-version-label",
-        "adoption-switzerland-deeper-cell-4"
+        "adoption-switzerland-national-edition-20261215",
+        "adoption-switzerland-national-edition-date-20261215",
+        "adoption-switzerland-national-edition-label-20261215",
+        "adoption-switzerland-national-edition-catalogue-20261215"
       ],
       "public_cells": {
         "0": [],
         "1": [
-          "adoption-switzerland-deeper-cell-1"
+          "adoption-switzerland-national-edition-20261215"
         ],
         "2": [
-          "adoption-switzerland-deeper-cell-2"
+          "adoption-switzerland-national-edition-date-20261215"
         ],
         "3": [
-          "adoption-switzerland-version-label"
+          "adoption-switzerland-national-edition-label-20261215"
         ],
         "4": [
-          "adoption-switzerland-deeper-cell-4"
+          "adoption-switzerland-national-edition-catalogue-20261215"
         ],
         "5": []
       },
-      "review_report": ".github/agents/adoption/reviews/version-labels-2026-09-27.json"
+      "review_report": ".github/agents/adoption/reviews/national-updates-2026-12-15.json"
     }
   },
   "deliveries": [
@@ -543,6 +684,49 @@
         }
       ],
       "country": "Switzerland"
+    },
+    {
+      "id": "adoption-first-pass-2026-12-15-switzerland-public",
+      "country": "Switzerland",
+      "recorded_on": "2026-12-15",
+      "destinations": [
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/switzerland.json",
+          "disposition": "proposed",
+          "reason": "Supported national standard or legal-reference update proposed on the Adoption page.",
+          "next_action": "Review the exact public wording and official source before merging.",
+          "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "This national-standard/legal-reference event establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "This national-standard/legal-reference event establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/switzerland.json",
+          "disposition": "research_only",
+          "reason": "This national-standard/legal-reference event establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        }
+      ]
     }
   ]
 }

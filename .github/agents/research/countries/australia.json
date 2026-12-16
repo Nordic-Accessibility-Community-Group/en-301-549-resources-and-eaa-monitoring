@@ -79,6 +79,17 @@
       "accessed_on": "2026-10-02",
       "access": "reachable",
       "method": "web PDF text, printed pp1,75-76,103; screenshot attempts failed"
+    },
+    "source-aab1472c926e9fcd1d7c2957": {
+      "issuer": "Australian Government, Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/F2005B01059/latest",
+      "source_type": "official_law",
+      "language": "en",
+      "passage": "Current compilation F2026C01154 (C05) is in force from 13 October 2026. Endnote 3 explicitly records the Disability Standards for Accessible Public Transport Amendment 2026 (F2026L01002), registered 30 July 2026, commencing 13 October 2026 under section 2(1), item 1. Section 25.2 requires selected AS EN 301 549:2020 provisions for fare systems. Section 35.22 applies section 25.2 to new conveyances and new premises and infrastructure, and fare-system elements installed on or after the commencement day. Part 35 definitions qualify new/existing assets. Self-repeal of the amending instrument on 14 October under section 48A does not repeal the amendments in the principal standards.",
+      "publication_date": null,
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "ordinary Chrome browser; source content inspected by root agent"
     }
   },
   "domains": {
@@ -294,6 +305,28 @@
           "next_review_due": "2026-10-09",
           "existing_text": null,
           "review_note": "Research-only uncertainty. Not included in public_claim_ids. Do not infer absence of work, automatic national adoption or legal effect."
+        },
+        {
+          "id": "adoption-australia-transport-commencement-20261215",
+          "aspect": "reference",
+          "statement": "The 2026 public-transport amendments commenced on 13 October 2026. Section 25.2 references selected AS EN 301 549:2020 requirements for fare systems; section 35.22 applies them to new conveyances, new premises and infrastructure, and fare-system elements installed from commencement.",
+          "scope": "Selected fare-system requirements only. The new/existing asset definitions and application conditions in Part 35 remain applicable; no universal immediate retrofit requirement or adoption of AS EN 301 549:2024 for these statutory clauses is inferred.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-aab1472c926e9fcd1d7c2957"
+          ],
+          "event_dates": [
+            {
+              "kind": "effective",
+              "value": "2026-10-13"
+            }
+          ],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "New browser-verified observation. Earlier observations and evidence retained; national-standard events and legal events remain distinct. Exact public wording receives isolated source-fidelity review in .github/agents/adoption/reviews/national-updates-2026-12-15.json."
         }
       ],
       "questions": [
@@ -301,7 +334,9 @@
         "Round 2 (2026-09-27): Resolved the prior current-catalogue question: AS EN 301 549:2024 supersedes the 2020 edition. Preserve the 2020 sample and version as history. Follow-up: inspect future catalogue amendments; establish legal/procurement obligations separately if needed.",
         "2026-10-02: No public national timetable for adopting EN 301 549 V4.1.1 was identified in the checked Standards Australia catalogue and targeted official-source searches. This is unknown, not evidence of no work. Next: inspect an IT-040 project announcement or national draft when available; do not infer Australian adoption from ETSI publication.",
         "2026-10-02: Transport amendment commencement calendar date remains unconfirmed. Check the register commencement and parliamentary disallowance record before describing these amended requirements as currently in force. Scope here is selected digital/ICT law and standards, not an exhaustive state/territory or built-environment survey.",
-        "2026-10-02 scope correction: the Adoption page is limited to EN 301 549 adoption, references and revision work. Broader accessibility laws, WCAG and unrelated standards remain research-only; removed public claim IDs: adoption-australia-guidance-20261002. All evidence, claims and prior reviews retained."
+        "2026-10-02 scope correction: the Adoption page is limited to EN 301 549 adoption, references and revision work. Broader accessibility laws, WCAG and unrelated standards remain research-only; removed public claim IDs: adoption-australia-guidance-20261002. All evidence, claims and prior reviews retained.",
+        "2026-12-15 first pass: Check the actual Standards Australia catalogue item and current F2026L01002 commencement/application details in an ordinary browser; distinguish registration, commencement and phased application.",
+        "2026-12-15 browser follow-up resolved the 2026-10-02 commencement question: 13 October 2026 is explicit in the current principal standards. Prior pending-commencement observation retained as historical evidence. The national catalogue/current edition check remains separate and unresolved."
       ],
       "attempts": [
         {
@@ -444,17 +479,79 @@
           "outcome": "unreachable",
           "note": "PDF screenshots failed for pages 4,78,79; relevant text extraction succeeded",
           "run_id": "accessibility-laws-2026-10-02"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unknown",
+          "url": "https://store.standards.org.au/product/as-en-301-549-2024",
+          "note": "Reader returned an image-only shell, not the catalogue item. No current edition/status verification.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://www.legislation.gov.au/F2026L01002/latest/text",
+          "note": "Reader could not retrieve the instrument; no new commencement conclusion. One ordinary-browser fallback remains available in this run.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unknown",
+          "url": "https://www.standards.org.au/standards-catalogue/standard-details?designation=as-en-301-549-2020",
+          "note": "Reader returned unrelated AS 4373-1996 (Pruning of amenity trees). The response does not verify the requested EN adoption.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unknown",
+          "url": "https://www.standards.org.au/standards-catalogue/standard-details?designation=as-en-301-549-2024",
+          "note": "Reader returned unrelated AS 4373-1996 (Pruning of amenity trees). The response does not verify the requested EN adoption.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:standards.org.au \"AS EN 301 549:2024\"",
+          "note": "Located official catalogue/store leads. An indexed result says the 2024 edition supersedes 2020; actual catalogue responses were shells or unrelated content, so no fresh verified claim.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2026L01002/latest/text",
+          "on": "2026-12-15",
+          "method": "ordinary Chrome browser",
+          "outcome": "reachable",
+          "note": "Fallback succeeded. Instrument details show self-repeal on 14 October 2026; followed its interaction to the principal standards to verify continuing legal effect.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 2
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2005B01059/latest",
+          "on": "2026-12-15",
+          "method": "ordinary Chrome browser",
+          "outcome": "reachable",
+          "note": "Read current compilation F2026C01154 (C05), endnote 3, section 25.2 and Part 35 including section 35.22. Explicit commencement 13 October 2026; not inferred from parliamentary dates.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
         }
       ],
       "last_monthly_review": null,
       "last_full_review": null,
-      "public_row_sha256": "0ad0b014aed13a5d0971a3c045ceeee30a2ad0cf54d6832d695ad51a3e6f8bcd",
+      "public_row_sha256": "5562b68d6dfc558283753577ae035462d95edcc496dc43ba2f55545f1d8b02ce",
       "public_claim_ids": [
         "adoption-australia-round2-cell-1",
         "adoption-australia-round2-cell-2",
         "adoption-australia-version-label",
         "adoption-australia-round2-cell-4",
-        "adoption-australia-transport-20261002"
+        "adoption-australia-transport-commencement-20261215"
       ],
       "public_cells": {
         "0": [],
@@ -470,10 +567,10 @@
         ],
         "4": [
           "adoption-australia-round2-cell-4",
-          "adoption-australia-transport-20261002"
+          "adoption-australia-transport-commencement-20261215"
         ]
       },
-      "review_report": ".github/agents/adoption/reviews/en-only-scope-2026-10-02.json"
+      "review_report": ".github/agents/adoption/reviews/national-updates-2026-12-15.json"
     }
   },
   "deliveries": [
@@ -641,6 +738,49 @@
           "disposition": "not_applicable",
           "reason": "This pass establishes non-EAA legal/standards context, not a new enforcement event or EAA monitoring/sanctions change. Evidence retained in adoption domain; no unsupported cross-page claim.",
           "next_action": "No public change from this evidence event.",
+          "pr": null
+        }
+      ]
+    },
+    {
+      "id": "adoption-first-pass-2026-12-15-australia-public",
+      "country": "Australia",
+      "recorded_on": "2026-12-15",
+      "destinations": [
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/australia.json",
+          "disposition": "proposed",
+          "reason": "Supported national standard or legal-reference update proposed on the Adoption page.",
+          "next_action": "Review the exact public wording and official source before merging.",
+          "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "This national-standard/legal-reference event establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "This national-standard/legal-reference event establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
+          "pr": null
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "This national-standard/legal-reference event establishes no new EAA reporting route, sanction or enforcement event.",
+          "next_action": "No public change from this event.",
           "pr": null
         }
       ]

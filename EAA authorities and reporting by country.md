@@ -144,7 +144,7 @@ For possible penalties and other enforcement measures, see <a href="EAA%20sancti
       </ul>
       <p><strong>Audiovisual access:</strong></p>
       <ul>
-        <li><a href="https://aem.hr/" hreflang="hr">Agencija za elektroničke medije (AEM)</a></li>
+        <li><a href="https://aem.hr/" hreflang="hr">Agencija za medije</a></li>
       </ul>
       <p><strong>Banking:</strong></p>
       <ul>
@@ -195,6 +195,7 @@ For possible penalties and other enforcement measures, see <a href="EAA%20sancti
     <td align="left" valign="top">
       <p>Accessibility information: public availability required for covered services; microenterprise service providers excluded (Articles 4(2), 15; Annex V).</p>
       <p>⚖️ EAA implementing law: <a href="https://narodne-novine.nn.hr/clanci/sluzbeni/2025_06_89_1231.html" hreflang="hr">Zakon o zahtjevima za pristupačnost proizvoda i usluga (NN 89/2025)</a>.</p>
+      <p>Amended by <a href="https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_114_1371.html" hreflang="hr">NN 114/2026</a>, effective 15 October 2026.</p>
     </td>
   </tr>
   <tr>

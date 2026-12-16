@@ -46,6 +46,28 @@
       "accessed_on": "2026-09-27",
       "access": "reachable",
       "method": "web PDF reader"
+    },
+    "source-c5266e98ade0329f7ad2ba50": {
+      "issuer": "Kenya Bureau of Standards; copy hosted by ICT Authority",
+      "url": "https://cms.icta.go.ke/sites/default/files/2024-10/Kenya-Accessibility-Standard-ICT-Products-and-Services_KS-2952-1-2-2022_May_2023_.pdf",
+      "source_type": "official_standard_body",
+      "language": "en",
+      "passage": "The first-edition KS 2952-1:2022 foreword says reference was made to EN 301-549 V3.2.1:2021-03 during preparation. The combined official copy contains the two 2022 parts. The foreword describes a reference, not identical adoption.",
+      "publication_date": "2022",
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "web reader; relevant source passages read"
+    },
+    "source-aeb772fabecca768145cde06": {
+      "issuer": "Kenya Bureau of Standards",
+      "url": "https://webstore.kebs.org/index.php?route=product/search&search=295",
+      "source_type": "official_standard_body",
+      "language": "en",
+      "passage": "The official catalogue search lists KS 2952-1:2022, Accessibility – ICT products and services Part1: Requirements, and KS 2952-2:2022, Part2: Conformance. This does not establish that no later edition exists.",
+      "publication_date": null,
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "web reader; product search results read"
     }
   },
   "domains": {
@@ -208,12 +230,31 @@
           "next_review_due": "2026-10-27",
           "existing_text": null,
           "review_note": "Deeper round: narrow national standard/reference claim. Translation date in Turkey is a translation-publication event, not initial adoption. Previous assertions retained; no full legal-use audit."
+        },
+        {
+          "id": "adoption-kenya-reference-recheck-20261215",
+          "aspect": "reference",
+          "statement": "The official KS 2952 first-edition foreword still identifies EN V3.2.1 as a preparation reference; KEBS lists the two 2022 parts.",
+          "scope": "No fresh national legal obligation or V4 adoption established.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-c5266e98ade0329f7ad2ba50",
+            "source-aeb772fabecca768145cde06"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "Research-only observation from the bounded first monitoring pass. Earlier claims, sources, public mappings and correspondence are retained. This does not certify the full country record or establish an unobserved legal/status change."
         }
       ],
       "questions": [
         "Follow-up: inspect KS 2952-1:2022 foreword, exact EN reference and current KEBS catalogue status; the official PDF lead has not been read in this pass.",
         "Round 2 (2026-09-27): Both reader and one ordinary-browser attempt left the linked PDF unreadable. Follow-up: locate an accessible ICT Authority or KEBS copy of KS 2952-1:2022 and inspect the foreword, edition relationship and status; do not infer from filename.",
-        "Deeper round (2026-09-27): Both first-edition identities and EN references resolved from readable KEBS-authored mirror. Obtain an accessible official gazette or KEBS catalogue to establish exact publication/adoption date and present status; the May 2022 search lead was not readable. Legal/procurement mandates require separate evidence."
+        "Deeper round (2026-09-27): Both first-edition identities and EN references resolved from readable KEBS-authored mirror. Obtain an accessible official gazette or KEBS catalogue to establish exact publication/adoption date and present status; the May 2022 search lead was not readable. Legal/procurement mandates require separate evidence.",
+        "2026-12-15 first pass: No V4 transition or legal mandate was established. Retain the 2022 parts and explicit EN preparation-reference wording; inspect any future amendments separately."
       ],
       "attempts": [
         {
@@ -309,6 +350,22 @@
           "note": "HTTP 403; stopped after two remote attempts. Prior sandbox DNS failure was not a remote attempt. No gazette date published.",
           "run_id": "adoption-deeper-2026-09-27",
           "url": "https://africacheck.org/sites/default/files/media/documents/2022-06/Kenya-Revenues-28April2022.pdf"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://cms.icta.go.ke/sites/default/files/2024-10/Kenya-Accessibility-Standard-ICT-Products-and-Services_KS-2952-1-2-2022_May_2023_.pdf",
+          "note": "Read title and foreword: KS 2952-1:2022 and KS 2952-2:2022, first editions; EN V3.2.1 cited among preparation references. No identical-adoption or legal-applicability conclusion.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://webstore.kebs.org/index.php?route=product%2Fsearch&search=295",
+          "note": "KEBS search redirects to route=product/search&search=295 and lists both 2022 parts. This catalogue result does not establish that no newer edition exists.",
+          "run_id": "adoption-first-pass-2026-12-15"
         }
       ],
       "last_monthly_review": null,
