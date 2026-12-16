@@ -33,9 +33,14 @@
         "Denmark"
       ],
       "section": "Table of legal enforcement status in the EU",
-      "row_sha256": "6b5b29c75dd2acee5739dad46016c1f5e5c9ebf79a311105aac29aa01c838ddb",
-      "state": "inherited_unreviewed",
-      "claim_ids": [],
+      "row_sha256": "78f0ec38e8ed1e0f9cade0d92dce463a73c1a1dd9de6fd8f4f52d9a58352cf4d",
+      "state": "reviewed",
+      "claim_ids": [
+        "dk-activity-20260916",
+        "dk-pixel-10-20251103",
+        "dk-apollo-follow-up-20261006",
+        "dk-ecommerce-reply-20261105"
+      ],
       "snapshot_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/blob/a82f3d72a8e2aaf9b138e3714e65367d0388654e/EAA%20enforcement%20tracking.md#L56"
     },
     {
@@ -141,7 +146,7 @@
         "Sweden"
       ],
       "section": "Table of legal enforcement status in the EU",
-      "row_sha256": "0c5584cceb96420d97bdf23c9a6c56103f4b1adc300a458d66540ee565fc921d",
+      "row_sha256": "30ca57756ef00820c681d122d73d98a14a7043e8ca8f6e252ada9227e0e8f53e",
       "state": "reviewed",
       "claim_ids": [
         "se-pts-products-launch",

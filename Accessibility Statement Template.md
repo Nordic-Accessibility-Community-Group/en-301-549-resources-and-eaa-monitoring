@@ -52,8 +52,19 @@ In Sweden you need to have at least a summary of how you comply with the EAA in 
 
 Sweden requires information about a service’s accessibility to describe the service, how it works, which accessibility requirements apply and how those requirements are met. The information must also explain how compliance is ensured and identify any requirements covered by exemptions invoked by the service provider.
 
-### Denmark
-In Denmark you need to record an audio file or video file as they interpret the *oral format* in a very strange way. It needs to be published in the website Accessibility statement.
+#### Denmark
+
+If Danish accessibility law covers your e-commerce service, include the following information in your terms and conditions or an equivalent document.
+
+- Describe the service.
+- Explain how to use it.
+- Explain how it meets the accessibility requirements.
+
+Provide all three parts in accessible written and spoken formats before customers use the service. Screen reader support alone does not meet the oral format requirement. See section 3.1 of the <a href="https://erhvervsstyrelsen.dk/vejledning-tilgaengelighed-e-handelstjenester" hreflang="da">Danish Business Authority’s guidance on e-commerce</a>.
+
+In a reply dated 16 November 2026, the Danish Business Authority confirmed that text-to-speech (TTS) plugins can meet the oral format requirement.
+
+**We recommend a read-aloud button that uses TTS to read the current text on demand.** This way, customers hear the latest version when you change the text. You can also use an accessible audio recording or an accessible video with narration. Keep the recording up to date.
 
 <!-- markdownlint-disable-next-line MD025 -->
 # Accessibility at [NAME of Company]

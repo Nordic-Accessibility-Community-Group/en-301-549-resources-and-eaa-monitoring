@@ -2329,6 +2329,60 @@
       "source_type": "monitoring_body",
       "section": "FAQ, January and June 2027 changes",
       "evidence": "January constitutional amendments do not automatically apply all requirements. Further Accessibility Act amendments are proposed for 1 June 2027 and have not been adopted."
+    },
+    "source-8f9df33e6a9c0684c75c5cf9": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "25-18807, inspection workbook (appendix 1, record 35), methodology and findings 04, 09, 12, 16",
+      "passage": "Manual review on 10–16 June 2026 using a Lenovo PC and Samsung S23, Chrome, JAWS and TalkBack. Each of the four IDs describes insufficient control over text spacing in the Google apps dialog (WCAG 1.4.12). The pages cover Pixel specifications, Pixel Help, accessibility on Pixel and Android Accessibility Help.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "SHA-256 of the supplied file. Documentary review only. No independent authentication.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-06-16",
+        "document_sha256": "fc42461ce8e17d780386c6eb234a1ef1ec808f5f4ead517bf901ba209fc4bc9f",
+        "reviewed_by": "Codex, source comparison",
+        "reviewed_on": "2026-12-16",
+        "scope_limit": "Workbook copy. The June observations are linked to the September recheck through the four IDs in the decision. No independent device test."
+      }
+    },
+    "source-fd645db4a3c33613ed44e78c": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "25-18807, opportunity to comment, pp. 1–3",
+      "passage": "PTS also identified a missing description of how privacy is protected when using TalkBack.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "SHA-256 of the supplied file. Documentary review only. No independent authentication.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-07-08",
+        "document_sha256": "25b574b0898eb4a965e5dabeddbd6f7b855b7bc4e3ab5eb5fcb07a3075a4b30f",
+        "reviewed_by": "Codex, source comparison",
+        "reviewed_on": "2026-12-16",
+        "scope_limit": "This was a product information finding. It does not show a privacy failure in TalkBack or a remaining issue in October."
+      }
+    },
+    "source-8b91242255b07ac5fd9784d6": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "25-18807, appendix 3, screenshot captions",
+      "passage": "The captions identify findings 04, 09, 12 and 16 and the recheck date of 30 September 2026.",
+      "attempted_on": "2026-12-16",
+      "retrieved_on": "2026-12-16",
+      "access_result": "reachable",
+      "provenance_note": "SHA-256 of the supplied file. Documentary review only. No independent authentication.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-09-30",
+        "document_sha256": "80b14588131e8d3ca6faaafd1c600c2e3fb915813760256c16ec408415a06be4",
+        "reviewed_by": "Codex, source comparison",
+        "reviewed_on": "2026-12-16",
+        "scope_limit": "Caption identifiers only. The workbook supplies the observations and the decision supplies their status."
+      }
     }
   },
   "domains": {
@@ -3075,8 +3129,8 @@
       "created_on": "2026-09-25",
       "research_state": "bounded_pass_completed",
       "search_result": "reportable_activity_found",
-      "attempted_on": "2026-12-01",
-      "verified_on": "2026-12-01",
+      "attempted_on": "2026-12-16",
+      "verified_on": "2026-12-16",
       "knowledge_notes": [
         "Attachment-only research for existing Sweden statistics; no public page, map or other country is changed. The existing public entry remains inherited_unreviewed.",
         "The quoted PTS reply is dated 7 September 2026, while the outer follow-up email is dated 14 September. Neither establishes the public heading Statistics from 2026-09-09. All four PDFs carry export timestamps on 7 September; report-title dates (3 September for complaints and 21 May for deficiencies) are not established data cutoffs.",
@@ -3094,7 +3148,8 @@
         "The overview attachment’s service rows do not reconcile to the email totals in the earlier document review; use the explicit authority email totals, not a reconstruction. No new CSV/overview count asserted.",
         "Samsung reported other fixes that PTS had not checked; Google’s other findings were explicitly rechecked. Do not equate these outcomes.",
         "Apohem/Adlibris/Doro/OnePlus notices to comment remain distinct from the 15 reviewed uppmaning decisions. Exemption submissions are not approvals.",
-        "Bounded Friday discovery complete. MTM FAQ updated 1 December and official October memorandum distinguish January 2027 constitutional change from proposed, not adopted, implementing changes for 1 June 2027. MTM announces form maintenance on 7 December, not a permanent withdrawal. Konsumentverket explicitly supports public reports about transport websites/apps/tickets; Transportstyrelsen and exemption destinations remain unverified. Pending PTS January contact clarification, existing correspondence and legacy claims unchanged. Source-fidelity/public-wording review required before publication."
+        "Bounded Friday discovery complete. MTM FAQ updated 1 December and official October memorandum distinguish January 2027 constitutional change from proposed, not adopted, implementing changes for 1 June 2027. MTM announces form maintenance on 7 December, not a permanent withdrawal. Konsumentverket explicitly supports public reports about transport websites/apps/tickets; Transportstyrelsen and exemption destinations remain unverified. Pending PTS January contact clarification, existing correspondence and legacy claims unchanged. Source-fidelity/public-wording review required before publication.",
+        "2026-12-16. Preserve the existing case ID. The October decision cites the full typography provision, while the workbook identifies the same text-spacing issue four times. Compare Denmark PRT-10-001201 for instructions and labelling. The two records do not establish testing of identical hardware variants."
       ],
       "public_entry_ids": [
         "sweden-1"
@@ -3143,6 +3198,13 @@
           "sources_checked": [],
           "limitations": "Read 15 supplied decisions, PTS statistics of 24 November and closure reply of 27 November. No nationwide completeness claim. Earlier correspondence/source discovery was interleaved with Finland; exact start time not captured, so no exact elapsed-budget compliance claimed. Source retrieval ended by 10:59 UTC and supplied-source wording verification completed by 11:06 UTC; subsequent work is presentation/validation only.",
           "next_check": "Later PTS evidence for follow-up and any newer decisions; do not treat notices to comment as final requests."
+        },
+        {
+          "attempted_on": "2026-12-16",
+          "scope": "Match the four remaining findings in PTS decision 25-18807 to the inspection workbook, July notice and recheck captions.",
+          "sources_checked": [],
+          "limitations": "Documents supplied on request. No live reproduction. No review of unrelated Swedish cases.",
+          "next_check": "After 22 January 2027 request the corrective report, any PTS recheck and follow-up decision, including any linked case number."
         }
       ],
       "claims": [
@@ -3863,7 +3925,7 @@
         {
           "id": "se-pts-25-18807-20261022",
           "kind": "case",
-          "text": "Products: In its decision of 22 October 2026 concerning the Google Pixel 10, PTS asked Google Commerce to fix four remaining problems with the font, contrast and adjustable text spacing in product information. The deadline to fix the problems and report the measures taken is 22 January 2027. PTS had rechecked the earlier findings on 30 September and found that the other problems had been fixed.",
+          "text": "When PTS rechecked the Google Pixel 10 product information on 30 September 2026, it found the same problem on four support pages. Users could not increase text spacing in the Google apps dialog. PTS found that Google had fixed the other issues. In its decision of 22 October 2026, PTS asked Google Commerce to fix the problem and report the changes by 22 January 2027.",
           "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
           "case_identifier": "25-18807",
           "sectors": [
@@ -3876,13 +3938,16 @@
           "stage_detail": "Uppmaning under section 32. Not a subsequent föreläggande, fine or proof of remediation. Remedy and report deadline: 2027-01-22, set in the PTS decision dated 2026-10-22 (operative part, pp. 1–2; source_refs).",
           "event_on": "2026-10-22",
           "published_on": null,
-          "verified_on": "2026-12-01",
+          "verified_on": "2026-12-16",
           "status": "verified",
           "statistics": null,
-          "uncertainty": "No later case outcome established. Individual decisions are not added to national counts.",
-          "next_check": "Use later dated authority evidence before claiming remediation, follow-up findings, penalties or a complete national decision count.",
+          "uncertainty": "The four findings refer to the same dialog on four pages. The broad wording of the statutory provision does not establish separate remaining contrast and font-size issues. No later outcome established.",
+          "next_check": "After 22 January 2027 request the corrective report, any PTS recheck and follow-up decision, including any linked case number.",
           "source_refs": [
-            "source-d7ad5b882bbfcb2467f96b69"
+            "source-d7ad5b882bbfcb2467f96b69",
+            "source-8f9df33e6a9c0684c75c5cf9",
+            "source-fd645db4a3c33613ed44e78c",
+            "source-8b91242255b07ac5fd9784d6"
           ]
         },
         {
@@ -3986,6 +4051,12 @@
           "question": "digg-public-sector-intake-2026-09-30: before later presentation, verify workbook provenance/cutoff, reconcile subject aliases between sources and obtain case-level outcomes where needed; keep WAD results separate from EAA totals.",
           "owner": "Research maintainer",
           "resolved_when": "Source-specific provenance, dated outcomes and deliberate joins documented without double-counting."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "What did Google report by 22 January 2027 and what did PTS find on follow-up in 25-18807?",
+          "owner": "Enforcement researcher",
+          "resolved_when": "The corrective report and any PTS reassessment or decision establish the status after the deadline."
         }
       ]
     },
@@ -4830,6 +4901,52 @@
           "disposition": "research_only",
           "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
           "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "sweden-enforcement-20261216",
+      "country": "Sweden",
+      "recorded_on": "2026-12-16",
+      "source_refs": [
+        "source-d7ad5b882bbfcb2467f96b69",
+        "source-8f9df33e6a9c0684c75c5cf9",
+        "source-fd645db4a3c33613ed44e78c",
+        "source-8b91242255b07ac5fd9784d6"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The material concerns one product review. No change in authority or routes.",
+          "next_action": "Keep the current reporting routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Case outcomes do not change statutory penalties or powers.",
+          "next_action": "No change to the sanctions table."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Specify the repeated text-spacing issue in the Google apps dialog and retain the remedy and reporting deadline.",
+          "next_action": "Review the proposed wording and its evidence before merge.",
+          "pr": 140
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Inspection evidence does not establish a new national standards reference.",
+          "next_action": "No change to the adoption table."
         }
       ]
     }

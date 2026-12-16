@@ -2299,6 +2299,64 @@
       ]
     },
     {
+      "id": "denmark-enforcement-20261216",
+      "country": "Denmark",
+      "recorded_on": "2026-12-16",
+      "source_refs": [
+        "source-ca1bea486a552794aed2d342",
+        "source-08fc090e5bd6824b68bcb7fd",
+        "source-7b41423c7763fe04cd902239",
+        "source-eec539e1be8fba7b87688dda",
+        "source-78c081671f7c881af331030f",
+        "source-4521a16aa1984d07223fb4da",
+        "source-fb180caa8a7448992762b2f0",
+        "source-cc235768414df84831f7e17b",
+        "source-9a661177ca0689553080c4dd",
+        "source-d1bfa3bba58d614caf93ffe1",
+        "source-a57f701555ee526ebf2139cb",
+        "source-bce6fd443437088adbf0430c",
+        "source-57f27593b100ff3d46035e22",
+        "source-98b245cd69de4b5549118d83",
+        "source-ebdef1d426f41a66ffe042f6",
+        "source-6e66c2949e735fe4db0cc77b"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Section 35, guidance and the TTS reply support the Denmark update in Accessibility Statement Template.md. No dedicated page or particular product required by these sources.",
+          "next_action": "Keep the current reporting routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Case outcomes do not change statutory penalties or powers.",
+          "next_action": "No change to the sanctions table."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "proposed",
+          "reason": "Correct September counts and distinguish the Pixel guidance, Apollo follow-up and dated e-commerce reply.",
+          "next_action": "Review the proposed wording and its evidence before merge.",
+          "pr": 140
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/denmark.json",
+          "disposition": "research_only",
+          "reason": "Inspection evidence does not establish a new national standards reference.",
+          "next_action": "No change to the adoption table."
+        }
+      ]
+    },
+    {
       "id": "world-discovery-5-2026-09-27-egypt",
       "country": "Egypt",
       "destinations": [
@@ -9194,6 +9252,52 @@
           "disposition": "research_only",
           "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
           "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "sweden-enforcement-20261216",
+      "country": "Sweden",
+      "recorded_on": "2026-12-16",
+      "source_refs": [
+        "source-d7ad5b882bbfcb2467f96b69",
+        "source-8f9df33e6a9c0684c75c5cf9",
+        "source-fd645db4a3c33613ed44e78c",
+        "source-8b91242255b07ac5fd9784d6"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The material concerns one product review. No change in authority or routes.",
+          "next_action": "Keep the current reporting routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Case outcomes do not change statutory penalties or powers.",
+          "next_action": "No change to the sanctions table."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Specify the repeated text-spacing issue in the Google apps dialog and retain the remedy and reporting deadline.",
+          "next_action": "Review the proposed wording and its evidence before merge.",
+          "pr": 140
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Inspection evidence does not establish a new national standards reference.",
+          "next_action": "No change to the adoption table."
         }
       ]
     },
