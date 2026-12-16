@@ -154,6 +154,50 @@
       "accessed_on": "2026-12-15",
       "access": "reachable",
       "method": "ETSI work programme entry read on 15 December; confirms the 14 December observation recorded in testing PR #130."
+    },
+    "source-fcbf35af1e7a98a44fa37d25": {
+      "issuer": "ETSI",
+      "url": "https://portal.etsi.org/eWPM/index.html#/schedule?WKI_ID=64282",
+      "source_type": "official_standard_body",
+      "language": "en",
+      "passage": "Publication V4.1.1: target 2026-09-03, achieved 2026-09-02. Delivery to EC: target 2026-09-23, achieved 2026-10-30. Citation in the OJ: target 2027-01-22, achieved blank. This is a timetable observation, not an actual legal citation.",
+      "publication_date": null,
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "ordinary Chrome browser; Target/Achieved columns inspected"
+    },
+    "source-9431efa668f388391712c01e": {
+      "issuer": "European Commission",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/accessibility-websites-and-mobile-applications_en",
+      "source_type": "official_government",
+      "language": "en",
+      "passage": "The WAD harmonised-standards listing links Decision 2018/2048 and its amendment of 11 August 2021. No newer decision was listed in this retrieved page.",
+      "publication_date": null,
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "web reader"
+    },
+    "source-da7c5c0eb21b91bd4cd22368": {
+      "issuer": "European Commission",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/web-accessibility-directive-standards-and-harmonisation",
+      "source_type": "official_government",
+      "language": "en",
+      "passage": "Guidance identifies V3.2.1 as the latest harmonised WAD edition; displayed update 23 November 2026. Historical harmonisation prose gives 18 August while its table gives 12 August 2021; the actual OJ act controls. This guidance is not an exhaustive EAA citation search.",
+      "publication_date": "2026-11-23",
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "web reader"
+    },
+    "source-3e4fece2994d37aff26fddaa": {
+      "issuer": "European Commission / Official Journal",
+      "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/1339/oj/eng",
+      "source_type": "official_law",
+      "language": "en",
+      "passage": "Annex inserts EN 301 549 V3.2.1 (2021-03) under WAD. Article 2 enters into force on publication; withdrawal of predecessor reference applies from 12 February 2022. This historical act does not establish a V4 citation.",
+      "publication_date": "2021-08-12",
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "ordinary Chrome browser; decision and annex read"
     }
   },
   "adoption": {
@@ -707,6 +751,32 @@
         "next_review_due": "2026-12-22",
         "existing_text": null,
         "review_note": "Supersedes the previous public target. Prior claims, evidence and disputed forecasts are retained. This timetable does not establish OJ legal effect."
+      },
+      {
+        "id": "adoption-eu-delivery-observation-20261215",
+        "aspect": "date",
+        "statement": "ETSI now records delivery of EN 301 549 V4.1.1 to the European Commission as achieved on 30 October 2026; its OJ citation remains a target of 22 January 2027 with Achieved blank.",
+        "scope": "ETSI work item 64282 timetable only; no actual OJ legal effect or national edition change inferred.",
+        "stage": "planned",
+        "status": "verified",
+        "source_refs": [
+          "source-fcbf35af1e7a98a44fa37d25"
+        ],
+        "event_dates": [
+          {
+            "kind": "achieved",
+            "value": "2026-10-30"
+          },
+          {
+            "kind": "target",
+            "value": "2027-01-22"
+          }
+        ],
+        "attempted_on": "2026-12-15",
+        "verified_on": "2026-12-15",
+        "next_review_due": "2026-12-22",
+        "existing_text": null,
+        "review_note": "Additive observation. Earlier delivery-to-EC observations of 8 September 2026 remain intact; the cause of the changed achieved date is not established. Existing public OJ target already matches, so no EU public-row edit is proposed."
       }
     ],
     "questions": [
@@ -717,7 +787,8 @@
       "Follow-up: complete a clause-by-clause normative comparison including all chapter 6 communication changes, 12.4–12.5 EPG conditions, authoring-tool changes and every article table row. This round is not a full technical audit.",
       "Follow-up: verify the article’s Swedish and Dutch legal examples against current national primary legislation, and seek evidence for its auditor-practice claim before repeating either as verified.",
       "deque-webinar-2026-09-17: resolve secondary November forecast against fresh ETSI and WAD/EAA-specific OJ records. Webinar technical summary cross-refers to public-sector-version-comparison-2026-09-28 claims, not a fresh full technical verification. Blog assertions about national-law adoption and automatic application require jurisdiction-specific legal verification.",
-      "Contributor correction 2026-09-30: treat the previous ETSI planning date as no longer relevant. Obtain a dated authoritative update explaining current citation expectations; use directive-specific OJ evidence for achieved legal citation, not the still-visible target field."
+      "Contributor correction 2026-09-30: treat the previous ETSI planning date as no longer relevant. Obtain a dated authoritative update explaining current citation expectations; use directive-specific OJ evidence for achieved legal citation, not the still-visible target field.",
+      "2026-12-15 first pass: resolve any actual V4.1.1 directive-specific citation using a current OJ act. Commission listing and bounded EUR-Lex-targeted search did not identify one; this is not an exhaustive absence finding. Explain changed ETSI delivery-achieved date only if competent evidence becomes available."
     ],
     "attempts": [
       {
@@ -860,6 +931,54 @@
         "method": "ETSI work programme: EN 301 549 V4.1.1, item 2",
         "outcome": "reachable",
         "note": "Supersedes the earlier timetable observation only; directive-specific citation remains a separate check."
+      },
+      {
+        "on": "2026-12-15",
+        "url": "https://portal.etsi.org/eWPM/index.html#/schedule?WKI_ID=64282",
+        "method": "ordinary Chrome browser; Target/Achieved columns inspected",
+        "outcome": "reachable",
+        "note": "Publication V4.1.1: target 2026-09-03, achieved 2026-09-02. Delivery to EC: target 2026-09-23, achieved 2026-10-30. Citation in the OJ: target 2027-01-22, achieved blank. This is a timetable observation, not an actual legal citation.",
+        "run_id": "standards-adoption-first-pass-20261215"
+      },
+      {
+        "on": "2026-12-15",
+        "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/accessibility-websites-and-mobile-applications_en",
+        "method": "web reader",
+        "outcome": "reachable",
+        "note": "The WAD harmonised-standards listing links Decision 2018/2048 and its amendment of 11 August 2021. No newer decision was listed in this retrieved page.",
+        "run_id": "standards-adoption-first-pass-20261215"
+      },
+      {
+        "on": "2026-12-15",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/web-accessibility-directive-standards-and-harmonisation",
+        "method": "web reader",
+        "outcome": "reachable",
+        "note": "Guidance identifies V3.2.1 as the latest harmonised WAD edition; displayed update 23 November 2026. Historical harmonisation prose gives 18 August while its table gives 12 August 2021; the actual OJ act controls. This guidance is not an exhaustive EAA citation search.",
+        "run_id": "standards-adoption-first-pass-20261215"
+      },
+      {
+        "on": "2026-12-15",
+        "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/1339/oj/eng",
+        "method": "ordinary Chrome browser; decision and annex read",
+        "outcome": "reachable",
+        "note": "Annex inserts EN 301 549 V3.2.1 (2021-03) under WAD. Article 2 enters into force on publication; withdrawal of predecessor reference applies from 12 February 2022. This historical act does not establish a V4 citation.",
+        "run_id": "standards-adoption-first-pass-20261215"
+      },
+      {
+        "on": "2026-12-15",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=64282",
+        "method": "web reader",
+        "outcome": "unreachable",
+        "note": "Reader reported inaccessible; original eWPM schedule subsequently read in Chrome.",
+        "run_id": "standards-adoption-first-pass-20261215"
+      },
+      {
+        "on": "2026-12-15",
+        "url": "https://eur-lex.europa.eu/eli/dec_impl/2021/1339/oj/eng",
+        "method": "web reader",
+        "outcome": "unknown",
+        "note": "JavaScript verification shell; subsequently read in Chrome.",
+        "run_id": "standards-adoption-first-pass-20261215"
       }
     ],
     "last_monthly_review": null,
@@ -1093,6 +1212,53 @@
           "record": null,
           "disposition": "not_applicable",
           "reason": "No national authority, enforcement case or sanction is identified.",
+          "next_action": "No change.",
+          "pr": null
+        }
+      ]
+    },
+    {
+      "id": "eu-first-pass-delivery-observation-20261215",
+      "source_refs": [
+        "source-fcbf35af1e7a98a44fa37d25",
+        "source-9431efa668f388391712c01e",
+        "source-da7c5c0eb21b91bd4cd22368",
+        "source-3e4fece2994d37aff26fddaa"
+      ],
+      "destinations": [
+        {
+          "page": "EN 301 549 adoptation.md",
+          "domain": "adoption",
+          "record": ".github/agents/adoption/european-standard.json",
+          "disposition": "research_only",
+          "reason": "Timetable delivery observation changed; public target already reflects 22 January 2027.",
+          "next_action": "Retain history and check exact OJ acts in next run.",
+          "pr": null
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No authority or reporting-route finding.",
+          "next_action": "No change.",
+          "pr": null
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No enforcement action established.",
+          "next_action": "No change.",
+          "pr": null
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": null,
+          "disposition": "not_applicable",
+          "reason": "No statutory sanction change established.",
           "next_action": "No change.",
           "pr": null
         }

@@ -215,6 +215,17 @@
       "source_type": "other_unverified",
       "section": "Countries list!C5",
       "evidence": "Historical contact attempts; original enquiry threads and authority-domain search checked on 2026-12-08. HAKOM; dates 2026-08-14. The targeted August enquiry has no substantive response in the inspected thread/domain search. This is outreach history only, not a claim that no reporting route exists."
+    },
+    "source-4a5bba7fa646d5a2b130c38f": {
+      "issuer": "Narodne novine / Hrvatski sabor",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_114_1371.html",
+      "source_type": "legislation",
+      "language": "hr",
+      "published_on": "2026-10-07",
+      "accessed_on": "2026-12-15",
+      "section": "Articles 2–4 and 6–13",
+      "evidence": "NN 114/2026 amends the 2025 accessibility act: Article 4 renames the Article 25(2) audiovisual-access authority to Agencija za medije; Articles 3–4 add inspection/testing and cost-allocation provisions; Article 2 requires the product EU declaration of conformity in Croatian; Articles 6–11 amend statutory offences; Article 13 sets entry into force on the eighth day after publication.",
+      "review_limit": "Adopted law, published 7 October 2026 and effective 15 October 2026. Statutory powers and offences do not establish actual enforcement action or an imposed fine; the amendment alone does not establish that the cited monetary range increased."
     }
   },
   "domains": {
@@ -353,13 +364,13 @@
         },
         {
           "field": "authority",
-          "assertion": "Agencija za elektroničke medije (AEM) — Audiovisual access",
+          "assertion": "Agencija za medije — Audiovisual access",
           "status": "verified",
-          "review_note": "Link audit 2026-09-24: https://aem.hr/ reachable, correct official site. AEM www variant redirected to https://aem.hr/. Law, not website title, verifies remit.",
+          "review_note": "NN 114/2026 Article 4 replaced the statutory name “Agencija za elektroničke medije” with “Agencija za medije” in Article 25(2), effective 15 October 2026. The existing aem.hr destination is retained; no new acronym or reporting route is inferred.",
           "directive_context": "EAA",
           "scope": "Audiovisual access",
           "source_refs": [
-            "source-bebac52a57b4725d09fb063d"
+            "source-4a5bba7fa646d5a2b130c38f"
           ],
           "id": "monitoring-0bfc9510e64754c37a9c0c15"
         },
@@ -632,6 +643,17 @@
           "source_refs": [
             "source-9c0cdcf63b7d5872dd34125f"
           ]
+        },
+        {
+          "field": "additional_information",
+          "assertion": "NN 114/2026 amended the accessibility act, published 7 October 2026 and effective 15 October 2026.",
+          "status": "verified",
+          "review_note": "Article 2 requires the product EU declaration of conformity in Croatian or translated into Croatian. Articles 3–4 add inspection/testing and compliance-dependent cost allocation. Articles 6–11 amend statutory offences. These provisions do not establish a generic complaint language, an actual enforcement action or an imposed fine.",
+          "directive_context": "EAA",
+          "source_refs": [
+            "source-4a5bba7fa646d5a2b130c38f"
+          ],
+          "id": "monitoring-4a5bba7fa646d5a2b130c38f"
         }
       ],
       "questions": [
@@ -689,6 +711,14 @@
           "source_refs": [
             "source-f6859befe235aa62540ec7b7"
           ]
+        },
+        {
+          "checked_on": "2026-12-15",
+          "status": "research_only",
+          "note": "NN 114/2026 Articles 6–11 amend statutory offences and Article 7 states a €6,630–€132,720 range for legal-person authorised representatives. This is statutory exposure, not an imposed fine; the amendment alone does not establish that the range increased. No sanctions-page wording is changed in this monitoring draft.",
+          "source_refs": [
+            "source-4a5bba7fa646d5a2b130c38f"
+          ]
         }
       ]
     },
@@ -704,7 +734,8 @@
         "Remaining-entry audit on 25 September 2026: bounded public-source pass, not exhaustive country research. Missing confirmation does not disprove inherited contributor assertions. No correspondence sent.",
         "All Monitoring agencies research, 25 September 2026: Read extracted 2026 work programme, especially pp.33–35 on users/accessibility. General accessibility projects, passenger rights and operator checks were not sufficiently tied to EAA duties to add a national EAA row. Existing Commission proceeding remains separate. Full sector/case inventory deferred.",
         "Follow-up 2026-12-06: source-f6859befe235aa62540ec7b7 (HAKOM sections 2–4) supplies EAA remit and complaint-procedure guidance absent from this record. Research-only handoff: verify exact filing destination, sector limitations, accepted languages and prerequisites before any public reporting-row update. The accessible-format request in section 4 is not established as an EAA complaint address. Preserve existing No and Unknown answers; no actual enforcement case or imposed fine established. Publication date not supplied; reader cache yesterday is not publication date. Independent source-fidelity review not performed because no public wording is changed.",
-        "Monday closeout 2026-12-06: completed deferred source review; evidence source-3ddbf5820701f984653ce14d, source-f0fb6298f77d67a2d3ed4762. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status. Guidance/coordination/proposals do not establish an actual infringement or penalty."
+        "Monday closeout 2026-12-06: completed deferred source review; evidence source-3ddbf5820701f984653ce14d, source-f0fb6298f77d67a2d3ed4762. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status. Guidance/coordination/proposals do not establish an actual infringement or penalty.",
+        "Watcher follow-up 2026-12-15: NN 114/2026 Articles 3–4 add inspection, testing, sampling, specialist-delegation and compliance-dependent cost-allocation provisions. These are powers and procedures, not evidence of an actual investigation, order, remediation or penalty. Monitoring authority-name correction is proposed separately."
       ],
       "public_entry_ids": [
         "commission-croatia-germany-1"
@@ -1003,6 +1034,48 @@
           "reason": "No new claim for this destination established by the retired-sheet intake.",
           "next_action": "No change from this intake.",
           "pr": 124
+        }
+      ]
+    },
+    {
+      "id": "watcher-20261215-croatia-nn114-2026",
+      "country": "Croatia",
+      "recorded_on": "2026-12-15",
+      "source_refs": [
+        "source-4a5bba7fa646d5a2b130c38f"
+      ],
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "proposed",
+          "reason": "NN 114/2026 changes the Article 25(2) audiovisual-access authority name and the public row still uses the superseded statutory name.",
+          "next_action": "Human maintainer review of the Croatia authority-name correction and amendment note in this draft."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "The amendment adds inspection and cost-allocation powers, not a dated enforcement action.",
+          "next_action": "Retain in research; propose a public enforcement update only if an actual proceeding or action is verified."
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "research_only",
+          "reason": "The amendment changes statutory offence provisions, but does not establish an imposed fine or by itself prove a changed maximum.",
+          "next_action": "A separately scoped sanctions review should compare the consolidated pre- and post-amendment ranges before any public change."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/croatia.json",
+          "disposition": "not_applicable",
+          "reason": "The amendment does not establish a national EN 301 549 adoption or edition milestone.",
+          "next_action": "No adoption-page change from this evidence."
         }
       ]
     }

@@ -1,0 +1,552 @@
+{
+  "run_id": "adoption-first-pass-2026-12-15",
+  "reviewed_on": "2026-12-15",
+  "status": "bounded_first_pass_with_unresolved_checks",
+  "public_changes": [
+    "Australia: verified 13 October 2026 transport-amendment commencement with fare-system application limits.",
+    "Iceland: national 2026 edition effective 15 October; the 2021 item ceased validity on the same date.",
+    "Switzerland: national 2026 edition published and current from 1 October; no 2021 withdrawal inferred."
+  ],
+  "scope": {
+    "non_eu_public_rows": [
+      "australia",
+      "canada",
+      "brazil",
+      "iceland",
+      "india",
+      "japan",
+      "kenya",
+      "mexico",
+      "new zealand",
+      "norway",
+      "switzerland",
+      "turkey",
+      "united kingdom"
+    ],
+    "additional_research_only_jurisdiction": [
+      "germany"
+    ],
+    "eu": "Handled separately by root in european-standard.json; not included in non-EU coverage counts."
+  },
+  "timing": {
+    "research_started_at": null,
+    "first_recorded_clock": "2026-12-15T19:50:17Z",
+    "research_finished_at": "2026-12-15T19:57:15Z",
+    "elapsed_minutes": null,
+    "recorded_cost": null,
+    "note": "Research start and per-country elapsed time were not captured before context compaction; no duration or cost is invented. Root owns the common 30-minute cap. The research-finished timestamp records the close of this agent’s source-checking phase; preparation, source-fidelity review using supplied passages, and validation may continue. Source extraction/find operations on already-read documents are not extra failed access attempts."
+  },
+  "preservation": "Earlier claims, evidence and correspondence retained. Only Australia, Iceland and Switzerland public rows/mappings/Updated dates changed. Monthly/full-review dates retained; attempted coverage is not a completed full audit. Failed sources were not restamped as verified.",
+  "observations": {
+    "verified_new_research": [
+      "India: official programme lists two amendments and December 2024 reaffirmation, without inspection of amendment text.",
+      "Germany: proposed national withdrawal with a 31 December objection deadline, distinct from European V4.1.1 publication.",
+      "Australia: verified 13 October 2026 transport-amendment commencement with fare-system application limits.",
+      "Iceland: national 2026 edition effective 15 October; the 2021 item ceased validity on the same date.",
+      "Switzerland: national 2026 edition published and current from 1 October; no 2021 withdrawal inferred."
+    ],
+    "unverified_candidates": [
+      "Norway: indexed NEK 2026 national-edition replacement; direct PDF unavailable in two attempts."
+    ],
+    "readable_existing_sources": [
+      "Canada",
+      "Brazil",
+      "India",
+      "Japan",
+      "Kenya",
+      "Mexico",
+      "New Zealand",
+      "Norway public-sector guidance",
+      "United Kingdom catalogue"
+    ],
+    "unresolved_access_or_scope": [
+      "Australia national catalogue",
+      "India amendment content",
+      "Norway national-edition candidate",
+      "Turkey catalogue",
+      "Iceland and Switzerland exact ETSI V-number"
+    ]
+  },
+  "countries": [
+    {
+      "country": "Australia",
+      "coverage": "attempted; partial verification only",
+      "next_action": "Review the supported commencement update. Catalogue/current national version still unresolved; broad monthly/full audit not claimed.",
+      "attempts": [
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unknown",
+          "url": "https://store.standards.org.au/product/as-en-301-549-2024",
+          "note": "Reader returned an image-only shell, not the catalogue item. No current edition/status verification.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://www.legislation.gov.au/F2026L01002/latest/text",
+          "note": "Reader could not retrieve the instrument; no new commencement conclusion. One ordinary-browser fallback remains available in this run.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unknown",
+          "url": "https://www.standards.org.au/standards-catalogue/standard-details?designation=as-en-301-549-2020",
+          "note": "Reader returned unrelated AS 4373-1996 (Pruning of amenity trees). The response does not verify the requested EN adoption.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unknown",
+          "url": "https://www.standards.org.au/standards-catalogue/standard-details?designation=as-en-301-549-2024",
+          "note": "Reader returned unrelated AS 4373-1996 (Pruning of amenity trees). The response does not verify the requested EN adoption.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:standards.org.au \"AS EN 301 549:2024\"",
+          "note": "Located official catalogue/store leads. An indexed result says the 2024 edition supersedes 2020; actual catalogue responses were shells or unrelated content, so no fresh verified claim.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2026L01002/latest/text",
+          "on": "2026-12-15",
+          "method": "ordinary Chrome browser",
+          "outcome": "reachable",
+          "note": "Fallback succeeded. Instrument details show self-repeal on 14 October 2026; followed its interaction to the principal standards to verify continuing legal effect.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 2
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2005B01059/latest",
+          "on": "2026-12-15",
+          "method": "ordinary Chrome browser",
+          "outcome": "reachable",
+          "note": "Read current compilation F2026C01154 (C05), endnote 3, section 25.2 and Part 35 including section 35.22. Explicit commencement 13 October 2026; not inferred from parliamentary dates.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        }
+      ]
+    },
+    {
+      "country": "Canada",
+      "coverage": "attempted; partial verification only",
+      "next_action": "Continue the Canadian catalogue/version check separately; this pass verified the already-recorded regulatory timing and dynamic-reference route, not every linked Canadian standard.",
+      "attempts": [
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://accessible.canada.ca/news/accessibility-standards-canada-adopts-globally-recognized-accessibility-standard-ict-products",
+          "note": "Official 31 May 2024 announcement still describes adoption of EN 301 549:2021 as CAN/ASC–EN 301 549:2024 and voluntary use.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors255-eng.html",
+          "note": "Read registration, Part 1.1 definitions, section 19.9 and coming-into-force section 18. Registration 5 December 2025 is distinct from second/third-anniversary commencement. Existing public dates and newer-ETSI alternative remain supported; no newly operative duty is claimed.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:accessible.canada.ca \"EN 301 549\" \"2026\" \"adopts\"",
+          "note": "No useful new edition announcement retrieved in this bounded search. Absence of a result is not proof of no revision.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        }
+      ]
+    },
+    {
+      "country": "Brazil",
+      "coverage": "attempted; partial verification only",
+      "next_action": "No revised EN adoption was established. A future latest-edition audit should use an accessible ABNT catalogue; the reviewed PDF only verifies the existing 2025 relationship.",
+      "attempts": [
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://www2.camara.leg.br/a-camara/estruturaadm/gestao-na-camara-dos-deputados/responsabilidade-social-e-ambiental/acessibilidade/pdfs/ABNTNBR17225AcessibilidadeDigitalparaWeb.pdf",
+          "note": "Read first-edition cover and section 6 supporting material. The 2025 standard still links EN V3.2.1 as supporting material; this is not identical adoption or a nationwide legal duty.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "\"17225\" \"2026\" (official gov.br / abnt.org.br sources)",
+          "note": "Results included unrelated legislative numbers; none established a revised national standard. No absence conclusion.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        }
+      ]
+    },
+    {
+      "country": "Iceland",
+      "coverage": "attempted; partial verification only",
+      "next_action": "Review the national 2026 edition and date. Verify exact ETSI V-number separately; do not infer statutory changes.",
+      "attempts": [
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://stadlar.is/stadlabudin/vara/?ProductName=prEN-301549-2",
+          "note": "Reader could not retrieve the catalogue record; prior publication/edition claims remain unchanged.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:stadlar.is \"EN 301549\" \"2026\"",
+          "note": "No useful official result; no conclusion that a new edition is absent.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:stadlar.is \"ÍST EN 301549\"",
+          "note": "No useful alternative catalogue URL found.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "url": "https://stadlar.is/stadlabudin/vara/?ProductName=prEN-301549-2",
+          "on": "2026-12-15",
+          "method": "ordinary Chrome browser",
+          "outcome": "reachable",
+          "note": "Fallback succeeded. 2021 catalogue heading and Fellur úr gildi 15.10.2026 were visible; followed displayed link to 2026 entry.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 2
+        },
+        {
+          "url": "https://stadlar.is/stadlabudin/vara/?ProductName=prEN-301549-1",
+          "on": "2026-12-15",
+          "method": "ordinary Chrome browser",
+          "outcome": "reachable",
+          "note": "Read actual 2026 national item heading and Gildistaka 15.10.2026. Exact ETSI V-number not visible.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        }
+      ]
+    },
+    {
+      "country": "India",
+      "coverage": "attempted; partial verification only",
+      "next_action": "Read the two amendments and identify their dates/content before claiming an edition or substantive requirements change. The accessible BIS /66/424/ route replaces a failed retrieval route, not historical evidence.",
+      "attempts": [
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://www.services.bis.gov.in/php/BIS_2.0/bisconnect/pow_new/Pow/download_pow_pdf_dept_commtt/67/424/",
+          "note": "BIS programme PDF route /67/424/ was not accessible through the reader. Stop this URL after the second failed attempt.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://www.services.bis.gov.in/php/BIS_2.0/bisconnect/pow_new/Pow/download_pow_pdf_dept_commtt/67/424/",
+          "note": "BIS programme PDF route /67/424/ was not accessible through the reader. Stop this URL after the second failed attempt.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 2
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:bis.gov.in \"17802\" \"2026\"",
+          "note": "Found a distinct official programme PDF route /66/424/, subsequently read. Indexed references alone were not treated as evidence.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://www.services.bis.gov.in/php/BIS_2.0/bisconnect/pow_new/Pow/download_pow_pdf_dept_commtt/66/424/",
+          "note": "Read BIS programme of work generated 14 December 2026: IS 17802 Part 1:2021 is published, reaffirmed December 2024, two amendments, Modified/Technically Equivalent to EN 301 549. Drafts under print are separate from published standards; amendment texts and exact changed requirements were not inspected.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        }
+      ]
+    },
+    {
+      "country": "Japan",
+      "coverage": "attempted; partial verification only",
+      "next_action": "No changed CPR-6201 edition was established. Broader legal mapping remains separate from the catalogue/preview recheck.",
+      "attempts": [
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://www.jeita.or.jp/cgi-bin/standard_e/list.cgi?cateid=1&subcateid=10",
+          "note": "JEITA catalogue still lists CPR-6201 with issue date March 2019.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://webdesk.jsa.or.jp/preview/pre_JEITA_CPR-6201_2019_j_ch.pdf",
+          "note": "Read four-page preview: technical-report cover March 2019 and contents identifying the EN V1.1.2 translation. No nationwide legal adoption claim.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        }
+      ]
+    },
+    {
+      "country": "Kenya",
+      "coverage": "attempted; partial verification only",
+      "next_action": "No V4 transition or legal mandate was established. Retain the 2022 parts and explicit EN preparation-reference wording; inspect any future amendments separately.",
+      "attempts": [
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://cms.icta.go.ke/sites/default/files/2024-10/Kenya-Accessibility-Standard-ICT-Products-and-Services_KS-2952-1-2-2022_May_2023_.pdf",
+          "note": "Read title and foreword: KS 2952-1:2022 and KS 2952-2:2022, first editions; EN V3.2.1 cited among preparation references. No identical-adoption or legal-applicability conclusion.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://webstore.kebs.org/index.php?route=product%2Fsearch&search=295",
+          "note": "KEBS search redirects to route=product/search&search=295 and lists both 2022 parts. This catalogue result does not establish that no newer edition exists.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        }
+      ]
+    },
+    {
+      "country": "Mexico",
+      "coverage": "attempted; partial verification only",
+      "next_action": "No V4 replacement was established. Retain modified adoption based on the foreword; do not let generic catalogue concordance metadata override it.",
+      "attempts": [
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://platiica.economia.gob.mx/normalizacion/nmx-r-099-scfi-2018/",
+          "note": "Official catalogue labels NMX-R-099-SCFI-2018 VIGENTE and states publication 23 November 2018 and entry into force 22 January 2019. A generic concordance field is not used to override the standard foreword.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://www.cedhnl.org.mx/bs/discapacidad/docs/NMX-TICs.pdf",
+          "note": "Read cover and foreword: explicitly modified adoption of Spanish EN V1.1.2:2015 for Mexican public procurement, including language/regulatory adaptations.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        }
+      ]
+    },
+    {
+      "country": "New Zealand",
+      "coverage": "attempted; partial verification only",
+      "next_action": "Recheck the final DAS, issuing authority, mandated scope and start date after the early-2027 target; do not promote the current draft.",
+      "attempts": [
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://www.digital.govt.nz/standards-and-guidance/nz-government-web-standards/digital-accessibility-standard/draft-das",
+          "note": "Read draft status, consultation dates, expected early-2027 final publication and sections 2–3.4. The authority, start date, mandated agencies and bracketed V4.1.1 reference remain unresolved; no draft-to-final transition.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        }
+      ]
+    },
+    {
+      "country": "Norway",
+      "coverage": "attempted; partial verification only",
+      "next_action": "Next authorised pass: read NEK November notification page 14 or a distinct current national catalogue record. If confirmed, separate national 2026 publication from the unchanged public-sector legal V3.2.1 reference.",
+      "attempts": [
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://www.uutilsynet.no/regelverk/kva-seier-forskrifta/153",
+          "note": "Read public-sector web guidance: EN V3.2.1 remains identified; 12 additional WCAG criteria and the statement requirement date to 1 February 2023. National standard publication is a separate question.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "\"NEK EN 301549:2026\" (nek.no and online.standard.no)",
+          "note": "Official PDF index excerpt lists a 2026-09 national edition replacing the 2021 edition. Both direct reader attempts failed; indexed text is a candidate only. online.standard.no search access was robots-blocked.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://www.nek.no/wp-content/uploads/2026/11/NotificationListNek-2026-nov-02.pdf",
+          "note": "Reader could not retrieve the notification PDF; second request used #page=14. The indexed excerpt is not direct source verification. Two-attempt cap reached; no further access attempt in this run.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://www.nek.no/wp-content/uploads/2026/11/NotificationListNek-2026-nov-02.pdf",
+          "note": "Reader could not retrieve the notification PDF; second request used #page=14. The indexed excerpt is not direct source verification. Two-attempt cap reached; no further access attempt in this run.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 2
+        }
+      ]
+    },
+    {
+      "country": "Switzerland",
+      "coverage": "attempted; partial verification only",
+      "next_action": "Review the national 2026 edition and date. Verify exact ETSI V-number separately; do not infer statutory changes.",
+      "attempts": [
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://connect.snv.ch/de/sn-en-301549-2021",
+          "note": "Reader could not retrieve SNV record; search access also reported robots restriction. No fresh current-edition or legal-effect verification.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:snv.ch \"SN EN 301549\" \"2026\"",
+          "note": "No useful accessible official alternative found.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:snv.ch \"SN EN 301549:2021\"",
+          "note": "No useful accessible official alternative found; do not infer continued current status from absence.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "url": "https://connect.snv.ch/de/sn-en-301549-2021",
+          "on": "2026-12-15",
+          "method": "ordinary Chrome browser",
+          "outcome": "reachable",
+          "note": "Fallback succeeded. 2021 item still says Aktuell but explicitly links Neuste Ausgabe to the 2026 item; did not infer 2021 withdrawal.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 2
+        },
+        {
+          "url": "https://connect.snv.ch/de/sn-en-301549-2026",
+          "on": "2026-12-15",
+          "method": "ordinary Chrome browser",
+          "outcome": "reachable",
+          "note": "Read actual 2026 national item heading and Aktuell, issue date and valid-from date 1 October 2026. Exact ETSI V-number not visible.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        }
+      ]
+    },
+    {
+      "country": "Turkey",
+      "coverage": "attempted; partial verification only",
+      "next_action": "Use one ordinary-browser fallback for the exact TSE catalogue URL, checking national publication and translation dates separately from any newer EN edition.",
+      "attempts": [
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://intweb.tse.org.tr/Standard/Standard/Standard.aspx?081118051115108051104119110104055048065082077055103076076056084105047051104051110076085057097102065111105120071070082088101056114104069120101121108122119122071052079098119049047051082103098108102079097083050067116086076072077108090104075078106083119048053080109048072100072080087053101108083054100057111108068054077102048088101056086052068084117049107111099043055087081086101067054115074102119089065054121068065066052075105050050081069068087097114081061061",
+          "note": "Reader could not retrieve the TSE catalogue record (reader reported a rewritten URL with a trailing equals sign). Earlier adoption/translation dates remain unaltered.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:intweb.tse.org.tr \"EN 301549\" 2026",
+          "note": "No useful official replacement item found.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "official-source discovery search",
+          "outcome": "search_lead",
+          "query": "site:tse.org.tr \"TS EN 301549\" \"2021\"",
+          "note": "No useful official alternative item found.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "coverage": "attempted; partial verification only",
+      "next_action": "Approval and publication remain incomplete. Monitor actual completion and national/ETSI edition; target date is not achievement.",
+      "attempts": [
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://knowledge.bsigroup.com/products/accessibility-requirements-for-ict-products-and-services-2",
+          "note": "Catalogue labels BS EN 301549:2021 Current and publication 30 June 2021. Does not verify completion of the separate revision project.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "unreachable",
+          "url": "https://standardsdevelopment.bsigroup.com/projects/2026-00429",
+          "note": "Reader could not retrieve project 2026-00429. The previously recorded publication-start target of 9 December 2026 is not treated as achieved.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 1
+        },
+        {
+          "url": "https://standardsdevelopment.bsigroup.com/projects/2026-00429",
+          "on": "2026-12-15",
+          "method": "ordinary Chrome browser",
+          "outcome": "reachable",
+          "note": "Fallback succeeded. Stages 1–4 complete, stages 5 Approval and 6 Publication not complete; publication-start date 9 December 2026 remains a target rather than completed publication.",
+          "run_id": "adoption-first-pass-2026-12-15",
+          "attempt_number": 2
+        }
+      ]
+    },
+    {
+      "country": "Germany",
+      "coverage": "attempted; partial verification only",
+      "next_action": "After the 31 December objection deadline, verify the DIN withdrawal outcome and any current national replacement catalogue item; retain this as a research-only country lead.",
+      "attempts": [
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://www.din.de/resource/blob/1292464/5c8483b447ba772adf43c57a5f65148a/2026-11-bildschirmversion-data.pdf",
+          "note": "Read bulletin pages 67–68: proposed withdrawal of DIN EN 301549:2022-06 with objections until 31 December 2026. A separate European-standard entry lists EN V4.1.1:2026-09. No completed German withdrawal, new DIN edition, legal incorporation or public country row inferred.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        }
+      ]
+    }
+  ],
+  "source_fidelity_review": ".github/agents/adoption/reviews/national-updates-2026-12-15.json",
+  "cross_page_handoffs": [
+    "Australia: the statutory fare-system reference remains AS EN 301 549:2020; do not replace it automatically with the newer national catalogue edition.",
+    "Germany: the DIN bulletin distinguishes European V4.1.1 publication from proposed national withdrawal; any Standards-page use requires its own mapping and review.",
+    "Iceland and Switzerland: national 2026 editions do not by themselves establish the exact ETSI V-number or statutory incorporation."
+  ],
+  "validation": {
+    "new_claim_contracts": "21 new claims passed the existing check_adoption.check_domain function in isolated research-only fixtures. This does not substitute for the full page validator.",
+    "public_mappings": "Australia, Iceland and Switzerland: six cells, exact reviewed row text, row hashes and mapped claim IDs match the source-fidelity report.",
+    "full_checks": "Root runs repository-wide checks and baseline comparisons. The existing full Adoption parser treats only td as cells although current country labels use th, so its baseline failure must be disclosed rather than bypassed."
+  }
+}

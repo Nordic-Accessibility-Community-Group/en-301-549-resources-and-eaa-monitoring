@@ -35,6 +35,17 @@
       "accessed_on": "2026-09-27",
       "access": "reachable",
       "method": "web reader"
+    },
+    "source-3337e7bb2b59a593a86cbffe": {
+      "issuer": "JEITA",
+      "url": "https://www.jeita.or.jp/cgi-bin/standard_e/list.cgi?cateid=1&subcateid=10",
+      "source_type": "official_standard_body",
+      "language": "en",
+      "passage": "The AV&IT Technology Standardization catalogue lists CPR-6201, EN 301 549 and standards related to accessibility, with issue date 2019.03. It is not a Japanese statutory adoption announcement.",
+      "publication_date": null,
+      "accessed_on": "2026-12-15",
+      "access": "reachable",
+      "method": "web reader; relevant source passages read"
     }
   },
   "domains": {
@@ -180,11 +191,29 @@
           "next_review_due": "2026-10-27",
           "existing_text": null,
           "review_note": "Round 2: source inspected for this narrow claim. Does not verify unrelated claims or current legal applicability. Prior assertions and sources retained in history."
+        },
+        {
+          "id": "adoption-japan-catalogue-recheck-20261215",
+          "aspect": "reference",
+          "statement": "JEITA continues to list CPR-6201 with a March 2019 issue date.",
+          "scope": "Catalogue recheck; earlier translation/technical-report distinction is retained.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-3337e7bb2b59a593a86cbffe"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-15",
+          "verified_on": "2026-12-15",
+          "next_review_due": "2027-01-14",
+          "existing_text": null,
+          "review_note": "Research-only observation from the bounded first monitoring pass. Earlier claims, sources, public mappings and correspondence are retained. This does not certify the full country record or establish an unobserved legal/status change."
         }
       ],
       "questions": [
         "Follow-up: verify whether JEITA CPR-6201 is an explanatory report or a national adoption, and its exact EN edition. Catalogue entry alone does not resolve this.",
-        "Round 2 (2026-09-27): Resolved cited-document type: CPR-6201 is a technical report with a translation annex. This correction concerns the cited document, not a claim that no Japanese adoption exists elsewhere. Follow-up: a national standards-body record is needed for a broader adoption claim."
+        "Round 2 (2026-09-27): Resolved cited-document type: CPR-6201 is a technical report with a translation annex. This correction concerns the cited document, not a claim that no Japanese adoption exists elsewhere. Follow-up: a national standards-body record is needed for a broader adoption claim.",
+        "2026-12-15 first pass: No changed CPR-6201 edition was established. Broader legal mapping remains separate from the catalogue/preview recheck."
       ],
       "attempts": [
         {
@@ -232,6 +261,22 @@
           "note": "Discovery only; actual retrieved sources and limitations recorded separately. Search strings reconstructed from this round tool history; no snippet treated as evidence.",
           "run_id": "adoption-round-2-2026-09-27",
           "query": "site:jeita.or.jp \"CPR-6201\""
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://www.jeita.or.jp/cgi-bin/standard_e/list.cgi?cateid=1&subcateid=10",
+          "note": "JEITA catalogue still lists CPR-6201 with issue date March 2019.",
+          "run_id": "adoption-first-pass-2026-12-15"
+        },
+        {
+          "on": "2026-12-15",
+          "method": "web reader",
+          "outcome": "reachable",
+          "url": "https://webdesk.jsa.or.jp/preview/pre_JEITA_CPR-6201_2019_j_ch.pdf",
+          "note": "Read four-page preview: technical-report cover March 2019 and contents identifying the EN V1.1.2 translation. No nationwide legal adoption claim.",
+          "run_id": "adoption-first-pass-2026-12-15"
         }
       ],
       "last_monthly_review": null,

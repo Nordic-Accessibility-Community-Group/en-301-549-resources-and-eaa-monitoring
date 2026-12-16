@@ -16,8 +16,8 @@ This table tracks adoption, references and proposals involving EN 301 549. Stand
     <td align="left" valign="top">Adopted (identical)</td>
     <td align="left" valign="top">Published: 2024-11-01</td>
     <td align="left" valign="top">V3.2.1:2021</td>
-    <td align="left" valign="top"><a href="https://store.standards.org.au/product/as-en-301-549-2024" hreflang="en">AS EN 301 549:2024</a>. Identical adoption of EN 301 549:2021; supersedes AS EN 301 549:2020.<br><br>The registered <a href="https://www.legislation.gov.au/F2026L01002/asmade/2026-07-30/text/original/pdf" hreflang="en">Disability Standards for Accessible Public Transport Amendment 2026 (PDF)</a> references AS EN 301 549:2020 for fare systems. Commencement depends on the parliamentary disallowance period; application rules distinguish new and existing assets.</td>
-    <td align="left" valign="top">2026-10-02</td>
+    <td align="left" valign="top"><a href="https://store.standards.org.au/product/as-en-301-549-2024" hreflang="en">AS EN 301 549:2024</a>. Identical adoption of EN 301 549:2021; supersedes AS EN 301 549:2020.<br><br>The <a href="https://www.legislation.gov.au/F2005B01059/latest" hreflang="en">2026 public-transport amendments</a> commenced on 13 October 2026. Section 25.2 references selected AS EN 301 549:2020 requirements for fare systems; section 35.22 applies them to new conveyances, new premises and infrastructure, and fare-system elements installed from commencement.</td>
+    <td align="left" valign="top">2026-12-15</td>
   </tr>
   <tr>
     <th scope="row" align="left" valign="top">Canada</th>
@@ -46,10 +46,10 @@ This table tracks adoption, references and proposals involving EN 301 549. Stand
   <tr>
     <th scope="row" align="left" valign="top">Iceland</th>
     <td align="left" valign="top">Adopted</td>
-    <td align="left" valign="top">Standard effective: 2021-07-15</td>
-    <td align="left" valign="top">V3.2.1:2021</td>
-    <td align="left" valign="top"><a href="https://stadlar.is/stadlabudin/vara/?ProductName=prEN-301549-2" hreflang="is">ÍST EN 301549:2021</a>. Icelandic standard covering accessibility requirements for ICT products and services.</td>
-    <td align="left" valign="top">2026-09-27</td>
+    <td align="left" valign="top">Standard effective: 2026-10-15</td>
+    <td align="left" valign="top">2026 national edition (ETSI version unconfirmed)</td>
+    <td align="left" valign="top"><a href="https://stadlar.is/stadlabudin/vara/?ProductName=prEN-301549-1" hreflang="is">ÍST EN 301549:2026</a>. The 2021 edition ceased to be valid on 15 October 2026.</td>
+    <td align="left" valign="top">2026-12-15</td>
   </tr>
   <tr>
     <th scope="row" align="left" valign="top">India</th>
@@ -102,10 +102,10 @@ This table tracks adoption, references and proposals involving EN 301 549. Stand
   <tr>
     <th scope="row" align="left" valign="top">Switzerland</th>
     <td align="left" valign="top">Adopted</td>
-    <td align="left" valign="top">Published: 2021-08-01</td>
-    <td align="left" valign="top">V3.2.1:2021</td>
-    <td align="left" valign="top"><a href="https://connect.snv.ch/de/sn-en-301549-2021" hreflang="de">SN EN 301549:2021</a> is listed as current by SNV and replaces SN EN 301549:2020.</td>
-    <td align="left" valign="top">2026-09-27</td>
+    <td align="left" valign="top">Published: 2026-10-01</td>
+    <td align="left" valign="top">2026 national edition (ETSI version unconfirmed)</td>
+    <td align="left" valign="top"><a href="https://connect.snv.ch/de/sn-en-301549-2026" hreflang="de">SN EN 301549:2026</a>. Listed as current by SNV; the 2021 catalogue points to it as the latest edition.</td>
+    <td align="left" valign="top">2026-12-15</td>
   </tr>
   <tr>
     <th scope="row" align="left" valign="top">Turkey</th>
