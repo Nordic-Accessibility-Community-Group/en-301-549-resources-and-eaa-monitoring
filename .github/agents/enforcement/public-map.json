@@ -49,12 +49,18 @@
         "Finland"
       ],
       "section": "Table of legal enforcement status in the EU",
-      "row_sha256": "91adf159c9c523d905aec9a5145af1676c60e2154e414d031b09f6d08c298502",
+      "row_sha256": "cda66b88de6fbee1ba772b6ae7d713a767711adb3296bbabb15e2f56ff64aec8",
       "state": "reviewed",
       "claim_ids": [
         "fi-consumer-service-complaints-june-2026",
         "fi-online-shop-decision-20260911",
-        "fi-marketplace-decision-20260528"
+        "fi-marketplace-decision-20260528",
+        "fi-traficom-router-monitoring-20261217",
+        "fi-traficom-product-complaints-20261217",
+        "fi-traficom-service-monitoring-20261217",
+        "fi-traficom-service-complaints-20261217",
+        "fi-traficom-router-method-20261217",
+        "fi-traficom-router-guidance-20261217"
       ],
       "snapshot_url": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/blob/a82f3d72a8e2aaf9b138e3714e65367d0388654e/EAA%20enforcement%20tracking.md#L71"
     },

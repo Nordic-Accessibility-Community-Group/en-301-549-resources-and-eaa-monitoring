@@ -460,6 +460,24 @@
         "reviewed_on": "2026-12-08",
         "scope_limit": "Historical attributed reply only. No present-day national policy, legal interpretation, case outcome or fresh public-source verification inferred."
       }
+    },
+    "source-717986dd289289e1cb9025f0": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "Traficom, TRF-CS2004098, reply of 17 December 2026 to the 1 December EAA statistics request, answers 1–4.",
+      "passage": "Answer 1 (resolved / pending): service complaints 8 / 2–3, product complaints 0 / 0, service monitoring 26 / 0, product monitoring 13 / 1. One service still awaited an initial assessment of EAA coverage. Answer 2 identifies 14 Wi-Fi routers, 13 cases closed and one pending. Answer 3: “Accompanying documentation only.” Answer 4 describes guidance to retailers and importers about documentation, without formal inspection reports, rulings, decisions, orders or deadlines. Traficom had not analysed the findings.",
+      "attempted_on": "2026-12-17",
+      "retrieved_on": "2026-12-17",
+      "access_result": "reachable",
+      "provenance_note": "The original English reply from Traficom’s digital accessibility supervision unit was read with the quoted request. SHA-256 covers the complete decoded text/plain part in UTF-8, including the quoted message. The reply is documentary evidence. Sender identity was not independently authenticated.",
+      "correspondence_review": {
+        "authority": "Finnish Transport and Communications Agency (Traficom)",
+        "source_date": "2026-12-17",
+        "document_sha256": "92795e83a55b68c6d9881f20a0a7930261767aa4604c8f00ab7d3d5d7e017119",
+        "reviewed_by": "Codex, direct comparison with the original reply",
+        "reviewed_on": "2026-12-17",
+        "scope_limit": "Figures reported by Traficom for its EAA remit. The reply gives no statistical cut-off. The reference identifies the request, not the individual inspections. The method and guidance apply only to this group of routers."
+      }
     }
   },
   "domains": {
@@ -746,7 +764,8 @@
         "Research-only handoff 2026-12-06: Existing manual EU27 candidate 2025-notification-statistics is retained, not newly discovered. Traficom review identifies over 200 deficiency and 24 exemption notifications by end-2025 under the new EAA-related procedure. Do not combine separate mixed-regime complaints/monitoring totals, infer infringements/fines, or replace September snapshots. Source-fidelity and public wording review remain pending. Evidence: source-b3b7214f080a429ba7ba0c25",
         "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-finland and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified.",
         "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-finland): Research only: notification totals are not infringements or penalties; existing notification routes and September decision are already published. No duplicate enforcement case. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope.",
-        "Correspondence reconciliation 2026-12-08: Reporting address, public complaint route, English handling and timing were answered in November 2025/March–April 2026. Statistics were supplied on 28 August 2026; a new snapshot/product-monitoring request dated 15 November 2026 is distinct. No later substantive statistics reply was found in the inspected thread/domain search. November decision-document correspondence is separate and already represented in research."
+        "Correspondence reconciliation 2026-12-08: Reporting address, public complaint route, English handling and timing were answered in November 2025/March–April 2026. Statistics were supplied on 28 August 2026; a new snapshot/product-monitoring request dated 15 November 2026 is distinct. No later substantive statistics reply was found in the inspected thread/domain search. November decision-document correspondence is separate and already represented in research.",
+        "2026-12-17 update to the 8 December correspondence note: the 1 December request received a substantive reply (source-717986dd289289e1cb9025f0). See enforcement for the figures and the limits of the router checks. No change to authority responsibilities or reporting routes."
       ]
     },
     "sanctions": {
@@ -788,8 +807,8 @@
       "created_on": "2026-09-25",
       "research_state": "partially_researched",
       "search_result": "reportable_activity_found",
-      "attempted_on": "2026-12-01",
-      "verified_on": "2026-12-01",
+      "attempted_on": "2026-12-17",
+      "verified_on": "2026-12-17",
       "knowledge_notes": [
         "Remaining-entry audit on 25 September 2026: bounded public-source pass, not exhaustive country research. Missing confirmation does not disprove inherited contributor assertions. No correspondence sent.",
         "All Monitoring agencies research, 25 September 2026: 30 June newsletter confirms complaints/enquiries concerning newly covered consumer services, without counts/outcomes. Does not corroborate inherited September statistics.",
@@ -798,7 +817,8 @@
         "Blog comparison: provider responsibility is also supported directly in the 11 September EAA decision. Statement freshness already appears in existing monitoring research. No blanket fine/vite interpretation is inferred from administrative guidance. Full comparison and unresolved legal-definition/source-access questions: .github/agents/research/intakes/finland-decisions-metamatrix-2026-12-01.json.",
         "Research-only handoff 2026-12-06: Existing manual EU27 candidate 2025-notification-statistics is retained, not newly discovered. Traficom review identifies over 200 deficiency and 24 exemption notifications by end-2025 under the new EAA-related procedure. Do not combine separate mixed-regime complaints/monitoring totals, infer infringements/fines, or replace September snapshots. Source-fidelity and public wording review remain pending. Evidence: source-b3b7214f080a429ba7ba0c25",
         "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-finland and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified.",
-        "2026-12-08 intake: source-df2ecdc0649d01f43866b6ce is historical and is superseded for activity totals by source-328ca42ea463d70cfda26115, which supplies dated provenance and counting scope for the existing four fi-inherited-* statistics. No duplicate statistical claims or new totals added. source-4ae71c27098a435919dc56cf supports access to documents by request, not real-time publication. Existing later complaint decisions remain unchanged."
+        "2026-12-08 intake: source-df2ecdc0649d01f43866b6ce is historical and is superseded for activity totals by source-328ca42ea463d70cfda26115, which supplies dated provenance and counting scope for the existing four fi-inherited-* statistics. No duplicate statistical claims or new totals added. source-4ae71c27098a435919dc56cf supports access to documents by request, not real-time publication. Existing later complaint decisions remain unchanged.",
+        "Traficom reply of 17 December (source-717986dd289289e1cb9025f0) supersedes the four fi-inherited-* figures for current display. The original 28 August counts and selection criteria remain in source-328ca42ea463d70cfda26115. The inherited 9 September label remains unverified. Keep both records as history. The reply date records when the statistics were reported, not a confirmed cut-off. Do not combine complaints with monitoring or count the published decisions again."
       ],
       "public_entry_ids": [
         "finland-1"
@@ -835,6 +855,13 @@
           ],
           "limitations": "Primary Finnish summaries and supplied originals inspected. Blog required local Chrome. Some Swedish pages failed in the reader; legal comparison of marketing versus contracting and five-year statement example remain unverified. No new national statistics or later case outcomes established. Exact start time was not captured; retrieval stopped at 10:44 UTC on 1 December, with no further country discovery authorised in this pass.",
           "next_check": "Resolve only recorded follow-up questions in a new scoped pass; no missing confirmation is evidence of no enforcement."
+        },
+        {
+          "attempted_on": "2026-12-17",
+          "scope": "Read Traficom’s 17 December reply, the 1 December request and the 28 August baseline. Compared the four categories and the scope and outcome of the product checks with the Finland row.",
+          "sources_checked": [],
+          "limitations": "Private correspondence only. No inspection files were attached. No new national search, independent sender verification or review of the earlier individual cases.",
+          "next_check": "Confirm the cut-off and the outstanding scope assessment. Seek the guidance, examples of exchanges, grounds for closure and any plans for follow-up or functional testing."
         }
       ],
       "claims": [
@@ -1032,6 +1059,176 @@
             "source-1cf699da3be6343d2503de72",
             "source-c3ea6f5800e22d8d791b4f24"
           ]
+        },
+        {
+          "id": "fi-traficom-router-monitoring-20261217",
+          "kind": "statistics",
+          "text": "13 resolved, 1 pending (2026-12-17).",
+          "authority_or_court": "Finnish Transport and Communications Agency (Traficom)",
+          "case_identifier": null,
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "EAA reporting scope requested under Finland’s Act 102/2023 (products).",
+          "action_type": "Product monitoring",
+          "procedural_stage": "ongoing_monitoring",
+          "stage_detail": "One case remained open. The 13 closures do not establish conformity.",
+          "event_on": null,
+          "published_on": null,
+          "verified_on": "2026-12-17",
+          "status": "verified",
+          "statistics": {
+            "as_of": "2026-12-17",
+            "period": "Reported on 17 December 2026. The as_of field records the reporting date only. The statistical cut-off and start of the period were not supplied.",
+            "units": "Product monitoring cases",
+            "counting_basis": "Cases selected for EAA monitoring, covering 14 Wi-Fi routers. Count each case once by status.",
+            "overlap_note": "Overlap with other categories or earlier cases is unknown. Do not sum categories, individual decisions or successive snapshots."
+          },
+          "uncertainty": "No cut-off, case dates or reasons for closure were supplied.",
+          "next_check": "Check closure criteria and the remaining case.",
+          "source_refs": [
+            "source-717986dd289289e1cb9025f0"
+          ]
+        },
+        {
+          "id": "fi-traficom-product-complaints-20261217",
+          "kind": "statistics",
+          "text": "0 resolved, 0 pending (2026-12-17).",
+          "authority_or_court": "Finnish Transport and Communications Agency (Traficom)",
+          "case_identifier": null,
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "EAA reporting scope requested under Finland’s Act 102/2023 (products).",
+          "action_type": "Product complaints",
+          "procedural_stage": "unknown",
+          "stage_detail": "No product complaints in either reported category.",
+          "event_on": null,
+          "published_on": null,
+          "verified_on": "2026-12-17",
+          "status": "verified",
+          "statistics": {
+            "as_of": "2026-12-17",
+            "period": "Reported on 17 December 2026. The as_of field records the reporting date only. The statistical cut-off and start of the period were not supplied.",
+            "units": "Product complaints",
+            "counting_basis": "Resolved and pending EAA product complaints within Traficom’s remit.",
+            "overlap_note": "Overlap with other categories or earlier cases is unknown. Do not sum categories, individual decisions or successive snapshots."
+          },
+          "uncertainty": "Zero relates only to the reported EAA categories.",
+          "next_check": "Confirm the reporting period.",
+          "source_refs": [
+            "source-717986dd289289e1cb9025f0"
+          ]
+        },
+        {
+          "id": "fi-traficom-service-monitoring-20261217",
+          "kind": "statistics",
+          "text": "26 resolved, 0 pending (2026-12-17).",
+          "authority_or_court": "Finnish Transport and Communications Agency (Traficom)",
+          "case_identifier": null,
+          "sectors": [],
+          "applicability": "EAA",
+          "legal_basis": "EAA reporting scope requested under Finland’s Act 306/2019 (digital services).",
+          "action_type": "Service monitoring",
+          "procedural_stage": "unknown",
+          "stage_detail": "All 26 reported cases were resolved.",
+          "event_on": null,
+          "published_on": null,
+          "verified_on": "2026-12-17",
+          "status": "verified",
+          "statistics": {
+            "as_of": "2026-12-17",
+            "period": "Reported on 17 December 2026. The as_of field records the reporting date only. The statistical cut-off and start of the period were not supplied.",
+            "units": "Service monitoring cases",
+            "counting_basis": "The request covered services selected for EAA checks, excluding services selected solely for WAD monitoring.",
+            "overlap_note": "Overlap with other categories or earlier cases is unknown. Do not sum categories, individual decisions or successive snapshots."
+          },
+          "uncertainty": "The response gives no individual service outcomes or sector breakdown.",
+          "next_check": "Confirm the reporting period.",
+          "source_refs": [
+            "source-717986dd289289e1cb9025f0"
+          ]
+        },
+        {
+          "id": "fi-traficom-service-complaints-20261217",
+          "kind": "statistics",
+          "text": "8 resolved, 2 or 3 pending (2026-12-17). Traficom was still assessing whether the EAA applied to one of the services.",
+          "authority_or_court": "Finnish Transport and Communications Agency (Traficom)",
+          "case_identifier": null,
+          "sectors": [],
+          "applicability": "EAA",
+          "legal_basis": "EAA reporting scope requested under Finland’s Act 306/2019 (digital services).",
+          "action_type": "Service complaints",
+          "procedural_stage": "unknown",
+          "stage_detail": "Traficom reported a range pending its initial assessment of one service.",
+          "event_on": null,
+          "published_on": null,
+          "verified_on": "2026-12-17",
+          "status": "verified",
+          "statistics": {
+            "as_of": "2026-12-17",
+            "period": "Reported on 17 December 2026. The as_of field records the reporting date only. The statistical cut-off and start of the period were not supplied.",
+            "units": "Service complaints",
+            "counting_basis": "Eight resolved. The lower pending count excludes the unresolved scope assessment and the upper count includes it.",
+            "overlap_note": "Overlap with other categories or earlier cases is unknown. Do not sum categories, individual decisions or successive snapshots."
+          },
+          "uncertainty": "Inclusion of one pending complaint depends on EAA scope.",
+          "next_check": "Confirm whether the service falls within scope.",
+          "source_refs": [
+            "source-717986dd289289e1cb9025f0"
+          ]
+        },
+        {
+          "id": "fi-traficom-router-method-20261217",
+          "kind": "monitoring_activity",
+          "text": "Traficom checked only the documentation supplied with the 14 Wi-Fi routers. It did not test the routers themselves.",
+          "authority_or_court": "Finnish Transport and Communications Agency (Traficom)",
+          "case_identifier": null,
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "EAA reporting scope requested under Finland’s Act 102/2023 (products).",
+          "action_type": "Review of accompanying documentation",
+          "procedural_stage": "unknown",
+          "stage_detail": "Answers 2–4 limit the method to documentation for these 14 routers.",
+          "event_on": null,
+          "published_on": null,
+          "verified_on": "2026-12-17",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The checks do not establish how the devices perform.",
+          "next_check": "Check for later testing of product features.",
+          "source_refs": [
+            "source-717986dd289289e1cb9025f0"
+          ]
+        },
+        {
+          "id": "fi-traficom-router-guidance-20261217",
+          "kind": "monitoring_activity",
+          "text": "Traficom gave retailers and importers guidance on the documentation. It issued no formal inspection reports, rulings, decisions or orders and set no deadlines.",
+          "authority_or_court": "Finnish Transport and Communications Agency (Traficom)",
+          "case_identifier": null,
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "EAA reporting scope requested under Finland’s Act 102/2023 (products).",
+          "action_type": "Guidance on documentation",
+          "procedural_stage": "unknown",
+          "stage_detail": "Guidance concerned documentation. No formal measure or deadline was reported for these checks.",
+          "event_on": null,
+          "published_on": null,
+          "verified_on": "2026-12-17",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "Traficom did not explain how operators responded or whether it verified any changes.",
+          "next_check": "Seek examples of guidance and correspondence and ask about follow-up.",
+          "source_refs": [
+            "source-717986dd289289e1cb9025f0"
+          ]
         }
       ],
       "questions": [
@@ -1052,6 +1249,18 @@
           "question": "Metamatrix comparison: establish the specific legal regimes and source dates of additional examples before publishing them as EAA cases; distinguish administrative guidance from coercive orders and financial penalties.",
           "owner": "Future authorised researcher",
           "resolved_when": "A dated primary source establishes applicability and actual outcome for each additional case."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "What date do the December figures cover, and is the third pending service complaint within EAA scope?",
+          "owner": "Finland enforcement researcher",
+          "resolved_when": "Traficom confirms the reference date and clarifies the count or provides a new dated snapshot."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "What guidance did operators receive, what prompted closure and will Traficom check revisions or test the routers themselves?",
+          "owner": "Finland enforcement researcher",
+          "resolved_when": "Correspondence or a subsequent authority update explains the guidance, closure and any follow-up plans."
         }
       ]
     },
@@ -1518,6 +1727,46 @@
           "reason": "Historical evidence and correspondence reconciliation retained in research; public publication is outside this authorisation.",
           "next_action": "Retain dated evidence; any later public proposal needs its own exact-wording and human review.",
           "pr": 124
+        }
+      ]
+    },
+    {
+      "id": "finland-traficom-eaa-monitoring-20261217",
+      "country": "Finland",
+      "recorded_on": "2026-12-17",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "The reply describes the checks performed. It gives no new reporting channel or change of remit.",
+          "next_action": "Retain the existing routes."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "proposed",
+          "reason": "The four case counts and the documentation-only router checks replace the earlier public statistics.",
+          "next_action": "Review the December figures, scope qualification and description of guidance in the testing draft.",
+          "pr": 143
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Guidance in these cases establishes no change to statutory powers or penalties.",
+          "next_action": "Keep the sanctions page unchanged."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "The reply contains no information about standard adoption or editions.",
+          "next_action": "Keep the adoption page unchanged."
         }
       ]
     }

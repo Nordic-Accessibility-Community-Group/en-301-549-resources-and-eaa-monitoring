@@ -1,0 +1,47 @@
+{
+  "country": "Finland",
+  "base_commit": "87216ffd40e2de658d179708ff2b5be1746b452a",
+  "reviewed_on": "2026-12-17",
+  "reviewer": "Codex, drafting context",
+  "source_language": "English",
+  "publication_language": "English",
+  "page": "EAA enforcement tracking.md",
+  "row_sha256": "cda66b88de6fbee1ba772b6ae7d713a767711adb3296bbabb15e2f56ff64aec8",
+  "evidence": "source-717986dd289289e1cb9025f0",
+  "scope": "Statistics and router checks in the Finland row only. The two e-commerce decisions and June newsletter are unchanged and were not reassessed. Earlier evidence and the frozen baseline remain intact.",
+  "comparisons": [
+    {
+      "source": "Answer 1, service monitoring",
+      "wording": "26 resolved, 0 pending (2026-12-17).",
+      "assessment": "Traficom reported 26 resolved and none pending."
+    },
+    {
+      "source": "Answer 1, service complaints and footnote",
+      "wording": "8 resolved, 2 or 3 pending (2026-12-17). Traficom was still assessing whether the EAA applied to one of the services.",
+      "assessment": "The range includes one service whose EAA coverage was still under assessment."
+    },
+    {
+      "source": "Answers 1 and 2, product monitoring",
+      "wording": "13 resolved, 1 pending (2026-12-17).",
+      "assessment": "Traficom confirmed that 13 of the 14 router cases were closed."
+    },
+    {
+      "source": "Answer 1, product complaints",
+      "wording": "0 resolved, 0 pending (2026-12-17).",
+      "assessment": "Both product complaint counts were zero."
+    },
+    {
+      "source": "Answers 2–4",
+      "wording": "Traficom checked only the documentation supplied with the 14 Wi-Fi routers. It did not test the routers themselves. Traficom gave retailers and importers guidance on the documentation. It issued no formal inspection reports, rulings, decisions or orders and set no deadlines.",
+      "assessment": "Traficom checked accompanying documentation for 14 Wi-Fi routers and gave guidance. Closure does not establish product compliance or corrective action."
+    }
+  ],
+  "review_status": {
+    "source_comparison": "Compared with the original English reply by the drafting author.",
+    "independent_source_fidelity": "Pending",
+    "independent_readability": "Pending",
+    "independent_pr_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "date_note": "The dates in parentheses identify the date of Traficom’s reply. No separate statistical cut-off was given."
+}
