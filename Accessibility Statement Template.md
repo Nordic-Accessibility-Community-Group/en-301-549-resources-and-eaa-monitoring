@@ -63,7 +63,7 @@ In its guidance for websites, PTS also recommends a prominent link on the homepa
 
 **Our view**
 
-We disagree with PTS about what counts as including the information in the terms. In our view, a direct link to a complete, accessible statement should be sufficient if the terms explicitly make that statement part of the agreement.
+In our view, PTS should accept a direct link to a complete, accessible statement when the terms explicitly make that statement part of the agreement. In the Adlibris case, the company argued that its terms did this, but PTS maintained its finding. Given that decision, we recommend including the required information directly in the terms or in an equivalent contractual document.
 
 A separate accessibility statement remains useful even when the terms contain all the required information. People can find out which tasks may be difficult, what alternatives they can use and how to get help without reading the full contract.
 
