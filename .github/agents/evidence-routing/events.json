@@ -9437,6 +9437,57 @@
       ]
     },
     {
+      "id": "sweden-pts-decisions-20261217",
+      "country": "Sweden",
+      "recorded_on": "2026-12-17",
+      "source_refs": [
+        "source-dee1c34e37ecaecc6f959af3",
+        "source-2a4b0cc40b95ae3e99849214",
+        "source-36b71b5943946881189e900b",
+        "source-4ee5f657cc4cb10867818b63",
+        "source-65b6c0f171910cfb33f19596",
+        "source-9f5b1734bbd503d059d52496",
+        "source-8295a61e9a88f3037848c448",
+        "source-b6ae2f47389599e89a3f497d"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "already_present",
+          "reason": "The PTS guidance link already appears in the Sweden row. The related Accessibility Statement Template.md update separates the cases from the authors’ view.",
+          "next_action": "Keep the authority listing unchanged. Revisit the template if PTS clarifies incorporation by reference.",
+          "pr": 144
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These decisions do not change statutory powers or maximum penalties.",
+          "next_action": "Keep the sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Add five dated requests, their deadlines and how PTS used WCAG. Add the separate Tura closure.",
+          "next_action": "Check future decisions before recording further outcomes.",
+          "pr": 144
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Using WCAG as guidance does not establish adoption of a standard.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-switzerland-2026-09-27",
       "destinations": [
         {

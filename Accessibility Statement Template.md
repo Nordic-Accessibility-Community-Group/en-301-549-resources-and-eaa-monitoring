@@ -53,6 +53,20 @@ Include information about how your service meets accessibility requirements in y
 
 Sweden requires information about a service’s accessibility to describe the service, how it works, which accessibility requirements apply and how those requirements are met. The information must also explain how compliance is ensured and identify any requirements covered by exemptions invoked by the service provider.
 
+##### E-commerce services
+
+**How PTS assesses the terms**
+
+In the Ellos and Apotek Hjärtat cases, the Swedish Post and Telecom Authority (PTS) found that referring to a separate accessibility statement in the terms was insufficient. Ellos also included a summary. To follow the approach PTS took in these cases, include the required information in the terms or an equivalent contractual document.
+
+In its guidance for websites, PTS also recommends a prominent link on the homepage or easy access from every page, for example in the footer.
+
+**Our view**
+
+We disagree with PTS about what counts as including the information in the terms. In our view, a direct link to a complete, accessible statement should be sufficient if the terms explicitly make that statement part of the agreement.
+
+A separate accessibility statement remains useful even when the terms contain all the required information. People can find out which tasks may be difficult, what alternatives they can use and how to get help without reading the full contract.
+
 ##### E-book services
 
 You do not need to pre-record the spoken information. Built-in text-to-speech may meet the requirement if both the information and the read-aloud function are accessible. Each solution needs an individual assessment of how it works in practice.
@@ -77,7 +91,8 @@ In a reply dated 16 November 2026, the Danish Business Authority confirmed that 
 # Accessibility at [NAME of Company]
 > Before publishing, replace the sample content and all `example.com` links with your organisation's own information.
 
-> Here you need to add a general description of the service and how it functions. Explain the parts needed to understand how to use the service. Remember to add a summary in General terms and conditions and link to the Accessibility statement..
+> Describe your service and explain how to use it. If the EAA applies, include the required accessibility information in your terms and conditions or an equivalent document. Link to your accessibility statement so people can find it easily.
+
 ## We will help you
 Have you encountered something that didn't work? We'd be grateful for your feedback on how we can improve.
 Contact us and we'll get back to you in a way that suits you, and make sure you get the help you need as soon as possible.
