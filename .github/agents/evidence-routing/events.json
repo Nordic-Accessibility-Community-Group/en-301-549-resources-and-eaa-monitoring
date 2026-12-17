@@ -2865,6 +2865,46 @@
       ]
     },
     {
+      "id": "finland-traficom-eaa-monitoring-20261217",
+      "country": "Finland",
+      "recorded_on": "2026-12-17",
+      "destinations": [
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "The reply describes the checks performed. It gives no new reporting channel or change of remit.",
+          "next_action": "Retain the existing routes."
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "proposed",
+          "reason": "The four case counts and the documentation-only router checks replace the earlier public statistics.",
+          "next_action": "Review the December figures, scope qualification and description of guidance in the testing draft.",
+          "pr": 143
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "Guidance in these cases establishes no change to statutory powers or penalties.",
+          "next_action": "Keep the sanctions page unchanged."
+        },
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/finland.json",
+          "disposition": "research_only",
+          "reason": "The reply contains no information about standard adoption or editions.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
       "id": "france-dgccrf-20260925",
       "country": "France",
       "recorded_on": "2026-09-25",
