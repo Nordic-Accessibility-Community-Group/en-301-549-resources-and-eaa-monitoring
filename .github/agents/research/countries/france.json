@@ -432,6 +432,83 @@
       "source_type": "monitoring_body",
       "section": "FAQ, exemption declarations",
       "evidence": "Restricted campaign portal applies to in-scope e-book publishers claiming fundamental alteration or disproportionate burden, distinct from software email route. Do not infer universal filing or inspect authenticated contents."
+    },
+    "source-66133fba94c959d28e1b8453": {
+      "issuer": "Ipedis",
+      "url": "https://www.ipedis.com/actualites/rgaa-5-ce-qui-change/",
+      "source_type": "other_unverified",
+      "language": "fr",
+      "passage": "The contributor supplied this article. Its 95% example illustrates the proposed effect of a blocking failure. It questions the transition period. Check that question against DINUM’s March statement and the final text.",
+      "publication_date": "2026-11-30",
+      "accessed_on": "2026-12-17",
+      "access": "reachable",
+      "method": "Web reader, Article and links to DINUM and RGAA 4.1.2. The example is hypothetical."
+    },
+    "source-fdbbf148e7bd246546e5e4bc": {
+      "issuer": "DINUM / DesignGouv",
+      "url": "https://design.numerique.gouv.fr/articles/2026-11-03-rgaa5/",
+      "source_type": "official_government",
+      "language": "fr",
+      "passage": "DINUM targets December 2026 for release and a decree in 2027. It describes 40 new criteria drawing on WCAG 2.2 and EN 301 549 V4.1.1. Blocking failures affect the status regardless of the score. The public services section describes a planned hosted declaration and recalls Arcom’s existing powers.",
+      "publication_date": "2026-11-03",
+      "accessed_on": "2026-12-17",
+      "access": "reachable",
+      "method": "Web reader, Ce qui change avec le RGAA 5, introduction and sections for site owners, public services and auditors."
+    },
+    "source-255f88bde4d37605474ace9b": {
+      "issuer": "DINUM",
+      "url": "https://accessibilite.numerique.gouv.fr/",
+      "source_type": "official_government",
+      "language": "fr",
+      "passage": "The official portal still identifies RGAA 4.1.2 and describes RGAA 5 as in preparation. It advises continuing accessibility work.",
+      "publication_date": null,
+      "accessed_on": "2026-12-17",
+      "access": "reachable",
+      "method": "Web reader, Version heading and notice about work on RGAA 5."
+    },
+    "source-8f6bf6d1b8ea8e0914adce82": {
+      "issuer": "DINUM",
+      "url": "https://www.numerique.gouv.fr/actualites/nouvelle-version-rgaa-2026/",
+      "source_type": "official_government",
+      "language": "fr",
+      "passage": "DINUM says existing declarations will remain valid for 18 months after RGAA 5 publication, subject to a maximum of three years from the declaration’s own publication.",
+      "publication_date": "2026-03-04",
+      "accessed_on": "2026-12-17",
+      "access": "reachable",
+      "method": "Web reader, Nouvelle version du RGAA, third point on existing work. Cross-checked the 2 March DesignGouv version."
+    },
+    "source-4ff31d064864b4a9a2f2fe7e": {
+      "issuer": "DINUM",
+      "url": "https://accessibilite.numerique.gouv.fr/obligations/declaration-accessibilite/",
+      "source_type": "official_government",
+      "language": "fr",
+      "passage": "RGAA 4.1.2 lists the current status thresholds. Update triggers include substantial change or redesign, three years from publication and, for users of the technical method, 18 months from publication of a new version.",
+      "publication_date": null,
+      "accessed_on": "2026-12-17",
+      "access": "reachable",
+      "method": "Web reader, Déclaration d’accessibilité, status, validity and Article 47 template."
+    },
+    "source-c2f62e4f082c3de30ddeda3d": {
+      "issuer": "DINUM",
+      "url": "https://accessibilite.numerique.gouv.fr/obligations/champ-application/",
+      "source_type": "official_government",
+      "language": "fr",
+      "passage": "The Article 47 guidance links compliance to EN 301 549 V2.1.2 (2018-08) and also discusses WCAG 2.1 A and AA for the specified companies choosing international standards.",
+      "publication_date": null,
+      "accessed_on": "2026-12-17",
+      "access": "reachable",
+      "method": "Web reader, Rappel du champ d’application, scope and Norme de référence et niveau de conformité."
+    },
+    "source-84d63eeb21e34499bca05b1d": {
+      "issuer": "DINUM",
+      "url": "https://accessibilite.numerique.gouv.fr/obligations/evaluation-conformite/",
+      "source_type": "official_government",
+      "language": "fr",
+      "passage": "For Article 47 categories 1 to 3 the guidance specifies the RGAA technical method. Category 4 may use another method subject to disclosure on request, a mapping to the chosen standard and identification in the declaration.",
+      "publication_date": null,
+      "accessed_on": "2026-12-17",
+      "access": "reachable",
+      "method": "Web reader, Évaluation de la conformité à la norme de référence, Article 47 categories and conditions."
     }
   },
   "domains": {
@@ -850,7 +927,8 @@
         "RGAA 5 handoff: announcement source-fcb452c7d5c3bee2d4dbe6d4 lists Arcom and a declaration service. Historical source source-90ac64cea063ac23c4664690 already describes Arcom powers in 2023. Verify consolidated remit and whether the submission service has launched; do not describe powers as first arising with RGAA 5.",
         "Research follow-up 2026-12-06: Browser-accessible company landing page expressly requires ProConnect. This narrows the prior authentication unknown only; foreign-user authentication and post-login intake remain untested. Preserve dated correspondence about English report attachments. SignalConso first-step accessibility categories rendered at https://signal.conso.gouv.fr/fr/accessibilite/faire-un-signalement; no submission tested. Existing manual Arcom e-book/public/company/exemption findings remain queued and must be reviewed before a public row amendment. Evidence: source-c2282c9262e99773dedba317",
         "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-france and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. ProConnect is a documented login prerequisite; post-login fields, foreign-user authentication and submission remain uninspected. Existing English-report correspondence remains intact. Restricted Arcom publisher portal likewise is not a publicly tested intake.",
-        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-france): Add Arcom public, company non-compliance and qualified exemption routes for e-books/reading software. Preserve DGCCRF correspondence and restricted-portal limitation. Decree interpretation and mixed-regime inspection figures remain research only. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-france): Add Arcom public, company non-compliance and qualified exemption routes for e-books/reading software. Preserve DGCCRF correspondence and restricted-portal limitation. Decree interpretation and mixed-regime inspection figures remain research only. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope.",
+        "france-rgaa5-dinum-2026-11-03 (source-fdbbf148e7bd246546e5e4bc, source-c2f62e4f082c3de30ddeda3d, source-4ff31d064864b4a9a2f2fe7e): verify the public-sector declaration service, audience, launch and link instructions when DINUM provides them. Keep the existing Article 47 distinction. The announcement does not change company reporting routes under the EAA. Revisit the French statement guidance after release."
       ]
     },
     "sanctions": {
@@ -894,6 +972,13 @@
             "source-fcb452c7d5c3bee2d4dbe6d4"
           ],
           "note": "RGAA 5 webinar is not evidence of new EAA sanctions. The 2023 public-administration framework is separate historical context; no current sanction maximum amended."
+        },
+        {
+          "on": "2026-12-17",
+          "source_refs": [
+            "source-fdbbf148e7bd246546e5e4bc"
+          ],
+          "note": "DINUM describes Arcom’s public-service oversight powers dating from 2023. No change to EAA sanction amounts or conditions follows from this announcement."
         }
       ]
     },
@@ -910,7 +995,8 @@
         "All Monitoring agencies research, 25 September 2026: 4 September release retrieved as PDF text and linked from official press index. Local PDF download returned 403; web screenshot returned no viewable image. Plain-text figures used with exact page reference; visual PDF verification unavailable. Rail investigation covered several legal regimes; its 8% corrective/punitive figure is not labelled EAA-only. Did not re-open browser-denied Auchan court source.",
         "Cross-page update 2026-09-25: official DGCCRF correspondence and the new declaration URL are recorded in ../../research/france.json (merged PR #51). Foreign companies may use the French platform and attach English reports; no English interface or completed submission is inferred. Enforcement page needs only the current destination link; language details remain in monitoring research.",
         "deque-webinar-2026-09-17: RGAA 5 planning source source-fcb452c7d5c3bee2d4dbe6d4 and historical powers source source-90ac64cea063ac23c4664690 establish no new investigation, decision or imposed penalty. Keep public-sector digital accessibility distinct from EAA enforcement.",
-        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-france and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. ProConnect is a documented login prerequisite; post-login fields, foreign-user authentication and submission remain uninspected. Existing English-report correspondence remains intact. Restricted Arcom publisher portal likewise is not a publicly tested intake."
+        "Tuesday closeout 6 December 2026: selected deferred pages and queued evidence reviewed; #110 no longer blocks this queue. See watcher-tuesday-closeout-20261206-france and source-specific limits. Existing correspondence, claims and verification dates preserved. Public wording has not been newly verified. ProConnect is a documented login prerequisite; post-login fields, foreign-user authentication and submission remain uninspected. Existing English-report correspondence remains intact. Restricted Arcom publisher portal likewise is not a publicly tested intake.",
+        "france-rgaa5-dinum-2026-11-03 (source-fdbbf148e7bd246546e5e4bc, source-66133fba94c959d28e1b8453): the planned status test and the 95% example do not document an investigation, an order, a penalty or a measured national outcome. Keep France’s EAA enforcement entries unchanged."
       ],
       "public_entry_ids": [
         "france-1",
@@ -1257,6 +1343,145 @@
           "next_review_due": "2026-10-30",
           "existing_text": null,
           "review_note": "Source-to-claim comparison performed for this narrow statement. No public wording or current legal applicability conclusion."
+        },
+        {
+          "id": "adoption-france-rgaa5-timeline",
+          "aspect": "publication",
+          "statement": "On 3 November DINUM announced a December 2026 release target for RGAA 5 and a decree expected in 2027.",
+          "scope": "French RGAA timetable.",
+          "stage": "planned",
+          "status": "verified",
+          "source_refs": [
+            "source-fdbbf148e7bd246546e5e4bc",
+            "source-255f88bde4d37605474ace9b"
+          ],
+          "event_dates": [
+            {
+              "kind": "publication",
+              "value": "2026-11-03"
+            },
+            {
+              "kind": "target",
+              "value": "2026-12"
+            },
+            {
+              "kind": "target",
+              "value": "2027"
+            }
+          ],
+          "attempted_on": "2026-12-17",
+          "verified_on": "2026-12-17",
+          "next_review_due": "2027-01-16",
+          "existing_text": null,
+          "review_note": "Refines the March timetable. The portal still displays 4.1.2. Check both milestones separately before reporting a release or legal effect."
+        },
+        {
+          "id": "adoption-france-rgaa5-edition",
+          "aspect": "reference",
+          "statement": "DINUM says RGAA 5 will add 40 criteria to take account of WCAG 2.2 and EN 301 549 V4.1.1. Web, mobile apps and office documents will share applicable criteria with different tests.",
+          "scope": "Planned French audit method.",
+          "stage": "planned",
+          "status": "verified",
+          "source_refs": [
+            "source-fdbbf148e7bd246546e5e4bc"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-17",
+          "verified_on": "2026-12-17",
+          "next_review_due": "2027-01-16",
+          "existing_text": null,
+          "review_note": "The November announcement identifies the edition missing from the March plan. It does not establish national adoption of that edition, an EU citation or an EAA obligation."
+        },
+        {
+          "id": "adoption-france-rgaa5-coverage",
+          "aspect": "scope",
+          "statement": "DINUM lists chat, CAPTCHA, accessibility overlays and settings, authoring tools, videoconferencing, telephony and biometric identification among the features RGAA 5 will address explicitly.",
+          "scope": "Announced test coverage. The detailed criteria are still to be checked.",
+          "stage": "planned",
+          "status": "verified",
+          "source_refs": [
+            "source-fdbbf148e7bd246546e5e4bc"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-17",
+          "verified_on": "2026-12-17",
+          "next_review_due": "2027-01-16",
+          "existing_text": null,
+          "review_note": "Check the final tests before drawing conclusions about individual products. Inclusion of overlays in the method says nothing about the conformity of any particular site."
+        },
+        {
+          "id": "adoption-france-rgaa5-baseline",
+          "aspect": "reference",
+          "statement": "The published RGAA 4.1.2 scope page refers to EN 301 549 V2.1.2 (2018-08) under Article 47 and describes an international standards option for specified companies.",
+          "scope": "Content of the existing French guidance only.",
+          "stage": "final",
+          "status": "verified",
+          "source_refs": [
+            "source-255f88bde4d37605474ace9b",
+            "source-c2f62e4f082c3de30ddeda3d",
+            "source-84d63eeb21e34499bca05b1d"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-17",
+          "verified_on": "2026-12-17",
+          "next_review_due": "2027-01-16",
+          "existing_text": null,
+          "review_note": "This records the edition named in the guidance. Check the current legal basis and national standard separately. The planned method cannot replace the earlier reference in this record."
+        },
+        {
+          "id": "adoption-france-rgaa5-blocking",
+          "aspect": "scope",
+          "statement": "Under the announced method, a single failure that prevents access to essential information or completion of a process would give a site non-compliant status at any score. Partial compliance would require at least 50% and no blocking failure.",
+          "scope": "RGAA status in the accessibility statement.",
+          "stage": "planned",
+          "status": "verified",
+          "source_refs": [
+            "source-fdbbf148e7bd246546e5e4bc",
+            "source-4ff31d064864b4a9a2f2fe7e"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-17",
+          "verified_on": "2026-12-17",
+          "next_review_due": "2027-01-16",
+          "existing_text": null,
+          "review_note": "DINUM plans to remove the average of individual page scores. The percentage of applicable criteria met remains relevant. Ipedis uses 95% as a hypothetical score to illustrate how a blocking failure affects the status."
+        },
+        {
+          "id": "adoption-france-rgaa5-public-statements",
+          "aspect": "scope",
+          "statement": "DINUM plans a service to generate and host declarations for the state, local authorities and the public hospital sector. They would publish the supplied link.",
+          "scope": "The public services section of the November announcement.",
+          "stage": "planned",
+          "status": "verified",
+          "source_refs": [
+            "source-fdbbf148e7bd246546e5e4bc"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-17",
+          "verified_on": "2026-12-17",
+          "next_review_due": "2027-01-16",
+          "existing_text": null,
+          "review_note": "Check the launch date and scope before listing a submission route. DINUM also describes a standard format for multi-year plans and more prominent contact details and information on blocking issues in declarations."
+        },
+        {
+          "id": "adoption-france-rgaa5-transition",
+          "aspect": "scope",
+          "statement": "The final RGAA 5 transition rules for existing declarations remain to be checked.",
+          "scope": "Article 47 declarations. Ipedis questions whether the existing update period will carry over.",
+          "stage": "unknown",
+          "status": "unknown",
+          "source_refs": [
+            "source-66133fba94c959d28e1b8453",
+            "source-8f6bf6d1b8ea8e0914adce82",
+            "source-4ff31d064864b4a9a2f2fe7e",
+            "source-fdbbf148e7bd246546e5e4bc"
+          ],
+          "event_dates": [],
+          "attempted_on": "2026-12-17",
+          "verified_on": null,
+          "next_review_due": "2027-01-16",
+          "existing_text": null,
+          "review_note": "DINUM announced 18 months within a three-year limit in March. The existing method also requires an update on substantial change or redesign. The November announcement gives no final transition text. Retain the March evidence and check the final instrument before calculating deadlines."
         }
       ],
       "questions": [
@@ -1266,7 +1491,8 @@
         "Legal mapping lead source-24136f342ed82c383fe3574b: Loi2005-102. Original Gazette section; not a current consolidated audit.",
         "Original source notation V2.1.2 (2018-08), normalized to V2.1.2:2018 in research wording.",
         "RGAA 5: check final publication, exact EN edition relationship and legal basis before proposing an adoption-table change. Late 2026 is a target, not an achieved date.",
-        "RGAA 5 transition: verify final transitional instrument and applicability before using the announced declaration period as legal advice; source source-fcb452c7d5c3bee2d4dbe6d4."
+        "RGAA 5 transition: verify final transitional instrument and applicability before using the announced declaration period as legal advice; source source-fcb452c7d5c3bee2d4dbe6d4.",
+        "france-rgaa5-dinum-2026-11-03 (source-fdbbf148e7bd246546e5e4bc) resolves the intended edition in the November plan. Compare the released RGAA 5 and decree with this plan, including the treatment of existing declarations. Check the legal reference and any AFNOR adoption separately. Retain France as research only pending review."
       ],
       "attempts": [
         {
@@ -1332,6 +1558,94 @@
           "note": "RGAA planning announcement and current homepage read; no final RGAA 5 text established.",
           "run_id": "deque-webinar-2026-09-17",
           "url": "https://accessibilite.numerique.gouv.fr/"
+        },
+        {
+          "on": "2026-12-17",
+          "method": "Web reader",
+          "outcome": "reachable",
+          "note": "Article and links to DINUM and RGAA 4.1.2. The example is hypothetical.",
+          "run_id": "france-rgaa5-dinum-2026-11-03",
+          "url": "https://www.ipedis.com/actualites/rgaa-5-ce-qui-change/"
+        },
+        {
+          "on": "2026-12-17",
+          "method": "Web reader",
+          "outcome": "reachable",
+          "note": "Ce qui change avec le RGAA 5, introduction and sections for site owners, public services and auditors.",
+          "run_id": "france-rgaa5-dinum-2026-11-03",
+          "url": "https://design.numerique.gouv.fr/articles/2026-11-03-rgaa5/"
+        },
+        {
+          "on": "2026-12-17",
+          "method": "Web reader",
+          "outcome": "reachable",
+          "note": "Version heading and notice about work on RGAA 5.",
+          "run_id": "france-rgaa5-dinum-2026-11-03",
+          "url": "https://accessibilite.numerique.gouv.fr/"
+        },
+        {
+          "on": "2026-12-17",
+          "method": "Web reader",
+          "outcome": "reachable",
+          "note": "Nouvelle version du RGAA, third point on existing work. Cross-checked the 2 March DesignGouv version.",
+          "run_id": "france-rgaa5-dinum-2026-11-03",
+          "url": "https://www.numerique.gouv.fr/actualites/nouvelle-version-rgaa-2026/"
+        },
+        {
+          "on": "2026-12-17",
+          "method": "Web reader",
+          "outcome": "reachable",
+          "note": "Déclaration d’accessibilité, status, validity and Article 47 template.",
+          "run_id": "france-rgaa5-dinum-2026-11-03",
+          "url": "https://accessibilite.numerique.gouv.fr/obligations/declaration-accessibilite/"
+        },
+        {
+          "on": "2026-12-17",
+          "method": "Web reader",
+          "outcome": "reachable",
+          "note": "Rappel du champ d’application, scope and Norme de référence et niveau de conformité.",
+          "run_id": "france-rgaa5-dinum-2026-11-03",
+          "url": "https://accessibilite.numerique.gouv.fr/obligations/champ-application/"
+        },
+        {
+          "on": "2026-12-17",
+          "method": "Web reader",
+          "outcome": "reachable",
+          "note": "Évaluation de la conformité à la norme de référence, Article 47 categories and conditions.",
+          "run_id": "france-rgaa5-dinum-2026-11-03",
+          "url": "https://accessibilite.numerique.gouv.fr/obligations/evaluation-conformite/"
+        },
+        {
+          "on": "2026-12-17",
+          "method": "Web reader",
+          "outcome": "reachable",
+          "note": "Rechecked the March announcement retained under source-fcb452c7d5c3bee2d4dbe6d4.",
+          "run_id": "france-rgaa5-dinum-2026-11-03",
+          "url": "https://design.numerique.gouv.fr/articles/2026-03-02-rgaa5/"
+        },
+        {
+          "on": "2026-12-17",
+          "method": "Web reader",
+          "outcome": "reachable",
+          "note": "Confirmed the document version. Used the HTML declaration guidance for the update triggers.",
+          "run_id": "france-rgaa5-dinum-2026-11-03",
+          "url": "https://accessibilite.numerique.gouv.fr/doc/RGAA-v4.1.2.pdf"
+        },
+        {
+          "on": "2026-12-17",
+          "method": "Web reader",
+          "outcome": "reachable",
+          "note": "The newest RGAA 5 article shown in this index was the 3 November announcement.",
+          "run_id": "france-rgaa5-dinum-2026-11-03",
+          "url": "https://design.numerique.gouv.fr/articles/tag/RGAA/"
+        },
+        {
+          "on": "2026-12-17",
+          "method": "Two targeted searches and review of the DINUM portal and article index",
+          "outcome": "unknown",
+          "query": "RGAA 5 publication décembre 2026 DINUM and official decree",
+          "run_id": "france-rgaa5-dinum-2026-11-03",
+          "note": "No final release or commencement date established. France intake only, approximately 15:50–15:54 CET on 17 December, about six minutes of the ten-minute budget unused. No comprehensive legal or national standards catalogue review."
         }
       ],
       "last_monthly_review": null,
@@ -1632,6 +1946,48 @@
           "disposition": "research_only",
           "reason": "Queued source evidence preserved. No new public assertion proposed in this domain; counts, plans, guidance and access failures are not promoted to confirmed sanctions, cases or adoption.",
           "next_action": "Retain scoped research evidence without public change."
+        }
+      ]
+    },
+    {
+      "id": "france-rgaa5-dinum-2026-11-03",
+      "country": "France",
+      "destinations": [
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "DINUM names V4.1.1 as an input to planned RGAA 5 criteria. The current guidance still cites an older edition.",
+          "next_action": "Check final wording and decree separately. Consider a qualified reference entry only after review.",
+          "pr": 145
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "The planned hosted declaration concerns specified public services. The current row already distinguishes Article 47 and EAA information.",
+          "next_action": "Verify the live service and its scope before adding a link.",
+          "pr": 145
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "DINUM recalls existing public-service powers. The announcement supplies no new EAA penalty rule.",
+          "next_action": "Keep the current sanctions record unless a relevant instrument changes the rules.",
+          "pr": 145
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "The example illustrates an audit classification. It supplies no French EAA case or statistic.",
+          "next_action": "Keep the table unchanged unless a competent authority reports actual activity.",
+          "pr": 145
         }
       ]
     }
