@@ -2836,6 +2836,146 @@
         "reviewed_on": "2026-12-18",
         "scope_limit": "PTS identifies the removed IDs. Its summary of the response does not assign a reason to each removal."
       }
+    },
+    "source-dd3ccd8c885dd45217d2e57b": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "Coop Sverige AB, Tillgänglighetsredogörelse för Coops digitala tjänster, 10 December 2025, p. 6, Oskäligt betungande. PTS case 25-20352, document 884517. PDF SHA-256 75ffbc8dcf8b22903259c63d5079cd8816d337b02d902bbb0aa9aec90fe43976.",
+      "passage": "Coop says its weekly offers leaflet (Veckans erbjudanden) in PDF format is hard to read with screen readers. It cites the technical solution, the number of variants and the cost of making them accessible quickly. It plans an accessible replacement in 2026.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "Statement supplied by PTS on 11 November 2026. The attachment name dates the statement. The plan describes Coop’s intentions at that time."
+    },
+    "source-435f020c00a5859a6f6ed858": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS, Information om undantag och övergångsbestämmelser, 25 June 2026, 25-20352, document 936721, pp. 1–2.",
+      "passage": "PTS records receiving Coop’s explanation on 18 December 2025. It describes disproportionate burden under section 7 LPTT and the duty to document and retain the assessment and reasons under section 8. PTS points to section 8 of Ordinance 2023:676 for costs and benefits and to PTSFS 2024:7 for net costs.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied this letter on 11 November 2026. Page 1 quotes the weekly leaflet passage and introduces the information as guidance. Page 2 explains documentation and calculation criteria.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-06-25",
+        "document_sha256": "0631cf061ce09a686edbd523031461b9f56c7f35d882e20a5f890fbf81a58f82",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "The letter gives guidance to Coop. It does not decide whether the leaflet qualifies for an exception."
+      }
+    },
+    "source-a22043d9a885adad45ea0e7c": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "Coop Sverige AB, response dated 28 August 2026, 25-20352, document 950964, pp. 1–2. PDF SHA-256 3d5db4b9a138edc3f3ff61851732f5ec8f9366b14df51597ba53bae47cbe8e5f.",
+      "passage": "Coop noterar vidare att de butiksspecifika direktreklambladen i pdf-format publiceras på butikssidor och inte inom e-handelstjänsten. Coop utgår därför från att dessa faller utanför den tjänst som är föremål för tillsynen, men välkomnar PTS syn på denna avgränsning.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "Coop refers to the status breakdown in Annex 1 on p. 1 and asks about the scope of supervision on p. 2. The fingerprint identifies the archived copy. The copy supplied by PTS on 11 November has the same text after whitespace normalisation."
+    },
+    "source-1e5f12aff8a63565bfc91c43": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "Coop Sverige AB, Annex 1 to the response of 28 August 2026, Redogörelse för genomförande, 25-20352, document 950967, pp. 1–3. PDF SHA-256 43c24790d447a3bfb2a6dda8908d18adaf33555535b3c3bde5ec3600fce4811e.",
+      "passage": "Planerade, p. 1, item 2 (089, 090, 091, 092, 093, 094, 095, 096, 097, 098, 099, 100, 101). Pågående, p. 2, item 5 (076, 079). Pågående, p. 3, item 8 (032). Pågående, p. 3, item 9 (008, 010, 011, 012, 013, 014, 016, 020, 022, 026, 039, 040, 041, 042, 043, 044, 047, 053, 057).",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied the redacted annex on 11 November 2026. Checked all three rendered pages. These are the complete visible ID lists for the four matching items. The entries under Genomförda on p. 3 are masked."
+    },
+    "source-dcffc568fcefc828fbd9ac74": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision of 5 November 2026, 25-20352, p. 3, account of Coop’s submission and changes to the protocol.",
+      "passage": "Vidare har bolaget anfört att de åberopar undantag på grund av oproportionerligt stor börda avseende reklamblad i PDF-format. Med anledning av detta har PTS den 25 juni 2026 lämnat information till bolaget om aktuella bestämmelser. […] PTS har efter yttrandet tagit bort brist-id 2, 8, 16, 32, 39, 47, 76 och 92 från granskningsprotokollet, se bilaga 2.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "Same PDF as source-53a3f46fff13280d0759fb42. The earlier record covers the operative part. This passage identifies the PDF issue and the removed IDs.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-11-05",
+        "document_sha256": "af3f9e150e2bfb8614e132e6abc645053fe210cdd3b668841a3ae48f2914cfe5",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "PTS records Coop’s argument and identifies eight removals. It gives no reason for each ID or express approval of an exception."
+      }
+    },
+    "source-cfdfc4ff1ef7f0c673ca3b27": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "NetOnNet AB, response to the request for information dated 27 November 2025, 25-20478, sections 3–4. PDF SHA-256 fbc83704df0d55363cb2f1a8a24b95ad2865e315aaa9fe1aa10c4d4793c4c9e7.",
+      "passage": "Filformat för dokument som har offentliggjorts före ikraftträdandet, exempelvis äldre PDF-dokument.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "In its response NetOnNet distinguishes disproportionate burden, which it does not invoke here, from its reliance on a transitional provision for older documents. PTS supplied the redacted copy on 11 November 2026."
+    },
+    "source-2cb7ebe19aaf6056edf5e6f1": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "NetOnNet AB, response dated 6 October 2026, 25-20478, section 2 on p. 2, section 4 on pp. 3–4 and Annex 1 on p. 5. PDF SHA-256 e8b4c8ca03166d0872d971ad629a72735aec23b8ece72c66f3333c2eebfdc3cb.",
+      "passage": "NetOnNet describes prioritising work by location and impact on core functions and asks PTS to consider its timetable. The visible headings in Annex 1 (Åtgärdsplan översikt) are Granskningsdel, Antal brister, Status and Beräknat klart.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied the redacted copy on 11 November 2026. The rendered table shows only the headings. No values can be read from its rows."
+    },
+    "source-e0acc3610c831388d7ebecc9": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision of 6 November 2026, 25-20478, p. 3, summary of NetOnNet’s timeline, transitional argument and changes to the protocol.",
+      "passage": "Bolaget uppger även att samtliga kvarstående brister ska vara åtgärdade senast den 29 mars 2027 och begär att Post- och telestyrelsen beaktar denna tidsplan vid den fortsatta handläggningen. Därutöver har NetOnNet AB, den 27 november 2025, uppgett att visst dokumentinnehåll i form av dokument i filformat som offentliggjorts före den 28 juni 2025, såsom äldre PDF-dokument, omfattas av punkten 2 i övergångsbestämmelserna. PTS har efter yttrandet tagit bort brist-id 4, 18, 24, 31, 38, 61, 62, 94, 95, 114, 115, 123, 134 och 135 från granskningsprotokollet, se bilaga 2.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "Same PDF as source-b250767e7bed807d94e7fb0c. Page 3 gives the company’s target. The operative part on pp. 1–2 sets the authority’s deadline.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-11-06",
+        "document_sha256": "84c3087146a70b42a321b39198f5c475155a3ccf4d6b47928a063ad86afd8f5f",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "The target and the view on older documents are attributed to NetOnNet. PTS lists 14 removals without individual reasons."
+      }
+    },
+    "source-cab64194358adc5dbd861edf": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS written reply of 11 November 2026, paragraphs on NetOnNet’s transitional argument and on removed finding IDs.",
+      "passage": "Vad gäller övergångsbestämmelser (NetOnNet) så har PTS tagit emot de uppgifter som aktören lämnat. PTS bedömning framgår av beslutsprotokollen, övriga ställningstaganden kan inte delas då det är internt arbetsmaterial och således inte offentliga handlingar enligt 2 kap. tryckfrihetsförordningen.\nVad gäller din fråga angående strukna Brist ID:n har PTS kommit fram till att de brist ID:n som inte kvarstår vid kontroll tas bort ur granskningsprotokoll varvid granskningsprotokollen har uppdaterats vid beslut, bedömning framgår av beslutsprotokollen.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "The SHA-256 covers only the exact UTF-8 passage recorded here, without a trailing newline. Private message metadata is excluded. The two extracts are joined with one line feed.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-11-11",
+        "document_sha256": "7b90185c8374cef0e6d097084bbdfa1d15f02c79e462458ce9fab61b6c0e16d9",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "PTS describes its process and the limits of this disclosure. The reply does not explain an individual removal or decide NetOnNet’s argument."
+      }
+    },
+    "source-c34f9ca9a35a5210c5281033": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS written reply of 11 November 2026 concerning Coop, opening paragraph through the observation about contested points.",
+      "passage": "Vid kontroll har vissa brister bortfallit. PTS har kommit fram till att de brist ID:n som inte kvarstod tas bort ur granskningsprotokollet varvid granskningsprotokollet har uppdaterats vid beslut. Jag kan inte se att COOP har bestridit några punkter",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "The SHA-256 covers only the exact UTF-8 passage recorded here, without a trailing newline. Private message metadata is excluded.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-11-11",
+        "document_sha256": "d5b669f75e148753eabb1ddc2b8f92cbe24934b93bafba8abe072e58c63c89a6",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "The official reports what they could see. This does not resolve Coop’s separate question about the service boundary."
+      }
     }
   },
   "domains": {
@@ -3680,7 +3820,10 @@
         "These three cases are already in the four closed service cases reported on 24 November. Apotea is the fourth. Its closure date and basis remain open. No new national total or finding on remediation follows.",
         "In its 18 December reply PTS said that it considers file notes in this type of e-commerce case to be official documents only after it has closed the case and finished processing the records. The reply does not settle the position for banks. See source-3e78c85012d2d14db38a0e95.",
         "18 December 2026. Ellos, supervision case 25-18377. In disclosure decision 26-15715 of 27 October, PTS withheld operational details including working methods, planned timing and supplier information. It released passages that only recounted the observed shortcomings. The decision concerns access to the records in this case.",
-        "On 24 November PTS listed 15 findings removed from the Ellos protocol. In Ellos’s own grouping, nine concerned other semantics, three icons and symbols, two consistent identification and one status messages and dynamic changes. The annex gives no status per ID and PTS gives no individual reasons for removal. See .github/agents/research/intakes/sweden-pts-ellos-disclosure-2026-12-18.json for the ID comparison and source references."
+        "On 24 November PTS listed 15 findings removed from the Ellos protocol. In Ellos’s own grouping, nine concerned other semantics, three icons and symbols, two consistent identification and one status messages and dynamic changes. The annex gives no status per ID and PTS gives no individual reasons for removal. See .github/agents/research/intakes/sweden-pts-ellos-disclosure-2026-12-18.json for the ID comparison and source references.",
+        "18 December 2026. On 11 November PTS explained that it removes IDs for issues it no longer finds when checking the service and updates the protocol when it decides the case. The decisions give the IDs without a reason for each removal. See .github/agents/research/intakes/sweden-pts-coop-netonnet-2026-12-18.json for the comparisons and source references.",
+        "Coop, 25-20352. Of the eight IDs PTS removed on 5 November, Coop had listed six as work in progress and one as planned on 28 August. ID 2 has no visible match. The PTS official could see no contested points. Coop separately asked whether store-specific PDF leaflets fell outside the service. PTS’s June guidance on documenting disproportionate burden does not establish that it granted an exception for the weekly leaflet.",
+        "NetOnNet, 25-20478. The company invoked a transitional provision for older documents in November 2025. PTS recorded the position without expressly endorsing it. The October 2026 action plan has no visible rows to compare with the 14 IDs PTS removed. The decision reports NetOnNet’s target of 29 March 2027 and sets 6 May 2027 as the deadline to remedy and report."
       ],
       "public_entry_ids": [
         "sweden-1"
@@ -3792,6 +3935,13 @@
           "sources_checked": [],
           "limitations": "The documents came from PTS. Ellos supplied the categories. No inference from hidden text or independent confirmation of fixes.",
           "next_check": "Look for a PTS recheck record or revision history that links individual IDs to reasons before attributing any removal."
+        },
+        {
+          "attempted_on": "2026-12-18",
+          "scope": "Compared the Coop and NetOnNet submissions, PTS guidance, decisions and replies of 11 November. See .github/agents/research/intakes/sweden-pts-coop-netonnet-2026-12-18.json.",
+          "sources_checked": [],
+          "limitations": "The disclosed annexes are partly or wholly masked below their headings. The company accounts predate the decisions.",
+          "next_check": "Check for a less redacted Coop annex and NetOnNet response, including the action plan. Seek an explicit PTS reason before attributing any removal or treating either PDF argument as accepted."
         }
       ],
       "claims": [
@@ -5104,6 +5254,12 @@
           "question": "What did PTS establish for each of the 15 findings it removed from the Ellos protocol?",
           "owner": "Sweden enforcement researcher",
           "resolved_when": "A PTS record links individual findings in 25-18377 to the reason for removal. Keep any unmatched reasons open."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "Can further records in 25-20352 and 25-20478 clarify individual removals, the masked action plans or PTS’s assessment of the PDF arguments?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "A later disclosure or reasoned PTS assessment addresses a specific gap. Leave the other questions open."
         }
       ]
     },
@@ -6331,6 +6487,58 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "not_applicable",
           "reason": "These records establish no change in standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-coop-netonnet-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-dd3ccd8c885dd45217d2e57b",
+        "source-435f020c00a5859a6f6ed858",
+        "source-a22043d9a885adad45ea0e7c",
+        "source-1e5f12aff8a63565bfc91c43",
+        "source-dcffc568fcefc828fbd9ac74",
+        "source-cfdfc4ff1ef7f0c673ca3b27",
+        "source-2cb7ebe19aaf6056edf5e6f1",
+        "source-e0acc3610c831388d7ebecc9",
+        "source-cab64194358adc5dbd861edf",
+        "source-c34f9ca9a35a5210c5281033"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The guidance concerns one company’s assessment. The correspondence establishes no new reporting route or general exemption.",
+          "next_action": "Keep the authority listing unchanged."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These documents show no change to statutory sanctions or evidence of a penalty in either case.",
+          "next_action": "Keep the sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The existing case records cover both requests for corrective action. The responses and the protocol changes do not establish later outcomes.",
+          "next_action": "Check for a less redacted Coop annex and NetOnNet response, including the action plan. Seek an explicit PTS reason before attributing any removal or treating either PDF argument as accepted.",
+          "pr": 156
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "The records establish no change in standards adoption.",
           "next_action": "Keep the adoption page unchanged."
         }
       ]
