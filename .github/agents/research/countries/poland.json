@@ -423,6 +423,62 @@
         "reviewed_on": "2026-12-08",
         "scope_limit": "Historical attributed reply only. No present-day national policy, legal interpretation, case outcome or fresh public-source verification inferred."
       }
+    },
+    "source-9c3b52f52ebe7eafd54af2a9": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PFRON reply, 9 December 2026, Questions about reporting for the EAA. Numbered answers 1–7. Private correspondence.",
+      "passage": "The Minister of Digital Affairs covers e-commerce and the President of UKE covers products. PFRON asked for the statistics request in Polish and suggested Mój PFRON. It assesses compliance under the Polish Accessibility Act and identified OZ-PAD as an assessment aid available to businesses. Service information must be public, written and accessible through more than one sensory channel. For evidence of action under Articles 52(1)(1) and 62(1)(1), the authority sets an individual deadline of at most 120 days from receipt of its request, with no statutory minimum.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "Read the dated message and identified the sender’s market surveillance role. The digest covers the entire decoded UTF-8 text/plain body, including quoted history (29,269 bytes). Only the new response is used as evidence. No independent authentication. No surveillance reports were attached.",
+      "correspondence_review": {
+        "authority": "PFRON, Accessibility Department, Market Surveillance Division",
+        "source_date": "2026-12-09",
+        "document_sha256": "f37bd8cdd213fcb317db28e02b856f435e78f3342f5ca42c7ac1142377776ccb",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "Description of assessment and procedures. No new figures, case findings, standard editions, actual inspection tool use or proof that a particular reading technology suffices."
+      }
+    },
+    "source-9b6ee88350e30dad85db813d": {
+      "url": "https://www.pfron.gov.pl/aktualnosci/szczegoly-aktualnosci/news/serwis-moj-pfron-z-nowymi-funkcjonalnosciami/",
+      "source_type": "official_authority_publication",
+      "reference": "PFRON, Serwis Mój PFRON z nowymi funkcjonalnościami, 14 September 2026, assessment tool paragraph.",
+      "passage": "The portal has a tool for checking product and service requirements and recording and summarising assessments. It also offers a separate form for requesting public information.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "The announcement describes the function. PFRON’s December reply supplies the name OZ-PAD and identifies businesses as users. The portal itself returned no readable text. No login or form submission."
+    },
+    "source-3b27af8a669eacf4a9fdf522": {
+      "url": "https://bip.pfron.gov.pl/nadzor-rynku/",
+      "source_type": "monitoring_body",
+      "accessed_on": "2026-12-18",
+      "section": "Organy nadzoru rynku, UKE and Minister Cyfryzacji",
+      "evidence": "UKE covers products within the Act. The Minister of Digital Affairs covers e-commerce. PFRON can handle or refer public notifications."
+    },
+    "source-bdbc434f6d2590a9c7cb124c": {
+      "url": "https://eli.gov.pl/api/acts/DU/2024/731/text.html",
+      "source_type": "legislation",
+      "accessed_on": "2026-12-18",
+      "section": "Articles 12(2)(1)(a) and (c), 32(2)(1)(a)–(c)",
+      "evidence": "Publish written information on paper or electronically in the terms of service or an equivalent document. Cover the service, use and accessibility compliance. Provide more than one sensory channel and text formats usable for augmentative and alternative communication."
+    },
+    "source-064dcdb03133a46dc6157430": {
+      "url": "https://www.gov.pl/web/dostepnosc-cyfrowa/obowiazki-informacyjne-w-pad",
+      "source_type": "government",
+      "accessed_on": "2026-12-18",
+      "section": "Obowiązek informacyjny względem konsumenta",
+      "evidence": "The Ministry confirms the content, terms or equivalent document and paper or electronic format for e-commerce. The page now opened in full, resolving the earlier access limitation for these points."
+    },
+    "source-33eb05f41b59c73e39779ea9": {
+      "url": "https://eli.gov.pl/api/acts/DU/2024/731/text.html",
+      "source_type": "⚖️ Official law",
+      "label": "Act of 26 April 2024, Articles 52, 62 and 73",
+      "accessed_on": "2026-12-18",
+      "review_note": "Articles 52(1)(1) and 62(1)(1) cover requests for action and proof after inspections. The evidence deadline runs from receipt. Article 73 concerns fines. The separate deadlines for consumer safety notices and temporary bans are outside the 120-day statement."
     }
   },
   "domains": {
@@ -729,10 +785,10 @@
           "id": "monitoring-cd66e3e8c393af9f80a57218"
         },
         {
-          "field": "public_reporting",
+          "field": "additional_information",
           "assertion": "Polish is the appropriate language for Article 67 notifications and official communication with PFRON; the official reply does not establish a right to file in English.",
           "status": "verified",
-          "review_note": "PFRON market-surveillance expert’s reply dated 4 September 2026 in user-supplied thread 'PD_ Questions about reporting for the EAA.eml', inspected 24 September 2026; cites the Polish Language Act, Article 5(1)-(2). This is a statement of appropriate official language, not an assertion that PFRON has never processed an English submission. No implication about Financial Ombudsman's language policy.",
+          "review_note": "PFRON market-surveillance expert’s reply dated 4 September 2026 in user-supplied thread 'PD_ Questions about reporting for the EAA.eml', inspected 24 September 2026; cites the Polish Language Act, Article 5(1)-(2). This is a statement of appropriate official language, not an assertion that PFRON has never processed an English submission. No implication about Financial Ombudsman's language policy. For the existing Article 67 reporting channels, see monitoring-cd66e3e8c393af9f80a57218. This claim concerns language only.",
           "directive_context": "EAA",
           "scope": "PFRON Article 67 notifications",
           "source_refs": [],
@@ -764,6 +820,30 @@
           "directive_context": "EAA",
           "review_note": "Original reply source-7e039f0e4fd36f6094ca3f90. Do not create a duplicate first-contact reminder from the sheet. The earlier 26 October reply is already recorded. Clarification, not a refusal decision, disclosure or confirmed case outcome. Research-only intake on 2026-12-08. Public pages unchanged. See .github/agents/research/intakes/retired-sheet-2026-12-08.json.",
           "source_refs": []
+        },
+        {
+          "id": "monitoring-f7e779b376ab7d9d47c9a0ca",
+          "field": "service_information",
+          "assertion": "The information must be available in writing, on paper or electronically, and through more than one sensory channel (Articles 12 and 32).",
+          "status": "verified",
+          "directive_context": "EAA",
+          "review_note": "PFRON answer 5 (source-9c3b52f52ebe7eafd54af2a9) confirms the cross-reference to Article 12. Read with monitoring-5037a1ed14072bab21fad979 and the October statement claim. The text must also support augmentative and alternative communication. The authority did not decide whether a recording, screen reader, speech synthesis or oral delivery on request is sufficient.",
+          "source_refs": [
+            "source-bdbc434f6d2590a9c7cb124c",
+            "source-064dcdb03133a46dc6157430"
+          ],
+          "information_mode": "public_terms_or_equivalent"
+        },
+        {
+          "id": "monitoring-3f536c05c81bc8ebe06d9c71",
+          "field": "additional_information",
+          "assertion": "PFRON identified the sector authorities for the requested case records and asked for the statistics request in Polish.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "review_note": "Answers 1–2, source-9c3b52f52ebe7eafd54af2a9. The roster confirms the two remits. The language request relates to this request for public information. Mój PFRON was suggested as a channel. Neither this request nor a request for one inspection file is an Article 67 notification.",
+          "source_refs": [
+            "source-3b27af8a669eacf4a9fdf522"
+          ]
         }
       ],
       "questions": [
@@ -779,13 +859,15 @@
         "Publication preparation 2026-10-30: dated authority reply additions reviewed for source fidelity; historical questions above are retained. See enforcement/reviews/authority-replies-2026-10-30.json for exact public wording and limits.",
         "Research handoff 2026-11-16: .github/agents/research/intakes/poland-sejm-browser-report-2026-11-16.json and enforcement claims pl-sejm-18677-*, pl-sejm-18678-* and pl-sejm-18679-* retain the supplied Chrome report. PFRON referrals and Financial Ombudsman supervised-entity self-reports are distinct audiences/purposes. The 853 count does not establish a new usable filing route, language policy, dedicated statement, unique-entity total or broad remit; no existing Yes/No, correspondence fact, channel or verification date changed. Independently inspect purpose-specific official guidance before any route change.",
         "6 December 2026 bounded discovery disposition (watcher-thursday-discovery-20261206-poland): Bounded December discovery checked RF company guidance/form and historical report, October outreach, and UKE public redress. RF non-compliance PDF/sign/send instructions are explicit; exemption destination and other sector-specific company routes remain unknown after targeted searches. Existing PFRON correspondence and the separate 853 self-report cohort are unchanged. Public-sector WAD and unrelated results excluded; no new fine or enforcement decision verified.",
-        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-poland): Research only: the RF signed-PDF/email route is already published. Retain Company reports wording: the source reports inaccessible services, not necessarily a concluded legal infringement. Exemption intake remains unknown. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-poland): Research only: the RF signed-PDF/email route is already published. Retain Company reports wording: the source reports inaccessible services, not necessarily a concluded legal infringement. Exemption intake remains unknown. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope.",
+        "2026-12-18. The 9 December reply (source-9c3b52f52ebe7eafd54af2a9) follows the 23 November clarification. Keep the existing No for a separate statement. Terms or equivalent information remains mandatory. Neither public access only on request nor substitution of a specific audio technology was confirmed. Retain the distinct authority-on-request duties.",
+        "The roster (source-3b27af8a669eacf4a9fdf522) agrees with the existing product and e-commerce authorities. The ministry page (source-064dcdb03133a46dc6157430) also describes a signed non-compliance template and written notice of an Article 21 exception. Check the precise filing destinations before changing the company routes. Do not use the public-information inboxes for compliance reports."
       ]
     },
     "sanctions": {
       "record_type": "sanctions_review_notes",
-      "last_checked": "2026-09-25",
-      "review_note": "Official source checked; summary limited to the provisions cited.",
+      "last_checked": "2026-12-18",
+      "review_note": "Official source checked; summary limited to the provisions cited. On 2026-12-18 the evidence deadlines were checked against Articles 52(1)(1) and 62(1)(1) and PFRON answer 6 (source-9c3b52f52ebe7eafd54af2a9). Article 73 monetary limits are unchanged.",
       "public_page": "EAA sanctions.md#poland",
       "source_snapshot": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/blob/e617dc2866da2c73165ee2b632251ff8094cf914/EAA%20sanctions.md#poland",
       "editorial_reviews": [
@@ -809,10 +891,10 @@
           ]
         }
       ],
-      "public_row_sha256": "7eb708c14535d50f2175b9cfb9b0ac4999407407ebb1f760d68cd17c06171830",
+      "public_row_sha256": "674451e81d5122773ca18f766d6b4076895212e3db36c67dfc6dc90cb1ced029",
       "language_check": "language-check.json",
       "source_refs": [
-        "source-5a1da8649a4b7e905cc2ed88"
+        "source-33eb05f41b59c73e39779ea9"
       ],
       "additional_research": [
         {
@@ -826,6 +908,22 @@
           ],
           "summary": "Supplied local-browser report of Sejm replies 18677-18679: historical no-penalty statements for named authorities and a conditional enforcement-process description. These do not alter statutory maxima or establish national/current absence of fines. The PFRON accessibility-fund balance of PLN 11,752,211.66 at 30 June 2026 is not penalties imposed or collected.",
           "next_action": "Keep actual cases/counts in enforcement. Before any statutory change, independently verify exact law, conditions, powers and scope; preserve sanctions last_checked/public row."
+        },
+        {
+          "reviewed_on": "2026-12-18",
+          "scope": "Earlier Article 73 citation preserved when extending the public reference to Articles 52 and 62.",
+          "source_refs": [
+            "source-5a1da8649a4b7e905cc2ed88"
+          ]
+        },
+        {
+          "reviewed_on": "2026-12-18",
+          "source_refs": [
+            "source-33eb05f41b59c73e39779ea9",
+            "source-9c3b52f52ebe7eafd54af2a9"
+          ],
+          "scope": "Evidence of corrective action, product withdrawal or ending the offer or provision of a service after an inspection.",
+          "limit": "Maximum of 120 days from receipt of the request. PFRON describes an individual deadline with no statutory minimum. This does not establish a typical deadline, an automatic grace period, a complaint response period or a penalty imposed."
         }
       ]
     },
@@ -835,8 +933,8 @@
       "created_on": "2026-09-25",
       "research_state": "partially_researched",
       "search_result": "reportable_activity_found",
-      "attempted_on": "2026-11-16",
-      "verified_on": "2026-10-30",
+      "attempted_on": "2026-12-18",
+      "verified_on": "2026-12-18",
       "knowledge_notes": [
         "No public country row is required for research coverage. The bounded search below does not establish absence of enforcement.",
         "All Monitoring agencies research, 25 September 2026: Read PFRONFAQ and UKE search results. Control-scheme/remit information and agency’s own website accessibility audit are not EAA case outcomes. Other sector authorities, including banking, remain follow-up.",
@@ -848,7 +946,9 @@
         "Do not sum 139, 45 and 853: categories/time windows differ and PFRON referrals may overlap with sector records. The 853 figure is not consumer complaints, unique entities or confirmed breaches. No nationwide/current absence of penalties established.",
         "Reply 18678: received by Sejm 10 August 2026; electronic-timestamp header gives no readable calendar signature date in the supplied report. Retain signature date unknown. PLN 11,752,211.66 at 30 June 2026 is an accessibility-fund balance, excluded from EAA sanctions statistics.",
         "Bounded December discovery checked RF company guidance/form and historical report, October outreach, and UKE public redress. RF non-compliance PDF/sign/send instructions are explicit; exemption destination and other sector-specific company routes remain unknown after targeted searches. Existing PFRON correspondence and the separate 853 self-report cohort are unchanged. Public-sector WAD and unrelated results excluded; no new fine or enforcement decision verified.",
-        "2026-12-08 correspondence disposition source-7e039f0e4fd36f6094ca3f90: Latest inspected document-request response asks for subject/scope clarification; no new case statistics or documents are inferred. Do not duplicate the already-recorded October enforcement account."
+        "2026-12-08 correspondence disposition source-7e039f0e4fd36f6094ca3f90: Latest inspected document-request response asks for subject/scope clarification; no new case statistics or documents are inferred. Do not duplicate the already-recorded October enforcement account.",
+        "2026-12-18. Answer 1 of source-9c3b52f52ebe7eafd54af2a9 updates the 8 December intake. PFRON referred to its 23 November response about records. No decision on disclosure or copies were supplied. Answer 2 requests resubmission in Polish for statistics. The existing summer parliamentary figures remain historical.",
+        "Answers 3, 4 and 7 of source-9c3b52f52ebe7eafd54af2a9 cite the Act and guidance. They do not identify the screening criteria, independent tests, versions of WCAG or EN 301 549, device testing, revised findings, evidence accepted at closure or follow-up checks. The October activity date remains unchanged."
       ],
       "public_entry_ids": [
         "poland-official-reply-20261030"
@@ -877,6 +977,18 @@
           "sources_checked": [],
           "limitations": "This agent checked the supplied report and repository, not the original PDFs. URLs are locators in the evidence pool/intake, not a claim of fresh retrieval. Local reader verification is attributed to the contributor; publication gates remain pending.",
           "next_check": "Use exact primary PDF locators and page references for a future publication review; retain all dates/categories. No broad Poland or EU rollout."
+        },
+        {
+          "attempted_on": "2026-12-18",
+          "scope": "Reviewed the 9 December PFRON reply, the questions of 18 November, the existing October and November records, PFRON’s portal announcement, the authority roster and the relevant statutory provisions.",
+          "sources_checked": [
+            "https://www.pfron.gov.pl/aktualnosci/szczegoly-aktualnosci/news/serwis-moj-pfron-z-nowymi-funkcjonalnosciami/",
+            "https://bip.pfron.gov.pl/nadzor-rynku/",
+            "https://eli.gov.pl/api/acts/DU/2024/731/text.html",
+            "https://moj.pfron.gov.pl/"
+          ],
+          "limitations": "The portal entry point returned no readable text. The tool is described by PFRON in public material and correspondence. No testing of the tool, technical standards or reporting forms. No new case outcomes.",
+          "next_check": "Obtain a dated breakdown of monitoring and case records from the competent authorities."
         }
       ],
       "claims": [
@@ -1163,6 +1275,30 @@
           "source_refs": [
             "source-47449935cf98e3b72dec6baa"
           ]
+        },
+        {
+          "id": "pl-pfron-assessment-20261209",
+          "kind": "monitoring_activity",
+          "text": "PFRON said it assesses compliance against the Polish Accessibility Act (2026-12-09). Businesses can use OZ-PAD, an assessment tool in Mój PFRON, to check whether their products and services meet the Act’s requirements.",
+          "authority_or_court": "PFRON, Accessibility Department, Market Surveillance Division",
+          "case_identifier": null,
+          "sectors": [],
+          "applicability": "EAA",
+          "legal_basis": "Polish Accessibility Act of 26 April 2024, Articles 7–11, 12–18 and 19 as identified by PFRON.",
+          "action_type": "Assessment framework and support for businesses",
+          "procedural_stage": "unknown",
+          "stage_detail": "The December reply describes how compliance is assessed. It supplies no new monitoring stage, activity totals or inspection outcome.",
+          "event_on": null,
+          "published_on": null,
+          "verified_on": "2026-12-18",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "No indication that inspectors used OZ-PAD in any specific check. No particular testing method or standards edition confirmed.",
+          "next_check": "Compare case records with the described framework before attributing a method to inspectors.",
+          "source_refs": [
+            "source-9c3b52f52ebe7eafd54af2a9",
+            "source-9b6ee88350e30dad85db813d"
+          ]
         }
       ],
       "questions": [
@@ -1183,6 +1319,18 @@
           "question": "Did the Financial Ombudsman's planned Q3/Q4 2026 controls occur, and are there later authority-specific outcomes? The summer replies do not establish the November position.",
           "owner": "Future authorised enforcement researcher",
           "resolved_when": "Later dated competent-authority evidence establishes actual measures/outcomes; plans and commitments are not counted as completed."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "What are the latest activity totals and outcomes?",
+          "owner": "Maintainer",
+          "resolved_when": "A dated breakdown separates authorities, public notifications, business reports, monitored operators, inspections and proceedings. Check referrals and double counting."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "What did the authorities examine and how did they verify corrections?",
+          "owner": "Maintainer",
+          "resolved_when": "Review one e-commerce file from the Minister of Digital Affairs and one product file from UKE. Compare original and revised reports, operator responses, deadlines and closure records."
         }
       ]
     },
@@ -1212,7 +1360,8 @@
         "Research-only routing: no public adoption, EAA monitoring, sanctions or enforcement change established.",
         "Legal mapping lead source-89488b47976dc3e5d3bbb87b: Ustawa z dnia19lipca2019 o zapewnianiu dostępności osobom ze szczególnymi potrzebami. Human-verification page instead of law text.",
         "PFRON reply 2026-10-26, answer 5 (source-863f6105221a133f04424f72): economic operators provide evidence of compliance with EAA requirements. WCAG 2.2 testing remains unanswered; no new EN 301 549 adoption or edition finding. Preserve earlier UKE evidence and review dates.",
-        "Intake assessed 2026-11-16: .github/agents/research/intakes/poland-sejm-browser-report-2026-11-16.json supplies historical activity/statistics, no new EN 301 549 edition, adoption or legal-reference evidence. No adoption claim or review date changed."
+        "Intake assessed 2026-11-16: .github/agents/research/intakes/poland-sejm-browser-report-2026-11-16.json supplies historical activity/statistics, no new EN 301 549 edition, adoption or legal-reference evidence. No adoption claim or review date changed.",
+        "2026-12-18. PFRON answer 4 (source-9c3b52f52ebe7eafd54af2a9) describes the statutory criteria and OZ-PAD. It gives no WCAG or EN 301 549 edition, adoption or harmonisation evidence. Retain existing adoption dates."
       ],
       "attempts": [
         {
@@ -1525,6 +1674,57 @@
           "reason": "No new claim for this destination established by the retired-sheet intake.",
           "next_action": "No change from this intake.",
           "pr": 124
+        }
+      ]
+    },
+    {
+      "id": "poland-pfron-reply-20261209",
+      "country": "Poland",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-9c3b52f52ebe7eafd54af2a9",
+        "source-9b6ee88350e30dad85db813d",
+        "source-3b27af8a669eacf4a9fdf522",
+        "source-bdbc434f6d2590a9c7cb124c",
+        "source-064dcdb03133a46dc6157430",
+        "source-33eb05f41b59c73e39779ea9"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "proposed",
+          "reason": "Clarify the public written information duty and multiple sensory channels alongside the existing answer on separate statements.",
+          "next_action": "Keep the reporting routes unchanged. Check any specific technology claim separately.",
+          "pr": 154
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "proposed",
+          "reason": "Explain what the 120-day maximum covers and when the clock starts.",
+          "next_action": "Keep statutory powers separate from actual actions and fines.",
+          "pr": 154
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "proposed",
+          "reason": "Add PFRON’s description of OZ-PAD for businesses. Preserve the October monitoring status.",
+          "next_action": "Obtain dated statistics and the two sector files before describing actual methods or later outcomes.",
+          "pr": 154
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "No standard edition or adoption update was supplied.",
+          "next_action": "Leave the adoption page unchanged.",
+          "pr": 154
         }
       ]
     }

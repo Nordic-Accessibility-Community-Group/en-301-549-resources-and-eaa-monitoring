@@ -625,7 +625,10 @@ For possible penalties and other enforcement measures, see <a href="EAA%20sancti
       <p><strong>112 emergency calls:</strong></p>
       <ul><li>Public and company reporting: ❓ Unknown.</li></ul>
     </td>
-    <td align="left" valign="top"><p>⚖️ EAA implementing law: <a href="https://eli.gov.pl/eli/DU/2024/731/ogl" hreflang="pl">Ustawa z dnia 26 kwietnia 2024 r. (Dz.U. 2024 poz. 731)</a>.</p></td>
+    <td align="left" valign="top">
+      <p>Service providers must explain what the service offers, how to use it and how it meets accessibility requirements. They must publish this information in their terms of service or an equivalent document. The information must be available in writing, on paper or electronically, and through more than one sensory channel (Articles 12 and 32).</p>
+      <p>⚖️ EAA implementing law: <a href="https://eli.gov.pl/eli/DU/2024/731/ogl" hreflang="pl">Ustawa z dnia 26 kwietnia 2024 r. (Dz.U. 2024 poz. 731)</a>.</p>
+    </td>
   </tr>
   <tr>
     <th scope="row" align="left" valign="top">Portugal</th>

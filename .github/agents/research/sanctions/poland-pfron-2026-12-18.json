@@ -1,0 +1,47 @@
+{
+  "country": "Poland",
+  "base_commit": "d635a2688492569874ae61337f6d1afa7d1d3695",
+  "reviewed_on": "2026-12-18",
+  "reviewer": "Codex, drafting context",
+  "source_languages": [
+    "English",
+    "Polish"
+  ],
+  "publication_language": "English",
+  "correspondence": "source-9c3b52f52ebe7eafd54af2a9",
+  "review_status": {
+    "source_comparison": "Compared the proposed English text against the December reply and Polish sources.",
+    "independent_source_fidelity": "Not performed. Separate review pending.",
+    "independent_readability": "Not performed. Separate review pending.",
+    "independent_pr_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "page": "EAA sanctions.md",
+  "row_sha256": "14f74d4781a1fc98a0e2033203d0db0a1480a495e4af717862465301955bfb24",
+  "public_row_sha256": "674451e81d5122773ca18f766d6b4076895212e3db36c67dfc6dc90cb1ced029",
+  "source_refs": [
+    "source-33eb05f41b59c73e39779ea9",
+    "source-9c3b52f52ebe7eafd54af2a9"
+  ],
+  "comparisons": [
+    {
+      "reference": "Articles 52(1)(1) and 62(1)(1) of the Act of 26 April 2024.",
+      "source_excerpt": "120 dni od dnia otrzymania wezwania",
+      "literal_summary": "A maximum of 120 days from receipt of the request to present evidence of the action required after the inspection.",
+      "wording": "After an inspection finds non-compliance, the authority can require a business to correct the problems, withdraw a product or stop offering or providing a service. The authority sets a deadline for the business to submit evidence that it has taken the required action. It cannot exceed 120 days from the date the business receives the formal request."
+    },
+    {
+      "reference": "PFRON, 9 December, answer 6.",
+      "source_excerpt": "The PAD does not specify a minimum period.",
+      "literal_summary": "The authority sets the deadline individually based on the circumstances.",
+      "wording": "PFRON said the deadline depends on the circumstances of each case and the Act sets no minimum period."
+    }
+  ],
+  "limits": "The limit applies to evidence of the specified actions. Other notices, temporary bans and the time to respond to complaints are separate. No specific deadline, actual remedy or fine is inferred. Article 73 amounts are unchanged.",
+  "checks": "All 27 fingerprints in the base precede the addition of alignment attributes. The exact HTML row hash is also recorded here. In a temporary copy excluding only align=\"left\" and valign=\"top\", the unchanged checker passed for all rows, dates, source links and fingerprints. The normal checker and its five tests reproduce the base failures.",
+  "testing_pr": 154,
+  "pr_diff_check": {
+    "reviewer": "Codex, drafting context",
+    "scope": "All nine GitHub patches matched the local diff before consolidation. The public text, links and cell counts also matched the rendered GitHub preview. The evidence deadline starts at receipt of the formal request. The financial limits and earlier reporting deadlines are unchanged."
+  }
+}
