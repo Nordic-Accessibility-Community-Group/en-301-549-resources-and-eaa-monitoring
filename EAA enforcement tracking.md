@@ -300,7 +300,8 @@ Type can be:
             <li>209 complaints covered by the law, received since it entered into force.</li>
           </ul>
         </li>
-        <li>In its reply of 27 November 2026, PTS explained that service supervision cases are closed for administrative reasons when a decision is sent. A new case is opened when the company reports its measures, allowing PTS to check whether the company followed the request. Closing the first case does not mean that supervision has ended.</li>
+        <li>On 27 November 2026, PTS explained that closing a case for administrative reasons does not end supervision. When a company reports what it has done, PTS opens a new case and can check whether the company fixed the problems.</li>
+        <li>PTS records show that the agency sent its decisions to MQ on 9 September 2026 and to Biltema and Åhléns on 11 September. On 15 October 2026, PTS decided to close all three initial cases, before the companies’ reporting deadlines.</li>
     </ul>
       <p>As of 23 November 2026, the Swedish Agency for Accessible Media (MTM) had three open investigations into <strong>e-book services</strong>. They covered the Storytel and BookBeat apps and the Studora website. MTM chose the services based on company size and number of users. It had set no deadlines for fixes. MTM had received seven accessibility complaints that year. None had led to an investigation on its own.</p>
     </td>
