@@ -9530,6 +9530,52 @@
       ]
     },
     {
+      "id": "sweden-pts-disclosures-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-06a2ed3fbc24593659bdfa2c"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "needs_evidence",
+          "reason": "The company statements do not resolve the open question on incorporation by reference. No new reporting route or change to the authority’s remit is documented.",
+          "next_action": "Retain the Sweden guidance and Accessibility Statement Template.md. Check for an assessment of the terms in 26-1472 or an answer in 26-1790.",
+          "pr": 149
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The disclosure documents no change to sanctions or maximum amounts.",
+          "next_action": "Retain the sanctions page.",
+          "pr": 149
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "The 2 December reply in 26-796 addresses navigation, a consumer-downloadable repair manual and screen readers. Operator reports and disclosure gaps remain research only.",
+          "next_action": "Review se-pts-26-796-20261202 for Sweden, Products. Attribute the assessment to PTS and keep it separate from decisions, deadlines and totals.",
+          "pr": 149
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The inspection protocol and company statements do not establish national adoption of a standard.",
+          "next_action": "Retain the adoption page.",
+          "pr": 149
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-switzerland-2026-09-27",
       "destinations": [
         {

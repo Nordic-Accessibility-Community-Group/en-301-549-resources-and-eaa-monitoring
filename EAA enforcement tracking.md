@@ -254,6 +254,7 @@ Type can be:
     <td align="left" valign="top">Active monitoring</td>
     <td align="left" valign="top">
       <p><strong>Products</strong></p>
+      <p>In its reply to OnePlus (2 December 2026), PTS said the accessibility requirements covered the website header and footer it used to reach product information. PTS said the downloadable repair manual should meet the relevant requirements because it explained how consumers could use the product. PTS also said that supporting screen readers was one way to provide information through more than one sense.</p>
       <p>On 1 December 2026, PTS closed its case concerning Tura Scandinavia’s CUDY 5G Router P2 REL15/WF6 AX3000. The EU declaration of conformity had omitted Directive (EU) 2019/882. PTS confirmed that the updated declaration met the requirements. The check covered the declaration only.</p>
       <p>In three decisions dated 13 November 2026, PTS asked Samsung Electronics Nordic to fix accessibility problems in web and PDF product information for the Galaxy A17 5G, Galaxy Z Fold 7 and Galaxy Tab S10 Lite 5G. The deadline to fix the problems and report the measures taken is 13 February 2027. PTS had not checked the other fixes reported by Samsung.</p>
       <p>When PTS rechecked the <strong>Google Pixel 10</strong> product information on 30 September 2026, it found the same problem on four support pages. Users could not increase text spacing in the Google apps dialog. PTS found that Google had fixed the other issues. In its decision of 22 October 2026, PTS asked Google Commerce to fix the problem and report the changes by 22 January 2027.</p>
@@ -302,7 +303,7 @@ Type can be:
       <p>As of 23 November 2026, the Swedish Agency for Accessible Media (MTM) had three open investigations into <strong>e-book services</strong>. They covered the Storytel and BookBeat apps and the Studora website. MTM chose the services based on company size and number of users. It had set no deadlines for fixes. MTM had received seven accessibility complaints that year. None had led to an investigation on its own.</p>
     </td>
     <td align="left" valign="top">2025-10-15</td>
-    <td align="left" valign="top">2026-12-17</td>
+    <td align="left" valign="top">2026-12-18</td>
   </tr>
 </table>
 

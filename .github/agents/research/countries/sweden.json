@@ -2600,6 +2600,24 @@
       "source_type": "monitoring_body",
       "section": "Information om tjänstens tillgänglighet, Hur ska ni lämna informationen and PTS rekommenderar, För webbplatser",
       "evidence": "PTS requires the information in the general terms or equivalent document. It also recommends a prominent homepage link or easy access from every page, for example in the footer."
+    },
+    "source-06a2ed3fbc24593659bdfa2c": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS to OnePlus, case 26-796, 2 December 2026, aktbilaga 58, p. 1, points 1–3. The operator’s questions of 25 November are on p. 2.",
+      "passage": "1. We inspected the header and footer as part of our navigation to the product information. PTS considers that these elements do fall within the scope of the requirements. 2. The Repair Manual (Reparationshandbok) is available for consumers to download online on the relevant website under the heading \"Användarmanual\". The document should meet the relevant accessibility requirements because it contains instructions on how consumers can use the product. PTS note that you have uploaded the document in Swedish on your website. 3. The economic operator must take the measures required to ensure compliance with the requirements. The relevant requirement can be met in several ways. One way of meeting the requirement is to ensure that users can use screen readers. According to your last question, how much time do you need?",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied the partly redacted email chain on 18 December. The case officer’s reply is visible on p. 1. Point 2 discusses the manual despite the covering email saying the requested record was not held. It is unclear which record that statement concerns. No independent authentication or public publication date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-02",
+        "document_sha256": "976a9859c50d4bd3c2042573412b61f4ac2116e986f9f35f7864e5065b17d583",
+        "reviewed_by": "Codex, document and wording comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "Case-specific reply on access to product information, the particular consumer-downloadable repair manual and one possible way to convey information through more than one sense. No outcome or technical conformance determination."
+      }
     }
   },
   "domains": {
@@ -3409,8 +3427,8 @@
       "created_on": "2026-09-25",
       "research_state": "bounded_pass_completed",
       "search_result": "reportable_activity_found",
-      "attempted_on": "2026-12-17",
-      "verified_on": "2026-12-17",
+      "attempted_on": "2026-12-18",
+      "verified_on": "2026-12-18",
       "knowledge_notes": [
         "Attachment-only research for existing Sweden statistics; no public page, map or other country is changed. The existing public entry remains inherited_unreviewed.",
         "The quoted PTS reply is dated 7 September 2026, while the outer follow-up email is dated 14 September. Neither establishes the public heading Statistics from 2026-09-09. All four PDFs carry export timestamps on 7 September; report-title dates (3 September for complaints and 21 May for deficiencies) are not established data cutoffs.",
@@ -3436,7 +3454,9 @@
         "MTM reply, answer 6. The records request concerned one ongoing case. MTM described postal delivery subject to acceptance of possible copying fees. The reply does not establish receipt of the individual case file.",
         "17 December 2026. Five new e-commerce decisions include the Adlibris request of 14 December, a later stage than the earlier invitation to comment. They use WCAG 2.2 A and AA as interpretive guidance. These are individual requests, not new national totals or financial penalties.",
         "Protocol comparison in .github/agents/research/intakes/sweden-pts-decisions-2026-12-17.json. The five earlier protocols list 293 findings and the decision protocols list 246. PTS names 43 of the 47 omitted IDs. Mathem accounts for the unexplained four. Do not equate omission with correction or acceptance of an objection.",
-        "The Tura closure verifies a correction to a declaration of conformity. Keep it separate from administrative closure when an e-commerce request is sent."
+        "The Tura closure verifies a correction to a declaration of conformity. Keep it separate from administrative closure when an e-commerce request is sent.",
+        "18 December 2026 disclosure. See .github/agents/research/intakes/sweden-pts-disclosures-2026-12-18.json. In 26-796 OnePlus marked 16 web and six PDF findings corrected and sought guidance on 11 web findings. These comments predate the reply of 2 December. The supplied manual cannot establish the accessibility of the original.",
+        "In 26-5730 the Doro extracts show proposed instructions and warnings. The full manual is outstanding. In 26-1472 Snusbolaget reports incorporating its statement into its terms and contests two heading findings. No PTS assessment of that approach was supplied in 26-1472 or of the equivalent-document question in 26-1790. Retain the open monitoring question and existing case counts."
       ],
       "public_entry_ids": [
         "sweden-1"
@@ -3520,6 +3540,13 @@
           ],
           "limitations": "The five e-commerce decisions were supplied on 17 December. The Tura decision was already on file. The overview omits cases according to PTS. Keep the 24 November statistics. The protocol comparison is research only.",
           "next_check": "Check responses and revision histories before attributing reasons to removed findings. Use the register for follow-up cases."
+        },
+        {
+          "attempted_on": "2026-12-18",
+          "scope": "PTS disclosure on 18 December. See .github/agents/research/intakes/sweden-pts-disclosures-2026-12-18.json for the four case references and document fingerprints.",
+          "sources_checked": [],
+          "limitations": "Correspondence and operator submissions only. No public URLs for the supplied copies. PTS withheld one protocol, partly redacted the correspondence and did not account for the full Doro manual.",
+          "next_check": "Separate subsequent PTS findings from operator reports and clarify which manual records PTS holds."
         }
       ],
       "claims": [
@@ -4554,6 +4581,31 @@
           "source_refs": [
             "source-9f5b1734bbd503d059d52496"
           ]
+        },
+        {
+          "id": "se-pts-26-796-20261202",
+          "kind": "case",
+          "text": "In its reply to OnePlus (2 December 2026), PTS said the accessibility requirements covered the website header and footer it used to reach product information. PTS said the downloadable repair manual should meet the relevant requirements because it explained how consumers could use the product. PTS also said that supporting screen readers was one way to provide information through more than one sense.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "26-796",
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "FPTT, Annex 1, point 3, as identified in the inspection protocol and the operator’s question on product information.",
+          "action_type": "PTS reply to questions on the scope of its product information review",
+          "procedural_stage": "investigation",
+          "stage_detail": "The operator asked for guidance on 25 November. PTS requested an estimate of the additional time needed.",
+          "event_on": "2026-12-02",
+          "published_on": null,
+          "verified_on": "2026-12-18",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "Only the contents of the case-specific PTS reply are verified. No blanket ruling, extension, finding of compliance or final decision is established.",
+          "next_check": "Seek any later decision and recheck of the measures reported by OnePlus.",
+          "source_refs": [
+            "source-06a2ed3fbc24593659bdfa2c"
+          ]
         }
       ],
       "questions": [
@@ -4628,6 +4680,24 @@
           "question": "Which revisions explain the four additional Mathem omissions, and what did PTS verify after the five decisions?",
           "owner": "Sweden enforcement researcher",
           "resolved_when": "Intermediate protocols or PTS explanations account for the differences and follow-up records distinguish reported from verified corrections."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "Which record did PTS mean when it said it did not hold the requested repair-manual document in 26-796?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "PTS distinguishes the manual or any separate record from the answer already visible in aktbilaga 58, p. 1, point 2."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "Can the revised manuals in 26-5730 and 26-796 be verified against the actual files submitted?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "The missing Doro annex 2 and the original electronic OnePlus file or a documented PTS retest establish what can be checked."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "How did PTS assess Snusbolaget’s heading objections and the incorporation of its accessibility statement in 26-1472?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "A later PTS record addresses findings 2 and 57 and the terms. Check the treatment of the separate IKEA question in 26-1790 independently."
         }
       ]
     },
@@ -5664,6 +5734,52 @@
           "disposition": "research_only",
           "reason": "Using WCAG as guidance does not establish adoption of a standard.",
           "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-disclosures-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-06a2ed3fbc24593659bdfa2c"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "needs_evidence",
+          "reason": "The company statements do not resolve the open question on incorporation by reference. No new reporting route or change to the authority’s remit is documented.",
+          "next_action": "Retain the Sweden guidance and Accessibility Statement Template.md. Check for an assessment of the terms in 26-1472 or an answer in 26-1790.",
+          "pr": 149
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The disclosure documents no change to sanctions or maximum amounts.",
+          "next_action": "Retain the sanctions page.",
+          "pr": 149
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "The 2 December reply in 26-796 addresses navigation, a consumer-downloadable repair manual and screen readers. Operator reports and disclosure gaps remain research only.",
+          "next_action": "Review se-pts-26-796-20261202 for Sweden, Products. Attribute the assessment to PTS and keep it separate from decisions, deadlines and totals.",
+          "pr": 149
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The inspection protocol and company statements do not establish national adoption of a standard.",
+          "next_action": "Retain the adoption page.",
+          "pr": 149
         }
       ]
     }
