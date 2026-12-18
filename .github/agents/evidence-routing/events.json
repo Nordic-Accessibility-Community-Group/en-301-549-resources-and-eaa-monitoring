@@ -814,6 +814,53 @@
       ]
     },
     {
+      "id": "belgium-economic-inspection-ecommerce-20261110",
+      "country": "Belgium",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-1d8cc47d78245481093744dc",
+        "source-2dff36cc5be652f0ff7b96c2"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "already_present",
+          "reason": "The public page already lists Economic Inspection and ConsumerConnect for e-commerce.",
+          "next_action": "Keep the route. A further complaint does not establish an appeal process.",
+          "pr": 151
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "proposed",
+          "reason": "Describe the authority’s e-commerce procedure, the time for corrections, one-off fines, daily penalties and possible repeat offences.",
+          "next_action": "Keep the amount separate and verify the statutory calculation before changing it.",
+          "pr": 151
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "proposed",
+          "reason": "Record the investigation and the specialist’s non-automated check as of 10 November 2026.",
+          "next_action": "Seek the missing letter and any later status before adding an outcome.",
+          "pr": 151
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "not_applicable",
+          "reason": "The authority referred to EAA requirements without naming a standard or edition.",
+          "next_action": "Keep the adoption page unchanged.",
+          "pr": 151
+        }
+      ]
+    },
+    {
       "id": "world-discovery-9-2026-09-27-535",
       "country": "Bonaire, Sint Eustatius and Saba",
       "destinations": [

@@ -1,0 +1,50 @@
+{
+  "country": "Belgium",
+  "base_commit": "020cbc6cf0500b995992b07ab548252ffcd965c9",
+  "reviewed_on": "2026-12-18",
+  "reviewer": "Codex, drafting context",
+  "source_language": "French",
+  "publication_language": "English",
+  "evidence": "source-1d8cc47d78245481093744dc",
+  "review_status": {
+    "source_comparison": "Compared the English text with the supplied French reply, including the attribution, sector and dates.",
+    "independent_source_fidelity": "Not performed. Separate review pending.",
+    "independent_readability": "Not performed. Separate review pending.",
+    "independent_pr_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "page": "EAA sanctions.md",
+  "row_sha256": "82ddc84bad4caddf00c6d5865ce6155b261de42c4bf7be6f8577e4e18beed843",
+  "public_row_sha256": "5b2d4f2c64f1cdd3f36fe5f446f2c58239aebac580955986df530d815ca303e2",
+  "attribution": "Economic Inspection, reply on e-commerce (2026-11-10).",
+  "comparisons": [
+    {
+      "wording": "Economic Inspection checks whether e-commerce services meet the EAA requirements.",
+      "reference": "source-2dff36cc5be652f0ff7b96c2",
+      "literal_summary": "The authority supervises e-commerce and consumer banking services. The procedure in this reply concerns e-commerce."
+    },
+    {
+      "wording": "Economic Inspection said it can impose a one-off fine. It cannot impose a daily penalty to make a provider comply.",
+      "source_excerpt": "Enfin, si la situation le requiert, la législation nous permet d’imposer une sanction unique. Il ne nous est pas possible d’imposer une astreinte journalière.",
+      "literal_summary": "Where warranted, the authority can impose a single penalty. It cannot impose a daily coercive payment. The preceding answer describes a financial penalty."
+    },
+    {
+      "wording": "Economic Inspection first asks the provider to fix the problems. It allows a reasonable time for corrections, depending on the breaches it finds.",
+      "source_excerpt": "Nous laissons aux prestataires un délai raisonnable qui dépend des infractions constatées pour procéder à la régularisation.",
+      "literal_summary": "The authority prioritises correction before a fine and allows a reasonable time according to the breaches found."
+    },
+    {
+      "wording": "If the same breaches are still present at a later check, Economic Inspection may treat them as repeat offences. This can lead to a higher fine.",
+      "source_excerpt": "Si toutefois nous constatons à l’occasion d’un nouveau contrôle que des infractions sont toujours présentes, il peut être question de récidive et les amendes peuvent être plus lourdes.",
+      "literal_summary": "If a fresh check finds continuing breaches, they may count as repeat offences and fines may be higher."
+    }
+  ],
+  "limits": "The procedure comes from the authority reply. The existing external figure and its qualification remain separate. Neither an amount for this case nor an imposed penalty is reported. The monetary limits need a separate statutory check.",
+  "checks": "The sanctions checker expects tags without table alignment attributes. All 27 existing record hashes use rows without those attributes. The exact row hash is also recorded here. In a temporary copy excluding only align=\"left\" and valign=\"top\", the unchanged checker passed for all 27 rows, dates, source links and fingerprints. The original HTML and validator were preserved. The normal check and its five tests reproduce the base failures.",
+  "testing_pr": 151,
+  "pr_diff_check": {
+    "head": "67d69c09abe54b4e19ae4b6a02b4fc4845fe02f9",
+    "reviewer": "Codex, drafting context",
+    "scope": "All seven GitHub patches matched the local diff. The Belgian row separates potential e-commerce measures from the pre-existing external figure. It retains all source URLs and does not report a fine in the case."
+  }
+}

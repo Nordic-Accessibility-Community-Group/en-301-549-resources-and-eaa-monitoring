@@ -1,0 +1,46 @@
+{
+  "country": "Belgium",
+  "base_commit": "020cbc6cf0500b995992b07ab548252ffcd965c9",
+  "reviewed_on": "2026-12-18",
+  "reviewer": "Codex, drafting context",
+  "source_language": "French",
+  "publication_language": "English",
+  "evidence": "source-1d8cc47d78245481093744dc",
+  "review_status": {
+    "source_comparison": "Compared the English text with the supplied French reply, including the attribution, sector and dates.",
+    "independent_source_fidelity": "Not performed. Separate review pending.",
+    "independent_readability": "Not performed. Separate review pending.",
+    "independent_pr_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "page": "EAA enforcement tracking.md",
+  "row_sha256": "39bdd93b2dda2b085f2607ccf07bd2e5bc37a75048a974b6811bb24219d682bf",
+  "claim": "be-economic-inspection-ecommerce-20261110",
+  "scope": "The investigation and the method relate to one complaint. The date in parentheses is the reply date. The date added is unchanged.",
+  "source_excerpts": [
+    "Le dossier est toujours au stade de l’instruction.",
+    "Dans le cas d’espèce, il s’agit d’un agent spécialisé de notre service E-commerce.",
+    "Le contrôle n’est donc pas automatisé."
+  ],
+  "literal_summary": "The file is still under investigation. In this case a specialist from the e-commerce service conducts the check. It uses information submitted by the complainant and the EAA requirements. The check is not automated.",
+  "wording": "Economic Inspection reported that it was still investigating a complaint about the accessibility of an e-commerce service (2026-11-10). A specialist in its e-commerce team was checking the service against the EAA requirements using information from the complainant. The check was not automated.",
+  "status_label": "Investigation reported, November 2026",
+  "historical_wording": "Economic Inspection’s earlier reply covered only consumer banking and e-commerce (2025-12-19). It reported receiving consumer complaints and opening investigations since 28 June 2025. It gave no totals or case outcomes and did not say whether it had issued warnings or imposed penalties.",
+  "history": "The December 2025 paragraph restates be-economic-inspection-investigations-20251219. Compared with the existing claim and authority-replies-2026-10-30.json. Earlier correspondence was not newly authenticated or reverified. No counts can be inferred from this separate example.",
+  "limits": "The October transmittal referred to an admissibility letter that was missing from the forward. No admissibility decision, complete audit, breach, penalty, subsequent status or outcome is inferred. The authority did not quantify its checks.",
+  "research_window": "18 December 2026, approximately 14:52 to 14:57 CET. About five minutes of the ten-minute budget remained when the factual pass ended. Read the supplied forward. Two targeted searches for public context led to one successful retrieval of the French SPF Economie announcement. No statutory survey or follow-up contact.",
+  "checks": {
+    "passed": [
+      "Belgian country and monitoring schemas, source fingerprints, claim mapping and preservation of old evidence",
+      "Only the two Belgian rows changed in the public pages. Marked 18.0.9 and parse5 verified the rows and their six and seven cells. No links changed.",
+      "Routing projection, Markdown lint, verification dates, 28 enforcement tests, nine watcher tests and three privacy tests"
+    ],
+    "baseline": "Compared with the recorded base. The same 13 other enforcement rows differ from their map. The country, link-language, sanctions and adoption diagnostics were unchanged. The local 2006 version of Tidy reported identical warnings about HTML5 metadata and table summaries. See the sanctions review for the separate 27-country check."
+  },
+  "testing_pr": 151,
+  "pr_diff_check": {
+    "head": "67d69c09abe54b4e19ae4b6a02b4fc4845fe02f9",
+    "reviewer": "Codex, drafting context",
+    "scope": "All seven GitHub patches matched the local diff. Only the Belgium entry changed on the enforcement page. The two dates refer to distinct replies. The check is confined to the individual complaint. The date added and older sources are preserved."
+  }
+}
