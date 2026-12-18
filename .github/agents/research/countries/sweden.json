@@ -2618,6 +2618,42 @@
         "reviewed_on": "2026-12-18",
         "scope_limit": "Case-specific reply on access to product information, the particular consumer-downloadable repair manual and one possible way to convey information through more than one sense. No outcome or technical conformance determination."
       }
+    },
+    "source-7cf4d19605cd106524a682cb": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision of 2026-11-17, case 26-6367, aktbilaga 21. Operative part on p. 1. Background, legal provisions and PTS assessment on p. 2.",
+      "passage": "Post- och telestyrelsen (PTS) avskriver ärendet. […] Den 8 maj 2026 inledde PTS marknadskontroll avseende surfplatta Huawei MatePad 12X (”Produkten”). Produkten distribueras av CS-Online A/S och tillhandahålls online via deras hemsida. […] PTS har kontrollerat om produkten tillhandahålls på marknaden av CS-Online A/S genom försäljning på CS-Online A/S hemsida www.csmegastore.se. Av utredningen framgår att aktuell Produkt inte längre tillhandahålls på hemsidan. Mot bakgrund av att Produkten inte längre tillhandahålls av CS-Online A/S bedömer PTS att syftet med marknadskontrollen har upphört. Ärendet ska därför avskrivas.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied the decision on 20 November 2026. The attachment and archived copy have matching SHA-256 digests. The decision date is taken from the PDF. No independent authentication or public posting date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-11-17",
+        "document_sha256": "5d6043ad4e7516204a169253b6eb2a4087110406b1b343a705654335918d99ca",
+        "reviewed_by": "Codex, document and wording comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "The decision concerns availability from this distributor. It establishes neither compliance nor withdrawal from the entire Swedish market."
+      }
+    },
+    "source-59571694d462fa04903d528c": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision of 2026-11-16, case 26-8006, aktbilaga 11. Subject, operative part and reasons on p. 1.",
+      "passage": "Post- och telestyrelsen (PTS) avslutar ärendet. […] PTS inledde den 1 september 2026 marknadskontroll av CRELANDER CR 10.1\" Tablet Android 16 2-i-1 Tablet GMS Tab som tillhandahålls av Success Courier SL. Syftet med marknadskontrollen var att utreda om Produktens EU-försäkran om överensstämmelse uppfyller lagkraven. Vid marknadskontrollen har PTS inte funnit några brister i förhållande till de krav som omfattats av granskningen. Det finns därför inte skäl att vidta ytterligare marknadskontrollåtgärder. Ärendet ska avslutas.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied the decision on 20 November 2026. The attachment and archived copy have matching SHA-256 digests. The decision date is taken from the PDF. No independent authentication or public posting date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-11-16",
+        "document_sha256": "fc4c4f76a42c78fcc226ab21f8df94dd8432e60c6b357d823edf83f73dec7bbd",
+        "reviewed_by": "Codex, document and wording comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "The finding is confined to the requirements examined for the declaration. It does not establish that PTS tested the tablet’s accessibility."
+      }
     }
   },
   "domains": {
@@ -3456,7 +3492,8 @@
         "Protocol comparison in .github/agents/research/intakes/sweden-pts-decisions-2026-12-17.json. The five earlier protocols list 293 findings and the decision protocols list 246. PTS names 43 of the 47 omitted IDs. Mathem accounts for the unexplained four. Do not equate omission with correction or acceptance of an objection.",
         "The Tura closure verifies a correction to a declaration of conformity. Keep it separate from administrative closure when an e-commerce request is sent.",
         "18 December 2026 disclosure. See .github/agents/research/intakes/sweden-pts-disclosures-2026-12-18.json. In 26-796 OnePlus marked 16 web and six PDF findings corrected and sought guidance on 11 web findings. These comments predate the reply of 2 December. The supplied manual cannot establish the accessibility of the original.",
-        "In 26-5730 the Doro extracts show proposed instructions and warnings. The full manual is outstanding. In 26-1472 Snusbolaget reports incorporating its statement into its terms and contests two heading findings. No PTS assessment of that approach was supplied in 26-1472 or of the equivalent-document question in 26-1790. Retain the open monitoring question and existing case counts."
+        "In 26-5730 the Doro extracts show proposed instructions and warnings. The full manual is outstanding. In 26-1472 Snusbolaget reports incorporating its statement into its terms and contests two heading findings. No PTS assessment of that approach was supplied in 26-1472 or of the equivalent-document question in 26-1790. Retain the open monitoring question and existing case counts.",
+        "Swedish tablet cases, .github/agents/research/intakes/sweden-pts-tablets-2026-12-18.json. PTS discontinued 26-6367 because the distributor no longer offered the Huawei tablet. In 26-8006 PTS found no deficiencies within the scope of the CRELANDER declaration review. Neither decision establishes the accessibility of the tablet. Do not add these cases to the national totals."
       ],
       "public_entry_ids": [
         "sweden-1"
@@ -3547,6 +3584,13 @@
           "sources_checked": [],
           "limitations": "Correspondence and operator submissions only. No public URLs for the supplied copies. PTS withheld one protocol, partly redacted the correspondence and did not account for the full Doro manual.",
           "next_check": "Separate subsequent PTS findings from operator reports and clarify which manual records PTS holds."
+        },
+        {
+          "attempted_on": "2026-12-18",
+          "scope": "Two Swedish PTS tablet decisions and the corresponding case registers supplied on 20 November 2026. See .github/agents/research/intakes/sweden-pts-tablets-2026-12-18.json.",
+          "sources_checked": [],
+          "limitations": "Supplied PDFs and PTS correspondence only. PTS reported no report or inspection protocol in either file. The six other items identified in the registers have not been reviewed.",
+          "next_check": "Compare the listed file items with the decisions if released. Keep the two reasons for closure distinct."
         }
       ],
       "claims": [
@@ -4606,6 +4650,56 @@
           "source_refs": [
             "source-06a2ed3fbc24593659bdfa2c"
           ]
+        },
+        {
+          "id": "se-pts-26-6367-20261117",
+          "kind": "case",
+          "text": "On 17 November 2026, PTS discontinued its review of the Huawei MatePad 12X because the distributor, CS-Online A/S, no longer offered the tablet on its Swedish website. The decision did not assess the tablet’s accessibility.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "26-6367",
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "LPTT (2023:254), sections 3 and 6 as cited in the decision.",
+          "action_type": "Beslut att avskriva marknadskontrollärende",
+          "procedural_stage": "closed",
+          "stage_detail": "PTS found that CS-Online A/S no longer offered the product on its website and concluded that the purpose of the review had ceased.",
+          "event_on": "2026-11-17",
+          "published_on": null,
+          "verified_on": "2026-12-18",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The decision concerns availability from this distributor. It establishes neither compliance nor withdrawal from the entire Swedish market.",
+          "next_check": "Check the reasons for the change of operator and the distributor’s response against the underlying records.",
+          "source_refs": [
+            "source-7cf4d19605cd106524a682cb"
+          ]
+        },
+        {
+          "id": "se-pts-26-8006-20261116",
+          "kind": "case",
+          "text": "On 16 November 2026, PTS closed its case concerning the CRELANDER CR 10.1-inch tablet supplied by Success Courier SL. The review covered only the EU declaration of conformity. PTS found no shortcomings under the requirements it checked.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "26-8006",
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "LPTT (2023:254). The decision identifies the product’s EU declaration of conformity as the subject of the review.",
+          "action_type": "Beslut att avsluta marknadskontrollärende",
+          "procedural_stage": "closed",
+          "stage_detail": "PTS found no deficiencies within the scope of its review of the declaration and saw no reason to take further action.",
+          "event_on": "2026-11-16",
+          "published_on": null,
+          "verified_on": "2026-12-18",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The finding is confined to the requirements examined for the declaration. It does not establish that PTS tested the tablet’s accessibility.",
+          "next_check": "Check the change of product and the declaration supplied by the operator against the underlying records.",
+          "source_refs": [
+            "source-59571694d462fa04903d528c"
+          ]
         }
       ],
       "questions": [
@@ -4698,6 +4792,18 @@
           "question": "How did PTS assess Snusbolaget’s heading objections and the incorporation of its accessibility statement in 26-1472?",
           "owner": "Sweden enforcement researcher",
           "resolved_when": "A later PTS record addresses findings 2 and 57 and the terms. Check the treatment of the separate IKEA question in 26-1790 independently."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "How did PTS identify CS-Online A/S as the operator in 26-6367, and what did it record about availability at closure?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "Review file items 15, 19 and 23 or a subsequent PTS explanation. Distinguish operator statements from the authority’s assessment."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "Which product did the initial request concern in 26-8006 and which declaration did Success Courier SL submit for the CRELANDER tablet?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "Review file items 3, 8 and 10 or an explanation from PTS. Keep the document check separate from any testing of the tablet."
         }
       ]
     },
@@ -5780,6 +5886,53 @@
           "reason": "The inspection protocol and company statements do not establish national adoption of a standard.",
           "next_action": "Retain the adoption page.",
           "pr": 149
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-tablets-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-7cf4d19605cd106524a682cb",
+        "source-59571694d462fa04903d528c"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These individual product cases do not change the PTS remit or reporting routes.",
+          "next_action": "Keep the authority listing unchanged.",
+          "pr": 150
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Neither decision imposes a penalty or changes statutory powers.",
+          "next_action": "Keep the sanctions page unchanged.",
+          "pr": 150
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Add the two dated tablet outcomes under Sweden, Products. Distinguish the reason for discontinuing 26-6367 from the limited declaration review in 26-8006.",
+          "next_action": "Check any additional case records separately and retain the national statistics.",
+          "pr": 150
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The decisions do not establish adoption of a standard.",
+          "next_action": "Keep the adoption page unchanged.",
+          "pr": 150
         }
       ]
     }
