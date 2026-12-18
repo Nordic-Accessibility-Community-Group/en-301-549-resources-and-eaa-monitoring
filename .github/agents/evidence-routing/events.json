@@ -3197,6 +3197,48 @@
       ]
     },
     {
+      "id": "france-rgaa5-dinum-2026-11-03",
+      "country": "France",
+      "destinations": [
+        {
+          "page": "EN 301 549 adoption.md",
+          "domain": "adoption",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "DINUM names V4.1.1 as an input to planned RGAA 5 criteria. The current guidance still cites an older edition.",
+          "next_action": "Check final wording and decree separately. Consider a qualified reference entry only after review.",
+          "pr": 145
+        },
+        {
+          "page": "EAA authorities and reporting by country.md",
+          "domain": "monitoring",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "The planned hosted declaration concerns specified public services. The current row already distinguishes Article 47 and EAA information.",
+          "next_action": "Verify the live service and its scope before adding a link.",
+          "pr": 145
+        },
+        {
+          "page": "EAA sanctions.md",
+          "domain": "sanctions",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "DINUM recalls existing public-service powers. The announcement supplies no new EAA penalty rule.",
+          "next_action": "Keep the current sanctions record unless a relevant instrument changes the rules.",
+          "pr": 145
+        },
+        {
+          "page": "EAA enforcement tracking.md",
+          "domain": "enforcement",
+          "record": ".github/agents/research/countries/france.json",
+          "disposition": "research_only",
+          "reason": "The example illustrates an audit classification. It supplies no French EAA case or statistic.",
+          "next_action": "Keep the table unchanged unless a competent authority reports actual activity.",
+          "pr": 145
+        }
+      ]
+    },
+    {
       "id": "de-mlbf-nationwide-monitoring-2026",
       "country": "Germany",
       "recorded_on": "2026-09-25",
