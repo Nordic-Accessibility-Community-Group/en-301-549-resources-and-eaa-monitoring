@@ -9623,6 +9623,59 @@
       ]
     },
     {
+      "id": "sweden-pts-closures-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-8b7022f66dcfa6386fee68b5",
+        "source-8c2db71b3c182276ba70b6fd",
+        "source-8651e85502619f2353e97c2f",
+        "source-51966261d8f1dbe0c2039974",
+        "source-e5d0081369ef6534e21f7734",
+        "source-dacb27a637a851e72377fef6",
+        "source-3e78c85012d2d14db38a0e95",
+        "source-77d831f25a8d08dbbb004f56"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The reply concerns access to case notes. It establishes no new reporting channel or change in remit.",
+          "next_action": "Keep the authority listing unchanged.",
+          "pr": 153
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Closing these files does not establish a penalty or a change in statutory powers.",
+          "next_action": "Keep the sanctions page unchanged.",
+          "pr": 153
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Separate the dates of dispatch and administrative closure for three existing PTS cases. Preserve the November figures.",
+          "next_action": "Check any later reports under the new case numbers and keep Apotea separate.",
+          "pr": 153
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "The case notes give no evidence of national standards adoption.",
+          "next_action": "No change to the adoption page.",
+          "pr": 153
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-switzerland-2026-09-27",
       "destinations": [
         {
