@@ -39,17 +39,18 @@ This information is provided as a community resource and is not legal advice. Pl
     </tr>
     <tr>
       <th scope="row" id="belgium" align="left" valign="top">Belgium</th>
-      <td align="left" valign="top"><p><strong>Products, E-commerce, Banking, Electronic communications, Transport, Audiovisual access and E-books:</strong></p><ul><li>❓ Unknown</li></ul><p><strong>112 emergency calls:</strong></p><ul><li>❓ Unknown</li></ul></td>
-      <td align="left" valign="top"><p>Up to €200,000, according to Fieldfisher. We have not confirmed which EAA categories or offences this amount applies to.</p></td>
-      <td align="left" valign="top"><p>❓ Unknown</p></td>
-      <td align="left" valign="top"><p>❓ Unknown</p></td>
+      <td align="left" valign="top"><p><strong>E-commerce</strong></p><p>Economic Inspection checks whether e-commerce services meet the EAA requirements.</p><p><strong>Products, Banking, Electronic communications, Transport, Audiovisual access and E-books:</strong></p><ul><li>❓ Unknown</li></ul><p><strong>112 emergency calls:</strong></p><ul><li>❓ Unknown</li></ul></td>
+      <td align="left" valign="top"><p><strong>E-commerce</strong></p><p>Economic Inspection said it can impose a one-off fine. It cannot impose a daily penalty to make a provider comply.</p><p><strong>Unconfirmed scope</strong></p><p>Up to €200,000, according to Fieldfisher. We have not confirmed which EAA categories or offences this amount applies to.</p></td>
+      <td align="left" valign="top"><p><strong>E-commerce</strong></p><p>Economic Inspection first asks the provider to fix the problems. It allows a reasonable time for corrections, depending on the breaches it finds.</p></td>
+      <td align="left" valign="top"><p><strong>E-commerce</strong></p><p>If the same breaches are still present at a later check, Economic Inspection may treat them as repeat offences. This can lead to a higher fine.</p></td>
       <td align="left" valign="top">
         <ul>
+          <li>Economic Inspection, reply on e-commerce (2026-11-10).</li>
           <li><strong>📘 External — legal analysis:</strong> <a href="https://www.fieldfisher.com/en/insights/understanding-the-european-accessibility-act-risks-of-non-compliance-and-key-authorities">Fieldfisher: risks of non-compliance</a> — 2 May 2025.</li>
           <li><strong>⚖️ Official law:</strong> <a href="https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX%3A32019L0882" hreflang="en">EUR-Lex: national laws implementing the EAA</a> — legislation index.</li>
         </ul>
       </td>
-      <td align="left" valign="top"><p>2026-09-25</p></td>
+      <td align="left" valign="top"><p>2026-12-18</p></td>
     </tr>
     <tr>
       <th scope="row" id="bulgaria" align="left" valign="top">Bulgaria</th>
