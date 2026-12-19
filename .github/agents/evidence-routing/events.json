@@ -9676,6 +9676,52 @@
       ]
     },
     {
+      "id": "sweden-pts-ellos-disclosure-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-72369ab07351356d7af01afc",
+        "source-3876bf1b7f6fd41960d9c34f",
+        "source-1177e830bc0f0bcda376870c",
+        "source-c520f3d15673c0b7e10319c2"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The disclosure review concerns access to case documents. The reporting routes and remit are unchanged.",
+          "next_action": "Keep the authority listing unchanged."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The disclosure decision concerns confidentiality and the comparison records no sanction.",
+          "next_action": "Keep the sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The existing Ellos case already covers the request for corrective action. The 15 IDs can be grouped, but their individual outcomes remain unknown.",
+          "next_action": "Look for a PTS recheck record or revision history that links individual IDs to reasons before attributing any removal.",
+          "pr": 155
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "These records establish no change in standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-switzerland-2026-09-27",
       "destinations": [
         {
