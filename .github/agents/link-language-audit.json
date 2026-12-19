@@ -659,9 +659,9 @@
     },
     {
       "url": "https://eli.gov.pl/api/acts/DU/2024/731/text.html",
-      "language": null,
-      "reason": "Language unresolved: html_retrieved; no reliable document-language evidence in this pass.",
-      "checked_on": "2026-09-27",
+      "language": "pl",
+      "reason": "Polish statutory text checked in Articles 12, 32, 52, 62 and 73.",
+      "checked_on": "2026-12-18",
       "final_url": "https://eli.gov.pl/api/acts/DU/2024/731/text.html",
       "outcome": "html_retrieved",
       "html_lang": "pl",
@@ -5614,6 +5614,12 @@
       "final_url": "https://personalpartner.no/",
       "outcome": "unresolved",
       "title": ""
+    },
+    {
+      "url": "https://www.pfron.gov.pl/aktualnosci/szczegoly-aktualnosci/news/serwis-moj-pfron-z-nowymi-funkcjonalnosciami/",
+      "language": "pl",
+      "reason": "Polish PFRON announcement of 14 September 2026 describing the assessment tool in Mój PFRON.",
+      "checked_on": "2026-12-18"
     },
     {
       "url": "https://www.pingst.se/",
