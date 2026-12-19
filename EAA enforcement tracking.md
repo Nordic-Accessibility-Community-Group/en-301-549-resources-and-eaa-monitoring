@@ -253,24 +253,33 @@ Type can be:
     <td align="left" valign="top">Monitoring agency</td>
     <td align="left" valign="top">Active monitoring</td>
     <td align="left" valign="top">
-      <p>Products: In three decisions dated 13 November 2026, PTS asked Samsung Electronics Nordic to fix accessibility problems in web and PDF product information for the Galaxy A17 5G, Galaxy Z Fold 7 and Galaxy Tab S10 Lite 5G. The deadline to fix the problems and report the measures taken is 13 February 2027. PTS had not checked the other fixes reported by Samsung.</p>
+      <p><strong>Products</strong></p>
+      <p>On 1 December 2026, PTS closed its case concerning Tura Scandinavia’s CUDY 5G Router P2 REL15/WF6 AX3000. The EU declaration of conformity had omitted Directive (EU) 2019/882. PTS confirmed that the updated declaration met the requirements. The check covered the declaration only.</p>
+      <p>In three decisions dated 13 November 2026, PTS asked Samsung Electronics Nordic to fix accessibility problems in web and PDF product information for the Galaxy A17 5G, Galaxy Z Fold 7 and Galaxy Tab S10 Lite 5G. The deadline to fix the problems and report the measures taken is 13 February 2027. PTS had not checked the other fixes reported by Samsung.</p>
       <p>When PTS rechecked the <strong>Google Pixel 10</strong> product information on 30 September 2026, it found the same problem on four support pages. Users could not increase text spacing in the Google apps dialog. PTS found that Google had fixed the other issues. In its decision of 22 October 2026, PTS asked Google Commerce to fix the problem and report the changes by 22 January 2027.</p>
-      <p>E-commerce: In the following decisions, PTS asked each company to fix the accessibility problems found in its online shop and its information about accessibility. Each deadline covers both fixing the problems and sending PTS a written report. The findings included missing accessibility information in the general terms or an equivalent document.</p>
+      <p><strong>E-commerce</strong></p>
+      <p>PTS asked each company below to fix problems in its online shop and in the information it provides about accessibility. Each deadline covers both the fixes and a written report to PTS. In each case, PTS found that the general terms or an equivalent document lacked required accessibility information.</p>
       <ul>
-        <li>Ellos: decision 24 November 2026; deadline 24 May 2027.</li>
-        <li>H&amp;M: decision 18 November 2026; deadline 30 May 2027.</li>
-        <li>Kappahl: decision 11 November 2026; deadline 11 May 2027.</li>
-        <li>NetOnNet: decision 6 November 2026; deadline 6 May 2027.</li>
-        <li>Coop: decision 5 November 2026; deadline 5 May 2027.</li>
-        <li>XXL: decision 5 November 2026; deadline 5 May 2027.</li>
-        <li>Kronans Apotek: decision 4 November 2026; deadline 4 May 2027.</li>
-        <li>Biltema: decision 11 September 2026; deadline 31 March 2027.</li>
-        <li>Åhléns: decision 11 September 2026; deadline 1 February 2027.</li>
-        <li>MQ: decision 8 September 2026; deadline 31 January 2027.</li>
-        <li>Apotea: decision 26 June 2026; deadline 18 December 2026.</li>
+        <li>Mathem (decision 14 December 2026, deadline 15 May 2027).</li>
+        <li>Adlibris (decision 14 December 2026, deadline 31 May 2027).</li>
+        <li>Apotek Hjärtat (decision 10 December 2026, deadline 10 June 2027).</li>
+        <li>Hemköp (decision 2 December 2026, deadline 2 June 2027).</li>
+        <li>Jula (decision 2 December 2026, deadline 2 June 2027).</li>
+        <li>Ellos (decision 24 November 2026, deadline 24 May 2027).</li>
+        <li>H&amp;M (decision 18 November 2026, deadline 30 May 2027).</li>
+        <li>Kappahl (decision 11 November 2026, deadline 11 May 2027).</li>
+        <li>NetOnNet (decision 6 November 2026, deadline 6 May 2027).</li>
+        <li>Coop (decision 5 November 2026, deadline 5 May 2027).</li>
+        <li>XXL (decision 5 November 2026, deadline 5 May 2027).</li>
+        <li>Kronans Apotek (decision 4 November 2026, deadline 4 May 2027).</li>
+        <li>Biltema (decision 11 September 2026, deadline 31 March 2027).</li>
+        <li>Åhléns (decision 11 September 2026, deadline 1 February 2027).</li>
+        <li>MQ (decision 8 September 2026, deadline 31 January 2027).</li>
+        <li>Apotea (decision 26 June 2026, deadline 18 December 2026).</li>
       </ul>
-      <p>In the Ellos decision, PTS explained that a separate information document was insufficient: the information had to be included in the general terms or equivalent contractual documentation. PTS found that a reference and summary in the terms did not meet this requirement in that case.</p>
-      <p>Sources: PTS decisions supplied on request, dated 26 June to 24 November 2026. These decisions ask the companies to remedy the problems; they do not impose financial penalties.</p>
+      <p>In the five December e-commerce decisions, PTS said it used WCAG 2.2 levels A and AA as guidance when interpreting the accessibility requirements. Its sample included the homepage, a product page and the search function.</p>
+      <p>In the Ellos and Apotek Hjärtat cases, PTS found that referring to a separate accessibility statement in the terms was insufficient. Ellos had also included a summary. In the Hemköp and Adlibris cases, PTS explained that the information must appear in the terms or another document that serves the same contractual purpose.</p>
+      <p>PTS supplied these decisions on request. They date from 26 June to 14 December 2026. None imposed a financial penalty.</p>
       <ul>
         <li><strong>Products:</strong> On 23 October 2025, Sweden’s Post and Telecom Authority (PTS) announced checks of laptops, smartphones and tablets, focusing on EU declarations of conformity and certain digital product information. <strong>Official authority publication:</strong> <a href="https://pts.se/nyheter-och-pressmeddelanden/pts-inleder-marknadskontroll/">PTS product checks</a>.</li>
         <li><strong>E-commerce:</strong> On 15 October 2025, PTS announced that its first checks of e-commerce services had begun. This round covered the websites of larger operators established in Sweden that sell products online. The checks focused on the homepage, a product page and search; apps were excluded. <strong>Official authority publication:</strong> <a href="https://pts.se/nyheter-och-pressmeddelanden/pts-inleder-en-tillsyn-av-e-handelstjanster/">PTS e-commerce supervision</a>.</li>
@@ -293,7 +302,7 @@ Type can be:
       <p>As of 23 November 2026, the Swedish Agency for Accessible Media (MTM) had three open investigations into <strong>e-book services</strong>. They covered the Storytel and BookBeat apps and the Studora website. MTM chose the services based on company size and number of users. It had set no deadlines for fixes. MTM had received seven accessibility complaints that year. None had led to an investigation on its own.</p>
     </td>
     <td align="left" valign="top">2025-10-15</td>
-    <td align="left" valign="top">2026-12-16</td>
+    <td align="left" valign="top">2026-12-17</td>
   </tr>
 </table>
 
