@@ -9576,6 +9576,53 @@
       ]
     },
     {
+      "id": "sweden-pts-tablets-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-7cf4d19605cd106524a682cb",
+        "source-59571694d462fa04903d528c"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These individual product cases do not change the PTS remit or reporting routes.",
+          "next_action": "Keep the authority listing unchanged.",
+          "pr": 150
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Neither decision imposes a penalty or changes statutory powers.",
+          "next_action": "Keep the sanctions page unchanged.",
+          "pr": 150
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Add the two dated tablet outcomes under Sweden, Products. Distinguish the reason for discontinuing 26-6367 from the limited declaration review in 26-8006.",
+          "next_action": "Check any additional case records separately and retain the national statistics.",
+          "pr": 150
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The decisions do not establish adoption of a standard.",
+          "next_action": "Keep the adoption page unchanged.",
+          "pr": 150
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-switzerland-2026-09-27",
       "destinations": [
         {
