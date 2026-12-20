@@ -1,0 +1,70 @@
+{
+  "country": "Sweden",
+  "base_commit": "cc0d7452670a04869a07dad2ead8f44b4a960c33",
+  "reviewed_on": "2026-12-18",
+  "reviewer": "Codex, drafting context",
+  "source_language": "Swedish",
+  "publication_language": "English",
+  "row_sha256": "b61110c436babbd554aa45e7769284333e79392c890328628735276083bdd0b0",
+  "scope": "Two list items on PTS after the November figures. Other text, all counts, case deadlines and row dates are unchanged. No reassessment of the rest of the Sweden row.",
+  "comparisons": [
+    {
+      "claim": "se-pts-administrative-closure-20261127",
+      "evidence": [
+        "source-77d831f25a8d08dbbb004f56"
+      ],
+      "source_excerpt": "Tillsynsärenden stängs när ett beslut skickas av handläggningsskäl. När aktörerna skickar in sin redovisning av vidtagna åtgärder så öppnas ett nytt ärende, PTS kan då kontrollera att uppmaningen har följts. Att det första tillsynsärendet är stängt innebär inte att tillsynen är avslutad.",
+      "literal_summary": "PTS closes files for administrative reasons when it sends a decision. When a company reports the measures taken, PTS opens a new case and can check whether the request was followed. Closing the first case does not end supervision.",
+      "wording": "On 27 November 2026, PTS explained that closing a case for administrative reasons does not end supervision. When a company reports what it has done, PTS opens a new case and can check whether the company fixed the problems.",
+      "scope_check": "The public wording keeps the reason for closure and the trigger for opening a new case. It omits the general timing phrase in light of the case records."
+    },
+    {
+      "claims": [
+        "se-pts-25-18358-20261015",
+        "se-pts-25-18398-20261015",
+        "se-pts-25-18422-20261015"
+      ],
+      "evidence": [
+        "source-8b7022f66dcfa6386fee68b5",
+        "source-8c2db71b3c182276ba70b6fd",
+        "source-8651e85502619f2353e97c2f",
+        "source-51966261d8f1dbe0c2039974",
+        "source-e5d0081369ef6534e21f7734",
+        "source-dacb27a637a851e72377fef6"
+      ],
+      "source_excerpts": "The evidence entries in the Swedish record contain the original dispatch lines and the closing passages from the three notes. See .github/agents/research/intakes/sweden-pts-closures-2026-12-18.json for the item numbers and dates.",
+      "literal_summary": "PTS sent the decisions on 9 September (MQ) and 11 September (Biltema and Åhléns). Each note records a decision on 15 October to close that file. PTS will open a new file when the company reports its measures.",
+      "wording": "PTS records show that the agency sent its decisions to MQ on 9 September 2026 and to Biltema and Åhléns on 11 September. On 15 October 2026, PTS decided to close all three initial cases, before the companies’ reporting deadlines.",
+      "scope_check": "MQ’s decision was dated 8 September and sent on 9 September. The Åhléns note is dated 20 October and records the 15 October decision. All three reporting deadlines fall in 2027. No compliance finding or additional case count is implied."
+    }
+  ],
+  "review_status": {
+    "source_comparison": "Compared the Swedish records and the English text in the drafting context.",
+    "independent_source_fidelity": "Not performed. Pending separate review.",
+    "independent_readability": "Not performed. Pending separate review.",
+    "independent_pr_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "local_checks": {
+    "passed": [
+      "Swedish schema, original evidence, chronology, references, claim mapping and unchanged statistics",
+      "Sweden row rendered locally with Marked 17.0.5. Both list items appear in the table.",
+      "Routing projection, verification dates, 28 enforcement tests, three privacy tests, HTML alignment, link-language, adoption and watcher unit tests."
+    ],
+    "baseline": "Compared with the same tree as testing main at the recorded commit. Thirteen unrelated enforcement rows differ from their map. The country checks and tests, language audit, sanctions checks and tests, and adoption coverage also fail on that base. Their diagnostics match after normalising paths and test durations.",
+    "limits": "Local rendering is not a GitHub preview. The pinned Markdown lint, offline links and full HTML workflow are left to CI. Separate language, readability, PR and maintainer reviews remain pending."
+  },
+  "testing_pr": 153,
+  "pr_diff_check": {
+    "reviewer": "Codex, drafting context",
+    "head": "500354808877d4500c7095e41c4d6ca7dc0f97a4",
+    "scope": "Compared the actual testing draft against the six locally checked files by Git object ID and content. The only reader-facing change is the two list items in Sweden. Confirmed the September dispatch dates, 15 October closure decisions and the conditional opening of new cases. All existing aggregate counts and deadlines remain unchanged. Separate review remains pending."
+  },
+  "live_transfer": {
+    "testing_head": "7a301747aec0e9222022fd0dce26f87bead30b97",
+    "testing_merge": "d635a2688492569874ae61337f6d1afa7d1d3695",
+    "base_commit": "e18aa4e1dbb5335453cde93268f8248b084ee5b6",
+    "row_sha256": "d5c0e606f73c5b8aadd11794e0039293f8009c216910a2a595a8f06d8832a61d",
+    "scope": "Both PTS list items match testing PR #153 exactly. The live base includes the Swedish tablet cases from live PR #125. It lacks the separate passenger transport update from testing PR #152, so the complete row has a different fingerprint. The review above retains its original testing references."
+  }
+}

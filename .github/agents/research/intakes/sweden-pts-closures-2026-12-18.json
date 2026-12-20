@@ -1,0 +1,71 @@
+{
+  "country": "Sweden",
+  "date": "2026-12-18",
+  "delivery": "sweden-pts-closures-2026-12-18",
+  "issuer": "Swedish Post and Telecom Authority (PTS)",
+  "received_on": "2026-12-18",
+  "method": "Compared the three one-page PTS notes with the corresponding entries in the case registers and the September decisions. Checked the distinction between decision, dispatch, closure and file-note dates. The documents are supplied evidence. No independent authentication or public posting date is claimed.",
+  "registers_received_on": "2026-12-04",
+  "register_archive_sha256": "75895e93685df35fd9a10dfea08d7661cc37c70047eb92e8032e93cb95a4bec6",
+  "cases": [
+    {
+      "company": "Biltema",
+      "case": "25-18358",
+      "request_claim": "se-pts-25-18358-20260911",
+      "decision_date": "2026-09-11",
+      "dispatch_item": "25-18358-46",
+      "dispatch_date": "2026-09-11",
+      "register_ref": "source-8b7022f66dcfa6386fee68b5",
+      "closure_claim": "se-pts-25-18358-20261015",
+      "closure_decided_on": "2026-10-15",
+      "note_item": "25-18358-47",
+      "note_date": "2026-10-15",
+      "note_ref": "source-8c2db71b3c182276ba70b6fd",
+      "report_due": "2027-03-31",
+      "scope_revision_item": "25-18358-20"
+    },
+    {
+      "company": "Åhléns",
+      "case": "25-18398",
+      "request_claim": "se-pts-25-18398-20260911",
+      "decision_date": "2026-09-11",
+      "dispatch_item": "25-18398-43",
+      "dispatch_date": "2026-09-11",
+      "register_ref": "source-8651e85502619f2353e97c2f",
+      "closure_claim": "se-pts-25-18398-20261015",
+      "closure_decided_on": "2026-10-15",
+      "note_item": "25-18398-45",
+      "note_date": "2026-10-20",
+      "note_ref": "source-51966261d8f1dbe0c2039974",
+      "report_due": "2027-02-01",
+      "scope_revision_item": "25-18398-23"
+    },
+    {
+      "company": "MQ",
+      "case": "25-18422",
+      "request_claim": "se-pts-25-18422-20260908",
+      "decision_date": "2026-09-08",
+      "dispatch_item": "25-18422-38",
+      "dispatch_date": "2026-09-09",
+      "register_ref": "source-e5d0081369ef6534e21f7734",
+      "closure_claim": "se-pts-25-18422-20261015",
+      "closure_decided_on": "2026-10-15",
+      "note_item": "25-18422-40",
+      "note_date": "2026-10-15",
+      "note_ref": "source-dacb27a637a851e72377fef6",
+      "report_due": "2027-01-31",
+      "scope_revision_item": "25-18422-21"
+    }
+  ],
+  "earlier_reply": "source-77d831f25a8d08dbbb004f56",
+  "previous_public_wording": "In its reply of 27 November 2026, PTS explained that service supervision cases are closed for administrative reasons when a decision is sent. A new case is opened when the company reports its measures, allowing PTS to check whether the company followed the request. Closing the first case does not mean that supervision has ended.",
+  "revision": "The general reply remains evidence of the process. The dated dispatch emails in the registers and the subsequent decisions to close the files are better evidence of timing. The closure dates come from the text of the notes, not the dates printed in their footers.",
+  "counting_basis": "The three original cases already appear within se-pts-statistics-20261124. Do not count the notes as new outcomes or infer an October closure date for Apotea.",
+  "disclosure_reply": "source-3e78c85012d2d14db38a0e95",
+  "follow_up": [
+    "Obtain the three scope revision notes identified above and Apotea item 25-18359-16 if available. The Apotea register dated 14 April 2026 records this item on 9 February 2026. Its PDF SHA-256 is 41f2e91b531a779d8bd7f3a4b7470be9f48cb23e34f11f9ad5f4fc4c80802413.",
+    "Check an updated Apotea register and the closure note for 25-18359. The April register predates the request for corrective action.",
+    "Check the separate response on deadline tracking, rechecks and the assessment of company reports. The three file notes describe future case registration only."
+  ],
+  "verification_window": "18 December 2026, approximately 14:14–14:18 UTC, within the ten-minute country budget. About six minutes remained. Checked supplied materials directly. No external searches or retries for factual evidence."
+}
