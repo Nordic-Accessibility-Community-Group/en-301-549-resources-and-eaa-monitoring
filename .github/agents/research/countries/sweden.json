@@ -2780,6 +2780,62 @@
         "reviewed_on": "2026-12-18",
         "scope_limit": "PTS describes its treatment of this type of e-commerce case. This does not establish a general rule for bank files or an entitlement to disclosure of every document."
       }
+    },
+    "source-72369ab07351356d7af01afc": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS disclosure decision 26-15715, document 2, 27 October 2026, pp. 1–2. Review of the redactions in the Ellos response and its annex in supervision case 25-18377.",
+      "passage": "Av aktörens redogörelse går det att få information om aktörens metoder, arbetssätt samt i vissa fall inom vilken tid bristerna planeras vara åtgärdade. Vidare framgår vilka leverantörer aktören använder för tredjepartslösningar. […] Uppgifterna omfattas därmed av sekretess enligt 30 kap. 23 § OSL, 9 § OSF och punkten 99 i bilagan till förordningen och kan inte lämnas ut. Vid utlämnandet av handlingarna har vissa uppgifter som endast avser aktörens återgivelse av observerade brister maskerats. Dessa uppgifter omfattas inte av sekretess och ska därför lämnas ut.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS sent the decision on 27 October 2026. Its SHA-256 matches the archived PDF. Page 1 gives the outcome and page 2 distinguishes operational details from the account of the observations.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-10-27",
+        "document_sha256": "0d60ea047295c4d21df714b06ce646556ec14b5934defb1f613fa3524f0ffc67",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "The reasons concern access to these two documents. They establish neither a general disclosure rule nor an enforcement outcome."
+      }
+    },
+    "source-3876bf1b7f6fd41960d9c34f": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "Ellos AB, response dated 9 October 2026, case 25-18377, p. 1, section 1. Copy disclosed by PTS on 21 October. PDF SHA-256 004f22d0012207679ff5643959b8c678cc7d1856a3453b520b72e33d02797117.",
+      "passage": "Ellos reports that it had already addressed some observations and could not reproduce others. It refers to Annex 1 for the links to the PTS finding IDs.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "Company account in a redacted copy supplied by PTS. The introduction dates the response. It gives no individual outcome for the IDs compared here."
+    },
+    "source-1177e830bc0f0bcda376870c": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "Ellos AB, Bilaga 1, Sammanställning av PTS observationer och identifierade åtgärdsområden. Case 25-18377. Revised release by PTS on 27 October 2026, 26-15715, document 3. Section 1 on p. 1 and sections 2.2, 2.3 and 2.8 on pp. 2–3. PDF SHA-256 07e03bd1c8ce9c75ac0ea01f898bb2040af50c0f7439cbd6756e4771eb3e3000.",
+      "passage": "Bilagan redovisar därför inte status för respektive enskild observation. […] Övrig semantik: 005, 006, 035, 048, 068, 088, 102, 109, 136, 137. […] Konsekvent identifiering: 022, 062, 103, 118, 148, 149, 150. Ikoner och symboler: 018, 058, 081. […] Statusmeddelanden och dynamiska förändringar […] 050, 057, 114, 124, 145.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "Ellos grouped the observations. PTS supplied the revised copy, which matches the archived PDF by SHA-256. Read the visible entries on the five rendered pages. Section 2.8 is on p. 3. The date of release does not date the underlying observations."
+    },
+    "source-c520f3d15673c0b7e10319c2": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS supervision decision 25-18377, 24 November 2026, pp. 2–3. Account of the response and list of findings removed on p. 3.",
+      "passage": "PTS har efter yttrandet tagit bort brist-ID 5, 6, 18, 35, 48, 58, 68, 81, 88, 103, 109, 114, 136, 137 och 150 från granskningsprotokollet, se bilaga.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied the decision on 27 November 2026. This passage is from the same PDF as source-b6ae2f47389599e89a3f497d. The earlier record covers the request for corrective action and the contractual information requirement.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-11-24",
+        "document_sha256": "69e4a7ee1c8164f72058eb4b26ba54b0a5202ee2b600e0b6a9c4532a5958d85d",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "PTS identifies the removed IDs. Its summary of the response does not assign a reason to each removal."
+      }
     }
   },
   "domains": {
@@ -3622,7 +3678,9 @@
         "Swedish tablet cases, .github/agents/research/intakes/sweden-pts-tablets-2026-12-18.json. PTS discontinued 26-6367 because the distributor no longer offered the Huawei tablet. In 26-8006 PTS found no deficiencies within the scope of the CRELANDER declaration review. Neither decision establishes the accessibility of the tablet. Do not add these cases to the national totals.",
         "18 December 2026 update to the 1 December handoff. Retain the November explanation of why PTS closes a file and when it opens a follow-up case. The shorthand “when a decision is sent” cannot date an individual closure. PTS sent the MQ decision on 9 September and the Biltema and Åhléns decisions on 11 September. It decided to close all three files on 15 October. The Åhléns note is dated 20 October.",
         "These three cases are already in the four closed service cases reported on 24 November. Apotea is the fourth. Its closure date and basis remain open. No new national total or finding on remediation follows.",
-        "In its 18 December reply PTS said that it considers file notes in this type of e-commerce case to be official documents only after it has closed the case and finished processing the records. The reply does not settle the position for banks. See source-3e78c85012d2d14db38a0e95."
+        "In its 18 December reply PTS said that it considers file notes in this type of e-commerce case to be official documents only after it has closed the case and finished processing the records. The reply does not settle the position for banks. See source-3e78c85012d2d14db38a0e95.",
+        "18 December 2026. Ellos, supervision case 25-18377. In disclosure decision 26-15715 of 27 October, PTS withheld operational details including working methods, planned timing and supplier information. It released passages that only recounted the observed shortcomings. The decision concerns access to the records in this case.",
+        "On 24 November PTS listed 15 findings removed from the Ellos protocol. In Ellos’s own grouping, nine concerned other semantics, three icons and symbols, two consistent identification and one status messages and dynamic changes. The annex gives no status per ID and PTS gives no individual reasons for removal. See .github/agents/research/intakes/sweden-pts-ellos-disclosure-2026-12-18.json for the ID comparison and source references."
       ],
       "public_entry_ids": [
         "sweden-1"
@@ -3727,6 +3785,13 @@
           "sources_checked": [],
           "limitations": "Documents supplied by PTS. No independent authentication or public posting date. The new files concern three original cases only.",
           "next_check": "Look for follow-up case numbers, company reports and PTS assessments. Check the scope revision notes separately."
+        },
+        {
+          "attempted_on": "2026-12-18",
+          "scope": "Compared PTS disclosure decision 26-15715, the Ellos submission and its revised release with the 15 IDs in decision 25-18377. See .github/agents/research/intakes/sweden-pts-ellos-disclosure-2026-12-18.json.",
+          "sources_checked": [],
+          "limitations": "The documents came from PTS. Ellos supplied the categories. No inference from hidden text or independent confirmation of fixes.",
+          "next_check": "Look for a PTS recheck record or revision history that links individual IDs to reasons before attributing any removal."
         }
       ],
       "claims": [
@@ -5033,6 +5098,12 @@
           "question": "What changed when PTS revised the scope of the Biltema, Åhléns, MQ and Apotea reviews?",
           "owner": "Sweden enforcement researcher",
           "resolved_when": "Review file notes 25-18358-20, 25-18398-23, 25-18422-21 and 25-18359-16 if released. Register titles alone do not describe the changes."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "What did PTS establish for each of the 15 findings it removed from the Ellos protocol?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "A PTS record links individual findings in 25-18377 to the reason for removal. Keep any unmatched reasons open."
         }
       ]
     },
@@ -6215,6 +6286,52 @@
           "reason": "The case notes give no evidence of national standards adoption.",
           "next_action": "No change to the adoption page.",
           "pr": 153
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-ellos-disclosure-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-72369ab07351356d7af01afc",
+        "source-3876bf1b7f6fd41960d9c34f",
+        "source-1177e830bc0f0bcda376870c",
+        "source-c520f3d15673c0b7e10319c2"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The disclosure review concerns access to case documents. The reporting routes and remit are unchanged.",
+          "next_action": "Keep the authority listing unchanged."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The disclosure decision concerns confidentiality and the comparison records no sanction.",
+          "next_action": "Keep the sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The existing Ellos case already covers the request for corrective action. The 15 IDs can be grouped, but their individual outcomes remain unknown.",
+          "next_action": "Look for a PTS recheck record or revision history that links individual IDs to reasons before attributing any removal.",
+          "pr": 155
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "These records establish no change in standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
         }
       ]
     }
