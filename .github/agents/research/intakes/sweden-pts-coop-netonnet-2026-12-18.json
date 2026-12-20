@@ -1,0 +1,147 @@
+{
+  "country": "Sweden",
+  "date": "2026-12-18",
+  "delivery": "sweden-pts-coop-netonnet-2026-12-18",
+  "scope": "Research on two existing PTS cases. All finding IDs are local to the relevant protocol. Keep these lists separate from earlier comparisons. They add no case, sanction or national total.",
+  "pts_process": {
+    "source_refs": [
+      "source-cab64194358adc5dbd861edf"
+    ],
+    "reply_dated": "2026-11-11",
+    "explanation": "PTS says that when a check shows a finding no longer applies, it removes the ID and updates the protocol at the decision stage. It refers to the decision records for its assessment.",
+    "limits": "The replies do not identify a fix, dispute, retest method or reason for each removal. The dates of the responses and decisions differ."
+  },
+  "coop": {
+    "case": "25-20352",
+    "existing_claim": "se-pts-25-20352-20261105",
+    "weekly_leaflets": {
+      "source_refs": [
+        "source-dd3ccd8c885dd45217d2e57b",
+        "source-435f020c00a5859a6f6ed858",
+        "source-a22043d9a885adad45ea0e7c",
+        "source-dcffc568fcefc828fbd9ac74"
+      ],
+      "statement_dated": "2025-12-10",
+      "information_received_by_pts": "2025-12-18",
+      "burden": "Coop said the weekly PDF leaflet was difficult to use with a screen reader. It cited the technical solution, many variants and the cost of a quick fix. It planned an accessible replacement in 2026.",
+      "guidance": "On 25 June 2026 PTS explained how to document and retain the assessment, justify it and assess costs and benefits. The decision records Coop’s claim of disproportionate burden and the guidance.",
+      "service_scope": "On 28 August 2026 Coop separately argued that store-specific PDF leaflets on individual store pages fell outside the e-commerce service under supervision. It asked PTS for its view.",
+      "limits": "These records establish neither an accepted exception nor a ruling excluding these pages. Implementation of the replacement remains unverified."
+    },
+    "comparison": {
+      "source_refs": [
+        "source-a22043d9a885adad45ea0e7c",
+        "source-1e5f12aff8a63565bfc91c43",
+        "source-dcffc568fcefc828fbd9ac74",
+        "source-c34f9ca9a35a5210c5281033"
+      ],
+      "response_dated": "2026-08-28",
+      "decision_on": "2026-11-05",
+      "method": "Match the IDs on p. 3 of the decision to the visible lists in Coop’s Annex 1, ignoring leading zeros. Read the status at the date of the response.",
+      "removed_ids": [
+        2,
+        8,
+        16,
+        32,
+        39,
+        47,
+        76,
+        92
+      ],
+      "unique_removed_count": 8,
+      "annex_matches": [
+        {
+          "status_sv": "Planerade",
+          "page": 1,
+          "item": 2,
+          "removed_ids": [
+            92
+          ]
+        },
+        {
+          "status_sv": "Pågående",
+          "page": 2,
+          "item": 5,
+          "removed_ids": [
+            76
+          ]
+        },
+        {
+          "status_sv": "Pågående",
+          "page": 3,
+          "item": 8,
+          "removed_ids": [
+            32
+          ]
+        },
+        {
+          "status_sv": "Pågående",
+          "page": 3,
+          "item": 9,
+          "removed_ids": [
+            8,
+            16,
+            39,
+            47
+          ]
+        }
+      ],
+      "status_unknown_ids": [
+        2
+      ],
+      "interpretation": "Coop listed six under work in progress and one under planned work. ID 2 has no visible match. The completed section is masked, so ID 2 cannot be assigned to it.",
+      "disputed_points": "In a separate reply on 11 November the PTS official said they could not see that Coop had contested any points. This observation leaves the separate question about store pages open."
+    }
+  },
+  "netonnet": {
+    "case": "25-20478",
+    "existing_claim": "se-pts-25-20478-20261106",
+    "older_documents": {
+      "source_refs": [
+        "source-cfdfc4ff1ef7f0c673ca3b27",
+        "source-e0acc3610c831388d7ebecc9",
+        "source-cab64194358adc5dbd861edf"
+      ],
+      "response_dated": "2025-11-27",
+      "position": "NetOnNet invoked the transitional provision for certain documents published before 28 June 2025, including older PDFs. PTS attributes that view to NetOnNet under point 2 of the transitional provisions.",
+      "disclosure": "On 11 November 2026 PTS confirmed receipt, referred to the decision records and described further assessments as internal working material. The supplied records do not show express acceptance of the argument or a general exemption for PDFs."
+    },
+    "action_plan": {
+      "source_refs": [
+        "source-2cb7ebe19aaf6056edf5e6f1",
+        "source-e0acc3610c831388d7ebecc9",
+        "source-b250767e7bed807d94e7fb0c"
+      ],
+      "response_dated": "2026-10-06",
+      "decision_on": "2026-11-06",
+      "visible": "NetOnNet prioritised findings by location and impact on core functions. Only the headings for review area, finding count, status and expected completion are visible in Annex 1.",
+      "company_target": "2027-03-29",
+      "pts_remedy_and_report_deadline": "2027-05-06",
+      "timing": "Page 3 of the decision reports the company’s overall target. The operative part sets the PTS deadline. Neither date establishes the contents of any masked row or proves completion.",
+      "removed_ids": [
+        4,
+        18,
+        24,
+        31,
+        38,
+        61,
+        62,
+        94,
+        95,
+        114,
+        115,
+        123,
+        134,
+        135
+      ],
+      "unique_removed_count": 14,
+      "limits": "The decision lists the removed IDs. The redacted table provides no way to match them to individual actions, counts, statuses or deadlines."
+    }
+  },
+  "follow_up": "Check for a less redacted Coop annex and NetOnNet response, including the action plan. Seek an explicit PTS reason before attributing any removal or treating either PDF argument as accepted.",
+  "review": {
+    "checked_on": "2026-12-18",
+    "method": "Compared the original Swedish passages, two PTS replies and eight archived PDFs. Checked the visible lists and redactions on the rendered annex pages. No independent review or authentication.",
+    "verification_window": "18 December 2026, approximately 19:04–19:09 UTC. About four minutes of the ten-minute country budget remained. Used the supplied and archived records. No external searches or retries for factual evidence."
+  }
+}

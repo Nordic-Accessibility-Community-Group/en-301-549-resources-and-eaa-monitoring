@@ -9722,6 +9722,58 @@
       ]
     },
     {
+      "id": "sweden-pts-coop-netonnet-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-dd3ccd8c885dd45217d2e57b",
+        "source-435f020c00a5859a6f6ed858",
+        "source-a22043d9a885adad45ea0e7c",
+        "source-1e5f12aff8a63565bfc91c43",
+        "source-dcffc568fcefc828fbd9ac74",
+        "source-cfdfc4ff1ef7f0c673ca3b27",
+        "source-2cb7ebe19aaf6056edf5e6f1",
+        "source-e0acc3610c831388d7ebecc9",
+        "source-cab64194358adc5dbd861edf",
+        "source-c34f9ca9a35a5210c5281033"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The guidance concerns one company’s assessment. The correspondence establishes no new reporting route or general exemption.",
+          "next_action": "Keep the authority listing unchanged."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These documents show no change to statutory sanctions or evidence of a penalty in either case.",
+          "next_action": "Keep the sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The existing case records cover both requests for corrective action. The responses and the protocol changes do not establish later outcomes.",
+          "next_action": "Check for a less redacted Coop annex and NetOnNet response, including the action plan. Seek an explicit PTS reason before attributing any removal or treating either PDF argument as accepted.",
+          "pr": 156
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "The records establish no change in standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
       "id": "adoption-baseline-switzerland-2026-09-27",
       "destinations": [
         {
