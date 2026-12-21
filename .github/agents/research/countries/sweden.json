@@ -2485,6 +2485,497 @@
       "source_type": "monitoring_body",
       "section": "Information om tjänstens tillgänglighet, how to provide information",
       "evidence": "Public information in accessible written and spoken form accompanies the service. Include information on how the service meets the requirements in the general terms or equivalent documentation."
+    },
+    "source-dee1c34e37ecaecc6f959af3": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision 2026-12-14, case 25-18356. Operative part and review method, pp. 1–2. Responses, pp. 2–3. Assessment and possible next steps, pp. 4–5.",
+      "passage": "pp. 1–2. 1. Post- och telestyrelsen (PTS) uppmanar Mathem i Sverige AB […] att åtgärda bristerna i e-handelstjänsten mathem.se (tjänsten) […] 2. PTS uppmanar Mathem att åtgärda tjänstens information om tillgänglighet […] Bristerna ska vara åtgärdade senast den 15 maj 2027. Mathem ska även senast detta datum inkomma till PTS med skriftlig redovisning om vidtagna åtgärder. […] har PTS hämtat vägledning ur Web Content Accessibility Guidelines (WCAG) 2.2. på nivå A och AA till stöd för tolkningen av tillgänglighetskraven. Granskningen av tjänsten har omfattat ett urval på de respektive sidorna startsidan, en produktsida samt sökfunktionen. PTS, p. 3. PTS har efter yttrandet tagit bort brist-ID 06 från granskningsprotokollet. pp. 4–5. Vidare noterade PTS att informationen om hur tjänsten uppfyller tillgänglighetskraven, vid tiden för granskningen av informationens innehåll, inte är inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument.",
+      "attempted_on": "2026-12-17",
+      "retrieved_on": "2026-12-17",
+      "access_result": "reachable",
+      "provenance_note": "Original Swedish decision supplied on request. Reviewed from the supplied PDF. No independent authentication or public publication date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-14",
+        "document_sha256": "5b3f1567bfdbb837cbd45cf8835b9711428ea5b628d37ba1ed6304f97728f15b",
+        "reviewed_by": "Codex, document comparison in drafting context",
+        "reviewed_on": "2026-12-17",
+        "scope_limit": "Findings at the time of review, use of WCAG as guidance, placement of information, request and reporting deadline. No later verification of fixes."
+      }
+    },
+    "source-2a4b0cc40b95ae3e99849214": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision 2026-12-14, case 26-1756. Operative part and review method, pp. 1–2. Responses, pp. 2–3. Assessment and possible next steps, pp. 4–5.",
+      "passage": "pp. 1–2. 1. Post- och telestyrelsen (PTS) uppmanar Adlibris AB […] att åtgärda bristerna i e-handelstjänsten adlibris.com/sv (tjänsten) […] 2. PTS uppmanar Adlibris att åtgärda tjänstens information om tillgänglighet […] Bristerna ska vara åtgärdade senast den 31 maj 2027. Adlibris ska även senast detta datum inkomma till PTS med skriftlig redovisning om vidtagna åtgärder. […] har PTS hämtat vägledning ur Web Content Accessibility Guidelines (WCAG) 2.2. på nivå A och AA till stöd för tolkningen av tillgänglighetskraven. Granskningen av tjänsten har omfattat ett urval på de respektive sidorna startsidan, en produktsida samt sökfunktionen. Adlibris response, pp. 2–3. Per den 27 november 2026 är 20 av 62 brister åtgärdade och verifierade. Köp- och leveransvillkoren hänvisar uttryckligen till Adlibris tillgänglighetsredogörelse, som därigenom införlivas i villkoren för tjänsten. pp. 4–5. Vidare noterade PTS att informationen om hur en tjänst uppfyller tillgänglighetskraven, vid tiden för granskningen av informationens innehåll, inte var inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument. Dessa krav innebär enligt PTS att informationen ska inkluderas i de allmänna villkoren för tjänsten eller i annan avtalsdokumentation med motsvarande funktion. Det är därför inte tillräckligt att informationen finns i ett separat informationsblad.",
+      "attempted_on": "2026-12-17",
+      "retrieved_on": "2026-12-17",
+      "access_result": "reachable",
+      "provenance_note": "Original Swedish decision supplied on request. Reviewed from the supplied PDF. No independent authentication or public publication date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-14",
+        "document_sha256": "9ae03f99ffb1cedc643968cda9b92ea47d70e4e1d1938b28d3ef5542880e2156",
+        "reviewed_by": "Codex, document comparison in drafting context",
+        "reviewed_on": "2026-12-17",
+        "scope_limit": "Findings at the time of review, use of WCAG as guidance, placement of information, request and reporting deadline. No later verification of fixes."
+      }
+    },
+    "source-36b71b5943946881189e900b": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision 2026-12-10, case 25-20462. Operative part and review method, pp. 1–2. Responses, pp. 2–3. Assessment and possible next steps, pp. 4–5.",
+      "passage": "pp. 1–2. 1. Post- och telestyrelsen (PTS) uppmanar Apotek Hjärtat AB […] att åtgärda bristerna i e-handelstjänsten apotekhjartat.se (tjänsten) […] 2. PTS uppmanar också bolaget att åtgärda tjänstens information om tillgänglighet […] Bristerna ska vara åtgärdade senast torsdagen den 10 juni 2027. Apotek Hjärtat ska även senast detta datum inkomma till PTS med skriftlig redovisning om vidtagna åtgärder. […] har PTS hämtat vägledning ur Web Content Accessibility Guidelines (WCAG) 2.2. på nivå A och AA till stöd för tolkningen av tillgänglighetskraven. Granskningen av tjänsten har omfattat ett urval på de respektive sidorna startsidan, en produktsida samt sökfunktionen. PTS, p. 3. PTS har efter yttrandet tagit bort brist-ID 3, 5, 9, 14, 23, 24, 25, 26, 30, 31, 36, 38, 41, 42, 43, 47, 49, 51, 55, 58 och 60 från granskningsprotokollet. pp. 4–5. Vidare noterade PTS att informationen, vid tiden för granskningen av informationens innehåll, inte var inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument. Dessa krav innebär enligt PTS att informationen ska inkluderas i de allmänna villkoren för tjänsten eller i annan avtalsdokumentation med motsvarande funktion. Det är därför inte tillräckligt att informationen finns i ett separat informationsblad. PTS konstaterar att Apotek Hjärtat visserligen har hänvisat till tillgänglighetsredogörelsen i de allmänna villkoren. PTS bedömer dock att hänvisningen inte kan anses uppfylla kravet på att informationen ska vara inkluderad i de allmänna villkoren eller motsvarande dokument enligt 5 § föreskriften.",
+      "attempted_on": "2026-12-17",
+      "retrieved_on": "2026-12-17",
+      "access_result": "reachable",
+      "provenance_note": "Original Swedish decision supplied on request. Reviewed from the supplied PDF. No independent authentication or public publication date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-10",
+        "document_sha256": "26f5c322c38dc7b4e33cd42732abc06cf521cf69678757a7bdd3cb853181ecf8",
+        "reviewed_by": "Codex, document comparison in drafting context",
+        "reviewed_on": "2026-12-17",
+        "scope_limit": "Findings at the time of review, use of WCAG as guidance, placement of information, request and reporting deadline. No later verification of fixes."
+      }
+    },
+    "source-4ee5f657cc4cb10867818b63": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision 2026-12-02, case 25-20349. Operative part and review method, pp. 1–2. Responses, pp. 2–3. Assessment and possible next steps, pp. 4–5.",
+      "passage": "pp. 1–2. 1. Post- och telestyrelsen (PTS) uppmanar Hemköpskedjan […] att åtgärda bristerna i e-handelstjänsten hemkop.se (tjänsten) […] 2. PTS uppmanar Hemköpskedjan AB att åtgärda tjänstens information om tillgänglighet […] Bristerna ska vara åtgärdade senast den 2 juni 2027. Hemköpskedjan AB ska även senast detta datum inkomma till PTS med skriftlig redovisning om vidtagna åtgärder. […] har PTS hämtat vägledning ur Web Content Accessibility Guidelines (WCAG) 2.2. på nivå A och AA till stöd för tolkningen av tillgänglighetskraven. Granskningen av tjänsten har omfattat ett urval på de respektive sidorna startsidan, en produktsida samt sökfunktionen. PTS, p. 3. PTS har efter yttrandet tagit bort brist-id 1, 3, 16, 22, 31, 37, 50, 58, 65, 72 och 75 från granskningsprotokollet. pp. 4–5. Vidare noterade PTS att informationen, vid tiden för granskningen av informationens innehåll, inte var inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument. Dessa krav innebär enligt PTS att informationen ska inkluderas i de allmänna villkoren för tjänsten eller i annan avtalsdokumentation med motsvarande funktion. Det är därför inte tillräckligt att informationen finns i ett separat informationsblad.",
+      "attempted_on": "2026-12-17",
+      "retrieved_on": "2026-12-17",
+      "access_result": "reachable",
+      "provenance_note": "Original Swedish decision supplied on request. Reviewed from the supplied PDF. No independent authentication or public publication date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-02",
+        "document_sha256": "57c9a17fe48211ba531cb880896f479f920e86a77e32a80a9d2041dcb7900b5b",
+        "reviewed_by": "Codex, document comparison in drafting context",
+        "reviewed_on": "2026-12-17",
+        "scope_limit": "Findings at the time of review, use of WCAG as guidance, placement of information, request and reporting deadline. No later verification of fixes."
+      }
+    },
+    "source-65b6c0f171910cfb33f19596": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision 2026-12-02, case 26-1560. Operative part and review method, pp. 1–2. Responses, pp. 2–3. Assessment and possible next steps, pp. 4–5.",
+      "passage": "pp. 1–2. 1. Post- och telestyrelsen (PTS) uppmanar Jula Sverige AB […] att åtgärda bristerna i e-handelstjänsten jula.se (tjänsten) […] 2. PTS uppmanar Jula Sverige AB att åtgärda tjänstens information om tillgänglighet […] Bristerna ska vara åtgärdade senast den 2 juni 2027. Jula Sverige AB ska även senast detta datum inkomma till PTS med skriftlig redovisning om vidtagna åtgärder. […] har PTS hämtat vägledning ur Web Content Accessibility Guidelines (WCAG) 2.2. på nivå A och AA till stöd för tolkningen av tillgänglighetskraven. Granskningen av tjänsten har omfattat ett urval på de respektive sidorna startsidan, en produktsida samt sökfunktionen. PTS, p. 3. PTS har efter yttrandet tagit bort brist-id 7, 8, 15, 18, 19 23, 25, 28, 37 och 43 från granskningsprotokollet. pp. 4–5. Vidare noterade PTS att informationen, vid tiden för granskningen av informationens innehåll inte var inkluderad i de allmänna villkoren för tjänsten eller i motsvarande dokument.",
+      "attempted_on": "2026-12-17",
+      "retrieved_on": "2026-12-17",
+      "access_result": "reachable",
+      "provenance_note": "Original Swedish decision supplied on request. Reviewed from the supplied PDF. No independent authentication or public publication date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-02",
+        "document_sha256": "c8f46098f07af15aaa72af7bc5c592f4119f003d04131e6e9a1cb24a62197977",
+        "reviewed_by": "Codex, document comparison in drafting context",
+        "reviewed_on": "2026-12-17",
+        "scope_limit": "Findings at the time of review, use of WCAG as guidance, placement of information, request and reporting deadline. No later verification of fixes."
+      }
+    },
+    "source-9f5b1734bbd503d059d52496": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision 2026-12-01, case 26-7682. Aktbilaga 13. Outcome on PDF p. 1, background on p. 2, assessment on p. 3.",
+      "passage": "Post- och telestyrelsen (PTS) avslutar ärendet. Den 5 maj 2026 initierade PTS marknadskontroll avseende CUDY 5G Router P2 REL15/WF6 AX3000 (”Produkten”) som importeras av Tura Scandinavia AB (Tura Scandinavia). Syftet med marknadskontrollen var att utreda om Produktens EU-försäkran om överensstämmelse uppfyller lagkraven. Vid granskningen identifierade PTS en brist i EU-försäkran om överensstämmelse då Tillgänglighetsdirektivet (Europaparlamentets och rådets direktiv (EU) 2019/882 av den 17 april 2019 om tillgänglighetskrav för produkter och tjänster) inte listades som en relevant harmoniseringslagstiftning produkten uppfyller. Den 18 november 2026 inkom Tura Scandinavia med en uppdaterad version av EU-försäkran om överenstämmelse. PTS har granskat Produktens EU-försäkran om överrensstämmelse som lämnades in. PTS granskning visar att tidigare identifierad brist har åtgärdats och att EU-försäkran om överensstämmelse uppfyller tillämpliga lagkrav. Ärendet ska därför avslutas.",
+      "attempted_on": "2026-12-17",
+      "retrieved_on": "2026-12-17",
+      "access_result": "reachable",
+      "provenance_note": "Original Swedish decision supplied on request. Reviewed from the supplied PDF. No independent authentication or public publication date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-01",
+        "document_sha256": "19e9d5e77c7a823ecbede95692ff31cd18a9c2facde132c0c43ad15088390d96",
+        "reviewed_by": "Codex, document comparison in drafting context",
+        "reviewed_on": "2026-12-17",
+        "scope_limit": "EU declaration of conformity for the named model only."
+      }
+    },
+    "source-8295a61e9a88f3037848c448": {
+      "url": "https://pts.se/digital-inkludering/lagen-om-vissa-produkters-och-tjansters-tillganglighet/information-om-tjanstens-tillganglighet/",
+      "accessed_on": "2026-12-17",
+      "source_type": "monitoring_body",
+      "section": "Information om tjänstens tillgänglighet, Hur ska ni lämna informationen and PTS rekommenderar, För webbplatser",
+      "evidence": "PTS requires the information in the general terms or equivalent document. It also recommends a prominent homepage link or easy access from every page, for example in the footer."
+    },
+    "source-06a2ed3fbc24593659bdfa2c": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS to OnePlus, case 26-796, 2 December 2026, aktbilaga 58, p. 1, points 1–3. The operator’s questions of 25 November are on p. 2.",
+      "passage": "1. We inspected the header and footer as part of our navigation to the product information. PTS considers that these elements do fall within the scope of the requirements. 2. The Repair Manual (Reparationshandbok) is available for consumers to download online on the relevant website under the heading \"Användarmanual\". The document should meet the relevant accessibility requirements because it contains instructions on how consumers can use the product. PTS note that you have uploaded the document in Swedish on your website. 3. The economic operator must take the measures required to ensure compliance with the requirements. The relevant requirement can be met in several ways. One way of meeting the requirement is to ensure that users can use screen readers. According to your last question, how much time do you need?",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied the partly redacted email chain on 18 December. The case officer’s reply is visible on p. 1. Point 2 discusses the manual despite the covering email saying the requested record was not held. It is unclear which record that statement concerns. No independent authentication or public publication date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-02",
+        "document_sha256": "976a9859c50d4bd3c2042573412b61f4ac2116e986f9f35f7864e5065b17d583",
+        "reviewed_by": "Codex, document and wording comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "Case-specific reply on access to product information, the particular consumer-downloadable repair manual and one possible way to convey information through more than one sense. No outcome or technical conformance determination."
+      }
+    },
+    "source-7cf4d19605cd106524a682cb": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision of 2026-11-17, case 26-6367, aktbilaga 21. Operative part on p. 1. Background, legal provisions and PTS assessment on p. 2.",
+      "passage": "Post- och telestyrelsen (PTS) avskriver ärendet. […] Den 8 maj 2026 inledde PTS marknadskontroll avseende surfplatta Huawei MatePad 12X (”Produkten”). Produkten distribueras av CS-Online A/S och tillhandahålls online via deras hemsida. […] PTS har kontrollerat om produkten tillhandahålls på marknaden av CS-Online A/S genom försäljning på CS-Online A/S hemsida www.csmegastore.se. Av utredningen framgår att aktuell Produkt inte längre tillhandahålls på hemsidan. Mot bakgrund av att Produkten inte längre tillhandahålls av CS-Online A/S bedömer PTS att syftet med marknadskontrollen har upphört. Ärendet ska därför avskrivas.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied the decision on 20 November 2026. The attachment and archived copy have matching SHA-256 digests. The decision date is taken from the PDF. No independent authentication or public posting date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-11-17",
+        "document_sha256": "5d6043ad4e7516204a169253b6eb2a4087110406b1b343a705654335918d99ca",
+        "reviewed_by": "Codex, document and wording comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "The decision concerns availability from this distributor. It establishes neither compliance nor withdrawal from the entire Swedish market."
+      }
+    },
+    "source-59571694d462fa04903d528c": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision of 2026-11-16, case 26-8006, aktbilaga 11. Subject, operative part and reasons on p. 1.",
+      "passage": "Post- och telestyrelsen (PTS) avslutar ärendet. […] PTS inledde den 1 september 2026 marknadskontroll av CRELANDER CR 10.1\" Tablet Android 16 2-i-1 Tablet GMS Tab som tillhandahålls av Success Courier SL. Syftet med marknadskontrollen var att utreda om Produktens EU-försäkran om överensstämmelse uppfyller lagkraven. Vid marknadskontrollen har PTS inte funnit några brister i förhållande till de krav som omfattats av granskningen. Det finns därför inte skäl att vidta ytterligare marknadskontrollåtgärder. Ärendet ska avslutas.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied the decision on 20 November 2026. The attachment and archived copy have matching SHA-256 digests. The decision date is taken from the PDF. No independent authentication or public posting date established.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-11-16",
+        "document_sha256": "fc4c4f76a42c78fcc226ab21f8df94dd8432e60c6b357d823edf83f73dec7bbd",
+        "reviewed_by": "Codex, document and wording comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "The finding is confined to the requirements examined for the declaration. It does not establish that PTS tested the tablet’s accessibility."
+      }
+    },
+    "source-8b7022f66dcfa6386fee68b5": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS case register (dagboksblad) for 25-18358, 4 December 2026, pp. 2–3. Items 46, 47 and 20.",
+      "passage": "25-18358-46 2026-09-11 E-post PTS skickar beslut […] 25-18358-47 2026-10-15 Tjänsteanteckning – Beslut om att avsluta tillsynsärende efter uppmaning att åtgärda brist […] 25-18358-20 2026-02-09 Tjänsteanteckning om revidering av granskningens omfattning",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied this register on 4 December 2026. The digest covers the individual PDF. The extract groups the entries by issue and omits unrelated material.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-04",
+        "document_sha256": "1f019cd6706834a257558d990c1f510859f2f61650520e19acf404fca6f485ca",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "The register dates the outgoing email and the file note. Its entry for the scope revision gives a title only."
+      }
+    },
+    "source-8c2db71b3c182276ba70b6fd": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS file note (tjänsteanteckning) 25-18358-47, p. 1. Decision to close the original supervision case after a request to remedy shortcomings.",
+      "passage": "PTS fattade beslut i ärendet den 11 september 2026 och uppmanade Biltema att åtgärda de identifierade bristerna senast den 31 mars 2027. PTS uppmanade även aktören att senast samma datum inkomma till PTS med vidtagna åtgärder. […] den 15 oktober 2026 beslutat att PTS avslutar det aktuella ärendet med diarienummer 25-18358. När Biltema inkommer med redovisning av vidtagna åtgärder kommer PTS att öppna ett nytt ärende där dessa diarieförs.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied the file note on 18 December 2026. Its original PDF matches the archived copy by SHA-256. The source date is the date recorded in the file. The text gives the date of the decision. Personal details omitted.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-10-15",
+        "document_sha256": "771ad0ae411d336d229be3b263367ffd5f8b0cee815e774ed00c6edb8e92004e",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "Administrative closure of 25-18358 and the procedure when Biltema reports its measures. No evidence of a later report, a new case number or verified compliance."
+      }
+    },
+    "source-8651e85502619f2353e97c2f": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS case register (dagboksblad) for 25-18398, 4 December 2026, pp. 2–3. Items 43, 45 and 23.",
+      "passage": "25-18398-43 2026-09-11 E-post PTS skickar beslut […] 25-18398-45 2026-10-20 Tjänsteanteckning - Beslut om att avsluta tillsynsärende efter uppmaning att åtgärda brist […] 25-18398-23 2026-01-26 Tjänsteanteckning om revidering av granskningens omfattning",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied this register on 4 December 2026. The digest covers the individual PDF. The extract groups the entries by issue and omits unrelated material.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-04",
+        "document_sha256": "9682ce8427d99fb6c8cbbad36d16739b7ab6a3a1d3f5ac9b6cb9469daaf414fd",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "The register dates the outgoing email and the file note. Its entry for the scope revision gives a title only."
+      }
+    },
+    "source-51966261d8f1dbe0c2039974": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS file note (tjänsteanteckning) 25-18398-45, p. 1. Decision to close the original supervision case after a request to remedy shortcomings.",
+      "passage": "PTS fattade beslut i ärendet den 11 september 2026 och uppmanade Åhléns att åtgärda de identifierade bristerna senast den 1 februari 2027. PTS uppmanade även aktören att senast samma datum inkomma till PTS med vidtagna åtgärder. […] den 15 oktober 2026 beslutat att PTS avslutar det aktuella ärendet med diarienummer 25-18398. När Åhléns inkommer med redovisning av vidtagna åtgärder kommer PTS att öppna ett nytt ärende där dessa diarieförs.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied the file note on 18 December 2026. Its original PDF matches the archived copy by SHA-256. The source date is the date recorded in the file. The text gives the date of the decision. Personal details omitted.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-10-20",
+        "document_sha256": "19da937f3b4ea52983d69b87762cec09e01c3cefe394a79dae3d23ff07a30757",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "Administrative closure of 25-18398 and the procedure when Åhléns reports its measures. No evidence of a later report, a new case number or verified compliance."
+      }
+    },
+    "source-e5d0081369ef6534e21f7734": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS case register (dagboksblad) for 25-18422, 4 December 2026, p. 2. Items 38, 40 and 21.",
+      "passage": "25-18422-38 2026-09-09 E-post PTS skickar beslut […] 25-18422-40 2026-10-15 Tjänsteanteckning- Beslut om att avsluta tillsynsärende efter uppmaning att åtgärda brist […] 25-18422-21 2026-01-26 Tjänsteanteckning om revidering av granskningens omfattning",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied this register on 4 December 2026. The digest covers the individual PDF. The extract groups the entries by issue and omits unrelated material.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-04",
+        "document_sha256": "3c38c36d85721a85829dbb5f1c68d1213aee2d2412e1446c70381f0016d2733d",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "The register dates the outgoing email and the file note. Its entry for the scope revision gives a title only."
+      }
+    },
+    "source-dacb27a637a851e72377fef6": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS file note (tjänsteanteckning) 25-18422-40, p. 1. Decision to close the original supervision case after a request to remedy shortcomings.",
+      "passage": "PTS fattade beslut i ärendet den 8 september 2026 och uppmanade MQ att åtgärda de identifierade bristerna senast den 31 januari 2027. PTS uppmanade även aktören att senast samma datum inkomma till PTS med vidtagna åtgärder. […] den 15 oktober 2026 beslutat att PTS avslutar det aktuella ärendet med diarienummer 25-18422. När MQ inkommer med redovisning av vidtagna åtgärder kommer PTS att öppna ett nytt ärende där dessa diarieförs.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied the file note on 18 December 2026. Its original PDF matches the archived copy by SHA-256. The source date is the date recorded in the file. The text gives the date of the decision. Personal details omitted.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-10-15",
+        "document_sha256": "d90fb05afb723634d109ba86ac1d378bccca53588f70f6fe91bdfc1e102b4316",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "Administrative closure of 25-18422 and the procedure when MQ reports its measures. No evidence of a later report, a new case number or verified compliance."
+      }
+    },
+    "source-3e78c85012d2d14db38a0e95": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS reply of 18 December 2026 accompanying three e-commerce file notes. Sentence on the status of file notes.",
+      "passage": "Informerar även om att tjänsteanteckningar i den typen av ärenden anses som allmänna handlingar först då ärendet avslutats och handlingarna har slutbehandlats av myndigheten.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "The digest covers only the quoted UTF-8 sentence from the PTS reply. Personal details and the rest of the message are omitted.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-12-18",
+        "document_sha256": "6b5e15cdd5e3404e073a7a5fc66c18e4d6b3d6f3f8aaf613ed0333af0ac9f53f",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "PTS describes its treatment of this type of e-commerce case. This does not establish a general rule for bank files or an entitlement to disclosure of every document."
+      }
+    },
+    "source-72369ab07351356d7af01afc": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS disclosure decision 26-15715, document 2, 27 October 2026, pp. 1–2. Review of the redactions in the Ellos response and its annex in supervision case 25-18377.",
+      "passage": "Av aktörens redogörelse går det att få information om aktörens metoder, arbetssätt samt i vissa fall inom vilken tid bristerna planeras vara åtgärdade. Vidare framgår vilka leverantörer aktören använder för tredjepartslösningar. […] Uppgifterna omfattas därmed av sekretess enligt 30 kap. 23 § OSL, 9 § OSF och punkten 99 i bilagan till förordningen och kan inte lämnas ut. Vid utlämnandet av handlingarna har vissa uppgifter som endast avser aktörens återgivelse av observerade brister maskerats. Dessa uppgifter omfattas inte av sekretess och ska därför lämnas ut.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS sent the decision on 27 October 2026. Its SHA-256 matches the archived PDF. Page 1 gives the outcome and page 2 distinguishes operational details from the account of the observations.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-10-27",
+        "document_sha256": "0d60ea047295c4d21df714b06ce646556ec14b5934defb1f613fa3524f0ffc67",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "The reasons concern access to these two documents. They establish neither a general disclosure rule nor an enforcement outcome."
+      }
+    },
+    "source-3876bf1b7f6fd41960d9c34f": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "Ellos AB, response dated 9 October 2026, case 25-18377, p. 1, section 1. Copy disclosed by PTS on 21 October. PDF SHA-256 004f22d0012207679ff5643959b8c678cc7d1856a3453b520b72e33d02797117.",
+      "passage": "Ellos reports that it had already addressed some observations and could not reproduce others. It refers to Annex 1 for the links to the PTS finding IDs.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "Company account in a redacted copy supplied by PTS. The introduction dates the response. It gives no individual outcome for the IDs compared here."
+    },
+    "source-1177e830bc0f0bcda376870c": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "Ellos AB, Bilaga 1, Sammanställning av PTS observationer och identifierade åtgärdsområden. Case 25-18377. Revised release by PTS on 27 October 2026, 26-15715, document 3. Section 1 on p. 1 and sections 2.2, 2.3 and 2.8 on pp. 2–3. PDF SHA-256 07e03bd1c8ce9c75ac0ea01f898bb2040af50c0f7439cbd6756e4771eb3e3000.",
+      "passage": "Bilagan redovisar därför inte status för respektive enskild observation. […] Övrig semantik: 005, 006, 035, 048, 068, 088, 102, 109, 136, 137. […] Konsekvent identifiering: 022, 062, 103, 118, 148, 149, 150. Ikoner och symboler: 018, 058, 081. […] Statusmeddelanden och dynamiska förändringar […] 050, 057, 114, 124, 145.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "Ellos grouped the observations. PTS supplied the revised copy, which matches the archived PDF by SHA-256. Read the visible entries on the five rendered pages. Section 2.8 is on p. 3. The date of release does not date the underlying observations."
+    },
+    "source-c520f3d15673c0b7e10319c2": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS supervision decision 25-18377, 24 November 2026, pp. 2–3. Account of the response and list of findings removed on p. 3.",
+      "passage": "PTS har efter yttrandet tagit bort brist-ID 5, 6, 18, 35, 48, 58, 68, 81, 88, 103, 109, 114, 136, 137 och 150 från granskningsprotokollet, se bilaga.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied the decision on 27 November 2026. This passage is from the same PDF as source-b6ae2f47389599e89a3f497d. The earlier record covers the request for corrective action and the contractual information requirement.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-11-24",
+        "document_sha256": "69e4a7ee1c8164f72058eb4b26ba54b0a5202ee2b600e0b6a9c4532a5958d85d",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "PTS identifies the removed IDs. Its summary of the response does not assign a reason to each removal."
+      }
+    },
+    "source-dd3ccd8c885dd45217d2e57b": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "Coop Sverige AB, Tillgänglighetsredogörelse för Coops digitala tjänster, 10 December 2025, p. 6, Oskäligt betungande. PTS case 25-20352, document 884517. PDF SHA-256 75ffbc8dcf8b22903259c63d5079cd8816d337b02d902bbb0aa9aec90fe43976.",
+      "passage": "Coop says its weekly offers leaflet (Veckans erbjudanden) in PDF format is hard to read with screen readers. It cites the technical solution, the number of variants and the cost of making them accessible quickly. It plans an accessible replacement in 2026.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "Statement supplied by PTS on 11 November 2026. The attachment name dates the statement. The plan describes Coop’s intentions at that time."
+    },
+    "source-435f020c00a5859a6f6ed858": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS, Information om undantag och övergångsbestämmelser, 25 June 2026, 25-20352, document 936721, pp. 1–2.",
+      "passage": "PTS records receiving Coop’s explanation on 18 December 2025. It describes disproportionate burden under section 7 LPTT and the duty to document and retain the assessment and reasons under section 8. PTS points to section 8 of Ordinance 2023:676 for costs and benefits and to PTSFS 2024:7 for net costs.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied this letter on 11 November 2026. Page 1 quotes the weekly leaflet passage and introduces the information as guidance. Page 2 explains documentation and calculation criteria.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-06-25",
+        "document_sha256": "0631cf061ce09a686edbd523031461b9f56c7f35d882e20a5f890fbf81a58f82",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "The letter gives guidance to Coop. It does not decide whether the leaflet qualifies for an exception."
+      }
+    },
+    "source-a22043d9a885adad45ea0e7c": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "Coop Sverige AB, response dated 28 August 2026, 25-20352, document 950964, pp. 1–2. PDF SHA-256 3d5db4b9a138edc3f3ff61851732f5ec8f9366b14df51597ba53bae47cbe8e5f.",
+      "passage": "Coop noterar vidare att de butiksspecifika direktreklambladen i pdf-format publiceras på butikssidor och inte inom e-handelstjänsten. Coop utgår därför från att dessa faller utanför den tjänst som är föremål för tillsynen, men välkomnar PTS syn på denna avgränsning.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "Coop refers to the status breakdown in Annex 1 on p. 1 and asks about the scope of supervision on p. 2. The fingerprint identifies the archived copy. The copy supplied by PTS on 11 November has the same text after whitespace normalisation."
+    },
+    "source-1e5f12aff8a63565bfc91c43": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "Coop Sverige AB, Annex 1 to the response of 28 August 2026, Redogörelse för genomförande, 25-20352, document 950967, pp. 1–3. PDF SHA-256 43c24790d447a3bfb2a6dda8908d18adaf33555535b3c3bde5ec3600fce4811e.",
+      "passage": "Planerade, p. 1, item 2 (089, 090, 091, 092, 093, 094, 095, 096, 097, 098, 099, 100, 101). Pågående, p. 2, item 5 (076, 079). Pågående, p. 3, item 8 (032). Pågående, p. 3, item 9 (008, 010, 011, 012, 013, 014, 016, 020, 022, 026, 039, 040, 041, 042, 043, 044, 047, 053, 057).",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied the redacted annex on 11 November 2026. Checked all three rendered pages. These are the complete visible ID lists for the four matching items. The entries under Genomförda on p. 3 are masked."
+    },
+    "source-dcffc568fcefc828fbd9ac74": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision of 5 November 2026, 25-20352, p. 3, account of Coop’s submission and changes to the protocol.",
+      "passage": "Vidare har bolaget anfört att de åberopar undantag på grund av oproportionerligt stor börda avseende reklamblad i PDF-format. Med anledning av detta har PTS den 25 juni 2026 lämnat information till bolaget om aktuella bestämmelser. […] PTS har efter yttrandet tagit bort brist-id 2, 8, 16, 32, 39, 47, 76 och 92 från granskningsprotokollet, se bilaga 2.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "Same PDF as source-53a3f46fff13280d0759fb42. The earlier record covers the operative part. This passage identifies the PDF issue and the removed IDs.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-11-05",
+        "document_sha256": "af3f9e150e2bfb8614e132e6abc645053fe210cdd3b668841a3ae48f2914cfe5",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "PTS records Coop’s argument and identifies eight removals. It gives no reason for each ID or express approval of an exception."
+      }
+    },
+    "source-cfdfc4ff1ef7f0c673ca3b27": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "NetOnNet AB, response to the request for information dated 27 November 2025, 25-20478, sections 3–4. PDF SHA-256 fbc83704df0d55363cb2f1a8a24b95ad2865e315aaa9fe1aa10c4d4793c4c9e7.",
+      "passage": "Filformat för dokument som har offentliggjorts före ikraftträdandet, exempelvis äldre PDF-dokument.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "In its response NetOnNet distinguishes disproportionate burden, which it does not invoke here, from its reliance on a transitional provision for older documents. PTS supplied the redacted copy on 11 November 2026."
+    },
+    "source-2cb7ebe19aaf6056edf5e6f1": {
+      "url": null,
+      "source_type": "external_party_statement",
+      "reference": "NetOnNet AB, response dated 6 October 2026, 25-20478, section 2 on p. 2, section 4 on pp. 3–4 and Annex 1 on p. 5. PDF SHA-256 e8b4c8ca03166d0872d971ad629a72735aec23b8ece72c66f3333c2eebfdc3cb.",
+      "passage": "NetOnNet describes prioritising work by location and impact on core functions and asks PTS to consider its timetable. The visible headings in Annex 1 (Åtgärdsplan översikt) are Granskningsdel, Antal brister, Status and Beräknat klart.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "PTS supplied the redacted copy on 11 November 2026. The rendered table shows only the headings. No values can be read from its rows."
+    },
+    "source-e0acc3610c831388d7ebecc9": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS decision of 6 November 2026, 25-20478, p. 3, summary of NetOnNet’s timeline, transitional argument and changes to the protocol.",
+      "passage": "Bolaget uppger även att samtliga kvarstående brister ska vara åtgärdade senast den 29 mars 2027 och begär att Post- och telestyrelsen beaktar denna tidsplan vid den fortsatta handläggningen. Därutöver har NetOnNet AB, den 27 november 2025, uppgett att visst dokumentinnehåll i form av dokument i filformat som offentliggjorts före den 28 juni 2025, såsom äldre PDF-dokument, omfattas av punkten 2 i övergångsbestämmelserna. PTS har efter yttrandet tagit bort brist-id 4, 18, 24, 31, 38, 61, 62, 94, 95, 114, 115, 123, 134 och 135 från granskningsprotokollet, se bilaga 2.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "Same PDF as source-b250767e7bed807d94e7fb0c. Page 3 gives the company’s target. The operative part on pp. 1–2 sets the authority’s deadline.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-11-06",
+        "document_sha256": "84c3087146a70b42a321b39198f5c475155a3ccf4d6b47928a063ad86afd8f5f",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "The target and the view on older documents are attributed to NetOnNet. PTS lists 14 removals without individual reasons."
+      }
+    },
+    "source-cab64194358adc5dbd861edf": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS written reply of 11 November 2026, paragraphs on NetOnNet’s transitional argument and on removed finding IDs.",
+      "passage": "Vad gäller övergångsbestämmelser (NetOnNet) så har PTS tagit emot de uppgifter som aktören lämnat. PTS bedömning framgår av beslutsprotokollen, övriga ställningstaganden kan inte delas då det är internt arbetsmaterial och således inte offentliga handlingar enligt 2 kap. tryckfrihetsförordningen.\nVad gäller din fråga angående strukna Brist ID:n har PTS kommit fram till att de brist ID:n som inte kvarstår vid kontroll tas bort ur granskningsprotokoll varvid granskningsprotokollen har uppdaterats vid beslut, bedömning framgår av beslutsprotokollen.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "The SHA-256 covers only the exact UTF-8 passage recorded here, without a trailing newline. Private message metadata is excluded. The two extracts are joined with one line feed.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-11-11",
+        "document_sha256": "7b90185c8374cef0e6d097084bbdfa1d15f02c79e462458ce9fab61b6c0e16d9",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "PTS describes its process and the limits of this disclosure. The reply does not explain an individual removal or decide NetOnNet’s argument."
+      }
+    },
+    "source-c34f9ca9a35a5210c5281033": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "PTS written reply of 11 November 2026 concerning Coop, opening paragraph through the observation about contested points.",
+      "passage": "Vid kontroll har vissa brister bortfallit. PTS har kommit fram till att de brist ID:n som inte kvarstod tas bort ur granskningsprotokollet varvid granskningsprotokollet har uppdaterats vid beslut. Jag kan inte se att COOP har bestridit några punkter",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "The SHA-256 covers only the exact UTF-8 passage recorded here, without a trailing newline. Private message metadata is excluded.",
+      "correspondence_review": {
+        "authority": "Swedish Post and Telecom Authority (PTS)",
+        "source_date": "2026-11-11",
+        "document_sha256": "d5b669f75e148753eabb1ddc2b8f92cbe24934b93bafba8abe072e58c63c89a6",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "The official reports what they could see. This does not resolve Coop’s separate question about the service boundary."
+      }
     }
   },
   "domains": {
@@ -3191,6 +3682,19 @@
           ],
           "scope": "MTM e-book supervision priorities for 2027.",
           "review_note": "The November reply anticipated publication in December. The subsequent plan is separate evidence of intended work. It does not show that checks began or establish a date when all legal changes will apply."
+        },
+        {
+          "id": "monitoring-22d03f929809c11e0eaea653",
+          "field": "service_information",
+          "assertion": "PTS distinguishes including service accessibility information in the terms or equivalent document from helping people find that information via a website link.",
+          "status": "verified",
+          "directive_context": "EAA",
+          "information_mode": "public_terms_or_equivalent",
+          "source_refs": [
+            "source-8295a61e9a88f3037848c448"
+          ],
+          "scope": "Swedish service guidance. The template gives e-commerce examples.",
+          "review_note": "Read with the PTS decisions on Ellos (25-18377), Apotek Hjärtat (25-20462), Hemköp (25-20349) and Adlibris (26-1756) in enforcement. The proposal that explicit incorporation by direct link should suffice is the authors’ opinion. The public guidance recommends links for discovery and does not settle incorporation by reference."
         }
       ],
       "questions": [
@@ -3217,7 +3721,8 @@
         "Follow-up, 6 December 2026: maintainer reports having sent an email asking where EAA enquiries/reports should go after the January 2027 transition and whether the old contact addresses will remain intact. Await the authority reply. This records the maintainer report, not a read or verified outgoing email. No reply is yet supplied; do not infer continued operation of current addresses or designate dmy@dmy.se as a replacement EAA filing route. Existing forms remain unchanged pending explicit guidance.",
         "6 December 2026 bounded discovery disposition (watcher-friday-discovery-20261206-sweden): Bounded Friday discovery complete. MTM FAQ updated 1 December and official October memorandum distinguish January 2027 constitutional change from proposed, not adopted, implementing changes for 1 June 2027. MTM announces form maintenance on 7 December, not a permanent withdrawal. Konsumentverket explicitly supports public reports about transport websites/apps/tickets; Transportstyrelsen and exemption destinations remain unverified. Pending PTS January contact clarification, existing correspondence and legacy claims unchanged. Source-fidelity/public-wording review required before publication.",
         "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-sweden): Add Konsumentverket transport public-reporting route and a qualified MTM e-book commencement note. January constitutional change is distinct from proposed June legislation. Preserve PTS correspondence, general January contacts and specialist routes. One-day form maintenance stays operational only. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope.",
-        "Has MTM assessed built-in text-to-speech for spoken service information in a specific case since its 23 November 2026 reply?"
+        "Has MTM assessed built-in text-to-speech for spoken service information in a specific case since its 23 November 2026 reply?",
+        "Has PTS or a court clarified when an expressly incorporated, linked accessibility statement can meet section 5 of PTSFS 2024:6?"
       ]
     },
     "sanctions": {
@@ -3280,8 +3785,8 @@
       "created_on": "2026-09-25",
       "research_state": "bounded_pass_completed",
       "search_result": "reportable_activity_found",
-      "attempted_on": "2026-12-16",
-      "verified_on": "2026-12-16",
+      "attempted_on": "2026-12-18",
+      "verified_on": "2026-12-18",
       "knowledge_notes": [
         "Attachment-only research for existing Sweden statistics; no public page, map or other country is changed. The existing public entry remains inherited_unreviewed.",
         "The quoted PTS reply is dated 7 September 2026, while the outer follow-up email is dated 14 September. Neither establishes the public heading Statistics from 2026-09-09. All four PDFs carry export timestamps on 7 September; report-title dates (3 September for complaints and 21 May for deficiencies) are not established data cutoffs.",
@@ -3304,7 +3809,21 @@
         "2026-12-16. Swedish supervision and possible effects in other markets (H&M, 25-20431, se-pts-25-20431-20261118). H&M says the language-tagging problem behind findings 2, 18, 29 and 63 extends beyond its Swedish pages and hm.com (sv). The earlier release already explained why a Swedish-only fix would leave problems elsewhere. The one sentence released on 1 December makes the wider scope explicit. A fix could benefit users in other markets, but the records do not name individual additional markets or establish whether a fix was deployed. The Swedish inspection does not establish that PTS tested other countries or required changes there. See sweden-hm-language-scope-20261216.",
         "MTM reply of 23 November 2026, answer 2. Complaints, tips and reports from providers can prompt a review. MTM considers severity, repeat reports concerning the same company and whether it reported the issue itself. Complaints and company reports also inform the next annual risk analysis. The 2026 plan was unchanged. MTM subsequently published its 2027 plan.",
         "MTM-H 2025/645, section 5.3.1, p. 12. New issues during an active recheck stay in the same case with their own report, request and deadline. Distinguish this from new information after closure and from the PTS procedure.",
-        "MTM reply, answer 6. The records request concerned one ongoing case. MTM described postal delivery subject to acceptance of possible copying fees. The reply does not establish receipt of the individual case file."
+        "MTM reply, answer 6. The records request concerned one ongoing case. MTM described postal delivery subject to acceptance of possible copying fees. The reply does not establish receipt of the individual case file.",
+        "17 December 2026. Five new e-commerce decisions include the Adlibris request of 14 December, a later stage than the earlier invitation to comment. They use WCAG 2.2 A and AA as interpretive guidance. These are individual requests, not new national totals or financial penalties.",
+        "Protocol comparison in .github/agents/research/intakes/sweden-pts-decisions-2026-12-17.json. The five earlier protocols list 293 findings and the decision protocols list 246. PTS names 43 of the 47 omitted IDs. Mathem accounts for the unexplained four. Do not equate omission with correction or acceptance of an objection.",
+        "The Tura closure verifies a correction to a declaration of conformity. Keep it separate from administrative closure when an e-commerce request is sent.",
+        "18 December 2026 disclosure. See .github/agents/research/intakes/sweden-pts-disclosures-2026-12-18.json. In 26-796 OnePlus marked 16 web and six PDF findings corrected and sought guidance on 11 web findings. These comments predate the reply of 2 December. The supplied manual cannot establish the accessibility of the original.",
+        "In 26-5730 the Doro extracts show proposed instructions and warnings. The full manual is outstanding. In 26-1472 Snusbolaget reports incorporating its statement into its terms and contests two heading findings. No PTS assessment of that approach was supplied in 26-1472 or of the equivalent-document question in 26-1790. Retain the open monitoring question and existing case counts.",
+        "Swedish tablet cases, .github/agents/research/intakes/sweden-pts-tablets-2026-12-18.json. PTS discontinued 26-6367 because the distributor no longer offered the Huawei tablet. In 26-8006 PTS found no deficiencies within the scope of the CRELANDER declaration review. Neither decision establishes the accessibility of the tablet. Do not add these cases to the national totals.",
+        "18 December 2026 update to the 1 December handoff. Retain the November explanation of why PTS closes a file and when it opens a follow-up case. The shorthand “when a decision is sent” cannot date an individual closure. PTS sent the MQ decision on 9 September and the Biltema and Åhléns decisions on 11 September. It decided to close all three files on 15 October. The Åhléns note is dated 20 October.",
+        "These three cases are already in the four closed service cases reported on 24 November. Apotea is the fourth. Its closure date and basis remain open. No new national total or finding on remediation follows.",
+        "In its 18 December reply PTS said that it considers file notes in this type of e-commerce case to be official documents only after it has closed the case and finished processing the records. The reply does not settle the position for banks. See source-3e78c85012d2d14db38a0e95.",
+        "18 December 2026. Ellos, supervision case 25-18377. In disclosure decision 26-15715 of 27 October, PTS withheld operational details including working methods, planned timing and supplier information. It released passages that only recounted the observed shortcomings. The decision concerns access to the records in this case.",
+        "On 24 November PTS listed 15 findings removed from the Ellos protocol. In Ellos’s own grouping, nine concerned other semantics, three icons and symbols, two consistent identification and one status messages and dynamic changes. The annex gives no status per ID and PTS gives no individual reasons for removal. See .github/agents/research/intakes/sweden-pts-ellos-disclosure-2026-12-18.json for the ID comparison and source references.",
+        "18 December 2026. On 11 November PTS explained that it removes IDs for issues it no longer finds when checking the service and updates the protocol when it decides the case. The decisions give the IDs without a reason for each removal. See .github/agents/research/intakes/sweden-pts-coop-netonnet-2026-12-18.json for the comparisons and source references.",
+        "Coop, 25-20352. Of the eight IDs PTS removed on 5 November, Coop had listed six as work in progress and one as planned on 28 August. ID 2 has no visible match. The PTS official could see no contested points. Coop separately asked whether store-specific PDF leaflets fell outside the service. PTS’s June guidance on documenting disproportionate burden does not establish that it granted an exception for the weekly leaflet.",
+        "NetOnNet, 25-20478. The company invoked a transitional provision for older documents in November 2025. PTS recorded the position without expressly endorsing it. The October 2026 action plan has no visible rows to compare with the 14 IDs PTS removed. The decision reports NetOnNet’s target of 29 March 2027 and sets 6 May 2027 as the deadline to remedy and report."
       ],
       "public_entry_ids": [
         "sweden-1"
@@ -3379,6 +3898,50 @@
           ],
           "limitations": "The November case status comes from the direct reply. The indexed Swedish plan was readable in full. Direct PDF retrieval was unreliable, so the public link goes to the MTM page listing it. No individual case decisions were reviewed.",
           "next_check": "Check for dated decisions, deadlines, rechecks or closures for each service before updating the November snapshot."
+        },
+        {
+          "attempted_on": "2026-12-17",
+          "scope": "Six Swedish PTS decisions, ten e-commerce protocols, two overview snapshots and the PTS service guidance. Compare Ellos with the December decisions.",
+          "sources_checked": [
+            "https://pts.se/digital-inkludering/lagen-om-vissa-produkters-och-tjansters-tillganglighet/information-om-tjanstens-tillganglighet/"
+          ],
+          "limitations": "The five e-commerce decisions were supplied on 17 December. The Tura decision was already on file. The overview omits cases according to PTS. Keep the 24 November statistics. The protocol comparison is research only.",
+          "next_check": "Check responses and revision histories before attributing reasons to removed findings. Use the register for follow-up cases."
+        },
+        {
+          "attempted_on": "2026-12-18",
+          "scope": "PTS disclosure on 18 December. See .github/agents/research/intakes/sweden-pts-disclosures-2026-12-18.json for the four case references and document fingerprints.",
+          "sources_checked": [],
+          "limitations": "Correspondence and operator submissions only. No public URLs for the supplied copies. PTS withheld one protocol, partly redacted the correspondence and did not account for the full Doro manual.",
+          "next_check": "Separate subsequent PTS findings from operator reports and clarify which manual records PTS holds."
+        },
+        {
+          "attempted_on": "2026-12-18",
+          "scope": "Two Swedish PTS tablet decisions and the corresponding case registers supplied on 20 November 2026. See .github/agents/research/intakes/sweden-pts-tablets-2026-12-18.json.",
+          "sources_checked": [],
+          "limitations": "Supplied PDFs and PTS correspondence only. PTS reported no report or inspection protocol in either file. The six other items identified in the registers have not been reviewed.",
+          "next_check": "Compare the listed file items with the decisions if released. Keep the two reasons for closure distinct."
+        },
+        {
+          "attempted_on": "2026-12-18",
+          "scope": "Compared the three PTS closure notes with the 4 December registers, the original decisions and the 27 November explanation. See .github/agents/research/intakes/sweden-pts-closures-2026-12-18.json.",
+          "sources_checked": [],
+          "limitations": "Documents supplied by PTS. No independent authentication or public posting date. The new files concern three original cases only.",
+          "next_check": "Look for follow-up case numbers, company reports and PTS assessments. Check the scope revision notes separately."
+        },
+        {
+          "attempted_on": "2026-12-18",
+          "scope": "Compared PTS disclosure decision 26-15715, the Ellos submission and its revised release with the 15 IDs in decision 25-18377. See .github/agents/research/intakes/sweden-pts-ellos-disclosure-2026-12-18.json.",
+          "sources_checked": [],
+          "limitations": "The documents came from PTS. Ellos supplied the categories. No inference from hidden text or independent confirmation of fixes.",
+          "next_check": "Look for a PTS recheck record or revision history that links individual IDs to reasons before attributing any removal."
+        },
+        {
+          "attempted_on": "2026-12-18",
+          "scope": "Compared the Coop and NetOnNet submissions, PTS guidance, decisions and replies of 11 November. See .github/agents/research/intakes/sweden-pts-coop-netonnet-2026-12-18.json.",
+          "sources_checked": [],
+          "limitations": "The disclosed annexes are partly or wholly masked below their headings. The company accounts predate the decisions.",
+          "next_check": "Check for a less redacted Coop annex and NetOnNet response, including the action plan. Seek an explicit PTS reason before attributing any removal or treating either PDF argument as accepted."
         }
       ],
       "claims": [
@@ -4127,7 +4690,7 @@
         {
           "id": "se-pts-administrative-closure-20261127",
           "kind": "monitoring_activity",
-          "text": "In its reply of 27 November 2026, PTS explained that service supervision cases are closed for administrative reasons when a decision is sent. A new case is opened when the company reports its measures, allowing PTS to check whether the company followed the request. Closing the first case does not mean that supervision has ended.",
+          "text": "On 27 November 2026, PTS explained that closing a case for administrative reasons does not end supervision. When a company reports what it has done, PTS opens a new case and can check whether the company fixed the problems.",
           "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
           "case_identifier": null,
           "sectors": [],
@@ -4135,14 +4698,14 @@
           "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT); section 32 for requests to remedy shortcomings.",
           "action_type": "Dated authority information",
           "procedural_stage": "unknown",
-          "stage_detail": "Authority-reported information with stated scope and date.",
+          "stage_detail": "The November reply describes the administrative process. The three case registers and file notes distinguish sending the decision from the later decision to close the file.",
           "event_on": "2026-11-27",
           "published_on": null,
-          "verified_on": "2026-12-01",
+          "verified_on": "2026-12-18",
           "status": "verified",
           "statistics": null,
-          "uncertainty": "No later case outcome established. Individual decisions are not added to national counts.",
-          "next_check": "Use later dated authority evidence before claiming remediation, follow-up findings, penalties or a complete national decision count.",
+          "uncertainty": "The reply gives no fixed interval between sending a decision and closing the case. It does not explain what happens if a company fails to report.",
+          "next_check": "Check how PTS tracks deadlines and assesses reports. The date of each closure needs case-specific evidence.",
           "source_refs": [
             "source-77d831f25a8d08dbbb004f56"
           ]
@@ -4263,6 +4826,312 @@
             "source-4340332ab399aaf428ed83b7",
             "source-cd78e4d87b9d3073ac35e75b"
           ]
+        },
+        {
+          "id": "se-pts-25-18356-20261214",
+          "kind": "case",
+          "text": "PTS asked Mathem to fix problems in its online shop and its accessibility information and report in writing by 15 May 2027. PTS found that the general terms or equivalent document lacked the required information. PTS used WCAG 2.2 levels A and AA as guidance when reviewing a sample covering the homepage, a product page and search.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "25-18356",
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT), section 32. PTSFS 2024:6, section 5 on inclusion in the terms or equivalent documentation.",
+          "action_type": "Uppmaning att åtgärda brister",
+          "procedural_stage": "warning",
+          "stage_detail": "PTS requested corrections and a written report by 2027-05-15. The decision imposes no financial penalty.",
+          "event_on": "2026-12-14",
+          "published_on": null,
+          "verified_on": "2026-12-17",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The decision does not establish which findings remained open on the date of service. The sample does not cover the entire website.",
+          "next_check": "Check subsequent PTS records for the written report and any reassessment. Keep company reports distinct from PTS findings.",
+          "source_refs": [
+            "source-dee1c34e37ecaecc6f959af3"
+          ]
+        },
+        {
+          "id": "se-pts-26-1756-20261214",
+          "kind": "case",
+          "text": "PTS asked Adlibris to fix problems in its online shop and its accessibility information and report in writing by 31 May 2027. PTS found that the general terms or equivalent document lacked the required information. PTS used WCAG 2.2 levels A and AA as guidance when reviewing a sample covering the homepage, a product page and search. Adlibris said the terms incorporated the statement by reference. PTS maintained the finding and said a separate information sheet was insufficient.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "26-1756",
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT), section 32. PTSFS 2024:6, section 5 on inclusion in the terms or equivalent documentation.",
+          "action_type": "Uppmaning att åtgärda brister",
+          "procedural_stage": "warning",
+          "stage_detail": "PTS requested corrections and a written report by 2027-05-31. The decision imposes no financial penalty.",
+          "event_on": "2026-12-14",
+          "published_on": null,
+          "verified_on": "2026-12-17",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The decision does not establish which findings remained open on the date of service. The sample does not cover the entire website.",
+          "next_check": "Check subsequent PTS records for the written report and any reassessment. Keep company reports distinct from PTS findings.",
+          "source_refs": [
+            "source-2a4b0cc40b95ae3e99849214"
+          ]
+        },
+        {
+          "id": "se-pts-25-20462-20261210",
+          "kind": "case",
+          "text": "PTS asked Apotek Hjärtat to fix problems in its online shop and its accessibility information and report in writing by 10 June 2027. PTS found that the general terms or equivalent document lacked the required information. PTS used WCAG 2.2 levels A and AA as guidance when reviewing a sample covering the homepage, a product page and search. PTS found that the reference in the terms to the statement was insufficient.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "25-20462",
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT), section 32. PTSFS 2024:6, section 5 on inclusion in the terms or equivalent documentation.",
+          "action_type": "Uppmaning att åtgärda brister",
+          "procedural_stage": "warning",
+          "stage_detail": "PTS requested corrections and a written report by 2027-06-10. The decision imposes no financial penalty.",
+          "event_on": "2026-12-10",
+          "published_on": null,
+          "verified_on": "2026-12-17",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The decision does not establish which findings remained open on the date of service. The sample does not cover the entire website.",
+          "next_check": "Check subsequent PTS records for the written report and any reassessment. Keep company reports distinct from PTS findings.",
+          "source_refs": [
+            "source-36b71b5943946881189e900b"
+          ]
+        },
+        {
+          "id": "se-pts-25-20349-20261202",
+          "kind": "case",
+          "text": "PTS asked Hemköp to fix problems in its online shop and its accessibility information and report in writing by 2 June 2027. PTS found that the general terms or equivalent document lacked the required information. PTS used WCAG 2.2 levels A and AA as guidance when reviewing a sample covering the homepage, a product page and search. PTS explained that a separate information sheet was insufficient.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "25-20349",
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT), section 32. PTSFS 2024:6, section 5 on inclusion in the terms or equivalent documentation.",
+          "action_type": "Uppmaning att åtgärda brister",
+          "procedural_stage": "warning",
+          "stage_detail": "PTS requested corrections and a written report by 2027-06-02. The decision imposes no financial penalty.",
+          "event_on": "2026-12-02",
+          "published_on": null,
+          "verified_on": "2026-12-17",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The decision does not establish which findings remained open on the date of service. The sample does not cover the entire website.",
+          "next_check": "Check subsequent PTS records for the written report and any reassessment. Keep company reports distinct from PTS findings.",
+          "source_refs": [
+            "source-4ee5f657cc4cb10867818b63"
+          ]
+        },
+        {
+          "id": "se-pts-26-1560-20261202",
+          "kind": "case",
+          "text": "PTS asked Jula to fix problems in its online shop and its accessibility information and report in writing by 2 June 2027. PTS found that the general terms or equivalent document lacked the required information. PTS used WCAG 2.2 levels A and AA as guidance when reviewing a sample covering the homepage, a product page and search.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "26-1560",
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT), section 32. PTSFS 2024:6, section 5 on inclusion in the terms or equivalent documentation.",
+          "action_type": "Uppmaning att åtgärda brister",
+          "procedural_stage": "warning",
+          "stage_detail": "PTS requested corrections and a written report by 2027-06-02. The decision imposes no financial penalty.",
+          "event_on": "2026-12-02",
+          "published_on": null,
+          "verified_on": "2026-12-17",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The decision does not establish which findings remained open on the date of service. The sample does not cover the entire website.",
+          "next_check": "Check subsequent PTS records for the written report and any reassessment. Keep company reports distinct from PTS findings.",
+          "source_refs": [
+            "source-65b6c0f171910cfb33f19596"
+          ]
+        },
+        {
+          "id": "se-pts-26-7682-20261201",
+          "kind": "case",
+          "text": "On 1 December 2026 PTS closed its case after confirming that Tura Scandinavia’s updated EU declaration of conformity for the CUDY 5G Router P2 REL15/WF6 AX3000 met the applicable requirements. The original declaration omitted Directive (EU) 2019/882.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "26-7682",
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "LPTT sections 11, 12 and 15, FPTT section 13 and PTSFS 2024:5 sections 8 and 9.",
+          "action_type": "Beslut att avsluta marknadskontrollärende",
+          "procedural_stage": "closed",
+          "stage_detail": "PTS verified the correction in the declaration submitted on 18 November 2026.",
+          "event_on": "2026-12-01",
+          "published_on": null,
+          "verified_on": "2026-12-17",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The finding concerns documentation. It does not establish the accessibility of the router itself.",
+          "next_check": "Use separate evidence for any hardware assessment.",
+          "source_refs": [
+            "source-9f5b1734bbd503d059d52496"
+          ]
+        },
+        {
+          "id": "se-pts-26-796-20261202",
+          "kind": "case",
+          "text": "In its reply to OnePlus (2 December 2026), PTS said the accessibility requirements covered the website header and footer it used to reach product information. PTS said the downloadable repair manual should meet the relevant requirements because it explained how consumers could use the product. PTS also said that supporting screen readers was one way to provide information through more than one sense.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "26-796",
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "FPTT, Annex 1, point 3, as identified in the inspection protocol and the operator’s question on product information.",
+          "action_type": "PTS reply to questions on the scope of its product information review",
+          "procedural_stage": "investigation",
+          "stage_detail": "The operator asked for guidance on 25 November. PTS requested an estimate of the additional time needed.",
+          "event_on": "2026-12-02",
+          "published_on": null,
+          "verified_on": "2026-12-18",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "Only the contents of the case-specific PTS reply are verified. No blanket ruling, extension, finding of compliance or final decision is established.",
+          "next_check": "Seek any later decision and recheck of the measures reported by OnePlus.",
+          "source_refs": [
+            "source-06a2ed3fbc24593659bdfa2c"
+          ]
+        },
+        {
+          "id": "se-pts-26-6367-20261117",
+          "kind": "case",
+          "text": "On 17 November 2026, PTS discontinued its review of the Huawei MatePad 12X because the distributor, CS-Online A/S, no longer offered the tablet on its Swedish website. The decision did not assess the tablet’s accessibility.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "26-6367",
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "LPTT (2023:254), sections 3 and 6 as cited in the decision.",
+          "action_type": "Beslut att avskriva marknadskontrollärende",
+          "procedural_stage": "closed",
+          "stage_detail": "PTS found that CS-Online A/S no longer offered the product on its website and concluded that the purpose of the review had ceased.",
+          "event_on": "2026-11-17",
+          "published_on": null,
+          "verified_on": "2026-12-18",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The decision concerns availability from this distributor. It establishes neither compliance nor withdrawal from the entire Swedish market.",
+          "next_check": "Check the reasons for the change of operator and the distributor’s response against the underlying records.",
+          "source_refs": [
+            "source-7cf4d19605cd106524a682cb"
+          ]
+        },
+        {
+          "id": "se-pts-26-8006-20261116",
+          "kind": "case",
+          "text": "On 16 November 2026, PTS closed its case concerning the CRELANDER CR 10.1-inch tablet supplied by Success Courier SL. The review covered only the EU declaration of conformity. PTS found no shortcomings under the requirements it checked.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "26-8006",
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "LPTT (2023:254). The decision identifies the product’s EU declaration of conformity as the subject of the review.",
+          "action_type": "Beslut att avsluta marknadskontrollärende",
+          "procedural_stage": "closed",
+          "stage_detail": "PTS found no deficiencies within the scope of its review of the declaration and saw no reason to take further action.",
+          "event_on": "2026-11-16",
+          "published_on": null,
+          "verified_on": "2026-12-18",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The finding is confined to the requirements examined for the declaration. It does not establish that PTS tested the tablet’s accessibility.",
+          "next_check": "Check the change of product and the declaration supplied by the operator against the underlying records.",
+          "source_refs": [
+            "source-59571694d462fa04903d528c"
+          ]
+        },
+        {
+          "id": "se-pts-25-18358-20261015",
+          "kind": "case",
+          "text": "PTS decided to close the initial Biltema case on 15 October 2026. The file note says PTS will open a new case when Biltema reports its measures.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "25-18358",
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT); section 32 for requests to remedy shortcomings.",
+          "action_type": "Decision to close the initial supervision case",
+          "procedural_stage": "closed",
+          "stage_detail": "PTS dated its request 2026-09-11 and sent it on 2026-09-11 (25-18358-46). The closure decision was taken on 2026-10-15. The note (25-18358-47) is dated 2026-10-15. The deadline for fixes and a written report was 2027-03-31.",
+          "event_on": "2026-10-15",
+          "published_on": null,
+          "verified_on": "2026-12-18",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "Closure concerns the original file only. These records do not establish that the company reported its measures or that PTS verified the fixes.",
+          "next_check": "Check for a new case number and assessment after Biltema submits its report. Keep this case within the existing November total.",
+          "source_refs": [
+            "source-8b7022f66dcfa6386fee68b5",
+            "source-8c2db71b3c182276ba70b6fd",
+            "source-328e6b3bbb655e684b54bc1e"
+          ]
+        },
+        {
+          "id": "se-pts-25-18398-20261015",
+          "kind": "case",
+          "text": "PTS decided to close the initial Åhléns case on 15 October 2026. The file note says PTS will open a new case when Åhléns reports its measures.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "25-18398",
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT); section 32 for requests to remedy shortcomings.",
+          "action_type": "Decision to close the initial supervision case",
+          "procedural_stage": "closed",
+          "stage_detail": "PTS dated its request 2026-09-11 and sent it on 2026-09-11 (25-18398-43). The closure decision was taken on 2026-10-15. The note (25-18398-45) is dated 2026-10-20. The deadline for fixes and a written report was 2027-02-01.",
+          "event_on": "2026-10-15",
+          "published_on": null,
+          "verified_on": "2026-12-18",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "Closure concerns the original file only. These records do not establish that the company reported its measures or that PTS verified the fixes.",
+          "next_check": "Check for a new case number and assessment after Åhléns submits its report. Keep this case within the existing November total.",
+          "source_refs": [
+            "source-8651e85502619f2353e97c2f",
+            "source-51966261d8f1dbe0c2039974",
+            "source-a89f34a3c2b415b051a8e2ed"
+          ]
+        },
+        {
+          "id": "se-pts-25-18422-20261015",
+          "kind": "case",
+          "text": "PTS decided to close the initial MQ case on 15 October 2026. The file note says PTS will open a new case when MQ reports its measures.",
+          "authority_or_court": "Swedish Post and Telecom Authority (PTS)",
+          "case_identifier": "25-18422",
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Swedish Act (2023:254) on accessibility of certain products and services (LPTT); section 32 for requests to remedy shortcomings.",
+          "action_type": "Decision to close the initial supervision case",
+          "procedural_stage": "closed",
+          "stage_detail": "PTS dated its request 2026-09-08 and sent it on 2026-09-09 (25-18422-38). The closure decision was taken on 2026-10-15. The note (25-18422-40) is dated 2026-10-15. The deadline for fixes and a written report was 2027-01-31.",
+          "event_on": "2026-10-15",
+          "published_on": null,
+          "verified_on": "2026-12-18",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "Closure concerns the original file only. These records do not establish that the company reported its measures or that PTS verified the fixes.",
+          "next_check": "Check for a new case number and assessment after MQ submits its report. Keep this case within the existing November total.",
+          "source_refs": [
+            "source-e5d0081369ef6534e21f7734",
+            "source-dacb27a637a851e72377fef6",
+            "source-2763b4c02cabb9f4fe6782e9"
+          ]
         }
       ],
       "questions": [
@@ -4331,6 +5200,66 @@
           "question": "Has MTM issued decisions or checked fixes for Storytel, BookBeat or Studora since 23 November 2026?",
           "owner": "Sweden enforcement researcher",
           "resolved_when": "A later dated reply or decision identifies the service, measures, any deadline and what MTM has checked."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "Which revisions explain the four additional Mathem omissions, and what did PTS verify after the five decisions?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "Intermediate protocols or PTS explanations account for the differences and follow-up records distinguish reported from verified corrections."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "Which record did PTS mean when it said it did not hold the requested repair-manual document in 26-796?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "PTS distinguishes the manual or any separate record from the answer already visible in aktbilaga 58, p. 1, point 2."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "Can the revised manuals in 26-5730 and 26-796 be verified against the actual files submitted?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "The missing Doro annex 2 and the original electronic OnePlus file or a documented PTS retest establish what can be checked."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "How did PTS assess Snusbolaget’s heading objections and the incorporation of its accessibility statement in 26-1472?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "A later PTS record addresses findings 2 and 57 and the terms. Check the treatment of the separate IKEA question in 26-1790 independently."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "How did PTS identify CS-Online A/S as the operator in 26-6367, and what did it record about availability at closure?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "Review file items 15, 19 and 23 or a subsequent PTS explanation. Distinguish operator statements from the authority’s assessment."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "Which product did the initial request concern in 26-8006 and which declaration did Success Courier SL submit for the CRELANDER tablet?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "Review file items 3, 8 and 10 or an explanation from PTS. Keep the document check separate from any testing of the tablet."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "How does PTS track a missed deadline after closing the first file, and when does it test reported fixes?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "Check the response to the 16 December follow-up and any subsequent case files for the actual checks and outcomes."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "What changed when PTS revised the scope of the Biltema, Åhléns, MQ and Apotea reviews?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "Review file notes 25-18358-20, 25-18398-23, 25-18422-21 and 25-18359-16 if released. Register titles alone do not describe the changes."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "What did PTS establish for each of the 15 findings it removed from the Ellos protocol?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "A PTS record links individual findings in 25-18377 to the reason for removal. Keep any unmatched reasons open."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "Can further records in 25-20352 and 25-20478 clarify individual removals, the masked action plans or PTS’s assessment of the PDF arguments?",
+          "owner": "Sweden enforcement researcher",
+          "resolved_when": "A later disclosure or reasoned PTS assessment addresses a specific gap. Leave the other questions open."
         }
       ]
     },
@@ -5315,6 +6244,301 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "research_only",
           "reason": "Use of WCAG as technical guidance does not establish national adoption of a standard.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-decisions-20261217",
+      "country": "Sweden",
+      "recorded_on": "2026-12-17",
+      "source_refs": [
+        "source-dee1c34e37ecaecc6f959af3",
+        "source-2a4b0cc40b95ae3e99849214",
+        "source-36b71b5943946881189e900b",
+        "source-4ee5f657cc4cb10867818b63",
+        "source-65b6c0f171910cfb33f19596",
+        "source-9f5b1734bbd503d059d52496",
+        "source-8295a61e9a88f3037848c448",
+        "source-b6ae2f47389599e89a3f497d"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "already_present",
+          "reason": "The PTS guidance link already appears in the Sweden row. The related Accessibility Statement Template.md update separates the cases from the authors’ view.",
+          "next_action": "Keep the authority listing unchanged. Revisit the template if PTS clarifies incorporation by reference.",
+          "pr": 144
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These decisions do not change statutory powers or maximum penalties.",
+          "next_action": "Keep the sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Add five dated requests, their deadlines and how PTS used WCAG. Add the separate Tura closure.",
+          "next_action": "Check future decisions before recording further outcomes.",
+          "pr": 144
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Using WCAG as guidance does not establish adoption of a standard.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-disclosures-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-06a2ed3fbc24593659bdfa2c"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "needs_evidence",
+          "reason": "The company statements do not resolve the open question on incorporation by reference. No new reporting route or change to the authority’s remit is documented.",
+          "next_action": "Retain the Sweden guidance and Accessibility Statement Template.md. Check for an assessment of the terms in 26-1472 or an answer in 26-1790.",
+          "pr": 149
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The disclosure documents no change to sanctions or maximum amounts.",
+          "next_action": "Retain the sanctions page.",
+          "pr": 149
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "The 2 December reply in 26-796 addresses navigation, a consumer-downloadable repair manual and screen readers. Operator reports and disclosure gaps remain research only.",
+          "next_action": "Review se-pts-26-796-20261202 for Sweden, Products. Attribute the assessment to PTS and keep it separate from decisions, deadlines and totals.",
+          "pr": 149
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The inspection protocol and company statements do not establish national adoption of a standard.",
+          "next_action": "Retain the adoption page.",
+          "pr": 149
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-tablets-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-7cf4d19605cd106524a682cb",
+        "source-59571694d462fa04903d528c"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These individual product cases do not change the PTS remit or reporting routes.",
+          "next_action": "Keep the authority listing unchanged.",
+          "pr": 150
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Neither decision imposes a penalty or changes statutory powers.",
+          "next_action": "Keep the sanctions page unchanged.",
+          "pr": 150
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Add the two dated tablet outcomes under Sweden, Products. Distinguish the reason for discontinuing 26-6367 from the limited declaration review in 26-8006.",
+          "next_action": "Check any additional case records separately and retain the national statistics.",
+          "pr": 150
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The decisions do not establish adoption of a standard.",
+          "next_action": "Keep the adoption page unchanged.",
+          "pr": 150
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-closures-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-8b7022f66dcfa6386fee68b5",
+        "source-8c2db71b3c182276ba70b6fd",
+        "source-8651e85502619f2353e97c2f",
+        "source-51966261d8f1dbe0c2039974",
+        "source-e5d0081369ef6534e21f7734",
+        "source-dacb27a637a851e72377fef6",
+        "source-3e78c85012d2d14db38a0e95",
+        "source-77d831f25a8d08dbbb004f56"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The reply concerns access to case notes. It establishes no new reporting channel or change in remit.",
+          "next_action": "Keep the authority listing unchanged.",
+          "pr": 153
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Closing these files does not establish a penalty or a change in statutory powers.",
+          "next_action": "Keep the sanctions page unchanged.",
+          "pr": 153
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Separate the dates of dispatch and administrative closure for three existing PTS cases. Preserve the November figures.",
+          "next_action": "Check any later reports under the new case numbers and keep Apotea separate.",
+          "pr": 153
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "The case notes give no evidence of national standards adoption.",
+          "next_action": "No change to the adoption page.",
+          "pr": 153
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-ellos-disclosure-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-72369ab07351356d7af01afc",
+        "source-3876bf1b7f6fd41960d9c34f",
+        "source-1177e830bc0f0bcda376870c",
+        "source-c520f3d15673c0b7e10319c2"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The disclosure review concerns access to case documents. The reporting routes and remit are unchanged.",
+          "next_action": "Keep the authority listing unchanged."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The disclosure decision concerns confidentiality and the comparison records no sanction.",
+          "next_action": "Keep the sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The existing Ellos case already covers the request for corrective action. The 15 IDs can be grouped, but their individual outcomes remain unknown.",
+          "next_action": "Look for a PTS recheck record or revision history that links individual IDs to reasons before attributing any removal.",
+          "pr": 155
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "These records establish no change in standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-coop-netonnet-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-dd3ccd8c885dd45217d2e57b",
+        "source-435f020c00a5859a6f6ed858",
+        "source-a22043d9a885adad45ea0e7c",
+        "source-1e5f12aff8a63565bfc91c43",
+        "source-dcffc568fcefc828fbd9ac74",
+        "source-cfdfc4ff1ef7f0c673ca3b27",
+        "source-2cb7ebe19aaf6056edf5e6f1",
+        "source-e0acc3610c831388d7ebecc9",
+        "source-cab64194358adc5dbd861edf",
+        "source-c34f9ca9a35a5210c5281033"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The guidance concerns one company’s assessment. The correspondence establishes no new reporting route or general exemption.",
+          "next_action": "Keep the authority listing unchanged."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These documents show no change to statutory sanctions or evidence of a penalty in either case.",
+          "next_action": "Keep the sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The existing case records cover both requests for corrective action. The responses and the protocol changes do not establish later outcomes.",
+          "next_action": "Check for a less redacted Coop annex and NetOnNet response, including the action plan. Seek an explicit PTS reason before attributing any removal or treating either PDF argument as accepted.",
+          "pr": 156
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "The records establish no change in standards adoption.",
           "next_action": "Keep the adoption page unchanged."
         }
       ]

@@ -1,0 +1,81 @@
+{
+  "country": "Sweden",
+  "date": "2026-12-18",
+  "delivery": "sweden-pts-tablets-2026-12-18",
+  "issuer": "Swedish Post and Telecom Authority (PTS)",
+  "received_on": "2026-11-20",
+  "scope": "Two PTS market surveillance decisions and two case registers. On 20 November PTS separately confirmed that neither file contained a report or inspection protocol.",
+  "method": "Matched all four supplied PDFs to the archived copies by SHA-256. Checked the decisions and read the register entries visually. The follow-up list identifies documents by title only. Their contents remain unverified.",
+  "cases": [
+    {
+      "case": "26-6367",
+      "operator": "CS-Online A/S",
+      "product": "Huawei MatePad 12X",
+      "claim": "se-pts-26-6367-20261117",
+      "decision": {
+        "source_ref": "source-7cf4d19605cd106524a682cb",
+        "issued": "2026-11-17",
+        "aktbilaga": 21,
+        "sha256": "5d6043ad4e7516204a169253b6eb2a4087110406b1b343a705654335918d99ca"
+      },
+      "register": {
+        "reference": "PTS dagboksblad, 20 November 2026, p. 2",
+        "sha256": "c672df90ecbe5b1aaa234c967e701ff08eec6e131114c41292853b51b307d0b5"
+      },
+      "context": "The 8 May opening concerned this tablet. The distributor reported no sales to Swedish customers, no open orders, no regular stock and one returned outlet unit. PTS based its conclusion on the product no longer being offered. The decision does not establish that PTS ordered its removal.",
+      "scope_limit": "The decision concerns availability from this distributor. It establishes neither compliance nor withdrawal from the entire Swedish market.",
+      "follow_up_records": [
+        {
+          "reference": "26-6367-15",
+          "register_date": "2026-08-27",
+          "description": "File note on the change of operator to CS-Online A/S"
+        },
+        {
+          "reference": "26-6367-19",
+          "register_date": "2026-09-15",
+          "description": "CS-Online A/S reply to the request for information"
+        },
+        {
+          "reference": "26-6367-23",
+          "register_date": "2026-11-17",
+          "description": "File note on closing the case"
+        }
+      ]
+    },
+    {
+      "case": "26-8006",
+      "operator": "Success Courier SL",
+      "product": "CRELANDER CR 10.1\" Tablet Android 16 2-i-1 Tablet GMS Tab",
+      "claim": "se-pts-26-8006-20261116",
+      "decision": {
+        "source_ref": "source-59571694d462fa04903d528c",
+        "issued": "2026-11-16",
+        "aktbilaga": 11,
+        "sha256": "fc4c4f76a42c78fcc226ab21f8df94dd8432e60c6b357d823edf83f73dec7bbd"
+      },
+      "register": {
+        "reference": "PTS dagboksblad, 20 November 2026, p. 2",
+        "sha256": "4411050a7448d37a472877ce1a58191c99bc0c590378eee12c2eca36396ce4a2"
+      },
+      "context": "The decision dates the review of this product to 1 September. The register shows an earlier opening note on 29 May and a change of product on 3 September. Do not equate opening the file with starting the review of this tablet. The decision is dated 16 November and the register lists it on 17 November.",
+      "scope_limit": "The finding is confined to the requirements examined for the declaration. It does not establish that PTS tested the tablet’s accessibility.",
+      "follow_up_records": [
+        {
+          "reference": "26-8006-3",
+          "register_date": "2026-09-03",
+          "description": "File note on the change of product"
+        },
+        {
+          "reference": "26-8006-8",
+          "register_date": "2026-09-21",
+          "description": "Success Courier SL reply to the request for information"
+        },
+        {
+          "reference": "26-8006-10",
+          "register_date": "2026-09-21",
+          "description": "EU declaration of conformity supplied by Success Courier SL"
+        }
+      ]
+    }
+  ]
+}

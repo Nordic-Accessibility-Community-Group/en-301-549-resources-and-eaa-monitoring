@@ -1,0 +1,110 @@
+{
+  "country": "Sweden",
+  "date": "2026-12-18",
+  "delivery": "sweden-pts-ellos-disclosure-2026-12-18",
+  "scope": "Research only. One disclosure decision and a comparison within the existing Ellos supervision case.",
+  "supervision_case": "25-18377",
+  "existing_claim": "se-pts-25-18377-20261124",
+  "disclosure": {
+    "case": "26-15715",
+    "decided_on": "2026-10-27",
+    "source_refs": [
+      "source-72369ab07351356d7af01afc",
+      "source-1177e830bc0f0bcda376870c"
+    ],
+    "outcome": "PTS refused full disclosure of the response and its annex. It released additional information in a revised copy of Annex 1.",
+    "released": "PTS found no grounds to withhold passages that merely repeated the observed shortcomings.",
+    "withheld": "PTS considered that competitors could benefit from details of Ellos’s methods, working practices, planned timing and third-party suppliers. It retained redactions under Chapter 30, Section 23 of the Public Access to Information and Secrecy Act, read with Section 9 and item 99 of the annex to the corresponding ordinance.",
+    "scope_limit": "This assessment concerns these records. It leaves the treatment of other companies’ submissions open."
+  },
+  "comparison": {
+    "source_refs": [
+      "source-3876bf1b7f6fd41960d9c34f",
+      "source-1177e830bc0f0bcda376870c",
+      "source-c520f3d15673c0b7e10319c2"
+    ],
+    "response_dated": "2026-10-09",
+    "annex_released_on": "2026-10-27",
+    "decision_on": "2026-11-24",
+    "method": "Start with the IDs PTS lists on page 3 of its decision. Match them to the visible lists in Ellos’s Annex 1 for the same case, ignoring leading zeros. Each removed ID occurs once in the four rows below. The Swedish labels are Ellos’s own.",
+    "removed_ids": [
+      5,
+      6,
+      18,
+      35,
+      48,
+      58,
+      68,
+      81,
+      88,
+      103,
+      109,
+      114,
+      136,
+      137,
+      150
+    ],
+    "unique_removed_count": 15,
+    "groups": [
+      {
+        "annex_section": "2.2",
+        "page": 2,
+        "label_sv": "Övrig semantik",
+        "label_en": "Other semantics",
+        "removed_ids": [
+          5,
+          6,
+          35,
+          48,
+          68,
+          88,
+          109,
+          136,
+          137
+        ],
+        "count": 9
+      },
+      {
+        "annex_section": "2.3",
+        "page": 2,
+        "label_sv": "Ikoner och symboler",
+        "label_en": "Icons and symbols",
+        "removed_ids": [
+          18,
+          58,
+          81
+        ],
+        "count": 3
+      },
+      {
+        "annex_section": "2.3",
+        "page": 2,
+        "label_sv": "Konsekvent identifiering",
+        "label_en": "Consistent identification",
+        "removed_ids": [
+          103,
+          150
+        ],
+        "count": 2
+      },
+      {
+        "annex_section": "2.8",
+        "page": 3,
+        "label_sv": "Statusmeddelanden och dynamiska förändringar",
+        "label_en": "Status messages and dynamic changes",
+        "removed_ids": [
+          114
+        ],
+        "count": 1
+      }
+    ],
+    "interpretation": "Ellos reported both fixes and observations it could not reproduce. Section 1 of the annex expressly omits individual status. The documents do not show whether any particular removal followed a fix, a failed attempt to reproduce the issue or another reason.",
+    "counting_limit": "These 15 IDs belong to one protocol. Keep them separate from the five other cases compared on 17 December. This comparison adds no case, sanction, verified fix or national total."
+  },
+  "follow_up": "Look for a PTS recheck record or revision history that links individual IDs to reasons before attributing any removal.",
+  "review": {
+    "checked_on": "2026-12-18",
+    "method": "Compared the supplied Swedish decisions, the response and the rendered annex. The two October attachments match the archived copies by SHA-256. No independent authentication or isolated source review.",
+    "verification_window": "18 December 2026, approximately 18:18–18:20 UTC. About eight minutes of the ten-minute verification budget remained. Used the supplied documents and archived copies. No external searches or retries for factual evidence."
+  }
+}

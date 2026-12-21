@@ -1,0 +1,60 @@
+{
+  "country": "Sweden",
+  "base_commit": "3e3df1a81437c68e815ab157c9aca305f122889e",
+  "reviewed_on": "2026-12-18",
+  "reviewer": "Codex, drafting context",
+  "source_language": "English",
+  "publication_language": "English",
+  "row_sha256": "43ec6bc3c176a0c6fc0771c1fd9d21fedead7a261b2450671bb5ab1a666d62a0",
+  "scope": "EAA enforcement tracking, Sweden, Products. One new paragraph and the row update date. Earlier product cases, e-commerce decisions, statistics, procedures and e-book entries are unchanged and were not reassessed.",
+  "claim": "se-pts-26-796-20261202",
+  "evidence": "source-06a2ed3fbc24593659bdfa2c",
+  "reference": "PTS to OnePlus, case 26-796, 2 December 2026, aktbilaga 58, p. 1, points 1–3. The operator’s questions of 25 November are on p. 2.",
+  "wording": "In its reply to OnePlus (2 December 2026), PTS said the accessibility requirements covered the website header and footer it used to reach product information. PTS said the downloadable repair manual should meet the relevant requirements because it explained how consumers could use the product. PTS also said that supporting screen readers was one way to provide information through more than one sense.",
+  "comparison": [
+    {
+      "point": 1,
+      "excerpt": "We inspected the header and footer as part of our navigation to the product information.",
+      "wording": "In its reply to OnePlus (2 December 2026), PTS said the accessibility requirements covered the website header and footer it used to reach product information.",
+      "check": "PTS included both elements in scope because it used them to reach the product information. This is a reply in the OnePlus case."
+    },
+    {
+      "point": 2,
+      "excerpt": "The document should meet the relevant accessibility requirements because it contains instructions on how consumers can use the product.",
+      "wording": "PTS said the downloadable repair manual should meet the relevant requirements because it explained how consumers could use the product.",
+      "check": "The preceding sentence identifies a repair manual available for consumers to download. Keep “should” and the specific reason. The OxygenOS user manual supplied as aktbilaga 57 is a different document."
+    },
+    {
+      "point": 3,
+      "question_heading": "Information perceivable through more than one sense",
+      "excerpt": "The relevant requirement can be met in several ways. One way of meeting the requirement is to ensure that users can use screen readers.",
+      "wording": "PTS also said that supporting screen readers was one way to provide information through more than one sense.",
+      "check": "The heading of the operator’s third question on p. 2 identifies the requirement. The reply on p. 1 offers one method. It does not confirm that a particular file or site meets the requirements."
+    }
+  ],
+  "limits": "The covering message reports a missing record concerning the repair manual. This does not change the text of point 2 in the supplied correspondence. The disclosure does not establish a final decision, extension, financial penalty or verified corrections.",
+  "review_status": {
+    "source_comparison": "Compared the three statements with the reply and questions in the supplied email chain. English originals, no translation.",
+    "independent_source_fidelity": "Not performed. Pending separate review.",
+    "independent_readability": "Not performed. Pending separate review.",
+    "independent_pr_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "local_checks": {
+    "passed": [
+      "Sweden schema, enforcement fields, evidence fingerprints and claim references",
+      "Rendered Sweden row and unchanged earlier text, including national statistics",
+      "Routing projection and verification dates",
+      "28 enforcement tests and 3 privacy workflow tests",
+      "Whitespace and added-line privacy checks"
+    ],
+    "baseline": "Compared with the recorded testing base. The row map has the same 13 differences outside Sweden. Country validation, six country tests, language audit, sanctions and adoption diagnostics match the baseline.",
+    "limits": "The local table preview used Marked 17.0.5. GitHub runs its own content checks. This report does not certify publication or replace separate reviews."
+  },
+  "testing_pr": 149,
+  "pr_diff_check": {
+    "reviewer": "Codex, drafting context",
+    "head": "e66770a7fc557c7d8d15fc30cfec68e13bac08c7",
+    "scope": "Compared the GitHub draft with the six local files. The Sweden paragraph and update date are the only public changes. The first head passed GitHub content checks. This comparison is separate from the pending independent review."
+  }
+}
