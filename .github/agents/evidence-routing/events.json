@@ -814,6 +814,53 @@
       ]
     },
     {
+      "id": "belgium-economic-inspection-ecommerce-20261110",
+      "country": "Belgium",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-1d8cc47d78245481093744dc",
+        "source-2dff36cc5be652f0ff7b96c2"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "already_present",
+          "reason": "The public page already lists Economic Inspection and ConsumerConnect for e-commerce.",
+          "next_action": "Keep the route. A further complaint does not establish an appeal process.",
+          "pr": 151
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "proposed",
+          "reason": "Describe the authority’s e-commerce procedure, the time for corrections, one-off fines, daily penalties and possible repeat offences.",
+          "next_action": "Keep the amount separate and verify the statutory calculation before changing it.",
+          "pr": 151
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "proposed",
+          "reason": "Record the investigation and the specialist’s non-automated check as of 10 November 2026.",
+          "next_action": "Seek the missing letter and any later status before adding an outcome.",
+          "pr": 151
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "not_applicable",
+          "reason": "The authority referred to EAA requirements without naming a standard or edition.",
+          "next_action": "Keep the adoption page unchanged.",
+          "pr": 151
+        }
+      ]
+    },
+    {
       "id": "world-discovery-9-2026-09-27-535",
       "country": "Bonaire, Sint Eustatius and Saba",
       "destinations": [
@@ -9525,6 +9572,301 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "research_only",
           "reason": "Use of WCAG as technical guidance does not establish national adoption of a standard.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-decisions-20261217",
+      "country": "Sweden",
+      "recorded_on": "2026-12-17",
+      "source_refs": [
+        "source-dee1c34e37ecaecc6f959af3",
+        "source-2a4b0cc40b95ae3e99849214",
+        "source-36b71b5943946881189e900b",
+        "source-4ee5f657cc4cb10867818b63",
+        "source-65b6c0f171910cfb33f19596",
+        "source-9f5b1734bbd503d059d52496",
+        "source-8295a61e9a88f3037848c448",
+        "source-b6ae2f47389599e89a3f497d"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "already_present",
+          "reason": "The PTS guidance link already appears in the Sweden row. The related Accessibility Statement Template.md update separates the cases from the authors’ view.",
+          "next_action": "Keep the authority listing unchanged. Revisit the template if PTS clarifies incorporation by reference.",
+          "pr": 144
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These decisions do not change statutory powers or maximum penalties.",
+          "next_action": "Keep the sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Add five dated requests, their deadlines and how PTS used WCAG. Add the separate Tura closure.",
+          "next_action": "Check future decisions before recording further outcomes.",
+          "pr": 144
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Using WCAG as guidance does not establish adoption of a standard.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-disclosures-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-06a2ed3fbc24593659bdfa2c"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "needs_evidence",
+          "reason": "The company statements do not resolve the open question on incorporation by reference. No new reporting route or change to the authority’s remit is documented.",
+          "next_action": "Retain the Sweden guidance and Accessibility Statement Template.md. Check for an assessment of the terms in 26-1472 or an answer in 26-1790.",
+          "pr": 149
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The disclosure documents no change to sanctions or maximum amounts.",
+          "next_action": "Retain the sanctions page.",
+          "pr": 149
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "The 2 December reply in 26-796 addresses navigation, a consumer-downloadable repair manual and screen readers. Operator reports and disclosure gaps remain research only.",
+          "next_action": "Review se-pts-26-796-20261202 for Sweden, Products. Attribute the assessment to PTS and keep it separate from decisions, deadlines and totals.",
+          "pr": 149
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The inspection protocol and company statements do not establish national adoption of a standard.",
+          "next_action": "Retain the adoption page.",
+          "pr": 149
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-tablets-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-7cf4d19605cd106524a682cb",
+        "source-59571694d462fa04903d528c"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These individual product cases do not change the PTS remit or reporting routes.",
+          "next_action": "Keep the authority listing unchanged.",
+          "pr": 150
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Neither decision imposes a penalty or changes statutory powers.",
+          "next_action": "Keep the sanctions page unchanged.",
+          "pr": 150
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Add the two dated tablet outcomes under Sweden, Products. Distinguish the reason for discontinuing 26-6367 from the limited declaration review in 26-8006.",
+          "next_action": "Check any additional case records separately and retain the national statistics.",
+          "pr": 150
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The decisions do not establish adoption of a standard.",
+          "next_action": "Keep the adoption page unchanged.",
+          "pr": 150
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-closures-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-8b7022f66dcfa6386fee68b5",
+        "source-8c2db71b3c182276ba70b6fd",
+        "source-8651e85502619f2353e97c2f",
+        "source-51966261d8f1dbe0c2039974",
+        "source-e5d0081369ef6534e21f7734",
+        "source-dacb27a637a851e72377fef6",
+        "source-3e78c85012d2d14db38a0e95",
+        "source-77d831f25a8d08dbbb004f56"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The reply concerns access to case notes. It establishes no new reporting channel or change in remit.",
+          "next_action": "Keep the authority listing unchanged.",
+          "pr": 153
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Closing these files does not establish a penalty or a change in statutory powers.",
+          "next_action": "Keep the sanctions page unchanged.",
+          "pr": 153
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Separate the dates of dispatch and administrative closure for three existing PTS cases. Preserve the November figures.",
+          "next_action": "Check any later reports under the new case numbers and keep Apotea separate.",
+          "pr": 153
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "The case notes give no evidence of national standards adoption.",
+          "next_action": "No change to the adoption page.",
+          "pr": 153
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-ellos-disclosure-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-72369ab07351356d7af01afc",
+        "source-3876bf1b7f6fd41960d9c34f",
+        "source-1177e830bc0f0bcda376870c",
+        "source-c520f3d15673c0b7e10319c2"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The disclosure review concerns access to case documents. The reporting routes and remit are unchanged.",
+          "next_action": "Keep the authority listing unchanged."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The disclosure decision concerns confidentiality and the comparison records no sanction.",
+          "next_action": "Keep the sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The existing Ellos case already covers the request for corrective action. The 15 IDs can be grouped, but their individual outcomes remain unknown.",
+          "next_action": "Look for a PTS recheck record or revision history that links individual IDs to reasons before attributing any removal.",
+          "pr": 155
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "These records establish no change in standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-coop-netonnet-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-dd3ccd8c885dd45217d2e57b",
+        "source-435f020c00a5859a6f6ed858",
+        "source-a22043d9a885adad45ea0e7c",
+        "source-1e5f12aff8a63565bfc91c43",
+        "source-dcffc568fcefc828fbd9ac74",
+        "source-cfdfc4ff1ef7f0c673ca3b27",
+        "source-2cb7ebe19aaf6056edf5e6f1",
+        "source-e0acc3610c831388d7ebecc9",
+        "source-cab64194358adc5dbd861edf",
+        "source-c34f9ca9a35a5210c5281033"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The guidance concerns one company’s assessment. The correspondence establishes no new reporting route or general exemption.",
+          "next_action": "Keep the authority listing unchanged."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These documents show no change to statutory sanctions or evidence of a penalty in either case.",
+          "next_action": "Keep the sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The existing case records cover both requests for corrective action. The responses and the protocol changes do not establish later outcomes.",
+          "next_action": "Check for a less redacted Coop annex and NetOnNet response, including the action plan. Seek an explicit PTS reason before attributing any removal or treating either PDF argument as accepted.",
+          "pr": 156
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "The records establish no change in standards adoption.",
           "next_action": "Keep the adoption page unchanged."
         }
       ]

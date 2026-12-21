@@ -1,0 +1,54 @@
+{
+  "country": "Sweden",
+  "base_commit": "25129b39f4f9b9ffb3386bc648207fc0943fd7ed",
+  "reviewed_on": "2026-12-18",
+  "reviewer": "Codex, drafting context",
+  "source_language": "Swedish",
+  "publication_language": "English",
+  "row_sha256": "5bc3c5dd5f3b13568dc4f5feb29b715926241322f83aa7d3567b9bc804f31784",
+  "scope": "Two new paragraphs in Sweden, Products. The existing OnePlus, Tura, Samsung and Google entries, services, national figures and dates are unchanged and were not reassessed.",
+  "comparisons": [
+    {
+      "claim": "se-pts-26-6367-20261117",
+      "evidence": "source-7cf4d19605cd106524a682cb",
+      "reference": "PTS decision of 2026-11-17, case 26-6367, aktbilaga 21. Operative part on p. 1. Background, legal provisions and PTS assessment on p. 2.",
+      "source_excerpt": "Post- och telestyrelsen (PTS) avskriver ärendet. […] Den 8 maj 2026 inledde PTS marknadskontroll avseende surfplatta Huawei MatePad 12X (”Produkten”). Produkten distribueras av CS-Online A/S och tillhandahålls online via deras hemsida. […] PTS har kontrollerat om produkten tillhandahålls på marknaden av CS-Online A/S genom försäljning på CS-Online A/S hemsida www.csmegastore.se. Av utredningen framgår att aktuell Produkt inte längre tillhandahålls på hemsidan. Mot bakgrund av att Produkten inte längre tillhandahålls av CS-Online A/S bedömer PTS att syftet med marknadskontrollen har upphört. Ärendet ska därför avskrivas.",
+      "literal_summary": "PTS discontinues the case. Its investigation shows that the product is no longer offered on the website. As CS-Online A/S no longer supplies the product, PTS considers that the purpose of market surveillance has ceased.",
+      "wording": "On 17 November 2026, PTS discontinued its review of the Huawei MatePad 12X because the distributor, CS-Online A/S, no longer offered the tablet on its Swedish website. The decision did not assess the tablet’s accessibility.",
+      "scope_check": "The decision concerns availability from this distributor. It establishes neither compliance nor withdrawal from the entire Swedish market."
+    },
+    {
+      "claim": "se-pts-26-8006-20261116",
+      "evidence": "source-59571694d462fa04903d528c",
+      "reference": "PTS decision of 2026-11-16, case 26-8006, aktbilaga 11. Subject, operative part and reasons on p. 1.",
+      "source_excerpt": "Post- och telestyrelsen (PTS) avslutar ärendet. […] PTS inledde den 1 september 2026 marknadskontroll av CRELANDER CR 10.1\" Tablet Android 16 2-i-1 Tablet GMS Tab som tillhandahålls av Success Courier SL. Syftet med marknadskontrollen var att utreda om Produktens EU-försäkran om överensstämmelse uppfyller lagkraven. Vid marknadskontrollen har PTS inte funnit några brister i förhållande till de krav som omfattats av granskningen. Det finns därför inte skäl att vidta ytterligare marknadskontrollåtgärder. Ärendet ska avslutas.",
+      "literal_summary": "PTS closes the case. The purpose was to determine whether the product’s EU declaration of conformity met the legal requirements. PTS found no deficiencies in relation to the requirements covered by its review.",
+      "wording": "On 16 November 2026, PTS closed its case concerning the CRELANDER CR 10.1-inch tablet supplied by Success Courier SL. The review covered only the EU declaration of conformity. PTS found no shortcomings under the requirements it checked.",
+      "scope_check": "The finding is confined to the requirements examined for the declaration. It does not establish that PTS tested the tablet’s accessibility."
+    }
+  ],
+  "limits": "The decisions establish the reasons for closing these two cases. The registers identify additional documents and do not establish their contents. No public links to private correspondence.",
+  "review_status": {
+    "source_comparison": "Compared the original decisions with the two English paragraphs.",
+    "independent_source_fidelity": "Not performed. Pending separate review.",
+    "independent_readability": "Not performed. Pending separate review.",
+    "independent_pr_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "local_checks": {
+    "passed": [
+      "Swedish research schema, authority excerpts, file fingerprints, both claim mappings and all six follow-up references",
+      "Rendered Sweden row, date order and unchanged earlier entries",
+      "Generated routing projection and verification dates",
+      "28 enforcement and 3 privacy workflow tests"
+    ],
+    "baseline": "Compared with testing main at the recorded base. The same 13 other row differences block the enforcement map check. Country schema diagnostics, six country test errors, link-language audit, sanctions and adoption failures match the base.",
+    "limits": "The local table preview used Marked 17.0.5. Technical checks do not replace separate source, readability or PR review."
+  },
+  "testing_pr": 150,
+  "pr_diff_check": {
+    "reviewer": "Codex, drafting context",
+    "head": "384a643324862c30b56062b6a3b4533b8f40f365",
+    "scope": "Compared the GitHub draft with the six local files. The two paragraphs are the only public changes. The national figures and the existing 18 December row date are unchanged. The six follow-up references match the case registers. Separate review remains pending."
+  }
+}

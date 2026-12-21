@@ -1,0 +1,142 @@
+{
+  "country": "Sweden",
+  "date": "2026-12-18",
+  "delivery": "sweden-pts-disclosures-2026-12-18",
+  "issuer": "Swedish Post and Telecom Authority (PTS)",
+  "scope": "Three disclosure emails on 18 December 2026. Five of seven requested operator annexes and one PTS email chain. Compared with four responses supplied on 16 December and the original OnePlus and Doro protocols.",
+  "method": "Reviewed the supplied copies and the visible parts of redacted documents. Matched each attachment to the archived copy by SHA-256. The disclosure date is distinct from the dates of the statements and reply. No new decision, penalty or verified completion is documented.",
+  "cases": [
+    {
+      "case": "26-796",
+      "operator": "OnePlus",
+      "sector": "Products",
+      "prior_material": [
+        {
+          "reference": "Operator response supplied 16 December, pp. 1–2",
+          "document_date": "2026-11-25",
+          "sha256": "cb6d3948ef581177e26cc45dc0be43750564b0fb09025de0e8d449bfb21f747e"
+        },
+        {
+          "reference": "Original PTS review protocol, Webb and PDF sheets. Review ended 26 October 2026.",
+          "document_date": null,
+          "sha256": "151235757634462708be308a01671029a6c049dc843141141f96d5946c1c5818"
+        }
+      ],
+      "records": [
+        {
+          "aktbilaga": 56,
+          "sha256": "043628d0f3e6648c1b1f7ddf9d8baf164ee431377ff6d3caf1e0d90c60dbeda8",
+          "description": "OnePlus comments submitted with its response of 25 November.",
+          "review": "All 33 numbered rows match the original protocol outside the operator comment columns. These are operator reports before the PTS reply. No PTS retest is documented.",
+          "web": {
+            "sheet": "Webb, column J",
+            "corrected": 16,
+            "pending_further_guidance": [
+              2,
+              3,
+              5,
+              7,
+              8,
+              10,
+              11,
+              15,
+              16,
+              19,
+              20
+            ],
+            "scope": "Four rows labelled header and six footer. Row 8 is labelled main content but its observation describes header links and contrast."
+          },
+          "pdf": {
+            "sheet": "PDF, column H",
+            "corrected": 6,
+            "pending_further_guidance": []
+          }
+        },
+        {
+          "aktbilaga": 57,
+          "sha256": "d2db0c068e4cca3556834f0cce27c6da4f92d4b1bc460bcb071b29ee9d4bf800",
+          "description": "Swedish OxygenOS 15.0 user manual, 179 PDF pages, version 002. This is separate from the repair manual.",
+          "review": "Checked document structure and text extraction across the file and sampled pages visually. PDF pp. 159–160 describe TalkBack, gestures and privacy. The supplied copy has no extractable text, structure tree or document language. The copying process is unknown. Obtain the original electronic file before drawing conclusions about the six PDF findings."
+        },
+        {
+          "aktbilaga": 58,
+          "sha256": "976a9859c50d4bd3c2042573412b61f4ac2116e986f9f35f7864e5065b17d583",
+          "description": "Partly redacted PTS correspondence. The reply on p. 1 is dated 2 December 2026.",
+          "review": "On p. 2 OnePlus questioned the scope, described some content as intended for professional repairers and requested extra time. PTS asked how much time it needed. No extension is confirmed. Permission on p. 3 to comment in English on this spreadsheet does not establish a general language policy.",
+          "authority_claim": "se-pts-26-796-20261202",
+          "authority_source": "source-06a2ed3fbc24593659bdfa2c"
+        }
+      ],
+      "follow_up": "Clarify whether the 18 December covering message concerns the manual itself or separate correspondence. Point 2 of the reply expressly addresses the repair manual. Obtain any subsequent determination and evidence of retesting.",
+      "scope": "The original protocol identifies OnePlus Nord CE 5. The correspondence concerns access to product information."
+    },
+    {
+      "case": "26-1472",
+      "operator": "Snusbolaget Europa AB",
+      "sector": "E-commerce",
+      "prior_material": [
+        {
+          "reference": "Operator response supplied 16 December, pp. 1–2",
+          "document_date": "2026-11-06",
+          "sha256": "2697283e2110374c0ab5fb945b2cbea04f4c4258cd7c43a9d881337d49fbb8cf"
+        }
+      ],
+      "records": [
+        {
+          "aktbilaga": 19,
+          "sha256": "81818b3a5cf37f4097aab60f5f9a740817d2c7e5aa64d5684a4ca3b6e19d1d84",
+          "description": "Annex 2. Screenshot highlighting product names.",
+          "review": "The operator disputes findings 2 and 57. It considers the names banner labels and favours one heading for the carousel. The image does not establish the underlying markup or a PTS conclusion."
+        },
+        {
+          "aktbilaga": 20,
+          "sha256": "4fe7d472b8212cac484a3331117e572317e324ac8733a4e05649615f43dcc3b2",
+          "description": "Annex 3. Accessibility statement updated 4 November 2026.",
+          "review": "Page 1 expressly makes the statement part of the terms. The 6 November response says the terms were also amended to incorporate it. The terms themselves and any PTS assessment are absent. Pages 3–4 describe a Q1 2027 target, third-party shipping and cookie controls, quarterly automated checks and manual tests. The response qualifies the completion target to matters within the operator’s control."
+        }
+      ],
+      "withheld": "PTS withheld aktbilaga 18 (annex 1, operator measures in column M) in full, citing Chapter 30, Section 23 of the Public Access to Information and Secrecy Act. No row-level status can be inferred.",
+      "follow_up": "Check for a later assessment of incorporation and the disputed headings. Seek any releasable parts of the protocol or a formal written decision if needed."
+    },
+    {
+      "case": "26-5730",
+      "operator": "Doro AB",
+      "sector": "Products",
+      "prior_material": [
+        {
+          "reference": "Operator response supplied 16 December, pp. 1–3",
+          "document_date": null,
+          "sha256": "2443e7e1f73eec351a4576e4b415b26ee585d0243acc177bd3d057aa604d2e91"
+        },
+        {
+          "reference": "Original PTS protocol, Webb and PDF 1 sheets.",
+          "document_date": null,
+          "sha256": "d1e7576f45dd4951b6f48475d556c376aae6257be1efb10809fa9b0db4f83928"
+        }
+      ],
+      "records": [
+        {
+          "aktbilaga": 32,
+          "sha256": "c9019ff4880c6a135b4794f8747f3f6122c0e7255aee3e9814dcb5bea26820dc",
+          "description": "Annex 1. Four pages of English extracts from the Aurora A31 manual, referring to manual pp. 17–18, 81, 83–84 and 118.",
+          "review": "The extracts address accessibility settings, TalkBack and privacy, animation reduction, flashing alerts and photosensitivity. Translation was planned before publication. The earlier response separately reports that checks with Acrobat, PAC and NVDA in Reader missed problems with image alternatives found in further browser and mobile tests."
+        }
+      ],
+      "follow_up": "The response on p. 2 lists a full revised manual as annex 2. It was neither supplied nor explained. Request it before assessing the document structure or treating the changes as published or verified."
+    },
+    {
+      "case": "26-1790",
+      "operator": "IKEA",
+      "sector": "E-commerce",
+      "prior_material": [
+        {
+          "reference": "Operator response supplied 16 December",
+          "document_date": "2026-11-04",
+          "sha256": "617c6a9ba608ce0b9054dbfc12f7dfedecded29c0f64b3edb6a3f14810d19c2b"
+        }
+      ],
+      "records": [],
+      "follow_up": "IKEA asked whether its statement could count as an equivalent document under section 5 of PTSFS 2024:6. On 18 December PTS said it did not hold the requested record. This does not resolve the interpretation."
+    }
+  ]
+}

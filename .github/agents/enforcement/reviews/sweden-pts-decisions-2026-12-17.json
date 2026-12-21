@@ -1,0 +1,113 @@
+{
+  "country": "Sweden",
+  "base_commit": "3e9764871a04adbefc54208e6de12449e3bddc2a",
+  "reviewed_on": "2026-12-17",
+  "reviewer": "Codex, drafting context",
+  "source_language": "Swedish",
+  "publication_language": "English",
+  "row_sha256": "f47f74ef913b92ddd5d770748dd94e586ab245eb77f3d09d46e9874441298d19",
+  "template_sha256": "c87522c6ff64d72f4c017ca1db0229074ec88eb5caf3d0402250d2813f93659f",
+  "scope": "Six PTS decisions and the Swedish section and drafting prompt of the template. The eleven older e-commerce dates and deadlines retain their values. Their punctuation was aligned. Existing product cases, national statistics, closure procedure and MTM paragraphs were not reassessed.",
+  "evidence_record": ".github/agents/research/countries/sweden.json",
+  "protocol_comparison": ".github/agents/research/intakes/sweden-pts-decisions-2026-12-17.json",
+  "comparisons": [
+    {
+      "claim": "se-pts-25-18356-20261214",
+      "evidence": "source-dee1c34e37ecaecc6f959af3",
+      "wording": "Mathem (decision 14 December 2026, deadline 15 May 2027).",
+      "check": "Decision and written reporting deadline checked against PDF pp. 1–2."
+    },
+    {
+      "claim": "se-pts-26-1756-20261214",
+      "evidence": "source-2a4b0cc40b95ae3e99849214",
+      "wording": "Adlibris (decision 14 December 2026, deadline 31 May 2027).",
+      "check": "Decision and written reporting deadline checked against PDF pp. 1–2."
+    },
+    {
+      "claim": "se-pts-25-20462-20261210",
+      "evidence": "source-36b71b5943946881189e900b",
+      "wording": "Apotek Hjärtat (decision 10 December 2026, deadline 10 June 2027).",
+      "check": "Decision and written reporting deadline checked against PDF pp. 1–2."
+    },
+    {
+      "claim": "se-pts-25-20349-20261202",
+      "evidence": "source-4ee5f657cc4cb10867818b63",
+      "wording": "Hemköp (decision 2 December 2026, deadline 2 June 2027).",
+      "check": "Decision and written reporting deadline checked against PDF pp. 1–2."
+    },
+    {
+      "claim": "se-pts-26-1560-20261202",
+      "evidence": "source-65b6c0f171910cfb33f19596",
+      "wording": "Jula (decision 2 December 2026, deadline 2 June 2027).",
+      "check": "Decision and written reporting deadline checked against PDF pp. 1–2."
+    },
+    {
+      "claim": "se-pts-26-7682-20261201",
+      "evidence": "source-9f5b1734bbd503d059d52496",
+      "wording": "On 1 December 2026, PTS closed its case concerning Tura Scandinavia’s CUDY 5G Router P2 REL15/WF6 AX3000. The EU declaration of conformity had omitted Directive (EU) 2019/882. PTS confirmed that the updated declaration met the requirements. The check covered the declaration only.",
+      "check": "PDF pp. 1–3. The declaration was corrected. The decision makes no finding on the accessibility of the router."
+    },
+    {
+      "evidence": [
+        "source-dee1c34e37ecaecc6f959af3",
+        "source-2a4b0cc40b95ae3e99849214",
+        "source-36b71b5943946881189e900b",
+        "source-4ee5f657cc4cb10867818b63",
+        "source-65b6c0f171910cfb33f19596"
+      ],
+      "wording": "In the five December e-commerce decisions, PTS said it used WCAG 2.2 levels A and AA as guidance when interpreting the accessibility requirements. Its sample included the homepage, a product page and the search function.",
+      "check": "The December e-commerce decisions describe WCAG as guidance. Each sample covers the three listed areas."
+    },
+    {
+      "evidence": [
+        "source-b6ae2f47389599e89a3f497d",
+        "source-36b71b5943946881189e900b",
+        "source-4ee5f657cc4cb10867818b63",
+        "source-2a4b0cc40b95ae3e99849214"
+      ],
+      "wording": "In the Ellos and Apotek Hjärtat cases, PTS found that referring to a separate accessibility statement in the terms was insufficient. Ellos had also included a summary. In the Hemköp and Adlibris cases, PTS explained that the information must appear in the terms or another document that serves the same contractual purpose.",
+      "check": "Ellos and Apotek Hjärtat expressly address references. Hemköp and Adlibris describe the role of equivalent contractual documents. The conclusion is case-specific."
+    },
+    {
+      "evidence": [
+        "source-8295a61e9a88f3037848c448",
+        "source-b6ae2f47389599e89a3f497d",
+        "source-36b71b5943946881189e900b"
+      ],
+      "wording": "##### E-commerce services\n\n**How PTS assesses the terms**\n\nIn the Ellos and Apotek Hjärtat cases, the Swedish Post and Telecom Authority (PTS) found that referring to a separate accessibility statement in the terms was insufficient. Ellos also included a summary. To follow the approach PTS took in these cases, include the required information in the terms or an equivalent contractual document.\n\nIn its guidance for websites, PTS also recommends a prominent link on the homepage or easy access from every page, for example in the footer.\n\n**Our view**\n\nWe disagree with PTS about what counts as including the information in the terms. In our view, a direct link to a complete, accessible statement should be sufficient if the terms explicitly make that statement part of the agreement.\n\nA separate accessibility statement remains useful even when the terms contain all the required information. People can find out which tasks may be difficult, what alternatives they can use and how to get help without reading the full contract.",
+      "check": "The first two paragraphs distinguish the PTS decisions from PTS website guidance on discoverability. The authors advocate express inclusion by a direct link as an editorial position. No general ban on links or assurance that linking is legally sufficient."
+    },
+    {
+      "evidence": [
+        "source-8295a61e9a88f3037848c448"
+      ],
+      "wording": "Describe your service and explain how to use it. If the EAA applies, include the required accessibility information in your terms and conditions or an equivalent document. Link to your accessibility statement so people can find it easily.",
+      "check": "The drafting prompt keeps the statement and explains how to follow the PTS approach without treating a summary alone as sufficient."
+    },
+    {
+      "wording": "PTS supplied these decisions on request. They date from 26 June to 14 December 2026. None imposed a financial penalty.",
+      "check": "Range covers the existing Apotea entry through Mathem and Adlibris. The six added decisions contain five requests and one closure. Possible future penalties are not penalties imposed."
+    }
+  ],
+  "review_status": {
+    "source_comparison": "Compared the original decisions, the retained Ellos passage and PTS website guidance with the English draft.",
+    "independent_source_fidelity": "Pending",
+    "independent_readability": "Pending",
+    "independent_pr_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "testing_pr": 144,
+  "local_checks": {
+    "scope": "Parsed the rendered Swedish row and template. Checked 16 decision and deadline pairs, all six new source PDF digests, updated Swedish schemas, claim references, unchanged earlier evidence and November statistics.",
+    "passed": [
+      "git diff --check",
+      "enforcement unit tests",
+      "privacy workflow tests",
+      "verification dates",
+      "routing projection"
+    ],
+    "baseline_comparison": "Compared against testing main at the recorded base. The same 13 map mismatches concern other entries. Country validation and six country tests fail on pre-existing source metadata. Link-language audit, sanctions and adoption diagnostics match the baseline. The Sweden row matches its current map. No unrelated mappings, exceptions or validators were modified.",
+    "limits": "The enforcement checker stops at other rows. Targeted checks do not certify publication or replace independent review."
+  },
+  "privacy_note": "Source extracts omit company registration numbers. References use the PTS case identifier, PDF pages and document fingerprint."
+}
