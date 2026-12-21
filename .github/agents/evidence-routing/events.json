@@ -7439,6 +7439,57 @@
       ]
     },
     {
+      "id": "poland-pfron-reply-20261209",
+      "country": "Poland",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-9c3b52f52ebe7eafd54af2a9",
+        "source-9b6ee88350e30dad85db813d",
+        "source-3b27af8a669eacf4a9fdf522",
+        "source-bdbc434f6d2590a9c7cb124c",
+        "source-064dcdb03133a46dc6157430",
+        "source-33eb05f41b59c73e39779ea9"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "proposed",
+          "reason": "Clarify the public written information duty and multiple sensory channels alongside the existing answer on separate statements.",
+          "next_action": "Keep the reporting routes unchanged. Check any specific technology claim separately.",
+          "pr": 154
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "proposed",
+          "reason": "Explain what the 120-day maximum covers and when the clock starts.",
+          "next_action": "Keep statutory powers separate from actual actions and fines.",
+          "pr": 154
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "proposed",
+          "reason": "Add PFRON’s description of OZ-PAD for businesses. Preserve the October monitoring status.",
+          "next_action": "Obtain dated statistics and the two sector files before describing actual methods or later outcomes.",
+          "pr": 154
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "No standard edition or adoption update was supplied.",
+          "next_action": "Leave the adoption page unchanged.",
+          "pr": 154
+        }
+      ]
+    },
+    {
       "id": "portugal-idipd-annual-report-2025-discovered-20261030",
       "country": "Portugal",
       "recorded_on": "2026-10-30",

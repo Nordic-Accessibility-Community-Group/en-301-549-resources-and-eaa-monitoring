@@ -306,14 +306,19 @@ This information is provided as a community resource and is not legal advice. Pl
       <th scope="row" id="poland" align="left" valign="top">Poland</th>
       <td align="left" valign="top"><p>Economic operators committing the offences listed in Article 73 of the Act of 26 April 2024.</p><p><strong>Products, E-commerce, Banking, Electronic communications, Transport, Audiovisual access and E-books:</strong></p><ul><li>❓ Unknown</li></ul><p><strong>112 emergency calls:</strong></p><ul><li>❓ Unknown</li></ul></td>
       <td align="left" valign="top"><p><strong>EAA areas covered: Unknown</strong></p><p>Up to ten times the previous year’s average monthly national wage, but no more than 10% of turnover in the financial year preceding the penalty year.</p></td>
-      <td align="left" valign="top"><p>❓ Unknown</p></td>
+      <td align="left" valign="top">
+        <p>After an inspection finds non-compliance, the authority can require a business to correct the problems, withdraw a product or stop offering or providing a service.</p>
+        <p>The authority sets a deadline for the business to submit evidence that it has taken the required action. It cannot exceed 120 days from the date the business receives the formal request.</p>
+        <p>PFRON said the deadline depends on the circumstances of each case and the Act sets no minimum period.</p>
+      </td>
       <td align="left" valign="top"><p>The fine cannot exceed either limit: ten times the average monthly wage or 10% of turnover.</p></td>
       <td align="left" valign="top">
         <ul>
-          <li><strong>⚖️ Official law:</strong> <a href="https://eli.gov.pl/api/acts/DU/2024/731/text.html">Act of 26 April 2024, Article 73</a>.</li>
+          <li><strong>⚖️ Official law:</strong> <a href="https://eli.gov.pl/api/acts/DU/2024/731/text.html" hreflang="pl">Act of 26 April 2024, Articles 52, 62 and 73</a>.</li>
+          <li>PFRON, reply on deadlines for submitting evidence (2026-12-09).</li>
         </ul>
       </td>
-      <td align="left" valign="top"><p>2026-09-25</p></td>
+      <td align="left" valign="top"><p>2026-12-18</p></td>
     </tr>
     <tr>
       <th scope="row" id="portugal" align="left" valign="top">Portugal</th>

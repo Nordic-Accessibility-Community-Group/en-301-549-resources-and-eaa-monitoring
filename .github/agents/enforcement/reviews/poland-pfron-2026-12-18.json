@@ -1,0 +1,79 @@
+{
+  "country": "Poland",
+  "base_commit": "d635a2688492569874ae61337f6d1afa7d1d3695",
+  "reviewed_on": "2026-12-18",
+  "reviewer": "Codex, drafting context",
+  "source_languages": [
+    "English",
+    "Polish"
+  ],
+  "publication_language": "English",
+  "correspondence": "source-9c3b52f52ebe7eafd54af2a9",
+  "review_status": {
+    "source_comparison": "Compared the proposed English text against the December reply and Polish sources.",
+    "independent_source_fidelity": "Not performed. Separate review pending.",
+    "independent_readability": "Not performed. Separate review pending.",
+    "independent_pr_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "page": "EAA enforcement tracking.md",
+  "row_sha256": "aaf824afc20b0bd49c530c2a5d43d8215545741ff49728ea6b275075d2b74ff8",
+  "claim": "pl-pfron-assessment-20261209",
+  "scope": "PFRON’s description of assessment and the information duty for services. No update to the last confirmed monitoring status.",
+  "comparisons": [
+    {
+      "reference": "PFRON, 9 December, answer 4. The September portal announcement describes the assessment tool.",
+      "source_refs": [
+        "source-9c3b52f52ebe7eafd54af2a9",
+        "source-9b6ee88350e30dad85db813d"
+      ],
+      "source_excerpt": "narzędzie wspierające ocenę zgodności produktów lub usług",
+      "literal_summary": "A tool supporting assessment of products or services. The reply identifies OZ-PAD and says businesses can use it.",
+      "wording": "PFRON said it assesses compliance against the Polish Accessibility Act (2026-12-09). Businesses can use OZ-PAD, an assessment tool in Mój PFRON, to check whether their products and services meet the Act’s requirements.",
+      "assessment": "No claim that inspectors use it or that a tool establishes compliance. No standard edition supplied."
+    },
+    {
+      "reference": "pl-pfron-monitoring-20261026, October answers 2 and 3.",
+      "wording": "PFRON confirmed that it had begun monitoring accessibility compliance (2026-10-26). Depending on the findings, inspections and administrative decisions may follow. The reply did not confirm whether any measures had been taken or any outcomes reached.",
+      "assessment": "Reply date moved into parentheses. October monitoring, possible inspections, optional dark mode and disclosure limits retain their original scope. The prior findings were compared with the existing evidence record."
+    },
+    {
+      "page": "EAA authorities and reporting by country.md",
+      "row_sha256": "41bae9cff914bdd550dde1c0c64d075076905c16839d479780a162ac3f7f08a3",
+      "source_refs": [
+        "source-bdbc434f6d2590a9c7cb124c",
+        "source-064dcdb03133a46dc6157430",
+        "source-9c3b52f52ebe7eafd54af2a9"
+      ],
+      "claims": [
+        "monitoring-5037a1ed14072bab21fad979",
+        "monitoring-f7e779b376ab7d9d47c9a0ca"
+      ],
+      "reference": "Articles 32(2)(1) and 12(2)(1)(a) and (c), ministry guidance for e-commerce, PFRON answer 5.",
+      "source_excerpt": "za pomocą więcej niż jednego kanału sensorycznego",
+      "literal_summary": "Through more than one sensory channel. Providers must publish accessible written information about the service, use and compliance in their terms or an equivalent document.",
+      "wording": "Service providers must explain what the service offers, how to use it and how it meets accessibility requirements. They must publish this information in their terms of service or an equivalent document. The information must be available in writing, on paper or electronically, and through more than one sensory channel (Articles 12 and 32).",
+      "assessment": "No separate statement requirement was added. The reply does not determine whether accessible HTML alone, speech synthesis or a recording is sufficient."
+    }
+  ],
+  "follow_up": {
+    "records": "The 23 November clarification and the 9 December response concern the 30 October document request and 18 November follow-up. Obtain one e-commerce file and one product file from the relevant holders. No case files or numbers received.",
+    "statistics": "PFRON requested a Polish-language public information application. Keep notifications and company reports separate and identify the authority and reference period.",
+    "method": "The reply refers to statutory provisions for selection and to guidance for closure. It gives no practical selection criteria, methods of independent testing, examples of changed findings or verification after closure."
+  },
+  "research_window": "18 December 2026, approximately 15:18 to 15:26 CET, about two minutes remaining of the country budget. Checked the current reply, earlier correspondence, statutory extracts, the government information page, PFRON roster, notification guidance and portal announcement. Two searches for the tool. The portal itself had no readable content. No account access or submission.",
+  "route_review": "The December question was about access to records. The September Article 67 language claim is additional information. It points to the existing reporting claim by ID to avoid duplicating a contact address or counting a third route. Its wording and status remain unchanged. No public reporting route was changed. The existing agency links and the Financial Ombudsman form returned pages. The PFRON site redirected to its government domain and Gdynia to an English version. The ministry page now opens. No claim of exhaustive channel coverage or of a new language policy.",
+  "checks": {
+    "passed": [
+      "Poland’s country and monitoring schemas, source fingerprints, claim mapping and routing",
+      "Only the Polish rows changed on the three public pages. Marked 18.0.9 and parse5 confirmed five, six and seven cells. The PFRON announcement and statutory text are in Polish.",
+      "Markdown lint, verification dates, 28 enforcement tests, nine watcher tests and three privacy tests"
+    ],
+    "baseline": "The same 13 unrelated enforcement rows differ from their map on the base. Existing country, link-language, sanctions, adoption and legacy Tidy diagnostics were reproduced on the base. The sanctions review records the separate 27-country check."
+  },
+  "testing_pr": 154,
+  "pr_diff_check": {
+    "reviewer": "Codex, drafting context",
+    "scope": "All nine GitHub patches matched the local diff before consolidation. The public text, links and cell counts also matched the rendered GitHub preview. The only public changes are the three Polish rows. The new assessment text identifies a tool for businesses. The October activity date remains unchanged. The service information entry preserves the existing answer on separate statements."
+  }
+}
