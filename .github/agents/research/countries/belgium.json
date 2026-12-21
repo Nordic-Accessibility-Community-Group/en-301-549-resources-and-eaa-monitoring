@@ -221,6 +221,34 @@
         "reviewed_on": "2026-12-08",
         "scope_limit": "Historical attributed reply only. No present-day national policy, legal interpretation, case outcome or fresh public-source verification inferred."
       }
+    },
+    "source-1d8cc47d78245481093744dc": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "French reply from the Economic Inspection’s inspector-jurist, 10 November 2026. Opening status and inline answers to the e-commerce complaint questions, forwarded privately on 15 December 2026.",
+      "passage": "The complaint remained under investigation. Only sworn officers may carry out the check. A specialist in the e-commerce team was responsible in this case. The check used the submitted information and EAA requirements and was not automated. The authority prioritises correction, allows a reasonable time based on the breaches and describes a possible one-off financial penalty. It cannot impose a daily coercive payment. Continuing breaches found at a later check may count as repeat offences and attract higher fines.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "Compared the forwarded French text with the HTML reply, including the colour-coded answers, sender role, functional mailbox and date. The digest covers the complete decoded text/plain part of the forward (UTF-8, original CRLF, 12,399 bytes). The headers of the original reply were quoted in the forward. Sender identity was not independently authenticated. The admissibility letter mentioned on 6 October was absent.",
+      "correspondence_review": {
+        "authority": "Belgian Economic Inspection, SPF Economie",
+        "source_date": "2026-11-10",
+        "document_sha256": "b2c4ea6a2b0d505873a0ccda75f5125347bc462880eed0696bc0bff7c37f9f5c",
+        "reviewed_by": "Codex, supplied correspondence review in drafting context",
+        "reviewed_on": "2026-12-18",
+        "scope_limit": "One reported investigation and the authority’s description of its e-commerce procedure. No case identifier, finding, imposed penalty, total, full audit or current status is established."
+      }
+    },
+    "source-2dff36cc5be652f0ff7b96c2": {
+      "url": "https://news.economie.fgov.be/251714-directive-sur-l-accessibilite-un-pas-en-avant-pour-une-societe-plus-inclusive/",
+      "source_type": "official_authority_publication",
+      "reference": "SPF Economie, Directive sur l’accessibilité, 2 July 2025, concluding paragraphs on supervision and administrative sanctions.",
+      "passage": "Economic Inspection oversees e-commerce and consumer banking services. The announcement describes administrative penalties of up to EUR 200,000 or 6% of annual turnover for the most serious infringements.",
+      "attempted_on": "2026-12-18",
+      "retrieved_on": "2026-12-18",
+      "access_result": "reachable",
+      "provenance_note": "French authority announcement reviewed for remit and context. It does not identify this complaint, describe the specific check or establish the current offence-by-offence calculation."
     }
   },
   "domains": {
@@ -637,13 +665,14 @@
         "2026-10-06 update: September 28 and October 6 replies resolve mandatory public availability in terms/equivalent; earlier unanswered-question notes are historical. Dedicated webpage and exact oral delivery method remain unestablished. Product-authority conflict remains unrelated and unresolved.",
         "Publication preparation 2026-10-30: dated authority reply additions reviewed for source fidelity; historical questions above are retained. See enforcement/reviews/authority-replies-2026-10-30.json for exact public wording and limits.",
         "Monday closeout 2026-12-06: completed deferred source review; evidence source-6c2a16afdc72cde9eb99072c, source-651a4f40253e7833e6f1b205. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status.",
-        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-belgium): Research only: public information duties and reporting routes are already present. CSAM/organisation-role login remains an authenticated-intake limitation, not an instruction to the maintainer to log in. Notification is not approval. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope."
+        "Current delivery disposition 6 December 2026 (watcher-queued-presentation-20261206-belgium): Research only: public information duties and reporting routes are already present. CSAM/organisation-role login remains an authenticated-intake limitation, not an instruction to the maintainer to log in. Notification is not approval. Earlier source observations and task notes remain historical; this disposition supersedes generic pending-presentation instructions for this bounded queue. No new maintainer source check is required for the proposed scope.",
+        "2026-12-18, source-1d8cc47d78245481093744dc. The inspector referred to the existing division of EAA responsibilities and ConsumerConnect. A further complaint can address other issues or inadequate corrections. The answer does not establish a right of appeal or a duty to give case updates. Keep the existing reporting routes."
       ]
     },
     "sanctions": {
       "record_type": "sanctions_review_notes",
-      "last_checked": "2026-09-25",
-      "review_note": "External source checked; official penalty verification pending.",
+      "last_checked": "2026-12-18",
+      "review_note": "External source checked; official penalty verification pending. On 2026-12-18 the e-commerce procedure was checked against source-1d8cc47d78245481093744dc. The scope of the existing Fieldfisher figure remains unverified against legislation. The reply gives no amount and does not report any fine in this case.",
       "public_page": "EAA sanctions.md#belgium",
       "source_snapshot": "https://github.com/erikgustafsson/en-301-549-resources-and-eaa-monitoring-testing/blob/e617dc2866da2c73165ee2b632251ff8094cf914/EAA%20sanctions.md#belgium",
       "editorial_reviews": [
@@ -673,11 +702,30 @@
           ]
         }
       ],
-      "public_row_sha256": "aa5316459995637e4a88513cb9c7fa61c00190b649a3c521da6a2a2ea217259f",
+      "public_row_sha256": "5b2d4f2c64f1cdd3f36fe5f446f2c58239aebac580955986df530d815ca303e2",
       "language_check": "language-check.json",
       "source_refs": [
         "source-d392fa207a0e80a94051cb39",
         "source-535474e59e4be2cb0cc1cb32"
+      ],
+      "additional_research": [
+        {
+          "reviewed_on": "2026-12-18",
+          "source_refs": [
+            "source-1d8cc47d78245481093744dc"
+          ],
+          "scope": "Economic Inspection response about e-commerce",
+          "procedure": "The authority prioritises correction and sets a reasonable period according to the breaches found. It may impose a single financial penalty if warranted and cannot impose a daily coercive payment. A later check may identify continuing breaches as repeat offences with potentially higher fines.",
+          "qualification": "The reply says payment ends the public prosecution for that matter. It does not suggest that payment buys permission to continue the breach. Check the precise legal mechanism before publishing that point. No fixed deadline or penalty in this case was reported."
+        },
+        {
+          "reviewed_on": "2026-12-18",
+          "source_refs": [
+            "source-2dff36cc5be652f0ff7b96c2"
+          ],
+          "scope": "Background on the existing amount",
+          "next_check": "Verify current statutory provisions, offences, sector boundaries and the turnover calculation before revising the public amounts. The 2025 announcement is contextual evidence only."
+        }
       ]
     },
     "enforcement": {
@@ -686,15 +734,17 @@
       "created_on": "2026-09-25",
       "research_state": "partially_researched",
       "search_result": "reportable_activity_found",
-      "attempted_on": "2026-10-06",
-      "verified_on": "2026-10-06",
+      "attempted_on": "2026-12-18",
+      "verified_on": "2026-12-18",
       "knowledge_notes": [
         "No public country row is required for research coverage. The bounded search below does not establish absence of enforcement.",
         "All Monitoring agencies research, 25 September 2026: Read 2 July 2025 FOD announcement. Its general statement that Economic Inspection checks e-commerce and banking does not identify a completed or specifically announced inspection campaign. No public entry added from powers/guidance alone.",
         "Cross-page intake 2026-09-25: The monitoring record contains Inter's contextual observations on early enforcement and unavailable statistics. This is not competent monitoring-body verification; retain as a secondary lead, not a finding that enforcement exists or does not exist. Canonical source/provenance: ../../research/belgium.json. This repository-only handoff is not a new country source-verification pass.",
         "2026-10-06 intake: direct Economic Inspection correspondence replaces reliance on the Inter lead for the narrow historical finding below. Previously recorded unknowns remain historical; no counts, issued warnings, fines or outcomes established. Source date differs from observation date.",
         "On 5 January 2026 Economic Inspection said it could not provide further details about the number of ongoing investigations or complaints received. This is not evidence of zero cases. Source source-371984850c405a313e6925c6.",
-        "Monday closeout 2026-12-06: completed deferred source review; evidence source-6c2a16afdc72cde9eb99072c, source-651a4f40253e7833e6f1b205. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status. Guidance/coordination/proposals do not establish an actual infringement or penalty."
+        "Monday closeout 2026-12-06: completed deferred source review; evidence source-6c2a16afdc72cde9eb99072c, source-651a4f40253e7833e6f1b205. Research-only; existing claims, correspondence and verification dates preserved. See source-specific review_limit. No public-page change or new factual verification status. Guidance/coordination/proposals do not establish an actual infringement or penalty.",
+        "2026-12-18, source-1d8cc47d78245481093744dc. The individual check described in November adds detail beyond the January reply. It says nothing about the proportion of automated checks or the total number of complaints. The reply does not link this file to any earlier investigation.",
+        "The inspector cited the confidentiality of criminal investigations when declining to share details. The authority said it has no official list of inaccessible websites and covers the EAA in its annual report. This does not establish that individual outcomes are published. See source-1d8cc47d78245481093744dc."
       ],
       "public_entry_ids": [
         "belgium-official-reply-20261030"
@@ -715,6 +765,15 @@
           "sources_checked": [],
           "limitations": "Private-safe fingerprint and correspondence evidence retained; no raw email publication. Documentary scope only; no new country-wide search or outcome inference.",
           "next_check": "Review dated attributed public enforcement proposal if authorized."
+        },
+        {
+          "attempted_on": "2026-12-18",
+          "scope": "Reviewed the French reply in the forwarded message and checked the SPF Economie announcement for sector responsibilities. Compared the existing December 2025 and January 2026 records.",
+          "sources_checked": [
+            "https://news.economie.fgov.be/251714-directive-sur-l-accessibilite-un-pas-en-avant-pour-une-societe-plus-inclusive/"
+          ],
+          "limitations": "The message refers to the October letter on admissibility. Its contents and any later decision are unknown. The authority described its check without specifying audit coverage or technical standards.",
+          "next_check": "Obtain the original letter and any dated follow-up before reporting admissibility or an outcome."
         }
       ],
       "claims": [
@@ -744,6 +803,31 @@
             "source-0907bbc5c6ae1e8dfbca7bfe",
             "source-371984850c405a313e6925c6"
           ]
+        },
+        {
+          "id": "be-economic-inspection-ecommerce-20261110",
+          "kind": "case",
+          "text": "Economic Inspection reported that it was still investigating a complaint about the accessibility of an e-commerce service (2026-11-10). A specialist in its e-commerce team was checking the service against the EAA requirements using information from the complainant. The check was not automated.",
+          "authority_or_court": "Belgian Economic Inspection, SPF Economie",
+          "case_identifier": null,
+          "sectors": [
+            "E-commerce"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "The inspector explicitly identified the EAA requirements as the basis for this e-commerce check.",
+          "action_type": "Investigation of an e-commerce accessibility complaint",
+          "procedural_stage": "investigation",
+          "stage_detail": "The file was still under investigation on the reply date. The date the investigation began is unknown.",
+          "event_on": null,
+          "published_on": null,
+          "verified_on": "2026-12-18",
+          "status": "verified",
+          "statistics": null,
+          "uncertainty": "The check was not automated in this case. Its extent, findings, later status and any action taken are unknown.",
+          "next_check": "Check any further authority correspondence for a dated decision.",
+          "source_refs": [
+            "source-1d8cc47d78245481093744dc"
+          ]
         }
       ],
       "questions": [
@@ -758,6 +842,12 @@
           "question": "The monitoring record contains Inter's contextual observations on early enforcement and unavailable statistics. This is not competent monitoring-body verification; retain as a secondary lead, not a finding that enforcement exists or does not exist.",
           "owner": "Enforcement researcher",
           "resolved_when": "Canonical evidence is inspected and a supported, dated public-entry proposal or reasoned research-only disposition is recorded."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "What did the 6 October letter say about admissibility, and has the authority provided an update since 10 November?",
+          "owner": "Maintainer",
+          "resolved_when": "The original letter and any subsequent updates have been reviewed separately, with dates and scope recorded."
         }
       ]
     },
@@ -1138,6 +1228,53 @@
           "reason": "No new claim for this destination established by the retired-sheet intake.",
           "next_action": "No change from this intake.",
           "pr": 124
+        }
+      ]
+    },
+    {
+      "id": "belgium-economic-inspection-ecommerce-20261110",
+      "country": "Belgium",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-1d8cc47d78245481093744dc",
+        "source-2dff36cc5be652f0ff7b96c2"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "already_present",
+          "reason": "The public page already lists Economic Inspection and ConsumerConnect for e-commerce.",
+          "next_action": "Keep the route. A further complaint does not establish an appeal process.",
+          "pr": 151
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "proposed",
+          "reason": "Describe the authority’s e-commerce procedure, the time for corrections, one-off fines, daily penalties and possible repeat offences.",
+          "next_action": "Keep the amount separate and verify the statutory calculation before changing it.",
+          "pr": 151
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "proposed",
+          "reason": "Record the investigation and the specialist’s non-automated check as of 10 November 2026.",
+          "next_action": "Seek the missing letter and any later status before adding an outcome.",
+          "pr": 151
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/belgium.json",
+          "disposition": "not_applicable",
+          "reason": "The authority referred to EAA requirements without naming a standard or edition.",
+          "next_action": "Keep the adoption page unchanged.",
+          "pr": 151
         }
       ]
     }

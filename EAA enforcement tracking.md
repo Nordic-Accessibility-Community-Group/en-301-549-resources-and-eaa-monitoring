@@ -44,13 +44,13 @@ Type can be:
   <tr>
     <th scope="row" align="left" valign="top">Belgium</th>
     <td align="left" valign="top">Monitoring agency</td>
-    <td align="left" valign="top">Investigation reported, December 2025</td>
+    <td align="left" valign="top">Investigation reported, November 2026</td>
     <td align="left" valign="top">
-      <p>Economic Inspection’s reply of 19 December 2025 covered only its responsibilities for consumer banking and e-commerce. It reported that it had received consumer complaints and launched investigations since 28 June 2025.</p>
-      <p>The supplied replies did not confirm the number of complaints or investigations, whether any warnings or penalties had been issued, or any outcomes.</p>
+      <p>Economic Inspection reported that it was still investigating a complaint about the accessibility of an e-commerce service (2026-11-10). A specialist in its e-commerce team was checking the service against the EAA requirements using information from the complainant. The check was not automated.</p>
+      <p>Economic Inspection’s earlier reply covered only consumer banking and e-commerce (2025-12-19). It reported receiving consumer complaints and opening investigations since 28 June 2025. It gave no totals or case outcomes and did not say whether it had issued warnings or imposed penalties.</p>
     </td>
     <td align="left" valign="top">2026-10-30</td>
-    <td align="left" valign="top">2026-10-30</td>
+    <td align="left" valign="top">2026-12-18</td>
   </tr>
   <tr>
     <th scope="row" align="left" valign="top">Czech Republic</th>
