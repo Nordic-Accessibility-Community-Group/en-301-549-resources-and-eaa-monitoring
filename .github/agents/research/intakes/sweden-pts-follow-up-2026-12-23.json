@@ -1,0 +1,42 @@
+{
+  "country": "Sweden",
+  "recorded_on": "2026-12-23",
+  "delivery": "sweden-pts-follow-up-2026-12-23",
+  "record": ".github/agents/research/countries/sweden.json",
+  "source_refs": [
+    "source-39efe3d4ec0270d2f2e1226b",
+    "source-77d831f25a8d08dbbb004f56"
+  ],
+  "scope": "Clarify PTS follow-up after a corrective deadline and separate it from administrative closure.",
+  "findings": [
+    {
+      "step": "Deadline",
+      "evidence": "source-39efe3d4ec0270d2f2e1226b",
+      "interpretation": "PTS sets a reminder and considers further action individually if a report is missing."
+    },
+    {
+      "step": "Review",
+      "evidence": "source-39efe3d4ec0270d2f2e1226b",
+      "interpretation": "The duty to reassess the listed issues does not prescribe fresh technical tests in every case. PTS records its assessment in a decision when it finds the problems fixed."
+    },
+    {
+      "step": "Later inspection",
+      "evidence": "source-39efe3d4ec0270d2f2e1226b",
+      "interpretation": "Prior findings may prompt a later inspection. This is separate from checking the issues in the corrective decision."
+    },
+    {
+      "case": "25-18359",
+      "deadline": "2026-12-18",
+      "as_of": "2026-12-22",
+      "new_case_reported": false,
+      "report_received": null,
+      "review_outcome": null,
+      "evidence": "source-39efe3d4ec0270d2f2e1226b"
+    }
+  ],
+  "limits": "No automatic escalation, missed Apotea deadline or successful remediation inferred.",
+  "open_questions": [
+    "Did PTS receive Apotea’s report under 25-18359 or another reference? Has it started or documented the reassessment?"
+  ],
+  "next_check": "Request the Apotea filing, any new reference and the assessment."
+}

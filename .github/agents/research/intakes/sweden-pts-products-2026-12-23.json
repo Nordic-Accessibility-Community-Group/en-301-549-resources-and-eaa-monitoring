@@ -1,0 +1,83 @@
+{
+  "country": "Sweden",
+  "recorded_on": "2026-12-23",
+  "delivery": "sweden-pts-products-2026-12-23",
+  "record": ".github/agents/research/countries/sweden.json",
+  "source_refs": [
+    "source-a2f8f417a8c9caccbd932503",
+    "source-8509186500a64cf9277fa740",
+    "source-4d28a9f9da7393e81e3a1e8a",
+    "source-9e9b56dd985af652519a7ab3",
+    "source-f1dc88bb60b99522ae2df26b",
+    "source-8dc14befb04ffce68759eeff",
+    "source-a9950668429e432b3ee62258",
+    "source-2ec7f5cf937878eddf14a81c",
+    "source-c3dfe71c6e076f48d275e1f9",
+    "source-7cf4d19605cd106524a682cb",
+    "source-2713edbb6a9f224bac168533",
+    "source-8344cb5588b3b80571269db3",
+    "source-4e267dab9566abfdf517a414",
+    "source-59571694d462fa04903d528c"
+  ],
+  "scope": "Distinguish product availability from checks of declarations and product information.",
+  "findings": [
+    {
+      "case": "26-13857",
+      "operator": "Power International",
+      "product": "the Conecto CR1500 AX1500 Wi-Fi 6 router",
+      "decision": "2026-10-22",
+      "source_ref": "source-a2f8f417a8c9caccbd932503",
+      "scope": "The declaration met the requirements PTS checked. No technical finding about device accessibility."
+    },
+    {
+      "case": "26-6140",
+      "operator": "Komplett",
+      "product": "the iPhone 16",
+      "decision": "2026-07-03",
+      "source_ref": "source-8509186500a64cf9277fa740",
+      "scope": "The declaration met the requirements PTS checked. No technical finding about device accessibility."
+    },
+    {
+      "case": "25-18805",
+      "operator": "HP",
+      "product": "the HP ProBook 440 G10",
+      "decision": "2026-04-23",
+      "source_ref": "source-4d28a9f9da7393e81e3a1e8a",
+      "scope": "The reason for discontinuance was market availability. No finding on conformity."
+    },
+    {
+      "case": "25-18817",
+      "source_refs": [
+        "source-9e9b56dd985af652519a7ab3",
+        "source-f1dc88bb60b99522ae2df26b",
+        "source-8dc14befb04ffce68759eeff"
+      ],
+      "scope": "The July material covers web information and a PDF manual. The reporting deadline in the later decision stays unchanged. No new inspection of handset functions."
+    },
+    {
+      "case": "26-6367",
+      "source_refs": [
+        "source-a9950668429e432b3ee62258",
+        "source-2ec7f5cf937878eddf14a81c",
+        "source-c3dfe71c6e076f48d275e1f9",
+        "source-7cf4d19605cd106524a682cb"
+      ],
+      "scope": "PTS redirected the inquiry to CS-Online. The distributor described a returned unit sold in Germany. The PTS note confirms that availability at this distributor explains the closure."
+    },
+    {
+      "case": "26-8006",
+      "source_refs": [
+        "source-2713edbb6a9f224bac168533",
+        "source-8344cb5588b3b80571269db3",
+        "source-4e267dab9566abfdf517a414",
+        "source-59571694d462fa04903d528c"
+      ],
+      "scope": "The file note records a change of product. The declaration lists W30 and repeats W302025001 as a document number. Keep the product identifier and declaration number separate. The decision covers the declaration only."
+    }
+  ],
+  "limits": "The records do not establish an assessment of all product functions. No aggregate has been recalculated.",
+  "open_questions": [
+    "How does the W30 declaration map to the replacement CRELANDER product in 26-8006?"
+  ],
+  "next_check": "Keep the three older closures distinct from the existing cases and seek model-specific evidence if needed."
+}

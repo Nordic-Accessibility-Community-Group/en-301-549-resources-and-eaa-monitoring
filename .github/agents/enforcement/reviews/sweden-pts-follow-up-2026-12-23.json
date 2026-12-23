@@ -1,0 +1,42 @@
+{
+  "country": "Sweden",
+  "reviewed_on": "2026-12-23",
+  "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+  "input_row_sha256": "af245656f9b7d875e56c96d2927d52c017987b28fdc463aa511a9d65fbb33dc9",
+  "row_sha256": "af70eabbba1892e100e21c03b554b7823003ba63862d0e273c489b2543852d4c",
+  "intake": ".github/agents/research/intakes/sweden-pts-follow-up-2026-12-23.json",
+  "source_language": "Swedish",
+  "publication_language": "English",
+  "scope": "Clarify PTS follow-up after a corrective deadline and separate it from administrative closure.",
+  "public_wording": [
+    "PTS uses reminders to track deadlines. After each deadline, it reviews the problems listed in the decision. PTS decides in each case whether written evidence is enough or further checks are needed. If a company fails to report on time, PTS considers what action to take, including whether to open a new case (PTS reply, 2026-12-22)."
+  ],
+  "comparisons": [
+    {
+      "claim": "se-pts-follow-up-20261222",
+      "evidence": [
+        "source-39efe3d4ec0270d2f2e1226b",
+        "source-77d831f25a8d08dbbb004f56"
+      ],
+      "assessment": "PTS assesses the evidence for the issues covered by the decision. A separate later inspection is possible.",
+      "scope_limit": "The reply does not specify a standard test suite, grace period or automatic sanction."
+    }
+  ],
+  "limits": "No automatic escalation, missed Apotea deadline or successful remediation inferred.",
+  "unchanged": "Existing claims, source records and historical statistics outside this update were retained without fresh verification.",
+  "review_status": {
+    "source_comparison": "Compared supplied records and the wording in the drafting context.",
+    "independent_source_review": "Pending",
+    "independent_B2_review": "Pending",
+    "independent_PR_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "checks": "Checked country schema, evidence fingerprints and references, HTML structure, retained links and Swedish or Polish row mapping. The 13 existing mismatches elsewhere in the enforcement map remain. See the pull request for the comparison with the base.",
+  "live_transfer": {
+    "testing_head": "00c82624bed96db616c9f25f9354d9dbb3ca4b16",
+    "testing_merge": "dce2b7ef228c188396baffc32a4852e2de4158f8",
+    "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+    "row_sha256": "bab85cc68298dd14f5b557ec881f68b62d13f65434459ab033a360430c8f1b50",
+    "scope": "The combined public update preserves the tested wording. The separate Konsumentverket change in live PR #131 is excluded. The original review and its row fingerprints above describe the testing version."
+  }
+}

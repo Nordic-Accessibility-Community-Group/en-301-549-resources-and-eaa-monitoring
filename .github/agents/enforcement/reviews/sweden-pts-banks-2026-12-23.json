@@ -1,0 +1,62 @@
+{
+  "country": "Sweden",
+  "reviewed_on": "2026-12-23",
+  "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+  "input_row_sha256": "af70eabbba1892e100e21c03b554b7823003ba63862d0e273c489b2543852d4c",
+  "row_sha256": "d11334f0594a77657cb50c0c91c33bdea80adb796df126e36ad07d0f304a5b9b",
+  "intake": ".github/agents/research/intakes/sweden-pts-banks-2026-12-23.json",
+  "source_language": "Swedish",
+  "publication_language": "English",
+  "scope": "Record the ten initial bank cases and the announced 2027 supervision.",
+  "public_wording": [
+    "Banking: In 2026, PTS reviewed reports from ten banks about accessibility problems in their services. It asked the banks what they had done, then closed the cases and asked them to fix the remaining problems. PTS plans to start new checks in 2027. These may cover websites and mobile apps (PTS reply, 2026-12-21).",
+    "On 8 September 2026, PTS announced that checks of banking services had begun, targeting larger operators established in Sweden. The checks would start with these operators’ reports of shortcomings. Work was planned for 2026–2027. Official authority publication: PTS banking supervision."
+  ],
+  "comparisons": [
+    {
+      "claim": "se-pts-banks-20261221",
+      "evidence": [
+        "source-e3bc9a1e6744655f4dee9a35",
+        "source-441866f9b556277927a7f63b",
+        "source-49aed663828d9ecbd1567da5",
+        "source-9627fc3fa4ae3d250c1c0b10",
+        "source-72d816d8ecf026beda887090",
+        "source-226ac47dade8c3300b5e58b5",
+        "source-9fe28fa89e1c9ab45cf17328",
+        "source-c9e9a7312ab7cc85616b6fd6",
+        "source-2091a3baf99bc4f6b6978092",
+        "source-fcd401cfeca5da90df4e6b5c",
+        "source-2563afc5407791995ca3827e"
+      ],
+      "assessment": "The ten letters close the initial cases and leave remaining work with the providers.",
+      "scope_limit": "Closure does not confirm that all defects were fixed."
+    },
+    {
+      "claim": "se-pts-banks-2027-plan",
+      "evidence": [
+        "source-e3bc9a1e6744655f4dee9a35",
+        "source-49aed663828d9ecbd1567da5",
+        "source-441866f9b556277927a7f63b"
+      ],
+      "assessment": "Sector plan for 2027. PTS said it will follow up with SEB and may follow up with the nine others.",
+      "scope_limit": "No 2027 inspection or outcome established."
+    }
+  ],
+  "limits": "One aggregate and ten supporting letters. No later inspection results or penalties established.",
+  "unchanged": "Existing claims, source records and historical statistics outside this update were retained without fresh verification.",
+  "review_status": {
+    "source_comparison": "Compared supplied records and the wording in the drafting context.",
+    "independent_source_review": "Pending",
+    "independent_B2_review": "Pending",
+    "independent_PR_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "checks": "Checked country schema, evidence fingerprints and references, HTML structure, retained links and Swedish or Polish row mapping. The 13 existing mismatches elsewhere in the enforcement map remain. See the pull request for the comparison with the base.",
+  "live_transfer": {
+    "testing_head": "aa2712cfcd54a9c2a4b64dd05f774cde8089e772",
+    "testing_merge": "099639b6c732675c12e6e1bea9d266ff30842fae",
+    "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+    "row_sha256": "bab85cc68298dd14f5b557ec881f68b62d13f65434459ab033a360430c8f1b50",
+    "scope": "The combined public update preserves the tested wording. The separate Konsumentverket change in live PR #131 is excluded. The original review and its row fingerprints above describe the testing version."
+  }
+}

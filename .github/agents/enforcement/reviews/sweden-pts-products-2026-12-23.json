@@ -1,0 +1,58 @@
+{
+  "country": "Sweden",
+  "reviewed_on": "2026-12-23",
+  "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+  "input_row_sha256": "d11334f0594a77657cb50c0c91c33bdea80adb796df126e36ad07d0f304a5b9b",
+  "row_sha256": "efd8588db708deba8cd2deb65aff3ed5ffd1a1a7ef994abadb5ed5b47966dc24",
+  "intake": ".github/agents/research/intakes/sweden-pts-products-2026-12-23.json",
+  "source_language": "Swedish and English",
+  "publication_language": "English",
+  "scope": "Distinguish product availability from checks of declarations and product information.",
+  "public_wording": [
+    "PTS closed its case with Power International about the Conecto CR1500 AX1500 router on 22 October 2026 and its case with Komplett about the iPhone 16 on 3 July 2026. PTS checked only the EU declarations of conformity. Both declarations met the requirements it reviewed.",
+    "On 23 April 2026, PTS discontinued its review of the HP ProBook 440 G10 because the laptop was no longer available online in Sweden."
+  ],
+  "comparisons": [
+    {
+      "claim": "se-pts-26-13857-20261022",
+      "evidence": [
+        "source-a2f8f417a8c9caccbd932503"
+      ],
+      "assessment": "The declaration met the requirements PTS checked. No technical finding about device accessibility.",
+      "scope_limit": "The declaration met the requirements PTS checked. No technical finding about device accessibility."
+    },
+    {
+      "claim": "se-pts-26-6140-20260703",
+      "evidence": [
+        "source-8509186500a64cf9277fa740"
+      ],
+      "assessment": "The declaration met the requirements PTS checked. No technical finding about device accessibility.",
+      "scope_limit": "The declaration met the requirements PTS checked. No technical finding about device accessibility."
+    },
+    {
+      "claim": "se-pts-25-18805-20260423",
+      "evidence": [
+        "source-4d28a9f9da7393e81e3a1e8a"
+      ],
+      "assessment": "The reason for discontinuance was market availability. No finding on conformity.",
+      "scope_limit": "The reason for discontinuance was market availability. No finding on conformity."
+    }
+  ],
+  "limits": "The records do not establish an assessment of all product functions. No aggregate has been recalculated.",
+  "unchanged": "Existing claims, source records and historical statistics outside this update were retained without fresh verification.",
+  "review_status": {
+    "source_comparison": "Compared supplied records and the wording in the drafting context.",
+    "independent_source_review": "Pending",
+    "independent_B2_review": "Pending",
+    "independent_PR_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "checks": "Checked country schema, evidence fingerprints and references, HTML structure, retained links and Swedish or Polish row mapping. The 13 existing mismatches elsewhere in the enforcement map remain. See the pull request for the comparison with the base.",
+  "live_transfer": {
+    "testing_head": "2685840a958aaf85d0f6b879107a61c7d12fbac0",
+    "testing_merge": "6035913c6a09a1526bbd388d5dfa7915d177e1f3",
+    "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+    "row_sha256": "bab85cc68298dd14f5b557ec881f68b62d13f65434459ab033a360430c8f1b50",
+    "scope": "The combined public update preserves the tested wording. The separate Konsumentverket change in live PR #131 is excluded. The original review and its row fingerprints above describe the testing version."
+  }
+}

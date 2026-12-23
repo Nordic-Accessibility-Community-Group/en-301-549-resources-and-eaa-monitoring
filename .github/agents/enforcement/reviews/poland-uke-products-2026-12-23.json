@@ -1,0 +1,41 @@
+{
+  "country": "Poland",
+  "reviewed_on": "2026-12-23",
+  "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+  "input_row_sha256": "aaf824afc20b0bd49c530c2a5d43d8215545741ff49728ea6b275075d2b74ff8",
+  "row_sha256": "204c4297bb4c9c77d07875837873e04e5890269c721098a73adeb371c7a769b9",
+  "intake": ".github/agents/research/intakes/poland-uke-products-2026-12-23.json",
+  "source_language": "Polish",
+  "publication_language": "English",
+  "scope": "Report UKE’s zero product inspections over its specified period.",
+  "public_wording": [
+    "Poland’s Office of Electronic Communications (UKE) reported that it had conducted no product inspections under the Polish Accessibility Act from 28 June 2025 to 22 December 2026. This figure covers only UKE’s product inspections."
+  ],
+  "comparisons": [
+    {
+      "claim": "pl-uke-product-inspections-20261222",
+      "evidence": [
+        "source-89901010c1b8186a7bd0b581"
+      ],
+      "assessment": "UKE reported zero product inspections under this Act during the period. No individual proceeding was identified.",
+      "scope_limit": "Other regulators, services, complaints and monitoring outside formal product inspections are outside this figure."
+    }
+  ],
+  "limits": "The reported count covers one authority and one type of activity. The August parliamentary account remains an indirect source. No broader inactivity inferred.",
+  "unchanged": "Existing claims, source records and historical statistics outside this update were retained without fresh verification.",
+  "review_status": {
+    "source_comparison": "Compared supplied records and the wording in the drafting context.",
+    "independent_source_review": "Pending",
+    "independent_B2_review": "Pending",
+    "independent_PR_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "checks": "Checked country schema, evidence fingerprints and references, HTML structure, retained links and Swedish or Polish row mapping. The 13 existing mismatches elsewhere in the enforcement map remain. See the pull request for the comparison with the base.",
+  "live_transfer": {
+    "testing_head": "966469c29657c0444b0c9fbb6e7e02199f4b0425",
+    "testing_merge": "a186894919680b1d5b6f87b1fc11fee2c3b8877d",
+    "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+    "row_sha256": "204c4297bb4c9c77d07875837873e04e5890269c721098a73adeb371c7a769b9",
+    "scope": "The combined public update preserves the tested wording. The separate Konsumentverket change in live PR #131 is excluded. The original review and its row fingerprints above describe the testing version."
+  }
+}
