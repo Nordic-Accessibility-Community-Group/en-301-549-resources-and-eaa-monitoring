@@ -9764,6 +9764,54 @@
       ]
     },
     {
+      "id": "sweden-konsumentverket-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-c8048f18dbf22fda828e9168",
+        "source-4e5bdcba077aac9d16014378",
+        "source-187b0ecf33bec3bd18e407ff"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "English confirmed for company defect reports to Konsumentverket.",
+          "next_action": "Keep exemption routes and languages unresolved until confirmed.",
+          "pr": 152
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The replies give no penalty amounts or changes in powers.",
+          "next_action": "Keep the sanctions page unchanged.",
+          "pr": 152
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Report the limited November figures and how the agency selects cases.",
+          "next_action": "Keep mixed legal bases, complaints and exemption counts open.",
+          "pr": 152
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Neither reply establishes adoption of a standard.",
+          "next_action": "Keep the adoption page unchanged.",
+          "pr": 152
+        }
+      ]
+    },
+    {
       "id": "sweden-pts-closures-2026-12-18",
       "country": "Sweden",
       "recorded_on": "2026-12-18",

@@ -36,6 +36,7 @@
     "testing_merge": "a186894919680b1d5b6f87b1fc11fee2c3b8877d",
     "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
     "row_sha256": "204c4297bb4c9c77d07875837873e04e5890269c721098a73adeb371c7a769b9",
-    "scope": "The combined public update preserves the tested wording. The separate Konsumentverket change in live PR #131 is excluded. The original review and its row fingerprints above describe the testing version."
+    "scope": "The public update preserves the tested wording. The current head incorporates the Konsumentverket change from live PR #131. The original review and its row fingerprints above describe the testing version.",
+    "integrated_head": "6f2cbf7394b391ac7032ebab20820681d35393f6"
   }
 }

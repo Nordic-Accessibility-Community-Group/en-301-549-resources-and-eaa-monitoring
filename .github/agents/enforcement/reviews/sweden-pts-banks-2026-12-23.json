@@ -56,7 +56,8 @@
     "testing_head": "aa2712cfcd54a9c2a4b64dd05f774cde8089e772",
     "testing_merge": "099639b6c732675c12e6e1bea9d266ff30842fae",
     "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
-    "row_sha256": "bab85cc68298dd14f5b557ec881f68b62d13f65434459ab033a360430c8f1b50",
-    "scope": "The combined public update preserves the tested wording. The separate Konsumentverket change in live PR #131 is excluded. The original review and its row fingerprints above describe the testing version."
+    "row_sha256": "efd8588db708deba8cd2deb65aff3ed5ffd1a1a7ef994abadb5ed5b47966dc24",
+    "scope": "The public update preserves the tested wording. The current head incorporates the Konsumentverket change from live PR #131. The original review and its row fingerprints above describe the testing version.",
+    "integrated_head": "6f2cbf7394b391ac7032ebab20820681d35393f6"
   }
 }
