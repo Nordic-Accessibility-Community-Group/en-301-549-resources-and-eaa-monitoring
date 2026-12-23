@@ -1,0 +1,30 @@
+{
+  "country": "Sweden",
+  "reviewed_on": "2026-12-23",
+  "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+  "input_row_sha256": "efd8588db708deba8cd2deb65aff3ed5ffd1a1a7ef994abadb5ed5b47966dc24",
+  "row_sha256": "efd8588db708deba8cd2deb65aff3ed5ffd1a1a7ef994abadb5ed5b47966dc24",
+  "intake": ".github/agents/research/intakes/sweden-pts-submissions-2026-12-23.json",
+  "source_language": "Swedish",
+  "publication_language": "English",
+  "scope": "Compare responses with subsequent decisions, distinguishing operator arguments and findings removed by PTS.",
+  "public_wording": [],
+  "comparisons": [],
+  "limits": "Missing IDs and planned work do not prove correction, acceptance or a new decision. Keep unresolved individual details off the public page.",
+  "unchanged": "Existing claims, source records and historical statistics outside this update were retained without fresh verification.",
+  "review_status": {
+    "source_comparison": "Compared supplied records and the wording in the drafting context.",
+    "independent_source_review": "Pending",
+    "independent_B2_review": "No public wording changed",
+    "independent_PR_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "checks": "Checked country schema, evidence fingerprints and references, HTML structure, retained links and Swedish or Polish row mapping. The 13 existing mismatches elsewhere in the enforcement map remain. See the pull request for the comparison with the base.",
+  "live_transfer": {
+    "testing_head": "9ad3451ac5d93998fb05e13b3f8a1014930e575a",
+    "testing_merge": "f0fa9bcaaab78952142a4ff20e44cf8c142c31bd",
+    "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+    "row_sha256": "d5c0e606f73c5b8aadd11794e0039293f8009c216910a2a595a8f06d8832a61d",
+    "scope": "Research only. The public page and map remain at the live base. Shared PTS sources are included for independent review. The original review and its row fingerprints above describe the testing version."
+  }
+}

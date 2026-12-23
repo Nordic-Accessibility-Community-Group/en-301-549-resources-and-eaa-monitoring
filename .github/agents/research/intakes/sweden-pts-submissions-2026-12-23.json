@@ -1,0 +1,184 @@
+{
+  "country": "Sweden",
+  "recorded_on": "2026-12-23",
+  "delivery": "sweden-pts-submissions-2026-12-23",
+  "record": ".github/agents/research/countries/sweden.json",
+  "source_refs": [
+    "source-bdf65130471e750ce9d61fe0",
+    "source-c0e9530d6219c40e6648cf9b",
+    "source-541d89261e03414edb3a6d53",
+    "source-68f02d39026c78e4a585fde6",
+    "source-fb3390ff4e154387d90d2723",
+    "source-f56aee3de725874edcca245f",
+    "source-b4dfe64037e189b6b4323c22",
+    "source-6f01672d659c21114473c66a",
+    "source-8176c28dcffee18ec64ce1df",
+    "source-c6b76b64535fe57d08fe02b0",
+    "source-51ae48042407721d52cf2f70",
+    "source-1d9aa3272a3c4629e2c99ded",
+    "source-cedf29d016120a92fc7e9267",
+    "source-f4829d4c91b63f111ecfcdb1",
+    "source-1776cfab9bc0d7155b05c16e",
+    "source-f149b4c8dff28510316b1891",
+    "source-65b6c0f171910cfb33f19596",
+    "source-41052fcd7043edee613ae530",
+    "source-fbf9ac96639a880e917df510",
+    "source-ec4102cd75719ba6728260e7",
+    "source-2763b4c02cabb9f4fe6782e9",
+    "source-39cd58f12cd983f63e2a9958",
+    "source-37c368d8d1d852c83908b3f5"
+  ],
+  "scope": "Compare responses with subsequent decisions, distinguishing operator arguments and findings removed by PTS.",
+  "findings": [
+    {
+      "case": "25-20429",
+      "decision_refs": [
+        "source-c0e9530d6219c40e6648cf9b"
+      ],
+      "protocol": "source-bdf65130471e750ce9d61fe0",
+      "positive_ids": 42,
+      "reference": "The decision records that Stadium did not submit observations."
+    },
+    {
+      "case": "25-20353",
+      "source_refs": [
+        "source-541d89261e03414edb3a6d53",
+        "source-68f02d39026c78e4a585fde6",
+        "source-fb3390ff4e154387d90d2723",
+        "source-f56aee3de725874edcca245f",
+        "source-b4dfe64037e189b6b4323c22"
+      ],
+      "operator_account": "Systembolaget said it had addressed just over 40% of the findings when it responded. PTS did not verify that percentage in this decision.",
+      "earlier": 114,
+      "later": 95,
+      "absent_in_later": [
+        2,
+        16,
+        21,
+        27,
+        33,
+        34,
+        47,
+        59,
+        60,
+        65,
+        72,
+        75,
+        81,
+        85,
+        96,
+        107,
+        117,
+        118,
+        122
+      ],
+      "listed_by_pts": [
+        2,
+        21,
+        27,
+        33,
+        34,
+        47,
+        59,
+        60,
+        65,
+        72,
+        75,
+        81,
+        85,
+        96,
+        117,
+        118,
+        122
+      ],
+      "reading": "The decision prints “33 34” without a comma. Counted as two IDs, both present in the earlier sheet.",
+      "unexplained": {
+        "016": "Product image alternatives in search suggestions, WCAG 1.1.1.",
+        "107": "Visible labels for search fields in the filter panel, WCAG 1.3.1."
+      },
+      "conclusion": "The 19-ID difference exceeds the 17 listed removals. Do not assign a reason or infer that the two additional items were fixed."
+    },
+    {
+      "case": "26-1755",
+      "source_refs": [
+        "source-6f01672d659c21114473c66a",
+        "source-8176c28dcffee18ec64ce1df",
+        "source-c6b76b64535fe57d08fe02b0",
+        "source-51ae48042407721d52cf2f70",
+        "source-1d9aa3272a3c4629e2c99ded",
+        "source-cedf29d016120a92fc7e9267",
+        "source-f4829d4c91b63f111ecfcdb1"
+      ],
+      "earlier": 63,
+      "later": 62,
+      "removed": [
+        59
+      ],
+      "scope": "Status messages after adding an item to the basket and filtering product reviews, WCAG 4.1.3. Counted unique positive IDs only. The seven 000 rows in the later worksheet do not identify separate findings.",
+      "placement": "Lyko asked why its separate statement did not suffice. PTS maintained the requirement for information in the terms or equivalent contractual documentation. No inference that removing ID 59 approved the statement."
+    },
+    {
+      "case": "26-1560",
+      "source_refs": [
+        "source-1776cfab9bc0d7155b05c16e",
+        "source-f149b4c8dff28510316b1891",
+        "source-65b6c0f171910cfb33f19596"
+      ],
+      "challenged": [
+        7,
+        8,
+        15,
+        18,
+        23,
+        25,
+        37,
+        43
+      ],
+      "operator_reported_fixed": [
+        19,
+        26
+      ],
+      "decision_removed": [
+        7,
+        8,
+        15,
+        18,
+        19,
+        23,
+        25,
+        28,
+        37,
+        43
+      ],
+      "comparison": "All eight challenged IDs also appear on the removal list. Jula questioned navigation (18), status messages (7), consistent identification (8, 15, 25, 37, 43) and audio description for video without audio (23). ID 19 was also removed. ID 26 was reported fixed but is absent from the removal list. The overlap does not establish individual reasons."
+    },
+    {
+      "case": "25-18422",
+      "source_refs": [
+        "source-41052fcd7043edee613ae530",
+        "source-fbf9ac96639a880e917df510",
+        "source-ec4102cd75719ba6728260e7",
+        "source-2763b4c02cabb9f4fe6782e9"
+      ],
+      "sequence": "MQ invoked section 8 and used the expression “oskäligt betungande anpassning” for in-store ordering screens. PTS explained fundamental alteration and disproportionate burden on 28 May. On 26 August it said it had taken no position and referred to section 7. The September e-commerce decision does not demonstrate a grant for these screens."
+    },
+    {
+      "case": "26-1373",
+      "source_refs": [
+        "source-39cd58f12cd983f63e2a9958",
+        "source-37c368d8d1d852c83908b3f5"
+      ],
+      "planned_reports": [
+        "2026-12-21",
+        "2027-03-05"
+      ],
+      "observation": "Lager 157 did not seek confidentiality. PTS made its own disclosure assessment. The redacted copy does not identify a separate reason for each redaction. Receipt of either planned report remains unconfirmed."
+    }
+  ],
+  "limits": "Missing IDs and planned work do not prove correction, acceptance or a new decision. Keep unresolved individual details off the public page.",
+  "open_questions": [
+    "Why are Systembolaget IDs 16 and 107 missing from the updated protocol, and which version controls?",
+    "Which documents in disclosure 26-19847 can PTS clarify or release?"
+  ],
+  "next_check": "Seek file-specific answers on the additional deletions and the outstanding disclosures."
+}

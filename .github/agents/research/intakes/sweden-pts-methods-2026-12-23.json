@@ -1,0 +1,40 @@
+{
+  "country": "Sweden",
+  "recorded_on": "2026-12-23",
+  "delivery": "sweden-pts-methods-2026-12-23",
+  "record": ".github/agents/research/countries/sweden.json",
+  "source_refs": [
+    "source-f196c655d585268692b9da69",
+    "source-6d358b9293426bd2fdf595d8",
+    "source-ef71ce3859137ab4ee6124bb",
+    "source-328e6b3bbb655e684b54bc1e"
+  ],
+  "scope": "Record the H&M sample and tools and PTS’s interpretation in the Biltema correspondence.",
+  "findings": [
+    {
+      "case": "25-20431",
+      "source_refs": [
+        "source-f196c655d585268692b9da69",
+        "source-ef71ce3859137ab4ee6124bb"
+      ],
+      "sample": "Nine review units included the homepage, product detail, search, results, terms and accessibility information. PTS treated the recurring cookie banner, header with menu and footer as separate units.",
+      "method": "PTS confirmed each finding manually, supplemented this with automated checks, and inspected HTML and CSS. It used browser extensions and bookmarklets. WCAG 2.2 levels A and AA informed its interpretation.",
+      "environment": "Mainly Windows 11 with Chrome or Edge and JAWS. The summary also lists Firefox, NVDA, a braille display, Chrome on Android and Safari with VoiceOver on iOS. Small-screen checks targeted responsive layout. No evidence that every combination was used on every view.",
+      "date_conflict": "The information page gives 21 May to 6 July 2025. Section 1 gives 21 May to 7 July 2026. No single inspection period inferred."
+    },
+    {
+      "case": "25-18358",
+      "source_refs": [
+        "source-6d358b9293426bd2fdf595d8",
+        "source-328e6b3bbb655e684b54bc1e"
+      ],
+      "interpretation": "PTS used WCAG 2.2 as guidance. Operators may show how an alternative meets the requirements. The operator bears the task of explaining that equivalence.",
+      "existing_site": "PTS said that requirements apply to pages and functions available to consumers during redevelopment. An operator can report planned platform changes for PTS to consider. That alone does not defer a deadline."
+    }
+  ],
+  "limits": "Two case-specific examples. The H&M dates conflict. Neither document explains the method used for every follow-up.",
+  "open_questions": [
+    "Which period is correct in the H&M summary for 25-20431?"
+  ],
+  "next_check": "Retain the existing public case entries and verify the H&M period before quoting it."
+}

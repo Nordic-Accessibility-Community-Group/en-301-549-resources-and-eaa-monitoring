@@ -9774,6 +9774,117 @@
       ]
     },
     {
+      "id": "sweden-pts-methods-2026-12-23",
+      "country": "Sweden",
+      "recorded_on": "2026-12-23",
+      "source_refs": [
+        "source-f196c655d585268692b9da69",
+        "source-6d358b9293426bd2fdf595d8",
+        "source-ef71ce3859137ab4ee6124bb",
+        "source-328e6b3bbb655e684b54bc1e"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Guidance on demonstrating compliance adds no reporting channel.",
+          "next_action": "Keep existing reporting contacts and routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These records establish no change to sanctions or statutory powers.",
+          "next_action": "Keep the statutory sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Record the H&M sample and tools and PTS’s interpretation in the Biltema correspondence.",
+          "next_action": "Retain the existing public case entries and verify the H&M period before quoting it.",
+          "pr": 162
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "Using WCAG as guidance in a review does not establish a national standards adoption or harmonisation event.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-submissions-2026-12-23",
+      "country": "Sweden",
+      "recorded_on": "2026-12-23",
+      "source_refs": [
+        "source-bdf65130471e750ce9d61fe0",
+        "source-c0e9530d6219c40e6648cf9b",
+        "source-541d89261e03414edb3a6d53",
+        "source-68f02d39026c78e4a585fde6",
+        "source-fb3390ff4e154387d90d2723",
+        "source-f56aee3de725874edcca245f",
+        "source-b4dfe64037e189b6b4323c22",
+        "source-6f01672d659c21114473c66a",
+        "source-8176c28dcffee18ec64ce1df",
+        "source-c6b76b64535fe57d08fe02b0",
+        "source-51ae48042407721d52cf2f70",
+        "source-1d9aa3272a3c4629e2c99ded",
+        "source-cedf29d016120a92fc7e9267",
+        "source-f4829d4c91b63f111ecfcdb1",
+        "source-1776cfab9bc0d7155b05c16e",
+        "source-f149b4c8dff28510316b1891",
+        "source-65b6c0f171910cfb33f19596",
+        "source-41052fcd7043edee613ae530",
+        "source-fbf9ac96639a880e917df510",
+        "source-ec4102cd75719ba6728260e7",
+        "source-2763b4c02cabb9f4fe6782e9",
+        "source-39cd58f12cd983f63e2a9958",
+        "source-37c368d8d1d852c83908b3f5"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "MQ’s assertion of an exception and Lyko’s separate statement do not establish new reporting channels or generally accepted alternatives.",
+          "next_action": "Keep existing reporting contacts and routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These records establish no change to sanctions or statutory powers.",
+          "next_action": "Keep the statutory sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Compare responses with subsequent decisions, distinguishing operator arguments and findings removed by PTS.",
+          "next_action": "Seek file-specific answers on the additional deletions and the outstanding disclosures.",
+          "pr": 163
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "No evidence of any change to national standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
       "id": "sweden-pts-ellos-disclosure-2026-12-18",
       "country": "Sweden",
       "recorded_on": "2026-12-18",
