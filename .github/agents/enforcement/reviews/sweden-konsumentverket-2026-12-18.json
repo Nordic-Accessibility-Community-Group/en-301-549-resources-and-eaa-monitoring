@@ -1,0 +1,90 @@
+{
+  "country": "Sweden",
+  "base_commit": "7f5437b6165af091472b4af48039b7d19fa84e00",
+  "reviewed_on": "2026-12-18",
+  "reviewer": "Codex, drafting context",
+  "source_language": "Swedish",
+  "publication_language": "English",
+  "row_sha256": "1f25e750c76b70d0f683630e8e934ff2692936a6dea6adc4cc310a19be07cffa",
+  "reporting_row_sha256": "5a3607dad561585a0120423cd6c434b9111bfdaa018ede1c46af61ee8295440f",
+  "scope": "One paragraph on passenger transport supervision and one sentence on company reporting in the Additional information column. The entire Reporting issues cell, including all addresses, remains unchanged. Existing national totals and dates remain unchanged.",
+  "comparisons": [
+    {
+      "claim": "monitoring-8259dc6ba8790cac868f44e7",
+      "evidence": "source-c8048f18dbf22fda828e9168",
+      "reference": "Konsumentverket, reply of 27 January 2026 on travel services, paragraphs 1–2",
+      "source_excerpt": "Företag kan rapportera in tillgänglighetsbrister till Konsumentverket genom att mejla eller skicka brev. […] Företagen kan rapportera på engelska.",
+      "literal_summary": "Companies can report defects by email or letter and may report in English.",
+      "wording": "Passenger transport companies can report accessibility defects to Konsumentverket in English 🇬🇧.",
+      "scope_check": "Only company defect reports to this authority."
+    },
+    {
+      "claim": "se-konsumentverket-cases-20261119",
+      "evidence": "source-4e5bdcba077aac9d16014378",
+      "reference": "Konsumentverket, reply of 19 November 2026 on supervision under the Swedish Accessibility Act",
+      "source_excerpt": "Konsumentverket har inte haft något tillsynsärende baserat enbart på tillgänglighetslagen.",
+      "literal_summary": "The agency has had no supervision case based solely on the Accessibility Act.",
+      "wording": "In its reply of 19 November 2026, the Swedish Consumer Agency (Konsumentverket) said it had handled no passenger transport cases based solely on the Swedish Accessibility Act.",
+      "scope_check": "Cases relying on more than one law remain possible."
+    },
+    {
+      "claim": "se-konsumentverket-company-reports-20261119",
+      "evidence": "source-4e5bdcba077aac9d16014378",
+      "reference": "Konsumentverket, reply of 19 November 2026 on supervision under the Swedish Accessibility Act",
+      "source_excerpt": "Inga företag har i dagsläget rapporterat några brister till Konsumentverket.",
+      "literal_summary": "No companies have reported any defects to the agency to date.",
+      "wording": "No company had reported accessibility defects to the agency under the Act by that date.",
+      "scope_check": "The reply gives no count of consumer complaints or exemption notices."
+    },
+    {
+      "claim": "se-konsumentverket-passenger-rights-20261119",
+      "evidence": "source-4e5bdcba077aac9d16014378",
+      "reference": "Konsumentverket, reply of 19 November 2026 on supervision under the Swedish Accessibility Act",
+      "source_excerpt": "Konsumentverket har i dagsläget ett relativt begränsat tillsynsansvar utifrån tillgänglighetslagen och arbetar främst med frågor kopplade till personer med funktionsnedsättningar utifrån bestämmelserna i EU:s passagerarförordningarna.",
+      "literal_summary": "Most of this work concerning people with disabilities is based on EU passenger rights regulations.",
+      "wording": "Most of its work on disability rights fell under EU passenger rights rules.",
+      "scope_check": "No passenger rights case is identified as an EAA case."
+    },
+    {
+      "claim": "se-konsumentverket-priorities-20261119",
+      "evidence": "source-4e5bdcba077aac9d16014378",
+      "reference": "Konsumentverket, reply of 19 November 2026 on supervision under the Swedish Accessibility Act",
+      "source_excerpt": "Konsumentverket arbetar inte med tillsynsplaner så någon sådan finns inte att ta del av. […] Det finns ingen viktning mellan exempelvis företagets storlek, antal anmälningar eller eventuell bristrapportering. Vi gör en sammanvägd bedömning.",
+      "literal_summary": "The agency does not use supervision plans. It makes an overall assessment without weighting the examples given.",
+      "wording": "The agency said it did not use supervision plans. To choose cases, it considered factors such as company size, the number of complaints and companies’ own reports of defects. It gave none of these factors a fixed weight.",
+      "scope_check": "The examples do not establish equal weights, thresholds or a complete list of criteria."
+    }
+  ],
+  "review_status": {
+    "source_comparison": "Compared the original Swedish replies with the English additions in the drafting context.",
+    "independent_source_review": "Pending",
+    "independent_B2_review": "Pending",
+    "independent_PR_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "local_checks": {
+    "passed": [
+      "Swedish country schema, monitoring claims, evidence fingerprints and source comparisons",
+      "Two HTML rows parsed and compared with the base. Existing links, dates and unrelated text are unchanged.",
+      "Routing projection, verification dates and whitespace",
+      "28 enforcement tests, 9 watcher tests, 3 privacy tests and 2 link-language tests"
+    ],
+    "baseline": "The enforcement map still differs for the same 13 other rows. Country validation, six country test errors, link-language audit, sanctions and adoption diagnostics match the testing base. The remaining enforcement checks pass when the unchanged map discrepancies are accounted for separately.",
+    "limits": "Local HTML checks do not certify GitHub rendering. Independent source, readability and PR reviews remain outstanding.",
+    "contact_details": "The previous draft changed a long line containing existing contact addresses. The final addition stands alone in Additional information. It uses the existing reporting claim. No addresses added or changed."
+  },
+  "testing_pr": 152,
+  "pr_diff_check": {
+    "reviewer": "Codex, drafting context",
+    "head": "a62bae568475a45727efbef3414888c94315d8a5",
+    "scope": "Compared the draft with the six local files and checked both additions against the replies. The only public additions are the Sweden transport paragraph and the English reporting sentence. No change to links or dates."
+  },
+  "live_transfer": {
+    "testing_head": "2d83261fa336f644df8a0216f87b6135aa9af5f8",
+    "testing_merge": "cc0d7452670a04869a07dad2ead8f44b4a960c33",
+    "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+    "row_sha256": "b61110c436babbd554aa45e7769284333e79392c890328628735276083bdd0b0",
+    "reporting_row_sha256": "5a3607dad561585a0120423cd6c434b9111bfdaa018ede1c46af61ee8295440f",
+    "scope": "The two public additions match testing PR #152. The enforcement row also includes the later PTS closure entries already on live. The source record and routing index preserve the live wording for H&M and the Ellos disclosure decision. The original review above describes the testing version."
+  }
+}
