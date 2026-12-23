@@ -1,0 +1,39 @@
+{
+  "country": "Sweden",
+  "reviewed_on": "2026-12-23",
+  "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+  "input_row_sha256": "efd8588db708deba8cd2deb65aff3ed5ffd1a1a7ef994abadb5ed5b47966dc24",
+  "row_sha256": "efd8588db708deba8cd2deb65aff3ed5ffd1a1a7ef994abadb5ed5b47966dc24",
+  "intake": ".github/agents/research/intakes/sweden-pts-methods-2026-12-23.json",
+  "source_language": "Swedish",
+  "publication_language": "English",
+  "scope": "Record the H&M sample and tools and PTS’s interpretation in the Biltema correspondence.",
+  "public_wording": [],
+  "comparisons": [
+    {
+      "claim": "se-pts-biltema-guidance-20260708",
+      "evidence": [
+        "source-6d358b9293426bd2fdf595d8"
+      ],
+      "assessment": "Pre-decision guidance only. The later decision remains a separate event.",
+      "scope_limit": "No exemption or particular technical solution was approved."
+    }
+  ],
+  "limits": "Two case-specific examples. The H&M dates conflict. Neither document explains the method used for every follow-up.",
+  "unchanged": "Existing claims, source records and historical statistics outside this update were retained without fresh verification.",
+  "review_status": {
+    "source_comparison": "Compared supplied records and the wording in the drafting context.",
+    "independent_source_review": "Pending",
+    "independent_B2_review": "No public wording changed",
+    "independent_PR_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "checks": "Checked country schema, evidence fingerprints and references, HTML structure, retained links and Swedish or Polish row mapping. The 13 existing mismatches elsewhere in the enforcement map remain. See the pull request for the comparison with the base.",
+  "live_transfer": {
+    "testing_head": "056290ce4d3229d3a43550c0ffb7bd42ac821998",
+    "testing_merge": "031693bdd7402bcb747f54d450cdcaad650d3542",
+    "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+    "row_sha256": "d5c0e606f73c5b8aadd11794e0039293f8009c216910a2a595a8f06d8832a61d",
+    "scope": "Research only. The public page and map remain at the live base. Shared PTS sources are included for independent review. The original review and its row fingerprints above describe the testing version."
+  }
+}
