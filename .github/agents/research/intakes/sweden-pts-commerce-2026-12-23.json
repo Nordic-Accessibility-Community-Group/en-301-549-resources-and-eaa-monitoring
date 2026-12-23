@@ -1,0 +1,84 @@
+{
+  "country": "Sweden",
+  "recorded_on": "2026-12-23",
+  "delivery": "sweden-pts-commerce-2026-12-23",
+  "record": ".github/agents/research/countries/sweden.json",
+  "source_refs": [
+    "source-f4829d4c91b63f111ecfcdb1",
+    "source-b4dfe64037e189b6b4323c22",
+    "source-c0e9530d6219c40e6648cf9b",
+    "source-1d9aa3272a3c4629e2c99ded",
+    "source-cedf29d016120a92fc7e9267",
+    "source-6346ac4f48663d51393c1005",
+    "source-cfb8c85bf86a066de5c5fe3f",
+    "source-fa7dbca80b54425a6a56c089"
+  ],
+  "scope": "Add six PTS requests for corrective action in online shops, including the corrected Lyko deadline.",
+  "findings": [
+    {
+      "operator": "Systembolaget",
+      "case": "25-20353",
+      "decision": "2026-12-21",
+      "deadline": "21 June 2027",
+      "claim": "se-pts-25-20353-20261221",
+      "source_refs": [
+        "source-b4dfe64037e189b6b4323c22"
+      ]
+    },
+    {
+      "operator": "Stadium",
+      "case": "25-20429",
+      "decision": "2026-12-21",
+      "deadline": "21 June 2027",
+      "claim": "se-pts-25-20429-20261221",
+      "source_refs": [
+        "source-c0e9530d6219c40e6648cf9b"
+      ]
+    },
+    {
+      "operator": "Lyko",
+      "case": "26-1755",
+      "decision": "2026-12-21",
+      "deadline": "21 June 2027",
+      "claim": "se-pts-26-1755-20261221",
+      "source_refs": [
+        "source-1d9aa3272a3c4629e2c99ded",
+        "source-cedf29d016120a92fc7e9267",
+        "source-f4829d4c91b63f111ecfcdb1"
+      ]
+    },
+    {
+      "operator": "Boozt",
+      "case": "25-20428",
+      "decision": "2026-10-13",
+      "deadline": "13 April 2027",
+      "claim": "se-pts-25-20428-20261013",
+      "source_refs": [
+        "source-6346ac4f48663d51393c1005"
+      ]
+    },
+    {
+      "operator": "Clas Ohlson",
+      "case": "25-20479",
+      "decision": "2026-10-13",
+      "deadline": "13 April 2027",
+      "claim": "se-pts-25-20479-20261013",
+      "source_refs": [
+        "source-cfb8c85bf86a066de5c5fe3f"
+      ]
+    },
+    {
+      "operator": "Apoteket",
+      "case": "26-1104",
+      "decision": "2026-10-05",
+      "deadline": "26 March 2027",
+      "claim": "se-pts-26-1104-20261005",
+      "source_refs": [
+        "source-fa7dbca80b54425a6a56c089"
+      ]
+    }
+  ],
+  "limits": "Count the decisions listed here only. The existing November totals use a different date and unit.",
+  "open_questions": [],
+  "next_check": "Review the company responses and any reassessments separately."
+}

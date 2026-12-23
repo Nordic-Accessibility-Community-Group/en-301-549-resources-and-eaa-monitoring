@@ -479,6 +479,24 @@
       "label": "Act of 26 April 2024, Articles 52, 62 and 73",
       "accessed_on": "2026-12-18",
       "review_note": "Articles 52(1)(1) and 62(1)(1) cover requests for action and proof after inspections. The evidence deadline runs from receipt. Article 73 concerns fines. The separate deadlines for consumer safety notices and temporary bans are outside the 120-day statement."
+    },
+    "source-89901010c1b8186a7bd0b581": {
+      "url": null,
+      "source_type": "official_authority_correspondence",
+      "reference": "President of UKE, DK.WKD.0143.3.2026.2, 22 December 2026, pp. 2–3, scope of request and answer on p. 3.",
+      "passage": "W okresie od dnia wejścia w życie Ustawy, tj. 28 czerwca 2025 r. do dnia udzielenia niniejszej odpowiedzi Prezes UKE nie przeprowadził żadnej kontroli produktu na podstawie przepisów Ustawy. W związku z powyższym nie sporządzano dotychczas dokumentów kontrolnych wskazanych w punktach 1-4 wniosku.",
+      "attempted_on": "2026-12-23",
+      "retrieved_on": "2026-12-23",
+      "access_result": "reachable",
+      "provenance_note": "Original file received from the authority. SHA-256 covers the supplied file. Documentary review only. No independent authentication or public release date established.",
+      "correspondence_review": {
+        "authority": "President of the Office of Electronic Communications (UKE)",
+        "source_date": "2026-12-22",
+        "document_sha256": "e257ce92021622c39a099615eaba2b19b6699fc292a25605276145200ee629d0",
+        "reviewed_by": "Codex, source comparison in drafting context",
+        "reviewed_on": "2026-12-23",
+        "scope_limit": "UKE product inspections under the Act alone. The authority had produced none of the four requested types of records. No conclusion about services, other regulators or other laws."
+      }
     }
   },
   "domains": {
@@ -933,8 +951,8 @@
       "created_on": "2026-09-25",
       "research_state": "partially_researched",
       "search_result": "reportable_activity_found",
-      "attempted_on": "2026-12-18",
-      "verified_on": "2026-12-18",
+      "attempted_on": "2026-12-23",
+      "verified_on": "2026-12-23",
       "knowledge_notes": [
         "No public country row is required for research coverage. The bounded search below does not establish absence of enforcement.",
         "All Monitoring agencies research, 25 September 2026: Read PFRONFAQ and UKE search results. Control-scheme/remit information and agency’s own website accessibility audit are not EAA case outcomes. Other sector authorities, including banking, remain follow-up.",
@@ -948,7 +966,8 @@
         "Bounded December discovery checked RF company guidance/form and historical report, October outreach, and UKE public redress. RF non-compliance PDF/sign/send instructions are explicit; exemption destination and other sector-specific company routes remain unknown after targeted searches. Existing PFRON correspondence and the separate 853 self-report cohort are unchanged. Public-sector WAD and unrelated results excluded; no new fine or enforcement decision verified.",
         "2026-12-08 correspondence disposition source-7e039f0e4fd36f6094ca3f90: Latest inspected document-request response asks for subject/scope clarification; no new case statistics or documents are inferred. Do not duplicate the already-recorded October enforcement account.",
         "2026-12-18. Answer 1 of source-9c3b52f52ebe7eafd54af2a9 updates the 8 December intake. PFRON referred to its 23 November response about records. No decision on disclosure or copies were supplied. Answer 2 requests resubmission in Polish for statistics. The existing summer parliamentary figures remain historical.",
-        "Answers 3, 4 and 7 of source-9c3b52f52ebe7eafd54af2a9 cite the Act and guidance. They do not identify the screening criteria, independent tests, versions of WCAG or EN 301 549, device testing, revised findings, evidence accepted at closure or follow-up checks. The October activity date remains unchanged."
+        "Answers 3, 4 and 7 of source-9c3b52f52ebe7eafd54af2a9 cite the Act and guidance. They do not identify the screening criteria, independent tests, versions of WCAG or EN 301 549, device testing, revised findings, evidence accepted at closure or follow-up checks. The October activity date remains unchanged.",
+        "2026-12-23. The product-file part of the 18 December request is answered. UKE reported zero inspections under this Act through 22 December 2026. The four requested kinds of document had not been created. This does not resolve the requests to PFRON for statistics or the digital affairs ministry for an e-commerce file."
       ],
       "public_entry_ids": [
         "poland-official-reply-20261030"
@@ -989,6 +1008,13 @@
           ],
           "limitations": "The portal entry point returned no readable text. The tool is described by PFRON in public material and correspondence. No testing of the tool, technical standards or reporting forms. No new case outcomes.",
           "next_check": "Obtain a dated breakdown of monitoring and case records from the competent authorities."
+        },
+        {
+          "attempted_on": "2026-12-23",
+          "scope": "Report UKE’s zero product inspections over its specified period.",
+          "sources_checked": [],
+          "limitations": "The reported count covers one authority and one type of activity. The August parliamentary account remains an indirect source. No broader inactivity inferred.",
+          "next_check": "Track PFRON statistics and the e-commerce example separately."
         }
       ],
       "claims": [
@@ -1299,6 +1325,37 @@
             "source-9c3b52f52ebe7eafd54af2a9",
             "source-9b6ee88350e30dad85db813d"
           ]
+        },
+        {
+          "id": "pl-uke-product-inspections-20261222",
+          "kind": "statistics",
+          "text": "Poland’s Office of Electronic Communications (UKE) reported that it had conducted no product inspections under the Polish Accessibility Act from 28 June 2025 to 22 December 2026.",
+          "authority_or_court": "President of the Office of Electronic Communications (UKE)",
+          "case_identifier": null,
+          "sectors": [
+            "Products"
+          ],
+          "applicability": "EAA",
+          "legal_basis": "Polish Act of 26 April 2024 on ensuring that economic operators meet accessibility requirements for certain products and services (Journal of Laws 2024, item 731).",
+          "action_type": "Authority response on product inspections",
+          "procedural_stage": "unknown",
+          "stage_detail": "UKE reported zero product inspections under this Act during the period. No individual proceeding was identified.",
+          "event_on": "2026-12-22",
+          "published_on": null,
+          "verified_on": "2026-12-23",
+          "status": "verified",
+          "statistics": {
+            "as_of": "2026-12-22",
+            "period": "28 June 2025 through 22 December 2026",
+            "units": "Product inspections by the President of UKE under the Polish Accessibility Act",
+            "counting_basis": "Zero since the Act entered into force, according to UKE’s dated reply. The document reference identifies the disclosure response.",
+            "overlap_note": "No combination with PFRON monitoring, service supervision or figures for other authorities."
+          },
+          "uncertainty": "Other regulators, services, complaints and monitoring outside formal product inspections are outside this figure.",
+          "next_check": "Look for later UKE cases separately from national figures.",
+          "source_refs": [
+            "source-89901010c1b8186a7bd0b581"
+          ]
         }
       ],
       "questions": [
@@ -1331,6 +1388,12 @@
           "question": "What did the authorities examine and how did they verify corrections?",
           "owner": "Maintainer",
           "resolved_when": "Review one e-commerce file from the Minister of Digital Affairs and one product file from UKE. Compare original and revised reports, operator responses, deadlines and closure records."
+        },
+        {
+          "priority": "Follow-up",
+          "question": "What do the separate replies on Polish statistics and an e-commerce inspection show?",
+          "owner": "Poland enforcement researcher",
+          "resolved_when": "Obtain dated PFRON figures and a service file from the Minister of Digital Affairs. Do not treat UKE’s product response as either answer."
         }
       ]
     },
@@ -1725,6 +1788,49 @@
           "reason": "No standard edition or adoption update was supplied.",
           "next_action": "Leave the adoption page unchanged.",
           "pr": 154
+        }
+      ]
+    },
+    {
+      "id": "poland-uke-products-2026-12-23",
+      "country": "Poland",
+      "recorded_on": "2026-12-23",
+      "source_refs": [
+        "source-89901010c1b8186a7bd0b581"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "The disclosure reply establishes no change to the allocation of duties or complaint routes.",
+          "next_action": "Keep existing reporting contacts and routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "These records establish no change to sanctions or statutory powers.",
+          "next_action": "Keep the statutory sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "proposed",
+          "reason": "Report UKE’s zero product inspections over its specified period.",
+          "next_action": "Track PFRON statistics and the e-commerce example separately.",
+          "pr": 164
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "not_applicable",
+          "reason": "No evidence of any change to national standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
         }
       ]
     }

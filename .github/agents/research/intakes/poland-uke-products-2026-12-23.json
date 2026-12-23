@@ -1,0 +1,33 @@
+{
+  "country": "Poland",
+  "recorded_on": "2026-12-23",
+  "delivery": "poland-uke-products-2026-12-23",
+  "record": ".github/agents/research/countries/poland.json",
+  "source_refs": [
+    "source-89901010c1b8186a7bd0b581"
+  ],
+  "scope": "Report UKE’s zero product inspections over its specified period.",
+  "findings": [
+    {
+      "document": "DK.WKD.0143.3.2026.2",
+      "source_ref": "source-89901010c1b8186a7bd0b581",
+      "request_date": "2026-12-18",
+      "reply_date": "2026-12-22",
+      "product_inspections": 0,
+      "requested": [
+        "Inspection report, scope, methods and attachments",
+        "Operator comments and authority response",
+        "Corrective request, deadline and operator reply",
+        "Verification of remedies and closure"
+      ],
+      "answer": "UKE said it had not produced those records. It did not cite a confidentiality exclusion.",
+      "comparison": "The earlier indirect parliamentary account in pl-sejm-18677-uke-ongoing-controls describes activities in general. It gives no product-specific count. PFRON’s October statement concerns monitoring. Neither source should be subtracted from or added to the UKE total.",
+      "authentication": "The accompanying XAdES file is retained with the PDF. No independent validation of signer identity is claimed."
+    }
+  ],
+  "limits": "The reported count covers one authority and one type of activity. The August parliamentary account remains an indirect source. No broader inactivity inferred.",
+  "open_questions": [
+    "What do the separate replies on Polish statistics and an e-commerce inspection show?"
+  ],
+  "next_check": "Track PFRON statistics and the e-commerce example separately."
+}
