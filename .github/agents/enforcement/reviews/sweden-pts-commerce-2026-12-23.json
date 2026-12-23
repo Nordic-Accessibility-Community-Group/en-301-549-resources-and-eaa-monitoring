@@ -1,0 +1,92 @@
+{
+  "country": "Sweden",
+  "reviewed_on": "2026-12-23",
+  "testing_main": "7db245a8b19d20d7820808806c09e8059e18d5e8",
+  "input_row_sha256": "b61110c436babbd554aa45e7769284333e79392c890328628735276083bdd0b0",
+  "row_sha256": "af245656f9b7d875e56c96d2927d52c017987b28fdc463aa511a9d65fbb33dc9",
+  "intake": ".github/agents/research/intakes/sweden-pts-commerce-2026-12-23.json",
+  "source_language": "Swedish",
+  "publication_language": "English",
+  "scope": "Add six PTS requests for corrective action in online shops, including the corrected Lyko deadline.",
+  "public_wording": [
+    "Systembolaget (decision 21 December 2026, deadline 21 June 2027).",
+    "Stadium (decision 21 December 2026, deadline 21 June 2027).",
+    "Lyko (decision 21 December 2026, deadline 21 June 2027).",
+    "Boozt (decision 13 October 2026, deadline 13 April 2027).",
+    "Clas Ohlson (decision 13 October 2026, deadline 13 April 2027).",
+    "Apoteket (decision 5 October 2026, deadline 26 March 2027).",
+    "In the eight December e-commerce decisions, PTS said it used WCAG 2.2 levels A and AA as guidance when interpreting the accessibility requirements. Its sample included the homepage, a product page and the search function.",
+    "In the Ellos and Apotek Hjärtat cases, PTS found that referring to a separate accessibility statement in the terms was insufficient. Ellos had also included a summary. In the Hemköp and Adlibris cases, PTS explained that the information must appear in the terms or another document that serves the same contractual purpose. In the Stadium, Systembolaget and Lyko decisions, PTS said a separate information sheet was insufficient.",
+    "PTS supplied the 22 decisions listed here on request. They date from 26 June to 21 December 2026. None imposed a financial penalty."
+  ],
+  "comparisons": [
+    {
+      "claim": "se-pts-25-20353-20261221",
+      "evidence": [
+        "source-b4dfe64037e189b6b4323c22"
+      ],
+      "assessment": "PTS requested corrections and a written report by 21 June 2027. No financial penalty in this decision.",
+      "scope_limit": "No evidence of later compliance or a separate penalty."
+    },
+    {
+      "claim": "se-pts-25-20429-20261221",
+      "evidence": [
+        "source-c0e9530d6219c40e6648cf9b"
+      ],
+      "assessment": "PTS requested corrections and a written report by 21 June 2027. No financial penalty in this decision.",
+      "scope_limit": "No evidence of later compliance or a separate penalty."
+    },
+    {
+      "claim": "se-pts-26-1755-20261221",
+      "evidence": [
+        "source-1d9aa3272a3c4629e2c99ded",
+        "source-cedf29d016120a92fc7e9267",
+        "source-f4829d4c91b63f111ecfcdb1"
+      ],
+      "assessment": "PTS requested corrections and a written report by 21 June 2027. No financial penalty in this decision. The correction replaces 2026 with 2027.",
+      "scope_limit": "No evidence of later compliance or a separate penalty."
+    },
+    {
+      "claim": "se-pts-25-20428-20261013",
+      "evidence": [
+        "source-6346ac4f48663d51393c1005"
+      ],
+      "assessment": "PTS requested corrections and a written report by 13 April 2027. No financial penalty in this decision.",
+      "scope_limit": "No evidence of later compliance or a separate penalty."
+    },
+    {
+      "claim": "se-pts-25-20479-20261013",
+      "evidence": [
+        "source-cfb8c85bf86a066de5c5fe3f"
+      ],
+      "assessment": "PTS requested corrections and a written report by 13 April 2027. No financial penalty in this decision.",
+      "scope_limit": "No evidence of later compliance or a separate penalty."
+    },
+    {
+      "claim": "se-pts-26-1104-20261005",
+      "evidence": [
+        "source-fa7dbca80b54425a6a56c089"
+      ],
+      "assessment": "PTS requested corrections and a written report by 26 March 2027. No financial penalty in this decision.",
+      "scope_limit": "No evidence of later compliance or a separate penalty."
+    }
+  ],
+  "limits": "Count the decisions listed here only. The existing November totals use a different date and unit.",
+  "unchanged": "Existing claims, source records and historical statistics outside this update were retained without fresh verification.",
+  "review_status": {
+    "source_comparison": "Compared supplied records and the wording in the drafting context.",
+    "independent_source_review": "Pending",
+    "independent_B2_review": "Pending",
+    "independent_PR_review": "Pending",
+    "maintainer_review": "Pending"
+  },
+  "checks": "Checked country schema, evidence fingerprints and references, HTML structure, retained links and Swedish or Polish row mapping. The 13 existing mismatches elsewhere in the enforcement map remain. See the pull request for the comparison with the base.",
+  "live_transfer": {
+    "testing_head": "e2c09fe4be950672664406dc932f0e33f943bd9a",
+    "testing_merge": "b69921fab98f65298340a7a98101a81be1d6cb7f",
+    "base_commit": "f34cbb9573b7a5a439c381422750c5bc6ad5e8cc",
+    "row_sha256": "efd8588db708deba8cd2deb65aff3ed5ffd1a1a7ef994abadb5ed5b47966dc24",
+    "scope": "The public update preserves the tested wording. The current head incorporates the Konsumentverket change from live PR #131. The original review and its row fingerprints above describe the testing version.",
+    "integrated_head": "6f2cbf7394b391ac7032ebab20820681d35393f6"
+  }
+}

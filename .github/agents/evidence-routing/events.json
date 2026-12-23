@@ -7490,6 +7490,49 @@
       ]
     },
     {
+      "id": "poland-uke-products-2026-12-23",
+      "country": "Poland",
+      "recorded_on": "2026-12-23",
+      "source_refs": [
+        "source-89901010c1b8186a7bd0b581"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "The disclosure reply establishes no change to the allocation of duties or complaint routes.",
+          "next_action": "Keep existing reporting contacts and routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "research_only",
+          "reason": "These records establish no change to sanctions or statutory powers.",
+          "next_action": "Keep the statutory sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "proposed",
+          "reason": "Report UKE’s zero product inspections over its specified period.",
+          "next_action": "Track PFRON statistics and the e-commerce example separately.",
+          "pr": 164
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/poland.json",
+          "disposition": "not_applicable",
+          "reason": "No evidence of any change to national standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
       "id": "portugal-idipd-annual-report-2025-discovered-20261030",
       "country": "Portugal",
       "recorded_on": "2026-10-30",
@@ -9721,6 +9764,54 @@
       ]
     },
     {
+      "id": "sweden-konsumentverket-2026-12-18",
+      "country": "Sweden",
+      "recorded_on": "2026-12-18",
+      "source_refs": [
+        "source-c8048f18dbf22fda828e9168",
+        "source-4e5bdcba077aac9d16014378",
+        "source-187b0ecf33bec3bd18e407ff"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "English confirmed for company defect reports to Konsumentverket.",
+          "next_action": "Keep exemption routes and languages unresolved until confirmed.",
+          "pr": 152
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The replies give no penalty amounts or changes in powers.",
+          "next_action": "Keep the sanctions page unchanged.",
+          "pr": 152
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Report the limited November figures and how the agency selects cases.",
+          "next_action": "Keep mixed legal bases, complaints and exemption counts open.",
+          "pr": 152
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "Neither reply establishes adoption of a standard.",
+          "next_action": "Keep the adoption page unchanged.",
+          "pr": 152
+        }
+      ]
+    },
+    {
       "id": "sweden-pts-closures-2026-12-18",
       "country": "Sweden",
       "recorded_on": "2026-12-18",
@@ -9867,6 +9958,209 @@
           "record": ".github/agents/research/countries/sweden.json",
           "disposition": "not_applicable",
           "reason": "The records establish no change in standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-commerce-2026-12-23",
+      "country": "Sweden",
+      "recorded_on": "2026-12-23",
+      "source_refs": [
+        "source-f4829d4c91b63f111ecfcdb1",
+        "source-b4dfe64037e189b6b4323c22",
+        "source-c0e9530d6219c40e6648cf9b",
+        "source-1d9aa3272a3c4629e2c99ded",
+        "source-cedf29d016120a92fc7e9267",
+        "source-6346ac4f48663d51393c1005",
+        "source-cfb8c85bf86a066de5c5fe3f",
+        "source-fa7dbca80b54425a6a56c089"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These cases concern the content and location of service information. They introduce no new reporting channel.",
+          "next_action": "Keep existing reporting contacts and routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These records establish no change to sanctions or statutory powers.",
+          "next_action": "Keep the statutory sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Add six PTS requests for corrective action in online shops, including the corrected Lyko deadline.",
+          "next_action": "Review the company responses and any reassessments separately.",
+          "pr": 158
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "No evidence of any change to national standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-follow-up-2026-12-23",
+      "country": "Sweden",
+      "recorded_on": "2026-12-23",
+      "source_refs": [
+        "source-39efe3d4ec0270d2f2e1226b",
+        "source-77d831f25a8d08dbbb004f56"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "No new filing route. The reply explains review of evidence and deadlines.",
+          "next_action": "Keep existing reporting contacts and routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These records establish no change to sanctions or statutory powers.",
+          "next_action": "Keep the statutory sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Clarify PTS follow-up after a corrective deadline and separate it from administrative closure.",
+          "next_action": "Request the Apotea filing, any new reference and the assessment.",
+          "pr": 159
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "No evidence of any change to national standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-banks-2026-12-23",
+      "country": "Sweden",
+      "recorded_on": "2026-12-23",
+      "source_refs": [
+        "source-e3bc9a1e6744655f4dee9a35",
+        "source-441866f9b556277927a7f63b",
+        "source-49aed663828d9ecbd1567da5",
+        "source-9627fc3fa4ae3d250c1c0b10",
+        "source-72d816d8ecf026beda887090",
+        "source-226ac47dade8c3300b5e58b5",
+        "source-9fe28fa89e1c9ab45cf17328",
+        "source-c9e9a7312ab7cc85616b6fd6",
+        "source-2091a3baf99bc4f6b6978092",
+        "source-fcd401cfeca5da90df4e6b5c",
+        "source-2563afc5407791995ca3827e"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The providers reported issues to PTS. The letters establish no new reporting address.",
+          "next_action": "Keep existing reporting contacts and routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These records establish no change to sanctions or statutory powers.",
+          "next_action": "Keep the statutory sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Record the ten initial bank cases and the announced 2027 supervision.",
+          "next_action": "Check new cases and distinguish website and app reviews from provider self-reports.",
+          "pr": 160
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "No evidence of any change to national standards adoption.",
+          "next_action": "Keep the adoption page unchanged."
+        }
+      ]
+    },
+    {
+      "id": "sweden-pts-products-2026-12-23",
+      "country": "Sweden",
+      "recorded_on": "2026-12-23",
+      "source_refs": [
+        "source-a2f8f417a8c9caccbd932503",
+        "source-8509186500a64cf9277fa740",
+        "source-4d28a9f9da7393e81e3a1e8a",
+        "source-9e9b56dd985af652519a7ab3",
+        "source-f1dc88bb60b99522ae2df26b",
+        "source-8dc14befb04ffce68759eeff",
+        "source-a9950668429e432b3ee62258",
+        "source-2ec7f5cf937878eddf14a81c",
+        "source-c3dfe71c6e076f48d275e1f9",
+        "source-7cf4d19605cd106524a682cb",
+        "source-2713edbb6a9f224bac168533",
+        "source-8344cb5588b3b80571269db3",
+        "source-4e267dab9566abfdf517a414",
+        "source-59571694d462fa04903d528c"
+      ],
+      "destinations": [
+        {
+          "domain": "monitoring",
+          "page": "EAA authorities and reporting by country.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "The documents illustrate the scope of checks and do not introduce new reporting channels.",
+          "next_action": "Keep existing reporting contacts and routes."
+        },
+        {
+          "domain": "sanctions",
+          "page": "EAA sanctions.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "research_only",
+          "reason": "These records establish no change to sanctions or statutory powers.",
+          "next_action": "Keep the statutory sanctions page unchanged."
+        },
+        {
+          "domain": "enforcement",
+          "page": "EAA enforcement tracking.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "proposed",
+          "reason": "Distinguish product availability from checks of declarations and product information.",
+          "next_action": "Keep the three older closures distinct from the existing cases and seek model-specific evidence if needed.",
+          "pr": 161
+        },
+        {
+          "domain": "adoption",
+          "page": "EN 301 549 adoption.md",
+          "record": ".github/agents/research/countries/sweden.json",
+          "disposition": "not_applicable",
+          "reason": "No evidence of any change to national standards adoption.",
           "next_action": "Keep the adoption page unchanged."
         }
       ]

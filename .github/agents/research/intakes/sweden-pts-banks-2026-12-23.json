@@ -1,0 +1,107 @@
+{
+  "country": "Sweden",
+  "recorded_on": "2026-12-23",
+  "delivery": "sweden-pts-banks-2026-12-23",
+  "record": ".github/agents/research/countries/sweden.json",
+  "source_refs": [
+    "source-e3bc9a1e6744655f4dee9a35",
+    "source-441866f9b556277927a7f63b",
+    "source-49aed663828d9ecbd1567da5",
+    "source-9627fc3fa4ae3d250c1c0b10",
+    "source-72d816d8ecf026beda887090",
+    "source-226ac47dade8c3300b5e58b5",
+    "source-9fe28fa89e1c9ab45cf17328",
+    "source-c9e9a7312ab7cc85616b6fd6",
+    "source-2091a3baf99bc4f6b6978092",
+    "source-fcd401cfeca5da90df4e6b5c",
+    "source-2563afc5407791995ca3827e"
+  ],
+  "scope": "Record the ten initial bank cases and the announced 2027 supervision.",
+  "findings": [
+    {
+      "bank": "Nordea",
+      "case": "26-17379",
+      "letter_date": "2026-12-15",
+      "initial_case_closed": true,
+      "follow_up_2027": "may follow up",
+      "source_ref": "source-441866f9b556277927a7f63b"
+    },
+    {
+      "bank": "SEB",
+      "case": "26-12955",
+      "letter_date": "2026-12-02",
+      "initial_case_closed": true,
+      "follow_up_2027": "will follow up",
+      "source_ref": "source-49aed663828d9ecbd1567da5"
+    },
+    {
+      "bank": "Svenska Handelsbanken",
+      "case": "26-17334",
+      "letter_date": "2026-12-18",
+      "initial_case_closed": true,
+      "follow_up_2027": "may follow up",
+      "source_ref": "source-9627fc3fa4ae3d250c1c0b10"
+    },
+    {
+      "bank": "ICA Banken",
+      "case": "26-17375",
+      "letter_date": "2026-12-18",
+      "initial_case_closed": true,
+      "follow_up_2027": "may follow up",
+      "source_ref": "source-72d816d8ecf026beda887090"
+    },
+    {
+      "bank": "Swedbank",
+      "case": "26-17377",
+      "letter_date": "2026-12-18",
+      "initial_case_closed": true,
+      "follow_up_2027": "may follow up",
+      "source_ref": "source-226ac47dade8c3300b5e58b5"
+    },
+    {
+      "bank": "Danske Bank",
+      "case": "26-17381",
+      "letter_date": "2026-12-17",
+      "initial_case_closed": true,
+      "follow_up_2027": "may follow up",
+      "source_ref": "source-9fe28fa89e1c9ab45cf17328"
+    },
+    {
+      "bank": "SBAB",
+      "case": "26-17382",
+      "letter_date": "2026-12-17",
+      "initial_case_closed": true,
+      "follow_up_2027": "may follow up",
+      "source_ref": "source-c9e9a7312ab7cc85616b6fd6"
+    },
+    {
+      "bank": "Länsförsäkringar Bank",
+      "case": "26-17384",
+      "letter_date": "2026-12-17",
+      "initial_case_closed": true,
+      "follow_up_2027": "may follow up",
+      "source_ref": "source-2091a3baf99bc4f6b6978092"
+    },
+    {
+      "bank": "Skandiabanken",
+      "case": "26-17386",
+      "letter_date": "2026-12-17",
+      "initial_case_closed": true,
+      "follow_up_2027": "may follow up",
+      "source_ref": "source-fcd401cfeca5da90df4e6b5c"
+    },
+    {
+      "bank": "Ikano Bank",
+      "case": "26-17388",
+      "letter_date": "2026-12-17",
+      "initial_case_closed": true,
+      "follow_up_2027": "may follow up",
+      "source_ref": "source-2563afc5407791995ca3827e"
+    }
+  ],
+  "limits": "One aggregate and ten supporting letters. No later inspection results or penalties established.",
+  "open_questions": [
+    "Which banks, websites, apps and information documents does PTS actually check in 2027?"
+  ],
+  "next_check": "Check new cases and distinguish website and app reviews from provider self-reports."
+}
